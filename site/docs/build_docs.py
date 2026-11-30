@@ -113,7 +113,7 @@ def module(m):
 def plans():
     cards = ''
     for n, f, items in PLANS:
-        rec = ' rec' if n == 'Enterprise' else ''
+        rec = ' rec' if n == 'Pro' else ''
         lis = ''.join(f'<li>{E(x)}</li>' for x in items)
         cards += f'<article class="plan{rec}">{"<span class=badge>Most shops pick this</span>" if rec else ""}<h3>{n}</h3><p class="for">{E(f)}</p><ul class="ticks">{lis}</ul></article>'
     return f'''<section class="sec" id="plans"><p class="eyebrow">Plans</p><h2>Plans at a glance</h2>

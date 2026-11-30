@@ -184,6 +184,7 @@ function utpk_short_name( $post_id ) {
 		'industries'            => 'Industries',
 		'privacy-policy'        => 'Privacy Policy',
 		'terms-and-conditions'  => 'Terms and Conditions',
+		'one-time-license-terms' => 'One-Time License Terms',
 		'support'               => 'Support',
 		'fbr-pos-integration'   => 'FBR POS Integration',
 		'pos-software-pricing'  => 'Pricing',

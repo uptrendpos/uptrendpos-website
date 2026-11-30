@@ -287,6 +287,7 @@ function utpk_ur_map() {
 		'</span> UpTrendPos. All rights reserved. Made in Sahiwal, Pakistan.</p>' => '</span> UpTrendPos۔ جملہ حقوق محفوظ ہیں۔ ساہیوال، پاکستان میں بنایا گیا۔</p>',
 		'>Privacy Policy<'                                     => '>پرائیویسی پالیسی<',
 		'>Terms &amp; Conditions<'                             => '>شرائط و ضوابط<',
+		'>License Terms<'                                      => '>لائسنس کی شرائط<',
 		'>Support<'                                            => '>سپورٹ<',
 		'>Blog<'                                               => '>بلاگ<',
 	);

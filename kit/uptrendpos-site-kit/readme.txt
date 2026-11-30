@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.7.3
+Version: 1.7.4
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,11 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.7.4 (30 Nov 2026) =
+* Plans renamed Premium/Enterprise/Custom -> Basic/Pro/Enterprise (Rs 1,000 / 2,000 / 5,000); limits 1 branch 3 users / 1 branch 6 users / 2 branches 9 users. Config, llms.txt facts, hero stage texts.
+* New core page One-Time License Terms (/one-time-license-terms/): page list, schema short name, footer legal link "License Terms" (Urdu map), llms.txt policies.
+* Pricing CSS: one-time license section (.utp-once-split, centred CTA), plans-foot links, cross-mark list variant .utp-checks.is-x.
+
 = 1.7.3 (27 Nov 2026) =
 * Second phone number 0315 1777384 next to the main number 0319 2223292: top bar (desktop), menu drawer, footer, schema (extra sales ContactPoint), llms.txt. Urdu map for the drawer line.
 

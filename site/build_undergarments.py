@@ -1,5 +1,5 @@
 """Builds pages/website_undergarments_v1.html - /industries/undergarments-shop-pos-software/ (template v3 + content playbook). Catalog 400+. Daily automation 14 Nov 2026.
-Queue specials: sizes and colours as variants; pack billing (pack of 3, dozen) via UOM; barcode labels (Enterprise+); exchanges on the same bill.
+Queue specials: sizes and colours as variants; pack billing (pack of 3, dozen) via UOM; barcode labels (Pro+); exchanges on the same bill.
 NOT claimed: serial tracking, warranty lookup, batch or expiry (do not fit the trade). No brand names. Adult, family-shop wording only."""
 from industry import render, plan, soon, wa
 
@@ -65,17 +65,17 @@ c = dict(
               [('bill', 'g', 'Billing at the counter', ['Scan a barcode with a USB scanner or phone camera', 'Search any item by name', 'Quick bill and calculator',
                                                         'Discount on the bill', 'Hold a bill while the buyer checks a size', 'Cash, bank or udhaar']),
                ('doc', 'b', 'Bills and quotes', ['Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF', 'Exchanges and returns keep the same invoice number',
-                                                 'A4 quotation for bulk orders from shops and hostels', 'Convert a quote to a sale in one tap', 'Bills without the UpTrendPos badge' + plan('Enterprise+')]),
+                                                 'A4 quotation for bulk orders from shops and hostels', 'Convert a quote to a sale in one tap', 'Bills without the UpTrendPos badge' + plan('Pro+')]),
                ('layers', 'y', 'Products and stock', ['400+ products ready to add', 'Variant generator: size x colour', 'Units: dozen, box, pack of 3 and piece on one bill',
                                                       'Categories and brands, plus your own products', 'Low stock alerts and demand list', 'Damage, sample, adjustment and stock audit']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                     'Customer installments (qist) with guarantor' + plan('Enterprise+'), 'Loyalty points' + soon(), 'Season sale offers' + soon()]),
+                                                     'Customer installments (qist) with guarantor' + plan('Pro+'), 'Loyalty points' + soon(), 'Season sale offers' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like rent and carriage in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Barcode labels for every size and colour' + plan('Enterprise+'), 'Staff commission rules and report' + plan('Enterprise+'),
-                                                          'Audit trail of deletes and changes' + plan('Enterprise+'), 'Profit dashboard' + plan('Enterprise+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
-              '<em class="utp-ptag">Enterprise+</em> means Enterprise and Custom plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our undergarments shop POS software. '
+                                                          'Barcode labels for every size and colour' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'),
+                                                          'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our undergarments shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ug_feat_pricing">See what each plan includes</a>'),
     hardware=('Undergarments shop POS hardware you need',
               'No costly machines needed. Our undergarments shop POS software works with common devices you can buy in any computer market in Pakistan.',
@@ -85,7 +85,7 @@ c = dict(
                ('scan', 'n', 'USB barcode scanner', 'Reads the barcode on the pack for a fast bill. A phone camera works too.'),
                ('bill', 't', '80mm receipt printer', 'A thermal printer by USB for fast bills. No ink needed.'),
                ('printer', 'y', 'Small Type-C printer', 'Plugs into the phone with a USB Type-C cable to print receipts.'),
-               ('tag', 'g', 'Barcode label printer', 'Prints barcode labels for loose stock that comes with no tag.' + plan('Enterprise+'))],
+               ('tag', 'g', 'Barcode label printer', 'Prints barcode labels for loose stock that comes with no tag.' + plan('Pro+'))],
               'Hi, will my printer and scanner work with UpTrendPos for my undergarments shop?'),
     setups=('Start small, grow when you are ready',
             'Our undergarments shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.',
@@ -122,8 +122,8 @@ c = dict(
     duo=('Safety and FBR', 'Safe records and FBR-ready bills',
          'Your stock and khata need to stay safe. Big hosiery shops may also need FBR invoices. Our undergarments shop POS software handles both.',
          ('Your records stay safe', ['Each shop\'s data is kept separate from every other shop', 'Staff only see what their login allows', 'Damage, adjustments and stock audits recorded',
-                                     'Audit trail of deletes and changes' + plan('Enterprise+'), 'Backup and restore for your shop data'], ''),
-         ('FBR-ready bills for big shops', ['FBR invoice number and QR code on each bill' + plan('Enterprise+'), 'Re 1 FBR POS fee added on its own',
+                                     'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore for your shop data'], ''),
+         ('FBR-ready bills for big shops', ['FBR invoice number and QR code on each bill' + plan('Pro+'), 'Re 1 FBR POS fee added on its own',
                                            'Each counter with its own FBR details', 'Billing keeps running offline, reported later', 'Not on FBR POS? Keep it off and bill as normal'],
           'See how <a href="https://uptrendpos.com/fbr-pos-integration/" data-page="fbr-pos-integration">FBR POS integration works in UpTrendPos</a>.', 'qr')),
     segments=('Undergarments shop POS software for every kind of hosiery business',
@@ -135,9 +135,9 @@ c = dict(
                ('truck', 'n', 'Hosiery wholesaler', 'Sell by the dozen or the box to shops, with udhaar on a clean ledger.'),
                ('branch', 'g', 'Two branch hosiery shop', 'Each branch with its own stock, and one owner view of both.')]),
     plans=('Which plan fits your undergarments shop?', 'Every plan includes the 400+ product catalog, size variants, pack and dozen units, same bill exchanges, barcode billing and offline billing.',
-           [('Premium', 'One hosiery shop', 'One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.'),
-            ('Enterprise', 'A busy innerwear shop', 'Up to 2 branches and 6 users. Adds FBR invoices, barcode labels, qist, staff commission, profit dashboard and audit trail.'),
-            ('Custom', 'A hosiery shop chain', 'Up to 3 branches and 9 users, with every module, including staff attendance and salary.')]),
+           [('Basic', 'One hosiery shop', 'One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.'),
+            ('Pro', 'A busy innerwear shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, qist, staff commission, profit dashboard and audit trail.'),
+            ('Enterprise', 'A hosiery shop chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Undergarments shop POS software questions', [
         ('Which is the best undergarments shop POS software in Pakistan?', 'The best undergarments shop POS software is the one built for the way a hosiery shop sells. Check five things: a ready product list, stock for every size and colour, pack and dozen billing, clean exchanges, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),
         ('Do I need to type all my products myself?', 'No. UpTrendPos has 400+ undergarments and hosiery products already loaded. Search, tick the ones you sell and add them to your shop. If a product is missing, add it yourself in seconds. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.'),
@@ -145,10 +145,10 @@ c = dict(
         ('Can I keep stock for each size and colour?', 'Yes. The variant generator takes your sizes and colours and makes every item in one go. Each item has its own stock and price, so medium white and large black of the same vest never mix.'),
         ('Can I sell socks by the pair, the pack of 3 and the dozen?', 'Yes. Set the units once. Buy by the dozen, then sell a single pair, a pack of 3 or a full dozen on the same bill. Stock stays in pieces, so every sale takes the right count from one stock.'),
         ('Can a buyer exchange an item for another size?', 'Yes. Handle the exchange on the same bill. Returns and bill edits keep the same invoice number, so you never end up with a second bill for one sale. The buyer can get the updated bill on WhatsApp.'),
-        ('Can I print barcode labels for loose stock?', 'Yes, on Enterprise and Custom plans. Print a label for each size and colour, then scan it at the counter. On every plan you can scan a barcode that is already on the pack, with a USB scanner or your phone camera.'),
-        ('Can regular buyers and small shops buy on udhaar?', 'Yes. The unpaid part goes on the customer ledger as udhaar. Send a statement as PDF, print or WhatsApp. Customer installments (qist) with a guarantor are on Enterprise and Custom plans.'),
+        ('Can I print barcode labels for loose stock?', 'Yes, on Pro and Enterprise plans. Print a label for each size and colour, then scan it at the counter. On every plan you can scan a barcode that is already on the pack, with a USB scanner or your phone camera.'),
+        ('Can regular buyers and small shops buy on udhaar?', 'Yes. The unpaid part goes on the customer ledger as udhaar. Send a statement as PDF, print or WhatsApp. Customer installments (qist) with a guarantor are on Pro and Enterprise plans.'),
         ('Does it work during load-shedding?', 'Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.'),
-        ('How much does undergarments shop POS software cost?', 'It depends on your plan. Premium suits one shop, Enterprise suits a busy shop, and Custom suits a small chain. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
+        ('How much does undergarments shop POS software cost?', 'It depends on your plan. Basic suits one shop, Pro suits a busy shop, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
         ('Can I run more than one counter or branch?', 'Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. Limits depend on your plan.')]),
     related=[('clothing-store-pos-software', 'Clothing &amp; Garments'), ('shoe-store-pos-software', 'Shoes &amp; Footwear'),
              ('baby-store-pos-software', 'Baby &amp; Diaper Store'), ('cosmetics-store-pos-software', 'Cosmetics &amp; Beauty Store')],

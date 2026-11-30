@@ -6,7 +6,7 @@ Never Roman Urdu on the page (only the WhatsApp message text, which the tool set
 
 ## Keep in Latin letters (the tool wraps numbers in <bdi>)
 UpTrendPos · POS · FBR · QR · IMEI · CCTV · LED · USB · Type-C · NTN · STRN · API · PDF · CSV · Excel · EV · A4 · 80mm
-Plan names stay Latin: Premium · Enterprise · Custom · Enterprise+ (as in "Enterprise اور Custom پلان")
+Plan names stay Latin: Basic · Pro · Enterprise · Pro+ (as in "Pro اور Enterprise پلان"). Since 30 Nov 2026; Premium and Custom are retired.
 Domains/emails/phones stay as is: live.uptrendpos.com · partners.uptrendpos.com · sales@uptrendpos.com · 0319 2223292
 Money: "Rs 1,000" (keep Rs + number exactly as on the English page). Every number on the English page must appear on the Urdu page.
 
@@ -47,6 +47,9 @@ Money: "Rs 1,000" (keep Rs + number exactly as on the English page). Every numbe
 | download | ڈاؤن لوڈ |
 | FBR invoice / FBR-ready | FBR انوائس / FBR ریڈی |
 | plan / pricing | پلان / قیمتیں |
+| one-time license | ون ٹائم لائسنس |
+| setup and training fee (never an amount) | سیٹ اپ اور ٹریننگ فیس |
+| yearly support | سالانہ سپورٹ |
 | monthly / yearly | ماہانہ / سالانہ |
 | features | فیچرز |
 | reports | رپورٹس |

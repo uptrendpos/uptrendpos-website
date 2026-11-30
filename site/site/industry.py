@@ -183,7 +183,7 @@ def render(c):
                    + '      </div>\n')
     pl = c['plans']
     plans = section('utp-plans', 'utp-plan-title', head('Plans', 'utp-plan-title', pl[0], pl[1]) + '      <div class="utp-fgrid">\n'
-                    + ''.join(f'        <article class="utp-fcard utp-fit{" is-rec" if t_ == "Enterprise" else ""}">\n          <p class="utp-fit-tag">{t_}</p>\n          <h3>{h}</h3>\n          <p>{p}</p>\n        </article>\n' for t_, h, p in pl[2])
+                    + ''.join(f'        <article class="utp-fcard utp-fit{" is-rec" if t_ == "Pro" else ""}">\n          <p class="utp-fit-tag">{t_}</p>\n          <h3>{h}</h3>\n          <p>{p}</p>\n        </article>\n' for t_, h, p in pl[2])
                     + f'      </div>\n      <p class="utp-center"><a class="utp-btn utp-btn-brand" href="https://uptrendpos.com/pos-software-pricing/" data-track="{k}_plans">Compare UpTrendPos plans</a></p>\n')
     fq = c['faq']
     faq = section('utp-faq', 'utp-faq-title', head('FAQ', 'utp-faq-title', fq[0]) + '      <div class="utp-faq-list">\n'

@@ -258,5 +258,12 @@
   "slug": "terms-and-conditions",
   "kind": "core",
   "status": "queued"
+ },
+ {
+  "order": 43,
+  "slug": "one-time-license-terms",
+  "kind": "core",
+  "status": "queued",
+  "note": "added 30 Nov 2026 (one-time license terms page)"
  }
 ]

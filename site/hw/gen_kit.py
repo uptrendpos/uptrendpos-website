@@ -53,7 +53,7 @@ def a4_doc():
            '<rect x="0" y="70" width="470" height="22" fill="url(#gNavy)"/>',
            t(36, 50, 'Terms and Conditions', 22, 800, '#fff'), t(36, 74, 'UpTrendPos · web, Android and Windows apps', 11.5, 500, '#c9dbf2')]
     y = 132
-    for i, (a, b2) in enumerate([('Free trial', '7 days, every feature to test'), ('Plans and payments', 'Premium, Enterprise, Custom'), ('Cancel and refunds', 'Clear rules, written simply'),
+    for i, (a, b2) in enumerate([('Free trial', '7 days, every feature to test'), ('Plans and payments', 'Basic, Pro, Enterprise'), ('Cancel and refunds', 'Clear rules, written simply'),
                                  ('Working offline', 'Bills saved, synced later'), ('FBR integration', 'Your FBR details, your control'), ('Your data', 'Yours to export any time'),
                                  ('Pakistani law', 'Courts and laws of Pakistan')], 1):
         out += [f'<circle cx="52" cy="{y-5}" r="15" fill="#e8f6ee"/>', f'<path d="M45,{y-5} l5,5 10,-11" fill="none" stroke="#1E8A43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
@@ -65,7 +65,7 @@ def a4_doc():
 
 def phone_plan():
     gg = ['<rect x="14" y="14" width="272" height="160" fill="url(#gGreen)"/>', status_bar(),
-          t(32, 86, 'Your plan', 18, 700, '#fff'), t(32, 110, 'Enterprise · Active', 13, 600, '#e9fbe9'),
+          t(32, 86, 'Your plan', 18, 700, '#fff'), t(32, 110, 'Pro · Active', 13, 600, '#e9fbe9'),
           '<rect x="32" y="126" width="120" height="26" rx="13" fill="#fff" fill-opacity=".22"/>', t(92, 144, 'Paid monthly', 10.5, 600, '#fff', 'middle')]
     y = 190
     for a, b2, c in [('Branches', '2 of 2 used', '2'), ('Staff logins', '4 of 6 used', '4'), ('Invoices', 'No limit', 'Unlimited'), ('Next bill', '1 November 2026', 'Due')]:

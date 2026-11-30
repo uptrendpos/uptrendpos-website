@@ -110,9 +110,9 @@ MODULES = [
 ]
 
 PLANS = [
-    ('Premium', 'One shop', ['1 branch, 3 users', 'Unlimited invoices', 'Billing, returns and udhaar', 'Stock, purchase orders and GRN', 'Double-entry accounts and reports', 'Backup and restore']),
-    ('Enterprise', 'Busy shops and FBR sellers', ['2 branches, 6 users', 'Everything in Premium', 'FBR invoices with QR code', 'Barcode and label printing', 'Customer installments', 'Staff commission', 'Profit and loss dashboard', 'Audit trail and security alerts']),
-    ('Custom', 'Bigger shops with more staff', ['3 branches, 9 users', 'Everything in Enterprise', 'Staff attendance', 'Staff salaries (payroll)', 'Every tool switched on', 'More branches on request']),
+    ('Basic', 'One shop', ['1 branch, 3 users', 'Unlimited invoices', 'Billing, returns and udhaar', 'Stock, purchase orders and GRN', 'Double-entry accounts and reports', 'Backup and restore']),
+    ('Pro', 'Busy shops and FBR sellers', ['1 branch, 6 users', 'Everything in Basic', 'FBR invoices with QR code', 'Barcode and label printing', 'Customer installments', 'Staff commission', 'Profit and loss dashboard', 'Audit trail and security alerts']),
+    ('Enterprise', 'Bigger shops with more staff', ['2 branches, 9 users', 'Everything in Pro', 'Staff attendance', 'Staff salaries (payroll)', 'Every tool switched on', 'More branches on request']),
 ]
 
 GLOSSARY = [

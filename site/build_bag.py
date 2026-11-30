@@ -1,5 +1,5 @@
 """Builds pages/website_bag_v1.html - /industries/bag-shop-pos-software/ (template v3 + content playbook). Catalog 680+. Daily automation 5 Nov 2026.
-Queue specials: models and colours as variants; barcode labels (Enterprise+); exchanges on the same bill; udhaar.
+Queue specials: models and colours as variants; barcode labels (Pro+); exchanges on the same bill; udhaar.
 NOT claimed: serial tracking, warranty lookup, batch or expiry (do not fit the trade), set or bundle pricing. No brand names."""
 from industry import render, plan, soon, wa
 
@@ -67,17 +67,17 @@ c = dict(
               [('bill', 'g', 'Billing at the counter', ['Scan a barcode with a USB scanner or phone camera', 'Search any bag by name', 'Quick bill and calculator',
                                                         'Discount on the bill', 'Hold a bill while the buyer checks the zip and the lining', 'Cash, bank or udhaar']),
                ('doc', 'b', 'Bills and quotes', ['Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF', 'Exchanges and returns keep the same invoice number',
-                                                 'A4 quotation for office and school bulk orders', 'Convert a quote to a sale in one tap', 'Bills without the UpTrendPos badge' + plan('Enterprise+')]),
+                                                 'A4 quotation for office and school bulk orders', 'Convert a quote to a sale in one tap', 'Bills without the UpTrendPos badge' + plan('Pro+')]),
                ('layers', 'y', 'Products and stock', ['680+ bag products ready to add', 'Variant generator: model x colour or size x colour', 'Units: carton, box, pack and piece on one bill',
                                                       'Categories and brands, plus your own products', 'Low stock alerts and demand list', 'Damage, sample, adjustment and stock audit']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                     'Customer installments (qist) with guarantor' + plan('Enterprise+'), 'Loyalty points' + soon(), 'Season sale offers' + soon()]),
+                                                     'Customer installments (qist) with guarantor' + plan('Pro+'), 'Loyalty points' + soon(), 'Season sale offers' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like rent and carriage in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Barcode labels for bags and trolleys' + plan('Enterprise+'), 'Staff commission rules and report' + plan('Enterprise+'),
-                                                          'Audit trail of deletes and changes' + plan('Enterprise+'), 'Profit dashboard' + plan('Enterprise+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
-              '<em class="utp-ptag">Enterprise+</em> means Enterprise and Custom plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our bag shop POS software. '
+                                                          'Barcode labels for bags and trolleys' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'),
+                                                          'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our bag shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="bg_feat_pricing">See what each plan includes</a>'),
     hardware=('Bag shop POS hardware you need',
               'You do not need costly machines. Our bag shop POS software works with common devices you can buy in any computer market in Pakistan,.',
@@ -87,7 +87,7 @@ c = dict(
                ('scan', 'n', 'USB barcode scanner', 'Reads the barcode on the tag for a fast bill. A phone camera works too.'),
                ('bill', 't', '80mm receipt printer', 'A thermal printer by USB for fast bills. No ink needed.'),
                ('printer', 'y', 'Small Type-C printer', 'Plugs into the phone with a USB Type-C cable to print receipts.'),
-               ('tag', 'g', 'Barcode label printer', 'Prints barcode labels for bags that come from the maker with no tag.' + plan('Enterprise+'))],
+               ('tag', 'g', 'Barcode label printer', 'Prints barcode labels for bags that come from the maker with no tag.' + plan('Pro+'))],
               'Hi, will my printer and scanner work with UpTrendPos for my bag shop?'),
     setups=('Start small, grow when you are ready',
             'Our bag shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.',
@@ -124,8 +124,8 @@ c = dict(
     duo=('Safety and FBR', 'Safe records and FBR-ready bills',
          'Your stock and khata need to stay safe. Big luggage shops may also need FBR invoices. Our bag shop POS software handles both.',
          ('Your records stay safe', ['Each shop\'s data is kept separate from every other shop', 'Staff only see what their login allows', 'Damage, adjustments and stock audits recorded',
-                                     'Audit trail of deletes and changes' + plan('Enterprise+'), 'Backup and restore for your shop data'], ''),
-         ('FBR-ready bills for big shops', ['FBR invoice number and QR code on each bill' + plan('Enterprise+'), 'Re 1 FBR POS fee added on its own',
+                                     'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore for your shop data'], ''),
+         ('FBR-ready bills for big shops', ['FBR invoice number and QR code on each bill' + plan('Pro+'), 'Re 1 FBR POS fee added on its own',
                                            'Each counter with its own FBR details', 'Billing keeps running offline, reported later', 'Not on FBR POS? Keep it off and bill as normal'],
           'See how <a href="https://uptrendpos.com/fbr-pos-integration/" data-page="fbr-pos-integration">FBR POS integration works in UpTrendPos</a>.', 'qr')),
     segments=('Bag shop POS software for every kind of bag business',
@@ -137,9 +137,9 @@ c = dict(
                ('truck', 'n', 'Bag wholesaler', 'Sell by the carton or pack to shops, with udhaar on a clean ledger.'),
                ('branch', 'g', 'Two branch bag shop', 'Each branch with its own stock, and one owner view of both.')]),
     plans=('Which plan fits your bag shop?', 'Every plan includes the 680+ product catalog, model variants, same bill exchanges, barcode billing and offline billing.',
-           [('Premium', 'One bag shop', 'One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.'),
-            ('Enterprise', 'A busy luggage shop', 'Up to 2 branches and 6 users. Adds FBR invoices, barcode labels, qist, staff commission, profit dashboard and audit trail.'),
-            ('Custom', 'A bag shop chain', 'Up to 3 branches and 9 users, with every module, including staff attendance and salary.')]),
+           [('Basic', 'One bag shop', 'One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.'),
+            ('Pro', 'A busy luggage shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, qist, staff commission, profit dashboard and audit trail.'),
+            ('Enterprise', 'A bag shop chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Bag shop POS software questions', [
         ('Which is the best bag shop POS software in Pakistan?', 'The best bag shop POS software is the one built for the way a bag shop sells. Check five things: a ready product list, stock for every model and colour, clean exchanges, barcode billing, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),
         ('Do I need to type all my bags myself?', 'No. UpTrendPos has 680+ bag products already loaded. Search, tick the ones you sell and add them to your shop. If a product is missing, add it yourself in seconds. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.'),
@@ -147,10 +147,10 @@ c = dict(
         ('Can I keep stock for each model and colour?', 'Yes. The variant generator takes your models and colours and makes every item in one go. Each item has its own stock and price, so the black and the maroon backpack of the same model never mix.'),
         ('How do I keep trolley sizes separate?', 'Use size and colour in the variant generator, like 20, 24 and 28 inch in black, blue and grey. Every size and colour becomes its own item, with its own stock and its own price.'),
         ('Can a buyer exchange a bag for another colour?', 'Yes. Handle the exchange on the same bill. Returns and bill edits keep the same invoice number, so you never end up with a second bill for one sale. The buyer can get the updated bill on WhatsApp.'),
-        ('Can I print barcode labels for bags with no tag?', 'Yes, on Enterprise and Custom plans. Print a label for each model and colour, then scan it at the counter. On every plan you can scan a barcode that is already on the tag, with a USB scanner or your phone camera.'),
-        ('Can regular buyers and small shops buy on udhaar?', 'Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp. Customer installments (qist) with a guarantor are on Enterprise and Custom plans.'),
+        ('Can I print barcode labels for bags with no tag?', 'Yes, on Pro and Enterprise plans. Print a label for each model and colour, then scan it at the counter. On every plan you can scan a barcode that is already on the tag, with a USB scanner or your phone camera.'),
+        ('Can regular buyers and small shops buy on udhaar?', 'Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp. Customer installments (qist) with a guarantor are on Pro and Enterprise plans.'),
         ('Does it work during load-shedding?', 'Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.'),
-        ('How much does bag shop POS software cost?', 'It depends on your plan. Premium suits one bag shop, Enterprise suits a busy shop, and Custom suits a small chain. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
+        ('How much does bag shop POS software cost?', 'It depends on your plan. Basic suits one bag shop, Pro suits a busy shop, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
         ('Can I run more than one counter or branch?', 'Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.')]),
     related=[('shoe-store-pos-software', 'Shoes &amp; Footwear'), ('clothing-store-pos-software', 'Clothing &amp; Garments'),
              ('watch-shop-pos-software', 'Watch Shop'), ('sports-shop-pos-software', 'Sports Goods')],

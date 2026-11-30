@@ -108,6 +108,7 @@ function utpk_core_page_list() {
 		'privacy-policy'        => 'Privacy Policy',
 		'support'               => 'Support',
 		'terms-and-conditions'  => 'Terms & Conditions',
+		'one-time-license-terms' => 'One-Time License Terms', // 1.7.4
 	);
 }
 

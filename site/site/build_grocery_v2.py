@@ -128,25 +128,25 @@ groups = [
     ('book', 'y', 'Udhaar khata and customers', [
         'Every credit sale goes to the customer ledger', 'Full or part payments, any time', 'Opening udhaar for your old customers',
         'Khata statement as PDF, print or WhatsApp', 'Udhaar age: 0-7, 8-15, 16-30 and 30+ days', 'Each customer\'s bills and payments in one place',
-        'Installments (kist) for big items' + plan('Enterprise+')]),
+        'Installments (kist) for big items' + plan('Pro+')]),
     ('truck', 't', 'Suppliers and purchases', [
         'Supplier records and supplier ledger', 'Purchase order, goods received (GRN) and purchase invoice', 'Purchase returns to the supplier',
         'Supplier payments and balance due', 'Credit days per supplier and payable age', 'Print purchase orders and GRN on A4',
         'Average cost updates on its own, so profit stays right']),
     ('chart', 'n', 'Reports and accounts', [
-        'Daily sales report and sales history', 'Profit dashboard' + plan('Enterprise+'), 'Profit and loss and monthly closing' + plan('Enterprise+'),
+        'Daily sales report and sales history', 'Profit dashboard' + plan('Pro+'), 'Profit and loss and monthly closing' + plan('Pro+'),
         'Expenses by category', 'Day book, trial balance and balance sheet', 'Cash flow, receivables and payables', 'Reports as PDF to save or share']),
     ('shield', 'g', 'Staff, branches and safety', [
         'Staff logins with their own access', 'Open and close cash sessions per shift', 'Cashier records of what each person collected',
-        'Audit trail of deletes and changes' + plan('Enterprise+'), 'Period lock so closed days stay closed', 'Backup and restore',
-        'More branches with their own stock and prices', 'Attendance, salary and staff commission' + plan('Custom')]),
+        'Audit trail of deletes and changes' + plan('Pro+'), 'Period lock so closed days stay closed', 'Backup and restore',
+        'More branches with their own stock and prices', 'Attendance, salary and staff commission' + plan('Enterprise')]),
 ]
 featsec = ('  <section class="utp-sec" id="utp-features" aria-labelledby="utp-feat-title">\n    <div class="utp-wrap">\n'
            + head('Features', 'utp-feat-title', 'Grocery store POS software features, in full detail',
                   'Here is everything a kiryana store or mart gets in UpTrendPos. All of it is built and working in the app today. Choose Grocery and Kiryana when you sign up, and these tools open ready for your shop.')
            + '      <div class="utp-fgroups">\n'
            + ''.join(f'        <article class="utp-fgroup">\n          <div class="utp-fgroup-head">{ico(i, c)}<h3>{h}</h3></div>\n          {ul(l, "utp-checks")}\n        </article>\n' for i, c, h, l in groups)
-           + '      </div>\n      <p class="utp-note"><em class="utp-ptag">Enterprise+</em> means Enterprise and Custom plans. Everything else is in every plan of our grocery store POS software. <a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="gro_feat_pricing">See what each plan includes</a></p>\n    </div>\n  </section>\n\n')
+           + '      </div>\n      <p class="utp-note"><em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. Everything else is in every plan of our grocery store POS software. <a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="gro_feat_pricing">See what each plan includes</a></p>\n    </div>\n  </section>\n\n')
 
 hw = [
     ('phone', 'g', 'Android phone', 'Start here. Billing, udhaar, stock and reports all run on the phone.'),
@@ -154,7 +154,7 @@ hw = [
     ('pc', 'b', 'Windows PC or laptop', 'Windows 10 or 11 for a busy counter with many items.'),
     ('bill', 't', '80mm receipt printer', 'A thermal printer by USB for the PC counter. No ink needed.'),
     ('scan', 'n', 'USB barcode scanner', 'Plug and play. Scan packed items and bill in seconds.'),
-    ('tag', 'g', 'Barcode label printer', 'Print price stickers for loose and packed items.' + plan('Enterprise+')),
+    ('tag', 'g', 'Barcode label printer', 'Print price stickers for loose and packed items.' + plan('Pro+')),
 ]
 hwsec = ('  <section class="utp-sec utp-alt" id="utp-hardware" aria-labelledby="utp-hw-title">\n    <div class="utp-wrap">\n'
          + head('Hardware', 'utp-hw-title', 'Grocery store POS hardware you need to get started',
@@ -198,9 +198,9 @@ bensec = ('  <section class="utp-sec utp-alt" aria-labelledby="utp-ben-title">\n
           + '      </ol>\n    </div>\n  </section>\n\n')
 
 sec_items = ['Each shop\'s data is kept separate from every other shop', 'Staff only see what their login allows',
-             'Audit trail of deletes and changes' + plan('Enterprise+'), 'Period lock stops changes to closed days',
+             'Audit trail of deletes and changes' + plan('Pro+'), 'Period lock stops changes to closed days',
              'Backup and restore for your shop data', 'Bills save on the device first, then sync to your account']
-fbr_items = ['FBR invoice number and QR code on each bill' + plan('Enterprise+'), 'Buyers can check the bill on the FBR verification site',
+fbr_items = ['FBR invoice number and QR code on each bill' + plan('Pro+'), 'Buyers can check the bill on the FBR verification site',
              'Add your FBR POS details once, then every bill is reported', 'The FBR POS service fee is added to the bill as the rule says',
              'Your shop name, logo and address on thermal or A4 invoices', 'Not on FBR POS? Keep it off and bill as normal']
 duo = ('  <section class="utp-sec" aria-labelledby="utp-safe-title">\n    <div class="utp-wrap">\n'
@@ -245,9 +245,9 @@ faqs = [
     ('Can it track expiry dates of grocery items?',
      'Yes. Add the expiry date when stock comes in. The dashboard shows expiring and expired items, and the batch-wise report lists each batch with its date. Sell the oldest stock first, or return it to the supplier before it becomes a loss.'),
     ('Does UpTrendPos support FBR invoices?',
-     'Yes, on the Enterprise and Custom plans. If your store is registered with FBR for POS, add your FBR details once. Each bill then prints an FBR invoice number and a QR code that buyers can check. Shops not on FBR POS can keep it off.'),
+     'Yes, on the Pro and Enterprise plans. If your store is registered with FBR for POS, add your FBR details once. Each bill then prints an FBR invoice number and a QR code that buyers can check. Shops not on FBR POS can keep it off.'),
     ('How much does grocery store POS software cost?',
-     'It depends on your plan. Premium suits one shop, Enterprise suits a busy mart and Custom suits two or three branches. You can pay monthly or yearly, and every new shop gets a 7-day free trial first. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
+     'It depends on your plan. Basic suits one shop, Pro suits a busy mart and Enterprise suits a mart with two branches. You can pay monthly or yearly, and every new shop gets a 7-day free trial first. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
     ('Can I use more than one counter or branch?',
      'Yes. Add more counters with separate staff logins, and each branch keeps its own stock and prices. The owner sees every counter and branch from one account. Branch and user limits depend on your plan, and we can quote for more.'),
 ]

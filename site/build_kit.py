@@ -102,7 +102,7 @@ P = [
       kw='tailor shop POS software', sec='tailor shop software, tailoring software, boutique software'),
  dict(n='pricing', src='core/pricing.html', url='/pos-software-pricing/', stage='pricing', cap='Runs on the devices you already have',
       label='Animated demo: UpTrendPos plans with a 7-day free trial, unlimited bills and moving up a plan without losing data',
-      title='POS Software Pricing in Pakistan: 3 Easy Plans | UpTrendPos', desc='POS software pricing in Pakistan: Premium Rs 2,000, Enterprise Rs 3,000 and Custom Rs 6,000 a month. Unlimited bills and a 7-day free trial.',
+      title='POS Software Pricing in Pakistan: 3 Easy Plans | UpTrendPos', desc='POS software pricing in Pakistan: Basic Rs 2,000, Pro Rs 3,000 and Enterprise Rs 6,000 a month. Unlimited bills and a 7-day free trial.',
       kw='POS software pricing', sec='POS software price in Pakistan, POS system cost, UpTrendPos plans'),
  dict(n='privacy-policy', src='pages/website_privacy_v1.html', url='/privacy-policy/', stage='', cap='',
       doc_img=('uptrendpos-privacy-policy.webp', 'UpTrendPos privacy policy: your shop data stays separate, protected with a PIN and can be exported or deleted'),
@@ -147,14 +147,14 @@ FIX = {
              ('Is support free?', 'Is UpTrendPos support free?'), ('Our support hours are Monday', 'UpTrendPos support hours are Monday')],
 }
 
-# Plan change (Abdul, 20 Oct 2026): staff commission is now in Enterprise too (attendance + salary stay Custom)
+# Plan change (Abdul, 20 Oct 2026): staff commission is now in Pro too (attendance + salary stay Enterprise)
 GLOBAL_FIX = [
  ('including staff attendance, salary and commission.', 'including staff attendance and salary.'),
  ('Adds qist plans, FBR invoices, barcode labels, profit reports and audit trail.', 'Adds qist plans, FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
  ('Adds FBR invoices, barcode labels, profit reports and audit trail.', 'Adds FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
  ('Adds barcode labels, FBR invoices, profit reports and audit trail.', 'Adds barcode labels, FBR invoices, staff commission, profit reports and audit trail.'),
  ('Adds FBR invoices, profit reports and audit trail.', 'Adds FBR invoices, staff commission, profit reports and audit trail.'),
- ('<li>Attendance, salary and staff commission <em class="utp-ptag">Custom</em></li>', '<li>Staff commission on sales <em class="utp-ptag">Enterprise+</em></li><li>Attendance and salary <em class="utp-ptag">Custom</em></li>'),
+ ('<li>Attendance, salary and staff commission <em class="utp-ptag">Enterprise</em></li>', '<li>Staff commission on sales <em class="utp-ptag">Pro+</em></li><li>Attendance and salary <em class="utp-ptag">Enterprise</em></li>'),
 ]
 
 

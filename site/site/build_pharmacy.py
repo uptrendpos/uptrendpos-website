@@ -155,21 +155,21 @@ groups = [
     ('clock', 'y', 'Batch, expiry and stock', ['Batch number and expiry date on every purchase', 'Oldest expiry sells first (FEFO)', 'Expiring in 30 days and expired alerts', 'Rack or shelf number on every item', 'Low stock alert level per item', 'Demand list of what to reorder', 'Damage, expired and stock audit entries', 'Stock value at cost and sale price']),
     ('truck', 't', 'Distributors and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Packing per purchase, like 1 box = 10 strips', 'Return expired or damaged stock to the distributor', 'Distributor ledger and balance due', 'Credit days and payable age per distributor', 'Print purchase orders and GRN on A4', 'Average cost updates on its own, so profit stays right']),
     ('book', 'n', 'Customers and udhaar', ['Khata for regular customers and patients', 'Credit accounts for clinics and doctors you supply', 'Full or part payments, any time', 'Khata statement as PDF, print or WhatsApp', 'Udhaar age: 0-7, 8-15, 16-30 and 30+ days', 'Customer bills and payments in one place']),
-    ('shield', 'b', 'Reports, staff and safety', ['Daily sales report and sales history', 'Profit dashboard and profit and loss' + plan('Enterprise+'), 'Batch-wise stock and expiry report', 'Staff logins and cash sessions per shift', 'Audit trail of deletes and changes' + plan('Enterprise+'), 'More branches with their own stock', 'Backup and restore']),
+    ('shield', 'b', 'Reports, staff and safety', ['Daily sales report and sales history', 'Profit dashboard and profit and loss' + plan('Pro+'), 'Batch-wise stock and expiry report', 'Staff logins and cash sessions per shift', 'Audit trail of deletes and changes' + plan('Pro+'), 'More branches with their own stock', 'Backup and restore']),
 ]
 featsec = section('', 'utp-features', 'utp-feat-title',
                   head('Features', 'utp-feat-title', 'Pharmacy POS software features, in full detail',
                        'Here is everything a medical store or pharmacy gets in UpTrendPos. All of it is built and working in the app today. Choose Pharmacy when you sign up and these tools open ready for you.')
                   + '      <div class="utp-fgroups">\n'
                   + ''.join(f'        <article class="utp-fgroup">\n          <div class="utp-fgroup-head">{ico(i, c)}<h3>{h}</h3></div>\n          {ul(l, "utp-checks")}\n        </article>\n' for i, c, h, l in groups)
-                  + '      </div>\n      <p class="utp-note"><em class="utp-ptag">Enterprise+</em> means Enterprise and Custom plans. Everything else is in every plan of our pharmacy POS software. <a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ph_feat_pricing">See what each plan includes</a></p>\n')
+                  + '      </div>\n      <p class="utp-note"><em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. Everything else is in every plan of our pharmacy POS software. <a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ph_feat_pricing">See what each plan includes</a></p>\n')
 
 hw = [('pc', 'b', 'Windows PC or laptop', 'For the main counter with many medicines and fast billing.'),
       ('phone', 'g', 'Android phone', 'For a small medical store, or for the owner to check sales and expiry from home.'),
       ('bill', 't', '80mm receipt printer', 'A thermal printer by USB for the counter. No ink needed.'),
       ('printer', 'y', 'Small Type-C printer', 'Plugs into the phone with a USB Type-C cable to print receipts.'),
       ('scan', 'n', 'USB barcode scanner', 'Scan the barcode on the medicine box and bill in seconds.'),
-      ('tag', 'g', 'Barcode label printer', 'Print stickers for items that have no barcode.' + plan('Enterprise+'))]
+      ('tag', 'g', 'Barcode label printer', 'Print stickers for items that have no barcode.' + plan('Pro+'))]
 hwsec = section(' utp-alt', 'utp-hardware', 'utp-hw-title',
                 head('Hardware', 'utp-hw-title', 'Pharmacy POS hardware you need',
                      'You do not need costly machines. Our pharmacy POS software works with common devices from any computer market in Pakistan. Start with what you have.')
@@ -234,10 +234,10 @@ duo = section('', '', 'utp-safe-title',
                    'Medicine records must be correct and safe. Bigger pharmacies and chains also need FBR invoices. Our pharmacy POS software handles both.')
               + '      <div class="utp-duo">\n'
               + f'        <article class="utp-fgroup">\n          <div class="utp-fgroup-head">{ico("shield", "g")}<h3>Correct and safe records</h3></div>\n          '
-              + ul(['Each shop\'s data is kept separate from every other shop', 'Staff only see what their login allows', 'DRAP registration number saved on each medicine', 'Batch and expiry kept from purchase to sale', 'Audit trail of deletes and changes' + plan('Enterprise+'), 'Backup and restore for your shop data'])
+              + ul(['Each shop\'s data is kept separate from every other shop', 'Staff only see what their login allows', 'DRAP registration number saved on each medicine', 'Batch and expiry kept from purchase to sale', 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore for your shop data'])
               + '\n          <p class="utp-fgroup-foot utp-light">Check medicine registration rules on the <a href="https://www.dra.gov.pk/" target="_blank" rel="noopener">Drug Regulatory Authority of Pakistan</a> website.</p>\n        </article>\n'
               + f'        <article class="utp-fgroup utp-fgroup-dark">\n          <div class="utp-fgroup-head">{ico("qr", "y")}<h3>FBR-ready bills for pharmacy chains</h3></div>\n          '
-              + ul(['FBR invoice number and QR code on each bill' + plan('Enterprise+'), 'Re 1 FBR POS fee added on its own', 'Each counter with its own FBR details', 'Billing keeps running offline, reported later', 'Not on FBR POS? Keep it off and bill as normal'])
+              + ul(['FBR invoice number and QR code on each bill' + plan('Pro+'), 'Re 1 FBR POS fee added on its own', 'Each counter with its own FBR details', 'Billing keeps running offline, reported later', 'Not on FBR POS? Keep it off and bill as normal'])
               + '\n          <p class="utp-fgroup-foot">See how <a href="https://uptrendpos.com/fbr-pos-integration/" data-page="fbr-pos-integration">FBR POS integration works in UpTrendPos</a>.</p>\n        </article>\n      </div>\n')
 
 segs = [('store', 'g', 'Retail medical store', 'One counter, fast salt search, expiry alerts and a khata for regular customers.'),
@@ -257,19 +257,19 @@ plans = section('', 'utp-plans', 'utp-plan-title',
                 head('Plans', 'utp-plan-title', 'Which plan fits your pharmacy?', 'Every plan includes the 17,000+ medicine catalog and unlimited bills. Plans change by branches, users and a few advanced tools.')
                 + '''      <div class="utp-fgrid">
         <article class="utp-fcard utp-fit">
-          <p class="utp-fit-tag">Premium</p>
+          <p class="utp-fit-tag">Basic</p>
           <h3>One medical store</h3>
           <p>One branch and up to 3 users. Catalog, billing, batches, expiry, purchases, udhaar and accounts.</p>
         </article>
         <article class="utp-fcard utp-fit is-rec">
-          <p class="utp-fit-tag">Enterprise</p>
+          <p class="utp-fit-tag">Pro</p>
           <h3>A busy pharmacy</h3>
-          <p>Up to 2 branches and 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.</p>
+          <p>One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.</p>
         </article>
         <article class="utp-fcard utp-fit">
-          <p class="utp-fit-tag">Custom</p>
+          <p class="utp-fit-tag">Enterprise</p>
           <h3>A pharmacy chain</h3>
-          <p>Up to 3 branches and 9 users, with every module, including staff attendance, salary and commission.</p>
+          <p>Up to 2 branches and 9 users, with every module, including staff attendance, salary and commission.</p>
         </article>
       </div>
       <p class="utp-center"><a class="utp-btn utp-btn-brand" href="https://uptrendpos.com/pos-software-pricing/" data-track="ph_plans">Compare UpTrendPos plans</a></p>
@@ -284,8 +284,8 @@ faqs = [
     ('Can I sell by box, strip and single tablet?', 'Yes. Set the packing when you buy, for example 1 box = 10 strips and 1 strip = 10 tablets. At the counter, sell a box, a strip or loose tablets. The bill and your stock both use the right unit, so the stock count stays correct.'),
     ('How are prescription and controlled medicines handled?', 'Prescription medicines show a red Rx badge on search and on the bill. Controlled medicines need the cashier to tick "prescription checked" before the bill can be saved. This keeps the counter fast while making sure the check is never skipped.'),
     ('Does it work during load-shedding?', 'Yes. Our pharmacy POS software keeps cash billing running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later, with no double entries. Udhaar sales need internet so every device shows the same khata.'),
-    ('Does UpTrendPos support FBR invoices for pharmacies?', 'Yes, on the Enterprise and Custom plans. If your pharmacy is a Tier-1 retailer, add your FBR details once. Each bill then prints an FBR invoice number, QR code and the Re 1 POS fee. Pharmacies not on FBR POS can keep it off.'),
-    ('How much does pharmacy POS software cost?', 'It depends on your plan. Premium suits one medical store, Enterprise suits a busy pharmacy and Custom suits a small chain. Every plan includes the medicine catalog. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
+    ('Does UpTrendPos support FBR invoices for pharmacies?', 'Yes, on the Pro and Enterprise plans. If your pharmacy is a Tier-1 retailer, add your FBR details once. Each bill then prints an FBR invoice number, QR code and the Re 1 POS fee. Pharmacies not on FBR POS can keep it off.'),
+    ('How much does pharmacy POS software cost?', 'It depends on your plan. Basic suits one medical store, Pro suits a busy pharmacy and Enterprise suits a shop with two branches. Every plan includes the medicine catalog. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
     ('Can I run more than one counter or branch?', 'Yes. UpTrendPos pharmacy POS software lets you add counters with separate staff logins, and each branch keeps its own stock, batches and prices. The owner sees every branch from one account. Branch and user limits depend on your plan, and we can quote for more.'),
 ]
 faqsec = section(' utp-alt', 'utp-faq', 'utp-faq-title',

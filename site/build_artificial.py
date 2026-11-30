@@ -1,6 +1,6 @@
 """Builds pages/website_artificial_v1.html - /industries/artificial-jewellery-shop-pos-software/ (template v3 + content playbook). Catalog 0. Daily automation 17 Nov 2026.
-Queue specials: designs and colours as variants; barcode labels for small items (Enterprise+); fast billing; udhaar. NO gold rate (that is the gold jewellery page).
-No serial / warranty tracking, no batch/expiry (not in specials, does not fit the trade). Qist = Enterprise+."""
+Queue specials: designs and colours as variants; barcode labels for small items (Pro+); fast billing; udhaar. NO gold rate (that is the gold jewellery page).
+No serial / warranty tracking, no batch/expiry (not in specials, does not fit the trade). Qist = Pro+."""
 from industry import render, plan, soon, wa
 
 K = 'artificial jewellery shop POS software'
@@ -11,7 +11,7 @@ c = dict(
     h1='Artificial jewellery shop POS software for every design, <span class="utp-hl">colour and small tag.</span>',
     lead=('UpTrendPos is artificial jewellery shop POS software for imitation and fashion jewellery shops in Pakistan. '
           'Every design and colour is its own item with its own stock and price, a scan of the small tag puts it on the bill, and udhaar sits on a clean customer khata. '
-          'Barcode labels for small items are on Enterprise and Custom. It keeps billing when the internet goes off.'),
+          'Barcode labels for small items are on Pro and Enterprise. It keeps billing when the internet goes off.'),
     wa_demo='Hi, I want a free demo of UpTrendPos for my artificial jewellery shop', demo_btn='Free jewellery shop demo',
     smart_note='Designs, colours, tags and udhaar · Demo in Urdu or English',
     ticks=['Every design and colour in stock', 'Fast billing by scan or search', 'Udhaar on the customer ledger'],
@@ -25,7 +25,7 @@ c = dict(
               [('Which colour is in stock?', 'The same earring comes in gold tone, silver tone and red stone. A customer asks for the red one and your salesman opens every box to check.',
                 'Every design in every colour is its own item with its own stock. You see it on the screen in a second.'),
                ('Prices from memory', 'Small pieces have no price written on them. Each salesman tells a different price, and you lose money on the busy days.',
-                'Each item has its own price in the system, and barcode labels with design and price on Enterprise and Custom.'),
+                'Each item has its own price in the system, and barcode labels with design and price on Pro and Enterprise.'),
                ('Slow bills in the rush', 'On Chand Raat ten girls wait at the counter. Every bill is added on a calculator and written by hand, and the line gets longer.',
                 'Scan the small tag or search by design or code, and the item is on the bill. Hold a bill and serve the next customer.'),
                ('Udhaar on loose slips', 'A regular customer takes a bridal set and pays part now. The rest is on a slip, and the slip is lost by next month.',
@@ -45,15 +45,15 @@ c = dict(
                    ('uptrendpos-artificial-jewellery-tags-udhaar.webp',
                     'Small barcode labels with design, colour and price, and a customer udhaar khata in artificial jewellery shop POS software',
                     'Small tags for fast bills, then udhaar on the ledger',
-                    'On Enterprise and Custom you print small barcode labels with the code, design, colour and price, so each piece carries its own price. '
+                    'On Pro and Enterprise you print small barcode labels with the code, design, colour and price, so each piece carries its own price. '
                     'At the counter, scan the tag and the item is on the bill. Print the bill or send it on WhatsApp as a picture or PDF. '
                     'If the customer pays part now, the rest goes on the customer ledger as udhaar, and every later payment sits on the same ledger.',
-                    ['Barcode labels for small items' + plan('Enterprise+'), 'Scan with a USB scanner or phone camera', 'Udhaar on the customer ledger', 'Statements on WhatsApp'])]),
+                    ['Barcode labels for small items' + plan('Pro+'), 'Scan with a USB scanner or phone camera', 'Udhaar on the customer ledger', 'Statements on WhatsApp'])]),
     caps=('What you can do with our artificial jewellery shop POS software',
           'UpTrendPos is complete artificial jewellery shop POS software for Pakistani imitation jewellery shops. Billing, designs, tags, udhaar, stock and accounts all work together.',
           [('bill', 'g', 'Bill in seconds', ['Scan the tag or search', 'Hold a bill in the rush', 'Print or WhatsApp']),
            ('layers', 'b', 'Track every design', ['Design x colour', 'Variant generator', 'Own code, stock and price']),
-           ('tag', 'y', 'Tag small pieces', ['Barcode labels', 'Design and price on the tag', 'Enterprise and Custom']),
+           ('tag', 'y', 'Tag small pieces', ['Barcode labels', 'Design and price on the tag', 'Pro and Enterprise']),
            ('book', 't', 'Run the khata', ['Udhaar on the ledger', 'Payments in parts', 'Statement on WhatsApp']),
            ('box', 'n', 'Control stock', ['Damage and samples', 'Stock audit', 'Demand list']),
            ('chart', 'g', 'Know your profit', ['Sales and profit every day', 'Stock value at cost', 'Reports on your phone'])]),
@@ -62,17 +62,17 @@ c = dict(
               [('bill', 'g', 'Billing at the counter', ['Scan a barcode with a USB scanner or phone camera', 'Search by design name, colour or code', 'Quick bill and calculator',
                                                         'Discount on the bill', 'Hold a bill and serve the next customer', 'Cash, bank or udhaar']),
                ('doc', 'b', 'Bills and quotes', ['Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF', 'Returns and bill edits keep the same invoice number',
-                                                 'A4 quotation for bridal and party sets', 'Convert a quote to a sale in one tap', 'Bills without the UpTrendPos badge' + plan('Enterprise+')]),
+                                                 'A4 quotation for bridal and party sets', 'Convert a quote to a sale in one tap', 'Bills without the UpTrendPos badge' + plan('Pro+')]),
                ('layers', 'y', 'Designs and stock', ['Variant generator: design x colour', 'Units: piece, pair, set or dozen on one bill', 'Categories and brands of your own',
                                                      'Low stock alerts and demand list', 'Stock audit, damage, sample and adjustment entries', 'Stock value at cost and at sale price']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                      'Qist with guarantor' + plan('Enterprise+'), 'Season sale offers' + soon(), 'Loyalty points' + soon()]),
+                                                      'Qist with guarantor' + plan('Pro+'), 'Season sale offers' + soon(), 'Loyalty points' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Barcode labels for small items' + plan('Enterprise+'), 'Audit trail of deletes and changes' + plan('Enterprise+'),
-                                                          'Profit dashboard' + plan('Enterprise+'), 'Staff commission rules and report' + plan('Enterprise+'), 'Backup and restore'])],
-              '<em class="utp-ptag">Enterprise+</em> means Enterprise and Custom plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our artificial jewellery shop POS software. '
+                                                          'Barcode labels for small items' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'),
+                                                          'Profit dashboard' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our artificial jewellery shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="aj_feat_pricing">See what each plan includes</a>'),
     hardware=('Artificial jewellery shop POS hardware you need',
               'You do not need costly machines. Our artificial jewellery shop POS software works with common devices you can buy in any computer market in Pakistan.',
@@ -82,7 +82,7 @@ c = dict(
                ('scan', 'n', 'USB barcode scanner', 'Scans the small tag on each piece for a fast bill. A phone camera also works.'),
                ('bill', 't', '80mm receipt printer', 'A thermal printer by USB for bills and payment receipts. No ink needed.'),
                ('printer', 'y', 'Small Type-C printer', 'Plugs into the phone with a USB Type-C cable to print receipts.'),
-               ('tag', 'g', 'Barcode label printer', 'Print small tags with code, design and price for each piece.' + plan('Enterprise+'))],
+               ('tag', 'g', 'Barcode label printer', 'Print small tags with code, design and price for each piece.' + plan('Pro+'))],
               'Hi, will my printer and scanner work with UpTrendPos for my artificial jewellery shop?'),
     setups=('Start small, grow when you are ready',
             'Our artificial jewellery shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.',
@@ -94,7 +94,7 @@ c = dict(
              ('uptrendpos-artificial-jewellery-pos-process.webp', 'How artificial jewellery shop software works: make designs, receive stock, print tags, bill fast and see profit'),
              [('Make designs', 'Use the variant generator: every design in every colour, with its own price.'),
               ('Receive stock', 'Enter the purchase from your supplier. Stock and average cost update.'),
-              ('Print tags', 'Print small barcode labels with design and price, on Enterprise and Custom.'),
+              ('Print tags', 'Print small barcode labels with design and price, on Pro and Enterprise.'),
               ('Fast bill', 'Scan the tag or search, save the bill, print it or send it on WhatsApp. Udhaar goes on the ledger.'),
               ('See your profit', 'Sales, cost and expenses go into your accounts on their own. Check the day report at night.')]),
     offline=('Keep your artificial jewellery shop billing during load-shedding',
@@ -119,8 +119,8 @@ c = dict(
     duo=('Safety and FBR', 'Safe records and FBR-ready bills',
          'Many small pieces and many hands at the counter need tight control. Bigger shops may also need FBR invoices. Our artificial jewellery shop POS software handles both.',
          ('Your records stay safe', ['Each shop\'s data is kept separate from every other shop', 'Staff only see what their login allows', 'Stock audits recorded',
-                                     'Audit trail of deletes and changes' + plan('Enterprise+'), 'Backup and restore for your shop data'], ''),
-         ('FBR-ready bills for bigger shops', ['FBR invoice number and QR code on each bill' + plan('Enterprise+'), 'Re 1 FBR POS fee added on its own',
+                                     'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore for your shop data'], ''),
+         ('FBR-ready bills for bigger shops', ['FBR invoice number and QR code on each bill' + plan('Pro+'), 'Re 1 FBR POS fee added on its own',
                                               'Each counter with its own FBR details', 'Billing keeps running offline, reported later', 'Not on FBR POS? Keep it off and bill as normal'],
           'See how <a href="https://uptrendpos.com/fbr-pos-integration/" data-page="fbr-pos-integration">FBR POS integration works in UpTrendPos</a>.', 'qr')),
     segments=('Artificial jewellery shop POS software for every kind of shop',
@@ -128,24 +128,24 @@ c = dict(
               [('store', 'g', 'Bazaar jewellery shop', 'Earrings, rings and bangles with fast billing in the rush.'),
                ('star', 'y', 'Bridal and party sets', 'Kundan and stone sets with an A4 quote, udhaar and balance on one ledger.'),
                ('layers', 'b', 'Design-heavy shop', 'The same piece in many designs and colours, each with its own stock.'),
-               ('tag', 't', 'Small items shop', 'Hair pins, rings and studs with small barcode tags, on Enterprise and Custom.'),
+               ('tag', 't', 'Small items shop', 'Hair pins, rings and studs with small barcode tags, on Pro and Enterprise.'),
                ('users', 'n', 'Family shop', 'Brothers at one counter, each with an own login and cash session.'),
                ('branch', 'g', 'Shops in two markets', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your artificial jewellery shop?', 'Every plan includes the variant generator, fast billing, udhaar and offline cash bills. Plans change by branches, users and a few advanced tools.',
-           [('Premium', 'One jewellery shop', 'One branch and up to 3 users. Billing, designs, udhaar, purchases and accounts.'),
-            ('Enterprise', 'A busy shop', 'Up to 2 branches and 6 users. Adds barcode labels, FBR invoices, qist, staff commission, profit dashboard and audit trail.'),
-            ('Custom', 'A small chain', 'Up to 3 branches and 9 users, with every module, including staff attendance and salary.')]),
+           [('Basic', 'One jewellery shop', 'One branch and up to 3 users. Billing, designs, udhaar, purchases and accounts.'),
+            ('Pro', 'A busy shop', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, staff commission, profit dashboard and audit trail.'),
+            ('Enterprise', 'A small chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Artificial jewellery shop POS software questions', [
         ('Which is the best artificial jewellery shop POS software in Pakistan?', 'The best artificial jewellery shop POS software is the one built for many small pieces in many designs. Check five things: designs and colours as separate items, fast billing by scan or search, small barcode tags, udhaar on a ledger, and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),
         ('Can I keep stock for each design and colour?', 'Yes. In our artificial jewellery shop POS software, use the variant generator: pick the piece, its designs and its colours, and every item is made in one go with its own code, stock and price.'),
-        ('Can I print barcode labels for small pieces?', 'Yes, on Enterprise and Custom plans. Print small labels with the code, design, colour and price, then scan them at the counter with a USB scanner or the phone camera.'),
+        ('Can I print barcode labels for small pieces?', 'Yes, on Pro and Enterprise plans. Print small labels with the code, design, colour and price, then scan them at the counter with a USB scanner or the phone camera.'),
         ('How fast is billing in the Eid rush?', 'Scan the tag or search by design, colour or code and the item is on the bill. Hold a bill if a customer is still choosing and serve the next one. Print the bill or send it on WhatsApp.'),
         ('Can customers pay later?', 'Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp.'),
         ('Can I sell sets, pairs and single pieces?', 'Yes. Units like piece, pair, set and dozen can be on one bill, and stock is always kept in the selling unit.'),
         ('Do you have a ready list of artificial jewellery?', 'No. Your shop starts with an empty list, you add only what you sell. The variant generator makes every design and colour in one go, and you can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.'),
         ('Does it work during load-shedding?', 'Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar (and qist) need internet so every device shows the same balance.'),
         ('I sell gold jewellery. Which page is for me?', 'See our <a href="https://uptrendpos.com/industries/jewellery-shop-pos-software/">jewellery shop POS software</a> for gold shops. This page is for artificial and imitation jewellery.'),
-        ('How much does artificial jewellery shop POS software cost?', 'It depends on your plan. Premium suits one shop, Enterprise suits a busy shop, and Custom suits a small chain. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
+        ('How much does artificial jewellery shop POS software cost?', 'It depends on your plan. Basic suits one shop, Pro suits a busy shop, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
         ('Can I run more than one counter or branch?', 'Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.')]),
     related=[('jewellery-shop-pos-software', 'Jewellery &amp; Gold Shop'), ('cosmetics-store-pos-software', 'Cosmetics &amp; Beauty Store'),
              ('perfume-shop-pos-software', 'Perfume &amp; Attar Shop'), ('bag-shop-pos-software', 'Bags &amp; Luggage')],

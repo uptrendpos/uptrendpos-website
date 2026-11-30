@@ -46,9 +46,9 @@ function utpk_brand() {
 		'support_close' => '19:00',
 		/* Plans: name => monthly price in PKR (pricing page is the only page that shows prices) */
 		'plans'         => array(
-			'Premium'    => 1000,
-			'Enterprise' => 2000,
-			'Custom'     => 5000,
+			'Basic'      => 1000, // 1.7.4 (30 Nov 2026): plans renamed Premium/Enterprise/Custom -> Basic/Pro/Enterprise
+			'Pro'        => 2000,
+			'Enterprise' => 5000,
 		),
 		'hub_slug'      => 'industries',
 	);

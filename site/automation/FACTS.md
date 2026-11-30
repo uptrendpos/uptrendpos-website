@@ -20,20 +20,21 @@ Write ONLY what is on this list or in the queue entry's `specials`. If a feature
 - Offline-first: Windows and Android keep billing without internet and sync later. Say: "Cash bills work offline. Udhaar (and qist) need internet, so every device shows the same balance."
 - Backup and restore; each shop's data kept separate.
 - Windows, Android and web (live.uptrendpos.com). 7-day free trial.
-- Free trial (Abdul, 27 Nov 2026): 7 days, no fee. In the trial the shop can pick any of the 3 plans (Premium, Enterprise or Custom) and it runs free for 7 days. After 7 days the shop buys a plan to keep using UpTrendPos (the plan it tried or any other, monthly or yearly). The trial itself has no fee.
-- Installation fee (Abdul, 27 Nov 2026): paid plans have a one-time installation and training fee, non-refundable once paid. It is stated only on the Terms page; do not write it on industry, pricing or other pages unless Abdul asks.
+- Free trial (Abdul, 27 Nov 2026): 7 days, no fee. In the trial the shop can pick any of the 3 plans (Basic, Pro or Enterprise) and it runs free for 7 days. After 7 days the shop buys a plan to keep using UpTrendPos (the plan it tried or any other, monthly or yearly). The trial itself has no fee.
+- Setup fee (Abdul, 30 Nov 2026, replaces 27 Nov): paid plans have a one-time setup and training fee, non-refundable once paid. Pages MAY say the fee exists ("A one-time setup and training fee applies to paid plans. Contact us for the amount."), but NEVER an amount. Industry pages: do not mention it.
+- One-time license (Abdul, 30 Nov 2026): Basic, Pro and Enterprise are also sold as a one-time license (same limits). Price on request only (WhatsApp or call). First year of backup, updates and support included; from the second year a yearly support charge (amount never on the site). Software is never locked; without support it keeps billing, stock, reports and Excel export, while cloud backup, updates/new FBR rules, online sync/web app and free support stop. Rules: /one-time-license-terms/ (no data-loss guarantee, liability capped at the license amount, refund within 30 days minus 20%). Visit charges exist; amounts never on the site.
 - Phone (Abdul, 27 Nov 2026): main number 0319 2223292 (call and WhatsApp, always first); second number 0315 1777384 is shown next to it wherever the main number is shown (tel:+923151777384). WhatsApp buttons use the main number.
 
-## Plan tags (use `plan('Enterprise+')` exactly)
-- Enterprise+ (Enterprise and Custom): FBR invoice number + QR code (Re 1 POS fee added on its own, each counter its own FBR details), barcode label printing, customer installments (qist) incl. guarantor, profit dashboard, audit trail, staff commission rules and report, bills without the UpTrendPos badge.
-- Custom only: staff attendance and salary (payroll).
-- Plan text: Premium = one branch, up to 3 users. Enterprise = up to 2 branches, 6 users. Custom = up to 3 branches, 9 users. Prices only on the pricing page (never in industry pages).
+## Plan tags (use `plan('Pro+')` exactly)
+- Pro+ (Pro and Enterprise): FBR invoice number + QR code (Re 1 POS fee added on its own, each counter its own FBR details), barcode label printing, customer installments (qist) incl. guarantor, profit dashboard, audit trail, staff commission rules and report, bills without the UpTrendPos badge.
+- Enterprise only: staff attendance and salary (payroll).
+- Plan names (Abdul, 30 Nov 2026; renamed from Premium/Enterprise/Custom; never write Premium or Custom as a plan): Basic = 1 branch, up to 3 users (Rs 1,000/month). Pro = 1 branch, up to 6 users (Rs 2,000). Enterprise = up to 2 branches, 9 users (Rs 5,000). Prices only on the pricing page (never in industry pages).
 
 ## Coming soon (only with `soon()`)
 Season sale offers / promotions, loyalty points, special price lists per customer group, stock transfer between branches, salon/service booking, repair job cards, registration/documents tracking, second serial per unit, buy-back / trade-in, delivery scheduling.
 
 ## Never write
-- Installation / setup charges or any fee besides plan prices on industry, pricing or other marketing pages (decision 29 Oct 2026; the Terms page states the one-time installation and training fee, 27 Nov 2026).
+- Any fee AMOUNT besides plan prices (setup/training fee, one-time license price, yearly support charge, visit charges) anywhere on the site. Saying a setup fee exists with "contact us for the amount" is allowed on pricing and terms (Abdul, 30 Nov 2026).
 - "Free plan", "free forever", "unlimited offline", "certified", "FBR approved", "licensed integrator", "Pakistan's first / No. 1", customer counts, iOS app.
 - Competitor names (ElOERP, Sada Hisab, any other) or comparisons by name. AGR / AGR Soft.
 - Real product brand names in copy or mockups (use generic names). Health claims. Anything that targets minors.

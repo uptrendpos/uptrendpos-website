@@ -30,10 +30,14 @@ URDU = re.compile(r'[؀-ۿ]')
 RUN = re.compile(r'(?<![A-Za-z0-9.@])(?:Rs\s)?[A-Za-z0-9][A-Za-z0-9.,+%:/@-]*(?:\s[A-Za-z0-9][A-Za-z0-9.,+%:/@-]*)*')
 ALLOW = {'UpTrendPos', 'POS', 'FBR', 'QR', 'IMEI', 'CCTV', 'LED', 'USB', 'Type-C', 'NTN', 'STRN', 'API', 'PDF', 'CSV',
          'Excel', 'Rs', 'EV', 'EVs', 'ID', 'PIN', 'SMS', 'OTP', 'HTTPS', 'PECA', 'Tier-1', 'Tier', 'GPS', 'UPS', 'AC', 'DC', 'LCD',
-         'Enterprise', 'Premium', 'Custom', 'Enterprise+', 'A4', 'mm', 'kg', 'KG', 'ft', 'IMEIs', 'HD', 'WiFi', 'Wi-Fi', 'SKU', 'GST', 'Mac', 'iPhone', 'iPad'}
-FORBID = ['FBR approved', 'FBR-approved', 'certified', 'AGR', 'installation charge', 'setup charge', 'setup fee', 'installation fee',
-          'free plan', 'iOS app', 'ElOERP', 'EloERP', 'customers trust us', 'منظور شدہ', 'سرٹیفائیڈ', 'انسٹالیشن چارج', 'سیٹ اپ چارج',
-          'سیٹ اپ فیس', 'مفت پلان', 'آئی او ایس ایپ']
+         'Enterprise', 'Basic', 'Pro', 'Premium', 'Custom', 'Enterprise+', 'A4', 'mm', 'kg', 'KG', 'ft', 'IMEIs', 'HD', 'WiFi', 'Wi-Fi', 'SKU', 'GST', 'Mac', 'iPhone', 'iPad'}
+FORBID = ['FBR approved', 'FBR-approved', 'certified', 'AGR',
+          'free plan', 'iOS app', 'ElOERP', 'EloERP', 'customers trust us', 'منظور شدہ', 'سرٹیفائیڈ',
+          'مفت پلان', 'آئی او ایس ایپ']
+# Abdul 30 Nov 2026: the site may SAY a one-time setup/training fee exists ("contact us for the amount"), but never an amount.
+# Same for the one-time license price, the yearly support charge and visit charges. A fee/charge word next to a number fails.
+FEE_AMOUNT = re.compile(r'(setup|installation|license|licence|support|visit|سیٹ اپ|انسٹالیشن|لائسنس|سپورٹ|وزٹ)[^.۔<]{0,40}'
+                        r'(fee|charge|price|فیس|چارج|قیمت)[^.۔<]{0,40}(<bdi>)?\s*(Rs|روپے)\s*(<bdi>)?\s*[\d,]{3,}', re.I)
 WA_UR = 'Assalam%20o%20Alaikum%2C%20mujhe%20UpTrendPos%20ke%20baray%20mein%20maloomat%20chahiye'
 
 
@@ -339,6 +343,9 @@ def cmd_check(en, ur):
     for f in FORBID:
         if f.lower() in raw.lower():
             errs.append('forbidden phrase: %s' % f)
+    m = FEE_AMOUNT.search(raw)
+    if m:
+        errs.append('fee amount on the page (never allowed): %s' % m.group(0)[:80])
     for img in u.find_all('img'):
         if not URDU.search(img.get('alt', '')):
             warns.append('image alt not Urdu: %s' % img.get('src', '')[-50:])

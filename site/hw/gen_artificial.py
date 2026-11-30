@@ -1,7 +1,7 @@
 """Artificial Jewellery Shop page images. No brand names, no gold rate (that is the gold jewellery page). Generic item names only.
 Bill adds up: Jhumka JE-205 Peacock / Gold tone = 1,250 + Kundan Necklace Set KN-48 Red = 4,800 + Bangles BG-12 Maroon set of 6 = 1,450 -> 7,500.
 Udhaar: INV-3118 Rs 12,500 - paid 8,000 - payment 2,500 = 2,000 due.
-Variants: 3 designs x 3 colours = 9 items. Barcode labels = Enterprise+ (shown as a feature, tagged on the page).
+Variants: 3 designs x 3 colours = 9 items. Barcode labels = Pro+ (shown as a feature, tagged on the page).
 Run: python3 gen_artificial.py [name ...]"""
 from gen_ind import g
 from gen_fashion_beauty import mini_ui, ui_report, five_steps, hardware_scene

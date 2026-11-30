@@ -128,7 +128,7 @@ featsec = sec(' utp-alt', '', 'utp-what-title',
                    'UpTrendPos has it built in. There is no extra software to buy and nothing to install. You only add the details FBR gives you and turn it on.')
               + '      <div class="utp-fgrid">\n'
               + ''.join(f'        <article class="utp-fcard">\n          {ico(i, c)}\n          <h3>{h}</h3>\n          <p>{p}</p>\n        </article>\n' for i, c, h, p in feats)
-              + '      </div>\n      <p class="utp-note">FBR invoices come with the Enterprise and Custom plans. <a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="fbr_feat_pricing">Compare UpTrendPos plans</a></p>\n')
+              + '      </div>\n      <p class="utp-note">FBR invoices come with the Pro and Enterprise plans. <a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="fbr_feat_pricing">Compare UpTrendPos plans</a></p>\n')
 
 steps = [('Check if you are Tier-1', 'Use the checker above. Any one test is enough.'),
          ('Register in IRIS', 'Get your NTN and STRN on FBR\'s IRIS portal. Declare your outlet and register every counter that takes payment.'),
@@ -226,8 +226,8 @@ cmpsec = sec(' utp-alt', '', 'utp-cmp-title',
              + '          </tbody>\n        </table>\n      </div>\n')
 
 plan = ('  <section class="utp-sec" aria-labelledby="utp-plan-title">\n    <div class="utp-wrap">\n      <div class="utp-strip">\n        <div>\n'
-        '          <h2 id="utp-plan-title">FBR POS integration comes with Enterprise and Custom</h2>\n'
-        '          <p>Enterprise suits a mart with up to 2 branches and 6 users. Custom suits up to 3 branches and 9 users. Both include FBR invoices, barcode labels and the audit trail.</p>\n'
+        '          <h2 id="utp-plan-title">FBR POS integration comes with Pro and Enterprise</h2>\n'
+        '          <p>Pro suits a busy mart with one branch and up to 6 users. Enterprise suits up to 2 branches and 9 users. Both include FBR invoices, barcode labels and the audit trail.</p>\n'
         '        </div>\n        <a class="utp-btn utp-btn-brand" href="https://uptrendpos.com/pos-software-pricing/" data-track="fbr_plans">See plans and prices</a>\n      </div>\n    </div>\n  </section>\n\n')
 
 faqs = [
@@ -239,7 +239,7 @@ faqs = [
     ('What is the penalty for not integrating?', 'The penalty is Rs 500,000 for the first default, then Rs 1 million, Rs 2 million and Rs 3 million for later defaults. A non-integrated Tier-1 retailer also loses 60% of adjustable input tax, and FBR can seal the shop. Check the latest rules on fbr.gov.pk.'),
     ('Is UpTrendPos approved by FBR?', 'UpTrendPos is POS software with FBR POS integration built in. It uses the official FBR system with the details FBR gives you, and FBR rules route integration through a licensed integrator such as PRAL. We do not claim to be FBR or an FBR department.'),
     ('How can my customer check an FBR bill?', 'The customer scans the QR code on the bill with FBR\'s Tax Asaan app. The app shows whether the invoice was reported to FBR. This builds trust, because the buyer can see that the sales tax on the bill is real and recorded.'),
-    ('How much does FBR POS integration cost?', 'It is included in the UpTrendPos Enterprise and Custom plans. FBR does not charge for integration itself, and PRAL offers its integration service free. See the <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a> for plan prices and a 7-day free trial.'),
+    ('How much does FBR POS integration cost?', 'It is included in the UpTrendPos Pro and Enterprise plans. FBR does not charge for integration itself, and PRAL offers its integration service free. See the <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a> for plan prices and a 7-day free trial.'),
     ('Can I use FBR on more than one counter or branch?', 'Yes. Register every counter in IRIS, then add each counter\'s FBR details in UpTrendPos. Each branch keeps its own stock and FBR setup, and the owner sees all branches from one account. Branch and user limits depend on your plan.'),
     ('I am not Tier-1. Do I need this?', 'Not for the Tier-1 rule. But if you are registered for sales tax, other FBR rules such as digital invoicing may apply to you. You can also turn on the Local GST line to show sales tax on bills without FBR reporting. Ask us what fits your shop.'),
 ]
