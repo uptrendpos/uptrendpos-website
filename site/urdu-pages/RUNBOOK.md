@@ -12,7 +12,8 @@ asset repo `/home/claude/assets`. Tool: `T=/home/claude/site/urdu-pages/ur_tool.
   No plugin, theme, option, SQL, file, user, self-update, delete or /replace calls.
 - Exactly ONE new Urdu page per run: the slug from `python3 $T next`. Never rewrite an English page.
 - Content = the English page, translated. Do not add, drop or change facts, numbers, prices, plans, features or claims.
-  Never: installation/setup charges, competitor names, AGR, "FBR approved/certified" (منظور شدہ), customer counts,
+  Plans are Basic, Pro, Enterprise (30 Nov 2026). Never: any fee amount (setup/training, one-time license, yearly
+  support, visits; saying a fee exists as the English page does is fine), competitor names, AGR, "FBR approved/certified" (منظور شدہ), customer counts,
   product brand names, iOS app, free plan.
 - Urdu quality: clear, simple, natural Urdu a Pakistani shop owner reads easily (see GLOSSARY.md). No machine-style
   literal word order. Headings short. Same meaning as English, sentence by sentence.
