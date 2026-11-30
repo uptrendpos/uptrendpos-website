@@ -28,7 +28,9 @@
   "order": 4,
   "slug": "download-pos-software",
   "kind": "core",
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-01",
+  "url": "https://uptrendpos.com/ur/download-pos-software/"
  },
  {
   "order": 5,
