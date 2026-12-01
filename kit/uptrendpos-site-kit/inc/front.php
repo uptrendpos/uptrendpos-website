@@ -240,6 +240,7 @@ function utpk_menu_industries() {
 				if ( ! empty( $it['line'] ) ) {
 					$t['line'] = $it['line'];
 				}
+				$t['badge'] = ! empty( $it['badge'] ) ? (string) $it['badge'] : ''; // 1.7.6 "New" tag
 				$items[] = $t;
 				if ( count( $items ) >= 4 ) {
 					break;
@@ -298,7 +299,8 @@ function utpk_header_html() {
 		$mega .= '<div class="utn-grp"><p class="utn-gh">' . esc_html( $g['group']['name'] ) . '</p>';
 		foreach ( $g['items'] as $t ) {
 			$on    = $cur === $t['slug'] ? ' aria-current="page"' : '';
-			$mega .= '<a href="' . esc_url( utpk_industry_url( $t['slug'] ) ) . '"' . $on . ' data-track="menu_' . esc_attr( $t['slug'] ) . '"><span class="mi mi-' . esc_attr( $t['group'] ) . '">' . utpk_ic( $t['icon'], 20 ) . '</span><span><strong>' . esc_html( $t['name'] ) . '</strong><small>' . esc_html( $t['line'] ) . '</small></span></a>';
+			$nb    = ! empty( $t['badge'] ) ? '<em class="utn-new">' . esc_html( $t['badge'] ) . '</em>' : '';
+			$mega .= '<a href="' . esc_url( utpk_industry_url( $t['slug'] ) ) . '"' . $on . ( $nb ? ' class="is-new"' : '' ) . ' data-track="menu_' . esc_attr( $t['slug'] ) . '"><span class="mi mi-' . esc_attr( $t['group'] ) . '">' . utpk_ic( $t['icon'], 20 ) . '</span><span><strong><span class="utn-nm">' . esc_html( $t['name'] ) . '</span>' . $nb . '</strong><small>' . esc_html( $t['line'] ) . '</small></span></a>';
 		}
 		$mega .= '</div>';
 	}
@@ -346,7 +348,7 @@ function utpk_header_html() {
 	foreach ( $groups as $g ) {
 		$h .= '<p class="utn-gh">' . esc_html( $g['group']['name'] ) . '</p>';
 		foreach ( $g['items'] as $t ) {
-			$h .= '<a href="' . esc_url( utpk_industry_url( $t['slug'] ) ) . '"><span class="mi mi-' . esc_attr( $t['group'] ) . '">' . utpk_ic( $t['icon'], 18 ) . '</span>' . esc_html( $t['name'] ) . '</a>';
+			$h .= '<a href="' . esc_url( utpk_industry_url( $t['slug'] ) ) . '"><span class="mi mi-' . esc_attr( $t['group'] ) . '">' . utpk_ic( $t['icon'], 18 ) . '</span>' . esc_html( $t['name'] ) . ( ! empty( $t['badge'] ) ? '<em class="utn-new">' . esc_html( $t['badge'] ) . '</em>' : '' ) . '</a>';
 		}
 	}
 	$h .= '<a class="utn-all" href="' . esc_url( $hub ) . '">See all business types ' . utpk_ic( 'arrow', 16 ) . '</a></div></details>';
@@ -406,7 +408,7 @@ function utpk_footer_html() {
 
 	$f .= '<nav class="uf-col" aria-label="Business types"><p class="uf-h">Business types</p><ul>';
 	foreach ( $types as $t ) {
-		$f .= '<li><a href="' . esc_url( utpk_industry_url( $t['slug'] ) ) . '">' . esc_html( $t['name'] ) . '</a></li>';
+		$f .= '<li><a href="' . esc_url( utpk_industry_url( $t['slug'] ) ) . '">' . esc_html( $t['name'] ) . ( ! empty( $t['badge'] ) ? '<em class="utn-new">' . esc_html( $t['badge'] ) . '</em>' : '' ) . '</a></li>';
 	}
 	$f .= '<li><a class="uf-more" href="' . esc_url( $hub ) . '">All 30+ business types</a></li></ul></nav>';
 

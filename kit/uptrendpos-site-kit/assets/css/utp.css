@@ -1387,3 +1387,19 @@ body.utp-ur-mode .utp-foot .uf-contact a[href^="https://maps"],body.utp-ur-mode 
 .utp .utp-plans-foot a{color:#024691;text-decoration:underline;text-underline-offset:3px}
 .utp .utp-once-split .utp-band p{max-width:none}
 .utp .utp-checks.is-x li::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23fdecec'/%3E%3Cpath d='M7.2 7.2l5.6 5.6M12.8 7.2l-5.6 5.6' fill='none' stroke='%23c0392b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+/* ================= 1.7.6 "New" tag in the Industries menu, drawer and footer ================= */
+.utp-nav .utn-mega-grid strong{display:flex;align-items:center;gap:7px}
+.utp-nav .utn-mega-grid strong .utn-nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+em.utn-new{position:relative;flex:none;display:inline-flex;align-items:center;gap:4px;margin-inline-start:7px;padding:3px 8px 3px 7px;border-radius:999px;overflow:hidden;
+  font:700 10.5px/1.2 'Poppins',system-ui,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase;color:#10224A;
+  background:linear-gradient(135deg,#FAE814 0%,#FFD60A 55%,#9BE15D 100%);box-shadow:0 2px 8px rgba(250,200,20,.45),inset 0 0 0 1px rgba(255,255,255,.55);vertical-align:middle}
+.utp-nav .utn-mega-grid strong em.utn-new{margin-inline-start:0}
+em.utn-new::before{content:"";width:6px;height:6px;border-radius:50%;background:#1E8A43;box-shadow:0 0 0 0 rgba(30,138,67,.55);animation:utnNewDot 1.8s ease-out infinite}
+em.utn-new::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:utnNewShine 3.2s ease-in-out infinite}
+@keyframes utnNewDot{0%{box-shadow:0 0 0 0 rgba(30,138,67,.55)}70%{box-shadow:0 0 0 6px rgba(30,138,67,0)}100%{box-shadow:0 0 0 0 rgba(30,138,67,0)}}
+@keyframes utnNewShine{0%,60%{left:-60%}100%{left:130%}}
+.utp-nav .utn-mega a.is-new{background:linear-gradient(120deg,#fffbe0,#f1fbea);box-shadow:inset 0 0 0 1px #f3e27a}
+.utp-nav .utn-mega a.is-new:hover{background:linear-gradient(120deg,#fff6c2,#e6f8da)}
+.utp-foot em.utn-new{padding:2px 7px 2px 6px;font-size:9.5px;margin-inline-start:6px}
+body.utp-ur-mode em.utn-new,.utp-urdu em.utn-new{text-transform:none;letter-spacing:0;font-family:'Jameel Noori Nastaleeq','UTP Urdu',Poppins,system-ui,sans-serif;font-size:12.5px;line-height:1.6;padding-top:0;padding-bottom:0}
+@media (prefers-reduced-motion:reduce){em.utn-new::before,em.utn-new::after{animation:none}}

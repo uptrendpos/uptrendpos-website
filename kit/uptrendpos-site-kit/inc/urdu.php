@@ -223,6 +223,10 @@ function utpk_ur_map() {
 		'aria-label="Main"'                                    => 'aria-label="مین مینیو"',
 		'>Industries <svg'                                     => '>کاروبار <svg',
 		'>Daily needs and health<'                             => '>روزمرہ ضروریات اور صحت<',
+		'>Daily needs, food and health<'                       => '>روزمرہ ضروریات، کھانا اور صحت<', // 1.7.6
+		'>Restaurants<'                                        => '>ریسٹورنٹس<',
+		'>Fast food, cafe, bakery<'                            => '>فاسٹ فوڈ، کیفے، بیکری<',
+		'<em class="utn-new">New</em>'                         => '<em class="utn-new">نیا</em>',
 		'>Fashion<'                                            => '>فیشن<',
 		'>Electronics and solar<'                              => '>الیکٹرونکس اور سولر<',
 		'>Grocery &amp; Kiryana<'                              => '>کریانہ اسٹور<',

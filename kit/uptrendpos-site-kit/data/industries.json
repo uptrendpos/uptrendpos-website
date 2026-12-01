@@ -1,11 +1,17 @@
 {
  "_help": "Business types under /industries/. A type shows in the hub schema only when its page is published and set to index in Rank Math. Fields: name (menu/card name), audience (schema), group, icon (sprite id), line (one short line in the menu). The header menu and footer use the fixed \"menu\" list below. Optional \"short\": a shorter name for cards (the moving business-type cards).",
  "menu": {
-  "_help": "Industries mega menu + footer list (decision 30 Oct 2026): a FIXED short list of top-growing business types, 3 columns x 3. New business types do NOT enter the menu by themselves; they show on the Home page, the Industries hub and the 'See all business types' link. Change this list by hand only. Optional per item: label (shorter menu name), line (menu sub-line).",
+  "_help": "Industries mega menu + footer list (decision 30 Oct 2026): a FIXED short list of top-growing business types, 3 columns x 3. New business types do NOT enter the menu by themselves; they show on the Home page, the Industries hub and the 'See all business types' link. Change this list by hand only. Optional per item: label (shorter menu name), line (menu sub-line). Optional \"badge\": a small tag after the name (e.g. \"New\") in the mega menu, drawer and footer (1.7.6).",
   "columns": [
    {
-    "name": "Daily needs and health",
+    "name": "Daily needs, food and health",
     "items": [
+     {
+      "slug": "restaurant-pos-software",
+      "label": "Restaurants",
+      "line": "Fast food, cafe, bakery",
+      "badge": "New"
+     },
      {
       "slug": "grocery-store-pos-software",
       "label": "Grocery & Kiryana",
