@@ -1,0 +1,1758 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]Features[[/s1]]",
+   "ur": "[[s1]]فیچرز[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "Everything in one app",
+   "ur": "سب کچھ ایک ایپ میں"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "POS software features [[s1]]made for Pakistani shops.[[/s1]]",
+   "ur": "POS سافٹ ویئر کے فیچرز [[s1]]پاکستانی دکانوں کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "These are the POS software features inside UpTrendPos, explained in plain words. Pick your business below to see the features it uses most. Every feature here is live in the app today, on Windows, Android and the web, and billing keeps running without internet.",
+   "ur": "یہ UpTrendPos کے اندر موجود POS سافٹ ویئر کے فیچرز ہیں، آسان الفاظ میں۔ نیچے اپنا کاروبار چنیں اور دیکھیں کہ وہ کون سے فیچرز سب سے زیادہ استعمال کرتا ہے۔ یہاں دیا گیا ہر فیچر آج ایپ میں لائیو ہے، ونڈوز، اینڈرائیڈ اور ویب پر، اور انٹرنیٹ کے بغیر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u5",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]See them in a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو میں دیکھیں[[/a2]]"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "55+ features in plain words",
+   "ur": "55+ فیچرز آسان الفاظ میں"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Which plan has each one",
+   "ur": "کون سا فیچر کس پلان میں ہے"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Which businesses use it",
+   "ur": "کون سے کاروبار اسے استعمال کرتے ہیں"
+  },
+  {
+   "id": "u9",
+   "tag": "span",
+   "en": "What makes us different",
+   "ur": "ہمیں کیا چیز مختلف بناتی ہے"
+  },
+  {
+   "id": "u10",
+   "tag": "h2",
+   "en": "Six things shop owners love most",
+   "ur": "چھ چیزیں جو دکاندار سب سے زیادہ پسند کرتے ہیں"
+  },
+  {
+   "id": "u11",
+   "tag": "p",
+   "en": "Every POS app can print a bill. These are the POS software features that save real money and real stress in a Pakistani shop.",
+   "ur": "ہر POS ایپ بل پرنٹ کر سکتی ہے۔ یہ وہ POS سافٹ ویئر فیچرز ہیں جو پاکستانی دکان میں اصل پیسہ اور اصل پریشانی بچاتے ہیں۔"
+  },
+  {
+   "id": "u12",
+   "tag": "h3",
+   "en": "A Daily Weight Book",
+   "ur": "روزانہ وزن کھاتہ"
+  },
+  {
+   "id": "u13",
+   "tag": "p",
+   "en": "Kg bought, sold, left and lost each day, with profit. Few POS apps in Pakistan have this.",
+   "ur": "ہر دن کتنے کلو خریدے، بیچے، باقی بچے اور ضائع ہوئے، منافع کے ساتھ۔ پاکستان میں بہت کم POS ایپس میں یہ سہولت ہے۔"
+  },
+  {
+   "id": "u14",
+   "tag": "h3",
+   "en": "Offline that really works",
+   "ur": "آف لائن جو واقعی چلتا ہے"
+  },
+  {
+   "id": "u15",
+   "tag": "p",
+   "en": "Bills keep running in load-shedding, and offline counters that oversell are caught for you.",
+   "ur": "لوڈشیڈنگ میں بھی بل بنتے رہتے ہیں، اور آف لائن کاؤنٹرز جو اسٹاک سے زیادہ بیچ دیں، وہ آپ کے سامنے آ جاتے ہیں۔"
+  },
+  {
+   "id": "u16",
+   "tag": "h3",
+   "en": "WhatsApp everything",
+   "ur": "سب کچھ واٹس ایپ پر"
+  },
+  {
+   "id": "u17",
+   "tag": "p",
+   "en": "Bills, udhaar reminders and offers go out on WhatsApp in one tap.",
+   "ur": "بل، ادھار کی یاد دہانی اور آفرز ایک ٹیپ میں واٹس ایپ پر چلی جاتی ہیں۔"
+  },
+  {
+   "id": "u18",
+   "tag": "h3",
+   "en": "Built for speed",
+   "ur": "تیزی کے لیے بنا"
+  },
+  {
+   "id": "u19",
+   "tag": "p",
+   "en": "20 quick buttons and F-key shortcuts, so the queue never builds up.",
+   "ur": "20 فوری بٹن اور F کی بورڈ شارٹ کٹس، تاکہ کاؤنٹر پر لائن کبھی نہ لگے۔"
+  },
+  {
+   "id": "u20",
+   "tag": "h3",
+   "en": "Owner control",
+   "ur": "مالک کا کنٹرول"
+  },
+  {
+   "id": "u21",
+   "tag": "p",
+   "en": "Approvals, discount limits, audit trail and a security log keep staff honest.",
+   "ur": "منظوری، ڈسکاؤنٹ کی حد، آڈٹ ٹریل اور سیکیورٹی لاگ عملے کو ایماندار رکھتے ہیں۔"
+  },
+  {
+   "id": "u22",
+   "tag": "h3",
+   "en": "Real accounts",
+   "ur": "اصل حسابات"
+  },
+  {
+   "id": "u23",
+   "tag": "p",
+   "en": "Double-entry accounts, cash shifts and 16 ready reports, without an accountant.",
+   "ur": "ڈبل انٹری حسابات، کیش شفٹس اور 16 تیار رپورٹس، اکاؤنٹنٹ کے بغیر۔"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Selling[[/a1]]",
+   "ur": "[[a1]]فروخت[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]Weight and measure[[/a1]]",
+   "ur": "[[a1]]وزن اور پیمائش[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "li",
+   "en": "[[a1]]Customers[[/a1]]",
+   "ur": "[[a1]]گاہک[[/a1]]"
+  },
+  {
+   "id": "u27",
+   "tag": "li",
+   "en": "[[a1]]Stock and purchases[[/a1]]",
+   "ur": "[[a1]]اسٹاک اور خریداری[[/a1]]"
+  },
+  {
+   "id": "u28",
+   "tag": "li",
+   "en": "[[a1]]Prices and offers[[/a1]]",
+   "ur": "[[a1]]قیمتیں اور آفرز[[/a1]]"
+  },
+  {
+   "id": "u29",
+   "tag": "li",
+   "en": "[[a1]]Bills and printing[[/a1]]",
+   "ur": "[[a1]]بل اور پرنٹنگ[[/a1]]"
+  },
+  {
+   "id": "u30",
+   "tag": "li",
+   "en": "[[a1]]Money and accounts[[/a1]]",
+   "ur": "[[a1]]پیسہ اور حسابات[[/a1]]"
+  },
+  {
+   "id": "u31",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u32",
+   "tag": "li",
+   "en": "[[a1]]Staff[[/a1]]",
+   "ur": "[[a1]]عملہ[[/a1]]"
+  },
+  {
+   "id": "u33",
+   "tag": "li",
+   "en": "[[a1]]Safety[[/a1]]",
+   "ur": "[[a1]]حفاظت[[/a1]]"
+  },
+  {
+   "id": "u34",
+   "tag": "li",
+   "en": "[[a1]]Your setup[[/a1]]",
+   "ur": "[[a1]]آپ کا سیٹ اپ[[/a1]]"
+  },
+  {
+   "id": "u35",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u36",
+   "tag": "span",
+   "en": "Feature finder",
+   "ur": "فیچر تلاش کریں"
+  },
+  {
+   "id": "u37",
+   "tag": "h2",
+   "en": "Pick your business, see your features",
+   "ur": "اپنا کاروبار چنیں، اپنے فیچرز دیکھیں"
+  },
+  {
+   "id": "u38",
+   "tag": "p",
+   "en": "Tap your type of business. The list below shows the features it uses most. Tap All businesses to see everything again.",
+   "ur": "اپنے کاروبار کی قسم پر ٹیپ کریں۔ نیچے کی فہرست وہ فیچرز دکھاتی ہے جو وہ سب سے زیادہ استعمال کرتا ہے۔ سب کچھ دوبارہ دیکھنے کے لیے \"تمام کاروبار\" پر ٹیپ کریں۔"
+  },
+  {
+   "id": "u39",
+   "tag": "button",
+   "en": "All businesses",
+   "ur": "تمام کاروبار"
+  },
+  {
+   "id": "u40",
+   "tag": "button",
+   "en": "Grocery and mart",
+   "ur": "کریانہ اور مارٹ"
+  },
+  {
+   "id": "u41",
+   "tag": "button",
+   "en": "Pharmacy",
+   "ur": "فارمیسی"
+  },
+  {
+   "id": "u42",
+   "tag": "button",
+   "en": "Restaurant and bakery",
+   "ur": "ریسٹورنٹ اور بیکری"
+  },
+  {
+   "id": "u43",
+   "tag": "button",
+   "en": "Chicken and meat",
+   "ur": "چکن اور گوشت"
+  },
+  {
+   "id": "u44",
+   "tag": "button",
+   "en": "Agri and grain",
+   "ur": "زرعی اور غلہ"
+  },
+  {
+   "id": "u45",
+   "tag": "button",
+   "en": "Clothing and shoes",
+   "ur": "کپڑے اور جوتے"
+  },
+  {
+   "id": "u46",
+   "tag": "button",
+   "en": "Mobile and electronics",
+   "ur": "موبائل اور الیکٹرونکس"
+  },
+  {
+   "id": "u47",
+   "tag": "button",
+   "en": "Hardware and paint",
+   "ur": "ہارڈویئر اور پینٹ"
+  },
+  {
+   "id": "u48",
+   "tag": "button",
+   "en": "Cosmetics and baby",
+   "ur": "کاسمیٹکس اور بے بی"
+  },
+  {
+   "id": "u49",
+   "tag": "button",
+   "en": "Furniture and showrooms",
+   "ur": "فرنیچر اور شوروم"
+  },
+  {
+   "id": "u50",
+   "tag": "span",
+   "en": "Selling",
+   "ur": "فروخت"
+  },
+  {
+   "id": "u51",
+   "tag": "h2",
+   "en": "Sell fast at the counter",
+   "ur": "کاؤنٹر پر تیزی سے بیچیں"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "The sale screen is where your day is won or lost. These tools keep the queue moving, even when the light or the internet goes.",
+   "ur": "سیل اسکرین ہی وہ جگہ ہے جہاں آپ کا دن بنتا یا بگڑتا ہے۔ یہ ٹولز لائن کو چلتا رکھتے ہیں، چاہے بجلی چلی جائے یا انٹرنیٹ۔"
+  },
+  {
+   "id": "u53",
+   "tag": "h3",
+   "en": "Fast billing, returns and udhaar",
+   "ur": "تیز بلنگ، واپسی اور ادھار"
+  },
+  {
+   "id": "u54",
+   "tag": "p",
+   "en": "Search by name, scan a barcode or tap a quick button. Take cash, bank or udhaar on the same bill. A return or a bill edit keeps the same bill number, so your records never get messy.",
+   "ur": "نام سے تلاش کریں، بارکوڈ اسکین کریں یا فوری بٹن دبائیں۔ ایک ہی بل پر کیش، بینک یا ادھار لیں۔ واپسی یا بل میں تبدیلی پر بل نمبر وہی رہتا ہے، اس لیے آپ کا ریکارڈ کبھی خراب نہیں ہوتا۔"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u56",
+   "tag": "h3",
+   "en": "Quick product buttons",
+   "ur": "فوری پروڈکٹ بٹن"
+  },
+  {
+   "id": "u57",
+   "tag": "p",
+   "en": "Put up to 20 of your best sellers on the sale screen as big buttons. Tea, bread, a cold drink or a pizza deal goes on the bill with one tap.",
+   "ur": "اپنی سب سے زیادہ بکنے والی 20 چیزیں سیل اسکرین پر بڑے بٹنوں کی صورت میں رکھیں۔ چائے، ڈبل روٹی، کولڈ ڈرنک یا پیزا ڈیل ایک ٹیپ میں بل پر آ جاتی ہے۔"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Restaurant and bakery[[/a3]], [[a4]]Chicken and meat[[/a4]], [[a5]]Pharmacy[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]ریسٹورنٹ اور بیکری[[/a3]]، [[a4]]چکن اور گوشت[[/a4]]، [[a5]]فارمیسی[[/a5]]"
+  },
+  {
+   "id": "u59",
+   "tag": "h3",
+   "en": "Keyboard shortcuts",
+   "ur": "کی بورڈ شارٹ کٹس"
+  },
+  {
+   "id": "u60",
+   "tag": "p",
+   "en": "F-keys for the sale screen and menus. A cashier on a computer bills without touching the mouse, which matters in the evening rush.",
+   "ur": "سیل اسکرین اور مینیو کے لیے F بٹن۔ کمپیوٹر پر کیشئر ماؤس کو ہاتھ لگائے بغیر بل بناتا ہے، جو شام کے رش میں بہت کام آتا ہے۔"
+  },
+  {
+   "id": "u61",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u62",
+   "tag": "h3",
+   "en": "Works without internet",
+   "ur": "انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u63",
+   "tag": "p",
+   "en": "Cash bills save on your PC or phone when the internet or light goes, and sync on their own when it is back. If two offline counters sell the last piece, the app shows it under Stock mismatches so you can fix it.",
+   "ur": "انٹرنیٹ یا بجلی جانے پر کیش بل آپ کے کمپیوٹر یا فون پر محفوظ ہو جاتے ہیں، اور واپس آنے پر خود سنک ہو جاتے ہیں۔ اگر دو آف لائن کاؤنٹرز آخری پیس بیچ دیں تو ایپ اسے \"اسٹاک میں فرق\" میں دکھاتی ہے تاکہ آپ درست کر سکیں۔"
+  },
+  {
+   "id": "u64",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "Sales orders [[e1]]Enterprise[[/e1]]",
+   "ur": "سیلز آرڈرز [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Take an order today and deliver it later: a cake for Saturday, a sofa next week, a bulk order for a shop. The order waits until you deliver and bill it.",
+   "ur": "آج آرڈر لیں اور بعد میں ڈیلیور کریں: ہفتے کے دن کا کیک، اگلے ہفتے کا صوفہ، یا کسی دکان کا بڑا آرڈر۔ آرڈر تب تک انتظار کرتا ہے جب تک آپ ڈیلیور کر کے بل نہ بنائیں۔"
+  },
+  {
+   "id": "u67",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Restaurant and bakery[[/a2]], [[a3]]Furniture and showrooms[[/a3]], [[a4]]Hardware and paint[[/a4]], [[a5]]Agri and grain[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]ریسٹورنٹ اور بیکری[[/a2]]، [[a3]]فرنیچر اور شوروم[[/a3]]، [[a4]]ہارڈویئر اور پینٹ[[/a4]]، [[a5]]زرعی اور غلہ[[/a5]]"
+  },
+  {
+   "id": "u68",
+   "tag": "h3",
+   "en": "Salesman on each sale [[e1]]Enterprise[[/e1]]",
+   "ur": "ہر سیل پر سیلز مین [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u69",
+   "tag": "p",
+   "en": "Pick the salesman on every bill, so you know who sold what and pay commission on real sales.",
+   "ur": "ہر بل پر سیلز مین چنیں، تاکہ پتا ہو کس نے کیا بیچا اور اصل فروخت پر کمیشن دیں۔"
+  },
+  {
+   "id": "u70",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Clothing and shoes[[/a2]], [[a3]]Mobile and electronics[[/a3]], [[a4]]Furniture and showrooms[[/a4]], [[a5]]Hardware and paint[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کپڑے اور جوتے[[/a2]]، [[a3]]موبائل اور الیکٹرونکس[[/a3]]، [[a4]]فرنیچر اور شوروم[[/a4]]، [[a5]]ہارڈویئر اور پینٹ[[/a5]]"
+  },
+  {
+   "id": "u71",
+   "tag": "span",
+   "en": "Weight and measure",
+   "ur": "وزن اور پیمائش"
+  },
+  {
+   "id": "u72",
+   "tag": "h2",
+   "en": "Sell and buy by weight, the right way",
+   "ur": "وزن سے خرید و فروخت، صحیح طریقے سے"
+  },
+  {
+   "id": "u73",
+   "tag": "p",
+   "en": "Many Pakistani businesses do not sell by the piece. They buy and sell by kg, maund or ton. UpTrendPos handles weight properly, down to the last gram.",
+   "ur": "پاکستان میں بہت سے کاروبار پیس کے حساب سے نہیں بیچتے۔ وہ کلو، من یا ٹن کے حساب سے خریدتے اور بیچتے ہیں۔ UpTrendPos وزن کا حساب آخری گرام تک درست رکھتا ہے۔"
+  },
+  {
+   "id": "u74",
+   "tag": "h3",
+   "en": "Daily Weight Book",
+   "ur": "روزانہ وزن کھاتہ"
+  },
+  {
+   "id": "u75",
+   "tag": "p",
+   "en": "One screen for every day: how many kg you bought, sold, have left and lost, with the profit of the day. Made for chicken and meat shops, and for dealers who buy wheat, rice or other grain from farmers and sell it on. Stock in, sell and close the day from the same place.",
+   "ur": "ہر دن کے لیے ایک اسکرین: آپ نے کتنے کلو خریدے، بیچے، کتنے باقی ہیں اور کتنے ضائع ہوئے، دن کے منافع کے ساتھ۔ یہ چکن اور گوشت کی دکانوں کے لیے بنا ہے، اور ان ڈیلرز کے لیے جو کسانوں سے گندم، چاول یا دوسرا غلہ خرید کر آگے بیچتے ہیں۔ اسٹاک آنا، بیچنا اور دن بند کرنا، سب ایک ہی جگہ سے۔"
+  },
+  {
+   "id": "u76",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Chicken and meat[[/a2]], [[a3]]Agri and grain[[/a3]], [[a4]]Restaurant and bakery[[/a4]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]چکن اور گوشت[[/a2]]، [[a3]]زرعی اور غلہ[[/a3]]، [[a4]]ریسٹورنٹ اور بیکری[[/a4]]"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Weighing-scale barcodes",
+   "ur": "کانٹے (ترازو) کے بارکوڈ"
+  },
+  {
+   "id": "u78",
+   "tag": "p",
+   "en": "Your weighing scale prints a label with the weight or the price. Scan it at the counter and the right item, weight and amount go on the bill.",
+   "ur": "آپ کا ڈیجیٹل کانٹا وزن یا قیمت والا لیبل پرنٹ کرتا ہے۔ کاؤنٹر پر اسے اسکین کریں اور صحیح چیز، وزن اور رقم بل پر آ جاتی ہے۔"
+  },
+  {
+   "id": "u79",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Chicken and meat[[/a3]], [[a4]]Restaurant and bakery[[/a4]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]چکن اور گوشت[[/a3]]، [[a4]]ریسٹورنٹ اور بیکری[[/a4]]"
+  },
+  {
+   "id": "u80",
+   "tag": "h3",
+   "en": "Packing units",
+   "ur": "پیکنگ یونٹس"
+  },
+  {
+   "id": "u81",
+   "tag": "p",
+   "en": "Buy by the carton and sell by the piece, or buy by the bag and sell by the kg. Box, strip, piece, kg and your own units, all on one product.",
+   "ur": "کارٹن میں خریدیں اور پیس میں بیچیں، یا بوری میں خریدیں اور کلو میں بیچیں۔ ڈبہ، پتہ، پیس، کلو اور آپ کے اپنے یونٹس، سب ایک ہی پروڈکٹ پر۔"
+  },
+  {
+   "id": "u82",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Pharmacy[[/a3]], [[a4]]Hardware and paint[[/a4]], [[a5]]Agri and grain[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]فارمیسی[[/a3]]، [[a4]]ہارڈویئر اور پینٹ[[/a4]]، [[a5]]زرعی اور غلہ[[/a5]]"
+  },
+  {
+   "id": "u83",
+   "tag": "span",
+   "en": "Customers",
+   "ur": "گاہک"
+  },
+  {
+   "id": "u84",
+   "tag": "h2",
+   "en": "Udhaar, installments and loyal customers",
+   "ur": "ادھار، قسطیں اور پکے گاہک"
+  },
+  {
+   "id": "u85",
+   "tag": "p",
+   "en": "Most shops in Pakistan run on trust and credit. These tools keep every rupee of udhaar and every installment on record.",
+   "ur": "پاکستان میں زیادہ تر دکانیں اعتبار اور ادھار پر چلتی ہیں۔ یہ ٹولز ادھار کا ہر روپیہ اور ہر قسط ریکارڈ میں رکھتے ہیں۔"
+  },
+  {
+   "id": "u86",
+   "tag": "h3",
+   "en": "Customer ledger (udhaar khata)",
+   "ur": "گاہک کا کھاتہ (ادھار کھاتہ)"
+  },
+  {
+   "id": "u87",
+   "tag": "p",
+   "en": "Every customer has a clear khata: bills, udhaar, payments and balance. No more lost registers or arguments at the counter.",
+   "ur": "ہر گاہک کا صاف کھاتہ: بل، ادھار، ادائیگیاں اور بقایا۔ نہ رجسٹر گم ہوں گے، نہ کاؤنٹر پر بحث۔"
+  },
+  {
+   "id": "u88",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "WhatsApp payment reminders",
+   "ur": "واٹس ایپ پر ادائیگی کی یاد دہانی"
+  },
+  {
+   "id": "u90",
+   "tag": "p",
+   "en": "Send udhaar and installment reminders on WhatsApp in one tap. Polite, clear and with the right amount.",
+   "ur": "ادھار اور قسط کی یاد دہانی ایک ٹیپ میں واٹس ایپ پر بھیجیں۔ شائستہ، صاف اور صحیح رقم کے ساتھ۔"
+  },
+  {
+   "id": "u91",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u92",
+   "tag": "h3",
+   "en": "Customer CRM",
+   "ur": "گاہکوں کا ریکارڈ"
+  },
+  {
+   "id": "u93",
+   "tag": "p",
+   "en": "Contacts, order history and WhatsApp offers for your regular customers. Import or export your customer list any time.",
+   "ur": "پکے گاہکوں کے رابطے، خریداری کی تاریخ اور واٹس ایپ آفرز۔ گاہکوں کی فہرست جب چاہیں امپورٹ یا ایکسپورٹ کریں۔"
+  },
+  {
+   "id": "u94",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Clothing and shoes[[/a3]], [[a4]]Cosmetics and baby[[/a4]], [[a5]]Mobile and electronics[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]کپڑے اور جوتے[[/a3]]، [[a4]]کاسمیٹکس اور بے بی[[/a4]]، [[a5]]موبائل اور الیکٹرونکس[[/a5]]"
+  },
+  {
+   "id": "u95",
+   "tag": "h3",
+   "en": "Installments (qist) [[e1]]Pro+[[/e1]]",
+   "ur": "قسطیں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u96",
+   "tag": "p",
+   "en": "Sell on installments with a plan for each customer, a recovery report by days late and a dashboard of what is due.",
+   "ur": "ہر گاہک کے لیے پلان کے ساتھ قسطوں پر بیچیں، تاخیر کے دنوں کے حساب سے وصولی کی رپورٹ اور واجب رقم کا ڈیش بورڈ۔"
+  },
+  {
+   "id": "u97",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Mobile and electronics[[/a2]], [[a3]]Furniture and showrooms[[/a3]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]موبائل اور الیکٹرونکس[[/a2]]، [[a3]]فرنیچر اور شوروم[[/a3]]"
+  },
+  {
+   "id": "u98",
+   "tag": "span",
+   "en": "Stock and purchases",
+   "ur": "اسٹاک اور خریداری"
+  },
+  {
+   "id": "u99",
+   "tag": "h2",
+   "en": "Know your stock without counting by hand",
+   "ur": "ہاتھ سے گنے بغیر اپنا اسٹاک جانیں"
+  },
+  {
+   "id": "u100",
+   "tag": "p",
+   "en": "Stock is your money sitting on shelves. These tools show what you have, what is running low and what is not selling.",
+   "ur": "اسٹاک آپ کا پیسہ ہے جو شیلف پر پڑا ہے۔ یہ ٹولز دکھاتے ہیں کہ آپ کے پاس کیا ہے، کیا کم ہو رہا ہے اور کیا نہیں بک رہا۔"
+  },
+  {
+   "id": "u101",
+   "tag": "h3",
+   "en": "Stock list with alerts",
+   "ur": "الرٹس کے ساتھ اسٹاک لسٹ"
+  },
+  {
+   "id": "u102",
+   "tag": "p",
+   "en": "Stock of every product, low stock and expiry alerts, and the total value of your stock at cost and sale price.",
+   "ur": "ہر پروڈکٹ کا اسٹاک، کم اسٹاک اور ایکسپائری الرٹس، اور خرید اور فروخت قیمت پر آپ کے اسٹاک کی کل مالیت۔"
+  },
+  {
+   "id": "u103",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u104",
+   "tag": "h3",
+   "en": "Damage and stock count",
+   "ur": "نقصان اور اسٹاک گنتی"
+  },
+  {
+   "id": "u105",
+   "tag": "p",
+   "en": "Record damage, free samples and stock adjustments, and run a proper stock count. Losses stay on record instead of disappearing.",
+   "ur": "خراب مال، مفت سیمپل اور اسٹاک ایڈجسٹمنٹ درج کریں، اور باقاعدہ اسٹاک گنتی کریں۔ نقصان غائب ہونے کے بجائے ریکارڈ میں رہتا ہے۔"
+  },
+  {
+   "id": "u106",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Stock transfers between branches",
+   "ur": "برانچوں کے درمیان اسٹاک ٹرانسفر"
+  },
+  {
+   "id": "u108",
+   "tag": "p",
+   "en": "Send stock from one branch and receive it at the other. Both branches stay correct.",
+   "ur": "ایک برانچ سے اسٹاک بھیجیں اور دوسری میں وصول کریں۔ دونوں برانچوں کا حساب درست رہتا ہے۔"
+  },
+  {
+   "id": "u109",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u110",
+   "tag": "h3",
+   "en": "Purchase orders and goods received",
+   "ur": "پرچیز آرڈر اور مال کی وصولی"
+  },
+  {
+   "id": "u111",
+   "tag": "p",
+   "en": "Order from suppliers, receive the goods, enter the supplier bill and pay. Average cost updates on its own.",
+   "ur": "سپلائر کو آرڈر دیں، مال وصول کریں، سپلائر کا بل درج کریں اور ادائیگی کریں۔ اوسط لاگت خود اپڈیٹ ہوتی ہے۔"
+  },
+  {
+   "id": "u112",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u113",
+   "tag": "h3",
+   "en": "Reorder list",
+   "ur": "دوبارہ منگوانے کی فہرست"
+  },
+  {
+   "id": "u114",
+   "tag": "p",
+   "en": "Items running low, so you know exactly what to buy next and nothing runs out on a busy day.",
+   "ur": "کم ہوتی چیزیں، تاکہ آپ کو ٹھیک پتا ہو کہ اگلی بار کیا خریدنا ہے اور مصروف دن کچھ ختم نہ ہو۔"
+  },
+  {
+   "id": "u115",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u116",
+   "tag": "h3",
+   "en": "Size and colour products",
+   "ur": "سائز اور رنگ والی پروڈکٹس"
+  },
+  {
+   "id": "u117",
+   "tag": "p",
+   "en": "Make every size and colour of a product in one go, each with its own barcode and stock.",
+   "ur": "ایک پروڈکٹ کے ہر سائز اور رنگ ایک ساتھ بنائیں، ہر ایک کا اپنا بارکوڈ اور اسٹاک۔"
+  },
+  {
+   "id": "u118",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Clothing and shoes[[/a2]], [[a3]]Hardware and paint[[/a3]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کپڑے اور جوتے[[/a2]]، [[a3]]ہارڈویئر اور پینٹ[[/a3]]"
+  },
+  {
+   "id": "u119",
+   "tag": "h3",
+   "en": "Barcode and price labels [[e1]]Pro+[[/e1]]",
+   "ur": "بارکوڈ اور قیمت کے لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u120",
+   "tag": "p",
+   "en": "Make barcodes and print price labels for products that come without one.",
+   "ur": "جن پروڈکٹس پر بارکوڈ نہیں ہوتا، ان کے بارکوڈ بنائیں اور قیمت کے لیبل پرنٹ کریں۔"
+  },
+  {
+   "id": "u121",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Clothing and shoes[[/a3]], [[a4]]Cosmetics and baby[[/a4]], [[a5]]Pharmacy[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]کپڑے اور جوتے[[/a3]]، [[a4]]کاسمیٹکس اور بے بی[[/a4]]، [[a5]]فارمیسی[[/a5]]"
+  },
+  {
+   "id": "u122",
+   "tag": "span",
+   "en": "Prices and offers",
+   "ur": "قیمتیں اور آفرز"
+  },
+  {
+   "id": "u123",
+   "tag": "h2",
+   "en": "Price lists, deals and discount control",
+   "ur": "قیمتوں کی فہرستیں، ڈیلز اور ڈسکاؤنٹ پر کنٹرول"
+  },
+  {
+   "id": "u124",
+   "tag": "p",
+   "en": "Give the right price to the right customer, run offers with dates, and stop staff from giving away your profit.",
+   "ur": "صحیح گاہک کو صحیح قیمت دیں، تاریخوں کے ساتھ آفرز چلائیں، اور عملے کو آپ کا منافع لٹانے سے روکیں۔"
+  },
+  {
+   "id": "u125",
+   "tag": "h3",
+   "en": "Price lists and offers with dates",
+   "ur": "قیمتوں کی فہرستیں اور تاریخوں والی آفرز"
+  },
+  {
+   "id": "u126",
+   "tag": "p",
+   "en": "Wholesale prices for dealers, retail prices for walk-in customers, and offers that start and end on their own.",
+   "ur": "ڈیلرز کے لیے ہول سیل قیمت، عام گاہکوں کے لیے ریٹیل قیمت، اور آفرز جو خود شروع اور ختم ہوتی ہیں۔"
+  },
+  {
+   "id": "u127",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Promotions [[e1]]Enterprise[[/e1]]",
+   "ur": "پروموشنز [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u129",
+   "tag": "p",
+   "en": "Run sales and offers on chosen products or categories, so the discount is right on every bill.",
+   "ur": "چنی ہوئی پروڈکٹس یا کیٹیگریز پر سیل اور آفرز چلائیں، تاکہ ہر بل پر ڈسکاؤنٹ درست لگے۔"
+  },
+  {
+   "id": "u130",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Clothing and shoes[[/a3]], [[a4]]Cosmetics and baby[[/a4]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]کپڑے اور جوتے[[/a3]]، [[a4]]کاسمیٹکس اور بے بی[[/a4]]"
+  },
+  {
+   "id": "u131",
+   "tag": "h3",
+   "en": "Deals and bundles [[e1]]Enterprise[[/e1]]",
+   "ur": "ڈیلز اور بنڈل [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u132",
+   "tag": "p",
+   "en": "Sell a set of products at one price: a family deal, a gift pack or a starter kit.",
+   "ur": "کئی پروڈکٹس کا سیٹ ایک قیمت پر بیچیں: فیملی ڈیل، گفٹ پیک یا اسٹارٹر کٹ۔"
+  },
+  {
+   "id": "u133",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Restaurant and bakery[[/a2]], [[a3]]Cosmetics and baby[[/a3]], [[a4]]Grocery and mart[[/a4]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]ریسٹورنٹ اور بیکری[[/a2]]، [[a3]]کاسمیٹکس اور بے بی[[/a3]]، [[a4]]کریانہ اور مارٹ[[/a4]]"
+  },
+  {
+   "id": "u134",
+   "tag": "h3",
+   "en": "Discount limits",
+   "ur": "ڈسکاؤنٹ کی حد"
+  },
+  {
+   "id": "u135",
+   "tag": "p",
+   "en": "Set the most discount a cashier can give on a bill, in % and in Rs.",
+   "ur": "ایک بل پر کیشئر زیادہ سے زیادہ کتنا ڈسکاؤنٹ دے سکتا ہے، % اور روپوں (Rs) میں طے کریں۔"
+  },
+  {
+   "id": "u136",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u137",
+   "tag": "span",
+   "en": "Bills and printing",
+   "ur": "بل اور پرنٹنگ"
+  },
+  {
+   "id": "u138",
+   "tag": "h2",
+   "en": "Bills your customers trust",
+   "ur": "ایسے بل جن پر گاہک بھروسہ کرے"
+  },
+  {
+   "id": "u139",
+   "tag": "p",
+   "en": "Your bill is your shop's face. Make it clear, branded and easy to share.",
+   "ur": "آپ کا بل آپ کی دکان کا چہرہ ہے۔ اسے صاف، آپ کے نام والا اور شیئر کرنے میں آسان بنائیں۔"
+  },
+  {
+   "id": "u140",
+   "tag": "h3",
+   "en": "Printer settings for each bill",
+   "ur": "ہر بل کے لیے پرنٹر کی سیٹنگ"
+  },
+  {
+   "id": "u141",
+   "tag": "p",
+   "en": "Choose the printer and paper size for each kind of bill: 80mm, 58mm or A4. Restaurants also get kitchen printing.",
+   "ur": "ہر قسم کے بل کے لیے پرنٹر اور کاغذ کا سائز چنیں: 80mm، 58mm یا A4۔ ریسٹورنٹس کو کچن پرنٹنگ بھی ملتی ہے۔"
+  },
+  {
+   "id": "u142",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u143",
+   "tag": "h3",
+   "en": "Bill design",
+   "ur": "بل کا ڈیزائن"
+  },
+  {
+   "id": "u144",
+   "tag": "p",
+   "en": "Your logo, header and footer on every bill, with ready bill styles.",
+   "ur": "ہر بل پر آپ کا لوگو، ہیڈر اور فوٹر، تیار بل اسٹائلز کے ساتھ۔"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "Send the bill on WhatsApp right after the sale. Pro and Enterprise also share bills as online links.",
+   "ur": "فروخت کے فوراً بعد بل واٹس ایپ پر بھیجیں۔ Pro اور Enterprise میں بل آن لائن لنک کے طور پر بھی شیئر ہوتے ہیں۔"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Signatures and bill styles",
+   "ur": "دستخط اور بل اسٹائلز"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "Your signature and your team's signatures on quotations and bills.",
+   "ur": "کوٹیشن اور بلوں پر آپ کے اور آپ کی ٹیم کے دستخط۔"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Hardware and paint[[/a2]], [[a3]]Furniture and showrooms[[/a3]], [[a4]]Agri and grain[[/a4]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]ہارڈویئر اور پینٹ[[/a2]]، [[a3]]فرنیچر اور شوروم[[/a3]]، [[a4]]زرعی اور غلہ[[/a4]]"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "FBR invoices with QR code [[e1]]Pro+[[/e1]]",
+   "ur": "QR کوڈ کے ساتھ FBR انوائس [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "FBR invoice number and QR code on each bill for shops that must report to FBR. Tax mode and digital invoices in one place.",
+   "ur": "جن دکانوں کو FBR کو رپورٹ کرنا ہوتا ہے، ان کے ہر بل پر FBR انوائس نمبر اور QR کوڈ۔ ٹیکس موڈ اور ڈیجیٹل انوائس ایک ہی جگہ۔"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Pharmacy[[/a2]], [[a3]]Grocery and mart[[/a3]], [[a4]]Clothing and shoes[[/a4]], [[a5]]Mobile and electronics[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]فارمیسی[[/a2]]، [[a3]]کریانہ اور مارٹ[[/a3]]، [[a4]]کپڑے اور جوتے[[/a4]]، [[a5]]موبائل اور الیکٹرونکس[[/a5]]"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Tax engine [[e1]]Enterprise[[/e1]]",
+   "ur": "ٹیکس انجن [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "More than one tax rate when your products need it.",
+   "ur": "جب آپ کی پروڈکٹس کو ضرورت ہو تو ایک سے زیادہ ٹیکس ریٹ۔"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Mobile and electronics[[/a3]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]موبائل اور الیکٹرونکس[[/a3]]"
+  },
+  {
+   "id": "u158",
+   "tag": "span",
+   "en": "Money and accounts",
+   "ur": "پیسہ اور حسابات"
+  },
+  {
+   "id": "u159",
+   "tag": "h2",
+   "en": "Real accounts, without an accountant on the counter",
+   "ur": "اصل حسابات، کاؤنٹر پر اکاؤنٹنٹ کے بغیر"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Every sale, purchase and expense posts to proper double-entry accounts on its own. You see profit, not guesses.",
+   "ur": "ہر فروخت، خریداری اور خرچ خود بخود باقاعدہ ڈبل انٹری حسابات میں درج ہوتا ہے۔ آپ اندازے نہیں، اصل منافع دیکھتے ہیں۔"
+  },
+  {
+   "id": "u161",
+   "tag": "h3",
+   "en": "Cash counter shifts",
+   "ur": "کیش کاؤنٹر شفٹس"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Open and close the cash drawer for each shift and count the cash. Short or over shows straight away.",
+   "ur": "ہر شفٹ کے لیے کیش دراز کھولیں اور بند کریں اور کیش گنیں۔ کمی یا زیادتی فوراً سامنے آ جاتی ہے۔"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u164",
+   "tag": "h3",
+   "en": "Cash, bank and cheques",
+   "ur": "کیش، بینک اور چیک"
+  },
+  {
+   "id": "u165",
+   "tag": "p",
+   "en": "Bank and cash accounts, cash in hand, cash at each counter and cheques due.",
+   "ur": "بینک اور کیش اکاؤنٹس، ہاتھ میں کیش، ہر کاؤنٹر کا کیش اور واجب الادا چیک۔"
+  },
+  {
+   "id": "u166",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u167",
+   "tag": "h3",
+   "en": "Expenses and income",
+   "ur": "اخراجات اور آمدنی"
+  },
+  {
+   "id": "u168",
+   "tag": "p",
+   "en": "Rent, bills and daily shop expenses, and every rupee in and out, by date.",
+   "ur": "کرایہ، بل اور دکان کے روزانہ اخراجات، اور آنے جانے والا ہر روپیہ، تاریخ کے ساتھ۔"
+  },
+  {
+   "id": "u169",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u170",
+   "tag": "h3",
+   "en": "Double-entry accounts",
+   "ur": "ڈبل انٹری حسابات"
+  },
+  {
+   "id": "u171",
+   "tag": "p",
+   "en": "Vouchers, ledger, trial balance, profit and loss and balance sheet. Budgets, recurring vouchers and bank matching too.",
+   "ur": "واؤچر، لیجر، ٹرائل بیلنس، نفع و نقصان اور بیلنس شیٹ۔ بجٹ، بار بار آنے والے واؤچر اور بینک ملان بھی۔"
+  },
+  {
+   "id": "u172",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u173",
+   "tag": "h3",
+   "en": "Approvals",
+   "ur": "منظوری"
+  },
+  {
+   "id": "u174",
+   "tag": "p",
+   "en": "Vouchers, reversals, purchase orders and stock changes can wait for the owner's OK.",
+   "ur": "واؤچر، ریورسل، پرچیز آرڈر اور اسٹاک میں تبدیلیاں مالک کی منظوری کا انتظار کر سکتی ہیں۔"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u176",
+   "tag": "h3",
+   "en": "Fixed assets [[e1]]Enterprise[[/e1]]",
+   "ur": "فکسڈ اثاثے [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u177",
+   "tag": "p",
+   "en": "Keep your shop's fridges, generators, computers and furniture on record as assets.",
+   "ur": "اپنی دکان کے فریج، جنریٹر، کمپیوٹر اور فرنیچر کو اثاثوں کے طور پر ریکارڈ میں رکھیں۔"
+  },
+  {
+   "id": "u178",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "Reports that answer real questions",
+   "ur": "رپورٹس جو اصل سوالوں کا جواب دیں"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "Open a report from the counter or from home, and send it as Excel or PDF.",
+   "ur": "کاؤنٹر سے یا گھر سے رپورٹ کھولیں، اور Excel یا PDF میں بھیجیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "h3",
+   "en": "Report Center",
+   "ur": "رپورٹ سینٹر"
+  },
+  {
+   "id": "u183",
+   "tag": "p",
+   "en": "16 ready reports: daily sales, item-wise sales and profit, category, brand, cashier and customer sales, discounts, udhaar, returns, low stock, purchases and more. Excel or PDF.",
+   "ur": "16 تیار رپورٹس: روزانہ فروخت، آئٹم وار فروخت اور منافع، کیٹیگری، برانڈ، کیشئر اور گاہک کے حساب سے فروخت، ڈسکاؤنٹس، ادھار، واپسی، کم اسٹاک، خریداری اور بہت کچھ۔ Excel یا PDF۔"
+  },
+  {
+   "id": "u184",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u185",
+   "tag": "h3",
+   "en": "Peak hours",
+   "ur": "رش کے اوقات"
+  },
+  {
+   "id": "u186",
+   "tag": "p",
+   "en": "See the busy hours of your counter, so you put more staff at the right time.",
+   "ur": "اپنے کاؤنٹر کے مصروف اوقات دیکھیں، تاکہ صحیح وقت پر زیادہ عملہ لگائیں۔"
+  },
+  {
+   "id": "u187",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Grocery and mart[[/a2]], [[a3]]Restaurant and bakery[[/a3]], [[a4]]Pharmacy[[/a4]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کریانہ اور مارٹ[[/a2]]، [[a3]]ریسٹورنٹ اور بیکری[[/a3]]، [[a4]]فارمیسی[[/a4]]"
+  },
+  {
+   "id": "u188",
+   "tag": "h3",
+   "en": "Dead stock",
+   "ur": "ڈیڈ اسٹاک"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "Products in stock but not sold for 30, 60, 90 or 180 days, so your money is not stuck on the shelf.",
+   "ur": "وہ پروڈکٹس جو اسٹاک میں ہیں مگر 30, 60, 90 یا 180 دن سے نہیں بکیں، تاکہ آپ کا پیسہ شیلف پر پھنسا نہ رہے۔"
+  },
+  {
+   "id": "u190",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u191",
+   "tag": "h3",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Profit and margins by day, month and product.",
+   "ur": "دن، مہینے اور پروڈکٹ کے حساب سے منافع اور مارجن۔"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u194",
+   "tag": "h3",
+   "en": "Monthly closing and owner overview",
+   "ur": "ماہانہ کلوزنگ اور مالک کا جائزہ"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "The profit of each month and the whole shop at a glance for the owner.",
+   "ur": "ہر مہینے کا منافع اور پوری دکان کا حال، مالک کے لیے ایک نظر میں۔"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u197",
+   "tag": "span",
+   "en": "Staff",
+   "ur": "عملہ"
+  },
+  {
+   "id": "u198",
+   "tag": "h2",
+   "en": "Run your team with less stress",
+   "ur": "اپنی ٹیم کم پریشانی سے چلائیں"
+  },
+  {
+   "id": "u199",
+   "tag": "p",
+   "en": "Give every person their own login and only the screens they need.",
+   "ur": "ہر شخص کو اپنا لاگ اِن دیں اور صرف وہ اسکرینیں جن کی اسے ضرورت ہے۔"
+  },
+  {
+   "id": "u200",
+   "tag": "h3",
+   "en": "Users and access",
+   "ur": "یوزرز اور رسائی"
+  },
+  {
+   "id": "u201",
+   "tag": "p",
+   "en": "Staff logins and what each person can open. Cashiers sell; only you see cost and profit.",
+   "ur": "عملے کے لاگ اِن اور یہ کہ ہر شخص کیا کھول سکتا ہے۔ کیشئر بیچتے ہیں؛ لاگت اور منافع صرف آپ دیکھتے ہیں۔"
+  },
+  {
+   "id": "u202",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u203",
+   "tag": "h3",
+   "en": "Staff commission",
+   "ur": "عملے کا کمیشن"
+  },
+  {
+   "id": "u204",
+   "tag": "p",
+   "en": "Commission rules for each staff member, and a report of what each one earned.",
+   "ur": "ہر ملازم کے لیے کمیشن کے اصول، اور ہر ایک کی کمائی کی رپورٹ۔"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "[[s1]]Used most by:[[/s1]] [[a2]]Clothing and shoes[[/a2]], [[a3]]Mobile and electronics[[/a3]], [[a4]]Furniture and showrooms[[/a4]], [[a5]]Cosmetics and baby[[/a5]]",
+   "ur": "[[s1]]سب سے زیادہ استعمال:[[/s1]] [[a2]]کپڑے اور جوتے[[/a2]]، [[a3]]موبائل اور الیکٹرونکس[[/a3]]، [[a4]]فرنیچر اور شوروم[[/a4]]، [[a5]]کاسمیٹکس اور بے بی[[/a5]]"
+  },
+  {
+   "id": "u206",
+   "tag": "h3",
+   "en": "Attendance with PIN [[e1]]Enterprise[[/e1]]",
+   "ur": "پن کوڈ سے حاضری [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u207",
+   "tag": "p",
+   "en": "Staff mark time in and time out with their own PIN. Shifts, departments and job titles.",
+   "ur": "عملہ اپنے پن کوڈ سے آنے اور جانے کا وقت لگاتا ہے۔ شفٹیں، شعبے اور عہدے۔"
+  },
+  {
+   "id": "u208",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u209",
+   "tag": "h3",
+   "en": "Salaries and payroll [[e1]]Enterprise[[/e1]]",
+   "ur": "تنخواہیں اور پے رول [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "Pay salaries, advances and deductions, with salary structure, leave and a monthly salary sheet.",
+   "ur": "تنخواہ، ایڈوانس اور کٹوتیاں دیں، تنخواہ کے ڈھانچے، چھٹیوں اور ماہانہ سیلری شیٹ کے ساتھ۔"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u212",
+   "tag": "span",
+   "en": "Safety",
+   "ur": "حفاظت"
+  },
+  {
+   "id": "u213",
+   "tag": "h2",
+   "en": "Your shop data, safe and in your control",
+   "ur": "آپ کی دکان کا ڈیٹا، محفوظ اور آپ کے کنٹرول میں"
+  },
+  {
+   "id": "u214",
+   "tag": "p",
+   "en": "Owners worry about staff deleting bills and data getting lost. These tools are built for that worry.",
+   "ur": "مالکان کو فکر ہوتی ہے کہ عملہ بل ڈیلیٹ نہ کر دے یا ڈیٹا ضائع نہ ہو جائے۔ یہ ٹولز اسی فکر کے لیے بنے ہیں۔"
+  },
+  {
+   "id": "u215",
+   "tag": "h3",
+   "en": "Audit trail [[e1]]Pro+[[/e1]]",
+   "ur": "آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u216",
+   "tag": "p",
+   "en": "See who deleted or changed what, and when.",
+   "ur": "دیکھیں کس نے کیا ڈیلیٹ یا تبدیل کیا، اور کب۔"
+  },
+  {
+   "id": "u217",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u218",
+   "tag": "h3",
+   "en": "Security log and alerts [[e1]]Pro+[[/e1]]",
+   "ur": "سیکیورٹی لاگ اور الرٹس [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u219",
+   "tag": "p",
+   "en": "FBR setting changes, role changes and tampering alerts in one log.",
+   "ur": "FBR سیٹنگ میں تبدیلی، رول میں تبدیلی اور چھیڑ چھاڑ کے الرٹس ایک ہی لاگ میں۔"
+  },
+  {
+   "id": "u220",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u221",
+   "tag": "h3",
+   "en": "Alerts and morning briefing",
+   "ur": "الرٹس اور صبح کی بریفنگ"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "Choose the alerts you want and get a morning briefing of your shop, with an alert history.",
+   "ur": "اپنی مرضی کے الرٹس چنیں اور صبح اپنی دکان کی بریفنگ پائیں، الرٹس کی ہسٹری کے ساتھ۔"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Sync and backup",
+   "ur": "سنک اور بیک اپ"
+  },
+  {
+   "id": "u225",
+   "tag": "p",
+   "en": "See sync status, sync now, and back up or restore your data.",
+   "ur": "سنک کی صورتحال دیکھیں، ابھی سنک کریں، اور اپنے ڈیٹا کا بیک اپ لیں یا واپس لائیں۔"
+  },
+  {
+   "id": "u226",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u227",
+   "tag": "h3",
+   "en": "Devices",
+   "ur": "ڈیوائسز"
+  },
+  {
+   "id": "u228",
+   "tag": "p",
+   "en": "See where your account is signed in and log out other devices.",
+   "ur": "دیکھیں آپ کا اکاؤنٹ کہاں کہاں لاگ اِن ہے اور دوسری ڈیوائسز سے لاگ آؤٹ کریں۔"
+  },
+  {
+   "id": "u229",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u230",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u231",
+   "tag": "h2",
+   "en": "Set it up your way",
+   "ur": "اپنی مرضی سے سیٹ کریں"
+  },
+  {
+   "id": "u232",
+   "tag": "p",
+   "en": "Every business is different. UpTrendPos opens ready for your type of business, and you can shape it further.",
+   "ur": "ہر کاروبار مختلف ہوتا ہے۔ UpTrendPos آپ کے کاروبار کی قسم کے لیے تیار کھلتا ہے، اور آپ اسے مزید اپنے حساب سے ڈھال سکتے ہیں۔"
+  },
+  {
+   "id": "u233",
+   "tag": "h3",
+   "en": "Ready for your business type",
+   "ur": "آپ کے کاروبار کی قسم کے لیے تیار"
+  },
+  {
+   "id": "u234",
+   "tag": "p",
+   "en": "Pick your business at sign up. Product fields, units and tools open ready for it, like expiry for pharmacies, sizes for clothing and kitchen printing for restaurants.",
+   "ur": "سائن اپ پر اپنا کاروبار چنیں۔ پروڈکٹ فیلڈز، یونٹس اور ٹولز اسی کے لیے تیار کھلتے ہیں، جیسے فارمیسی کے لیے ایکسپائری، کپڑوں کے لیے سائز اور ریسٹورنٹس کے لیے کچن پرنٹنگ۔"
+  },
+  {
+   "id": "u235",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u236",
+   "tag": "h3",
+   "en": "Product fields",
+   "ur": "پروڈکٹ فیلڈز"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "Show or hide extra product fields for your business, like batch, size, karat or warranty.",
+   "ur": "اپنے کاروبار کے لیے پروڈکٹ کی اضافی فیلڈز دکھائیں یا چھپائیں، جیسے بیچ، سائز، قیراط یا وارنٹی۔"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u239",
+   "tag": "h3",
+   "en": "Import from Excel and product photos [[e1]]Enterprise[[/e1]]",
+   "ur": "Excel سے امپورٹ اور پروڈکٹ کی تصویریں [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Bring in your products and data from Excel, and add photos to products.",
+   "ur": "اپنی پروڈکٹس اور ڈیٹا Excel سے لائیں، اور پروڈکٹس پر تصویریں لگائیں۔"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Appearance and side menu",
+   "ur": "شکل و صورت اور سائیڈ مینیو"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Colours and dark mode, and hide the side menu headings your business does not use.",
+   "ur": "رنگ اور ڈارک موڈ، اور سائیڈ مینیو کی وہ سرخیاں چھپائیں جو آپ کا کاروبار استعمال نہیں کرتا۔"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Help inside the app",
+   "ur": "ایپ کے اندر مدد"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Report a problem with screenshots from inside the app, and get app updates for Android, web and desktop.",
+   "ur": "ایپ کے اندر سے اسکرین شاٹس کے ساتھ مسئلہ رپورٹ کریں، اور اینڈرائیڈ، ویب اور ڈیسک ٹاپ کے لیے ایپ اپڈیٹس پائیں۔"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "[[s1]]Used by:[[/s1]] every business",
+   "ur": "[[s1]]استعمال:[[/s1]] ہر کاروبار"
+  },
+  {
+   "id": "u248",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u249",
+   "tag": "h2",
+   "en": "Which plan has which features?",
+   "ur": "کس پلان میں کون سے فیچرز ہیں؟"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Features with no tag are in every plan. [[e1]]Pro+[[/e1]] means Pro and Enterprise. [[e2]]Enterprise[[/e2]] means the Enterprise plan only.",
+   "ur": "جن فیچرز پر کوئی ٹیگ نہیں، وہ ہر پلان میں ہیں۔ [[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise۔ [[e2]]Enterprise[[/e2]] کا مطلب ہے صرف Enterprise پلان۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "1 branch and 3 users. Billing, udhaar, stock, purchases, accounts, reports, price lists, staff commission, notes, bill design and backup.",
+   "ur": "1 برانچ اور 3 یوزرز۔ بلنگ، ادھار، اسٹاک، خریداری، حسابات، رپورٹس، قیمتوں کی فہرستیں، عملے کا کمیشن، نوٹس، بل کا ڈیزائن اور بیک اپ۔"
+  },
+  {
+   "id": "u253",
+   "tag": "h3",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "1 branch and 6 users. Everything in Basic, plus FBR invoices, barcode labels, installments, profit dashboard, audit trail, bill links and bills without our badge.",
+   "ur": "1 برانچ اور 6 یوزرز۔ Basic کا سب کچھ، اور ساتھ میں FBR انوائس، بارکوڈ لیبل، قسطیں، منافع کا ڈیش بورڈ، آڈٹ ٹریل، بل لنکس اور ہمارے بیج کے بغیر بل۔"
+  },
+  {
+   "id": "u255",
+   "tag": "h3",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "2 branches and 9 users. Everything in Pro, plus attendance and payroll, promotions, deals and bundles, sales orders, salesman, product photos, Excel import, tax engine, premium reports and fixed assets.",
+   "ur": "2 برانچیں اور 9 یوزرز۔ Pro کا سب کچھ، اور ساتھ میں حاضری اور پے رول، پروموشنز، ڈیلز اور بنڈل، سیلز آرڈرز، سیلز مین، پروڈکٹ کی تصویریں، Excel امپورٹ، ٹیکس انجن، خاص (پریمیم) رپورٹس اور فکسڈ اثاثے۔"
+  },
+  {
+   "id": "u257",
+   "tag": "div",
+   "en": "[[a1]]Compare plans and prices[[/a1]]",
+   "ur": "[[a1]]پلان اور قیمتوں کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u258",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u259",
+   "tag": "h2",
+   "en": "POS software features: questions",
+   "ur": "POS سافٹ ویئر کے فیچرز: سوالات"
+  },
+  {
+   "id": "u260",
+   "tag": "summary",
+   "en": "What features does UpTrendPos POS software have?",
+   "ur": "UpTrendPos POS سافٹ ویئر میں کون سے فیچرز ہیں؟"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "UpTrendPos has fast billing with udhaar, stock and purchases, weight selling with a Daily Weight Book, price lists and offers, WhatsApp bills and reminders, double-entry accounts, cash shifts, 16 ready reports, staff logins and, on bigger plans, FBR invoices, installments, payroll, promotions and sales orders.",
+   "ur": "UpTrendPos میں ادھار کے ساتھ تیز بلنگ، اسٹاک اور خریداری، روزانہ وزن کھاتے کے ساتھ وزن سے فروخت، قیمتوں کی فہرستیں اور آفرز، واٹس ایپ پر بل اور یاد دہانیاں، ڈبل انٹری حسابات، کیش شفٹس، 16 تیار رپورٹس، عملے کے لاگ اِن، اور بڑے پلانز میں FBR انوائس، قسطیں، پے رول، پروموشنز اور سیلز آرڈرز ہیں۔"
+  },
+  {
+   "id": "u262",
+   "tag": "summary",
+   "en": "Which features are in every plan?",
+   "ur": "ہر پلان میں کون سے فیچرز ہیں؟"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Every plan has billing, returns and udhaar, stock, purchase orders and GRN, double-entry accounts, expenses, reports, price lists, staff commission, notes, bill design, backup and restore, and offline billing. See the full list on the [[a1]]pricing page[[/a1]].",
+   "ur": "ہر پلان میں بلنگ، واپسی اور ادھار، اسٹاک، پرچیز آرڈر اور مال وصولی کی رسید، ڈبل انٹری حسابات، اخراجات، رپورٹس، قیمتوں کی فہرستیں، عملے کا کمیشن، نوٹس، بل کا ڈیزائن، بیک اپ اور ریسٹور، اور آف لائن بلنگ ہے۔ پوری فہرست [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u264",
+   "tag": "summary",
+   "en": "What is the Daily Weight Book?",
+   "ur": "روزانہ وزن کھاتہ کیا ہے؟"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "It is one screen for each day that shows how many kg you bought, sold, have left and lost, with the profit of the day. Chicken and meat shops use it, and so do dealers who buy wheat, rice or other grain from farmers and sell it on.",
+   "ur": "یہ ہر دن کے لیے ایک اسکرین ہے جو دکھاتی ہے کہ آپ نے کتنے کلو خریدے، بیچے، کتنے باقی ہیں اور کتنے ضائع ہوئے، دن کے منافع کے ساتھ۔ چکن اور گوشت کی دکانیں اسے استعمال کرتی ہیں، اور وہ ڈیلرز بھی جو کسانوں سے گندم، چاول یا دوسرا غلہ خرید کر آگے بیچتے ہیں۔"
+  },
+  {
+   "id": "u266",
+   "tag": "summary",
+   "en": "Does UpTrendPos work without internet?",
+   "ur": "کیا UpTrendPos انٹرنیٹ کے بغیر چلتا ہے؟"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "Yes. Cash bills save on your Windows PC or Android phone and sync when the internet is back. If two offline counters sell the same last piece, the app shows it under Stock mismatches so you can correct it. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ کیش بل آپ کے ونڈوز کمپیوٹر یا اینڈرائیڈ فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔ اگر دو آف لائن کاؤنٹرز ایک ہی آخری پیس بیچ دیں تو ایپ اسے \"اسٹاک میں فرق\" میں دکھاتی ہے تاکہ آپ اسے درست کر سکیں۔ ادھار کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک جیسا بقایا نظر آئے۔"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Can I send bills and reminders on WhatsApp?",
+   "ur": "کیا میں واٹس ایپ پر بل اور یاد دہانیاں بھیج سکتا ہوں؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Yes. Send the bill on WhatsApp right after the sale, and send udhaar and installment reminders in one tap. Pro and Enterprise also share bills as online links.",
+   "ur": "جی ہاں۔ فروخت کے فوراً بعد بل واٹس ایپ پر بھیجیں، اور ادھار اور قسط کی یاد دہانی ایک ٹیپ میں بھیجیں۔ Pro اور Enterprise میں بل آن لائن لنک کے طور پر بھی شیئر ہوتے ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Can I stop staff from deleting bills or giving big discounts?",
+   "ur": "کیا میں عملے کو بل ڈیلیٹ کرنے یا بڑے ڈسکاؤنٹ دینے سے روک سکتا ہوں؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. Each person gets their own login and only the screens you allow. Set the most discount a cashier can give, put changes on approval, and on Pro and Enterprise see every delete and change in the audit trail.",
+   "ur": "جی ہاں۔ ہر شخص کو اپنا لاگ اِن ملتا ہے اور صرف وہ اسکرینیں جن کی آپ اجازت دیں۔ کیشئر کا زیادہ سے زیادہ ڈسکاؤنٹ طے کریں، تبدیلیوں کو منظوری پر رکھیں، اور Pro اور Enterprise میں آڈٹ ٹریل میں ہر ڈیلیٹ اور تبدیلی دیکھیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Which features change by business type?",
+   "ur": "کاروبار کی قسم کے حساب سے کون سے فیچرز بدلتے ہیں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Your business type switches on the right tools: expiry and batch for pharmacies, sizes and colours for clothing, kitchen printing for restaurants, weight selling for meat and grain, installments and warranty for electronics. See your business on the [[a1]]industries page[[/a1]].",
+   "ur": "آپ کے کاروبار کی قسم صحیح ٹولز آن کر دیتی ہے: فارمیسی کے لیے ایکسپائری اور بیچ، کپڑوں کے لیے سائز اور رنگ، ریسٹورنٹس کے لیے کچن پرنٹنگ، گوشت اور غلے کے لیے وزن سے فروخت، الیکٹرونکس کے لیے قسطیں اور وارنٹی۔ اپنا کاروبار [[a1]]کاروبار کی اقسام کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Can I try every feature before I pay?",
+   "ur": "کیا ادائیگی سے پہلے ہر فیچر آزما سکتا ہوں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes. Start a 7-day free trial, or message us on WhatsApp for a free demo in Urdu or English for your type of business.",
+   "ur": "جی ہاں۔ 7 دن کی مفت آزمائش شروع کریں، یا واٹس ایپ پر میسج کریں اور اپنے کاروبار کے لیے اردو یا انگریزی میں مفت ڈیمو لیں۔"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]2 December 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لائیو ایپ سے ملا کر لکھا اور چیک کیا۔ آخری اپڈیٹ [[t2]]2 دسمبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u277",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u278",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u279",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u280",
+   "tag": "h2",
+   "en": "See every feature in your own shop for 7 days",
+   "ur": "ہر فیچر 7 دن تک اپنی دکان میں دیکھیں"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Start free, or message us and we will show you the POS software features your business needs, in Urdu or English.",
+   "ur": "مفت شروع کریں، یا ہمیں میسج کریں اور ہم آپ کو وہ POS سافٹ ویئر فیچرز دکھائیں گے جن کی آپ کے کاروبار کو ضرورت ہے، اردو یا انگریزی میں۔"
+  },
+  {
+   "id": "u282",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u283",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "POS Software Features: Everything in One App | UpTrendPos",
+   "ur": "POS سافٹ ویئر کے فیچرز: سب کچھ ایک ایپ میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "All UpTrendPos POS software features in one place: fast billing, udhaar, weight book, stock, WhatsApp bills, accounts, reports and staff, by business type.",
+   "ur": "UpTrendPos POS سافٹ ویئر کے تمام فیچرز ایک جگہ: تیز بلنگ، ادھار، وزن کھاتہ، اسٹاک، واٹس ایپ بل، حسابات، رپورٹس اور عملہ، کاروبار کے حساب سے۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "POS software features, POS features list, billing software features Pakistan, POS system features",
+   "ur": "POS سافٹ ویئر فیچرز, POS فیچرز کی فہرست, بلنگ سافٹ ویئر فیچرز پاکستان, POS سسٹم فیچرز"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it, showing common shop problems and the feature that fixes each one.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد اس کے ٹولز، دکان کے عام مسئلے اور ہر مسئلے کو حل کرنے والا فیچر دکھاتے ہوئے۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Feature groups",
+   "ur": "فیچرز کے گروپ"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "Filter features by business",
+   "ur": "کاروبار کے حساب سے فیچرز دیکھیں"
+  },
+  {
+   "id": "a7",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
