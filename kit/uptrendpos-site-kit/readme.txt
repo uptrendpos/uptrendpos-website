@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.7.6
+Version: 1.7.7
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.7.7 (1 Dec 2026) =
+* Urdu: the "New" tag now shows as نیا in the mobile drawer and footer too (map key no longer overlaps the item name key).
+
 = 1.7.6 (1 Dec 2026) =
 * Industries menu: Restaurants (Fast food, cafe, bakery) added first in column 1 ("Daily needs, food and health") with a "New" tag. Menu items take an optional "badge" in data/industries.json; the tag shows in the mega menu (highlighted card, pulsing dot, shine), the mobile drawer and the footer list. Urdu map: نیا.
 

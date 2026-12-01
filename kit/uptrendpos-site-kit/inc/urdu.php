@@ -226,7 +226,7 @@ function utpk_ur_map() {
 		'>Daily needs, food and health<'                       => '>روزمرہ ضروریات، کھانا اور صحت<', // 1.7.6
 		'>Restaurants<'                                        => '>ریسٹورنٹس<',
 		'>Fast food, cafe, bakery<'                            => '>فاسٹ فوڈ، کیفے، بیکری<',
-		'<em class="utn-new">New</em>'                         => '<em class="utn-new">نیا</em>',
+		'utn-new">New</em>'                                    => 'utn-new">نیا</em>', // 1.7.7: no leading < so '>Restaurants<' before it cannot block it
 		'>Fashion<'                                            => '>فیشن<',
 		'>Electronics and solar<'                              => '>الیکٹرونکس اور سولر<',
 		'>Grocery &amp; Kiryana<'                              => '>کریانہ اسٹور<',
