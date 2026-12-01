@@ -28,7 +28,7 @@ SHORTCODE = re.compile(r'^\s*\[[a-z_]+[^\]]*\]\s*$')
 MONTHS_UR = ['جنوری', 'فروری', 'مارچ', 'اپریل', 'مئی', 'جون', 'جولائی', 'اگست', 'ستمبر', 'اکتوبر', 'نومبر', 'دسمبر']
 URDU = re.compile(r'[؀-ۿ]')
 RUN = re.compile(r'(?<![A-Za-z0-9.@])(?:Rs\s)?[A-Za-z0-9][A-Za-z0-9.,+%:/@-]*(?:\s[A-Za-z0-9][A-Za-z0-9.,+%:/@-]*)*')
-ALLOW = {'UpTrendPos', 'POS', 'FBR', 'QR', 'IMEI', 'CCTV', 'LED', 'USB', 'Type-C', 'NTN', 'STRN', 'API', 'PDF', 'CSV',
+ALLOW = {'UpTrendPos', 'POS', 'FBR', 'QR', 'IMEI', 'KOT', 'PRA', 'SRB', 'GCV', 'GD', 'CCTV', 'LED', 'USB', 'Type-C', 'NTN', 'STRN', 'API', 'PDF', 'CSV',
          'Excel', 'Rs', 'EV', 'EVs', 'ID', 'PIN', 'SMS', 'OTP', 'HTTPS', 'PECA', 'Tier-1', 'Tier', 'GPS', 'UPS', 'AC', 'DC', 'LCD',
          'Enterprise', 'Basic', 'Pro', 'Premium', 'Custom', 'Enterprise+', 'A4', 'mm', 'kg', 'KG', 'ft', 'IMEIs', 'HD', 'WiFi', 'Wi-Fi', 'SKU', 'GST', 'Mac', 'iPhone', 'iPad'}
 FORBID = ['FBR approved', 'FBR-approved', 'certified', 'AGR',

@@ -337,6 +337,16 @@
  },
  {
   "order": 22,
+  "slug": "restaurant-pos-software",
+  "name": "Restaurant, Fast Food & Bakery",
+  "focus": "restaurant POS software",
+  "catalog": "0",
+  "specials": "Built by hand 1 Dec 2026 (build_restaurant.py), see FACTS.",
+  "status": "published",
+  "published": "2026-12-01"
+ },
+ {
+  "order": 23,
   "slug": "coal-yard-software",
   "name": "Coal Yard",
   "focus": "coal yard software",
@@ -351,7 +361,7 @@
   "status": "queued"
  },
  {
-  "order": 23,
+  "order": 24,
   "slug": "carpet-shop-pos-software",
   "name": "Carpet, Rug & Flooring",
   "focus": "carpet shop POS software",

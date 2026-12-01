@@ -5,7 +5,7 @@ Use common loanwords people already say (بلنگ، اسٹاک، انوائس، 
 Never Roman Urdu on the page (only the WhatsApp message text, which the tool sets).
 
 ## Keep in Latin letters (the tool wraps numbers in <bdi>)
-UpTrendPos · POS · FBR · QR · IMEI · CCTV · LED · USB · Type-C · NTN · STRN · API · PDF · CSV · Excel · EV · A4 · 80mm
+UpTrendPos · POS · FBR · QR · IMEI · KOT · PRA · SRB · GCV · GD · CCTV · LED · USB · Type-C · NTN · STRN · API · PDF · CSV · Excel · EV · A4 · 80mm
 Plan names stay Latin: Basic · Pro · Enterprise · Pro+ (as in "Pro اور Enterprise پلان"). Since 30 Nov 2026; Premium and Custom are retired.
 Domains/emails/phones stay as is: live.uptrendpos.com · partners.uptrendpos.com · sales@uptrendpos.com · 0319 2223292
 Money: "Rs 1,000" (keep Rs + number exactly as on the English page). Every number on the English page must appear on the Urdu page.
@@ -58,6 +58,9 @@ Money: "Rs 1,000" (keep Rs + number exactly as on the English page). Every numbe
 | variants (size, colour) | ویریئنٹس (سائز، رنگ) |
 | serial number / warranty | سیریل نمبر / وارنٹی |
 | quotation | کوٹیشن |
+| kitchen slip (KOT) | کچن سلپ (KOT) |
+| table number | ٹیبل نمبر |
+| fitting charge | فٹنگ چارج |
 | FAQ | سوال و جواب |
 | Home | ہوم |
 | About us / Contact us | ہمارے بارے میں / رابطہ کریں |
@@ -75,6 +78,8 @@ Electronics, Appliances & CCTV = الیکٹرونکس، ہوم اپلائنسز 
 Hardware, Sanitary & Building Material = ہارڈویئر، سینیٹری اور بلڈنگ میٹریل · Paint Store = پینٹ اسٹور · Glass & Aluminium = گلاس اور ایلومینیم شاپ · Furniture Shop = فرنیچر شاپ · Auto Spare Parts = آٹو اسپیئر پارٹس · Tyre Shop = ٹائر شاپ · Vehicle Showroom = وہیکل شوروم
 Toys & Gift Shop = کھلونے اور گفٹ شاپ · Sports Goods = اسپورٹس کا سامان · Stationery & Book Shop = اسٹیشنری اور بک شاپ
 Agri Inputs (Seed, Fertilizer & Pesticides) = بیج، کھاد اور زرعی ادویات · Veterinary Store = ویٹرنری میڈیکل اسٹور
+Restaurant, Fast Food & Bakery = ریسٹورنٹ، فاسٹ فوڈ اور بیکری · Coal Yard = کوئلہ ڈپو (کول یارڈ) · Carpet, Rug & Flooring = قالین، رگ اور فلورنگ شاپ
+(1 Dec 2026: when a new type gets its Urdu twin, also add it by hand to /ur/ and /ur/industries/ lists - a person does this, not the daily run.)
 
 ## SEO in Urdu
 - data-seo-title: 25-70 characters, Urdu, keep "| UpTrendPos" at the end, put the main Urdu keyword first (e.g. "کریانہ اسٹور کے لیے POS سافٹ ویئر").
