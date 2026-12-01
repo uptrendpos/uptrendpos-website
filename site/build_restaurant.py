@@ -86,7 +86,7 @@ c = dict(
                                                          'Phone delivery orders with riders' + soon()]),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each cashier and manager', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Staff attendance and salary' + plan('Enterprise'), 'Backup and restore'])],
+                                                          'Staff commission rules and report', 'Staff attendance and salary' + plan('Enterprise'), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our restaurant POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="rs_feat_pricing">See what each plan includes</a>'),
     hardware=('Restaurant POS hardware you need',
@@ -148,7 +148,7 @@ c = dict(
                ('users', 'g', 'Catering and party orders', 'A4 quotations for events, converted to a sale in one tap.')]),
     plans=('Which plan fits your restaurant?', 'Every plan includes table orders, kitchen slips, the menu tools, cash sessions and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One small restaurant', 'One branch and up to 3 users. Orders, kitchen slips, menu, raw stock, purchases and accounts.'),
-            ('Pro', 'A busy restaurant', 'One branch and up to 6 users. Adds FBR invoices, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy restaurant', 'One branch and up to 6 users. Adds FBR invoices, profit dashboard and audit trail.'),
             ('Enterprise', 'A restaurant with two branches', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Restaurant POS software questions', [
         ('Which is the best restaurant POS software in Pakistan?', 'The best restaurant POS software is the one built for the way a Pakistani restaurant works. Check five things: table numbers on orders, a kitchen slip for the cook, menu sizes and deals, cash sessions per shift, and billing that keeps running in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

@@ -68,7 +68,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Carpenter job orders' + soon()]),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for showroom pieces' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our furniture shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="fn_feat_pricing">See what each plan includes</a>'),
@@ -131,7 +131,7 @@ c = dict(
                ('layers', 'g', 'Furniture chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your furniture shop?', 'Every plan includes A4 quotes, advances on the customer ledger and the variant generator. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One furniture shop', 'One branch and up to 3 users. Quotes, advances, billing, purchases and accounts.'),
-            ('Pro', 'A busy furniture showroom', 'One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
+            ('Pro', 'A busy furniture showroom', 'One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, profit reports and audit trail.'),
             ('Enterprise', 'A furniture chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Furniture shop POS software questions', [
         ('Which is the best furniture shop POS software in Pakistan?', 'The best furniture shop POS software is the one built for quotes, advances and big bills, not small cash sales. Check five things: A4 quotes, advances on the customer ledger, models in every finish, qist and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

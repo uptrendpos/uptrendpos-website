@@ -75,7 +75,7 @@ c = dict(
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like ice, bags and rent in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
-                                                          'Barcode labels for packed items' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+                                                          'Barcode labels for packed items' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our meat shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="mt_feat_pricing">See what each plan includes</a>'),
     hardware=('Meat shop POS hardware you need',
@@ -137,7 +137,7 @@ c = dict(
                ('branch', 'g', 'Meat shop chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your meat shop?', 'Every plan includes kg and gram billing, udhaar, cash sessions, damage entries and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One meat shop', 'One branch and up to 3 users. Billing, stock, udhaar, purchases and accounts.'),
-            ('Pro', 'A busy meat shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy meat shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'A meat shop chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Meat shop POS software questions', [
         ('Which is the best meat shop POS software in Pakistan?', 'The best meat shop POS software is the one built for the way a meat shop sells. Check five things: bills by kg and grams, a rate per kg you can change, udhaar for hotels, cash sessions per shift, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

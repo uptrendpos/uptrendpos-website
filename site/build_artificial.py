@@ -71,7 +71,7 @@ c = dict(
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Barcode labels for small items' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'),
-                                                          'Profit dashboard' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+                                                          'Profit dashboard' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our artificial jewellery shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="aj_feat_pricing">See what each plan includes</a>'),
     hardware=('Artificial jewellery shop POS hardware you need',
@@ -133,7 +133,7 @@ c = dict(
                ('branch', 'g', 'Shops in two markets', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your artificial jewellery shop?', 'Every plan includes the variant generator, fast billing, udhaar and offline cash bills. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One jewellery shop', 'One branch and up to 3 users. Billing, designs, udhaar, purchases and accounts.'),
-            ('Pro', 'A busy shop', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy shop', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, profit dashboard and audit trail.'),
             ('Enterprise', 'A small chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Artificial jewellery shop POS software questions', [
         ('Which is the best artificial jewellery shop POS software in Pakistan?', 'The best artificial jewellery shop POS software is the one built for many small pieces in many designs. Check five things: designs and colours as separate items, fast billing by scan or search, small barcode tags, udhaar on a ledger, and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

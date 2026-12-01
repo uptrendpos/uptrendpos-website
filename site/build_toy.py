@@ -74,7 +74,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier, like a toy that came broken', 'A4 print of PO and GRN', 'Expenses like rent and loading in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Barcode labels for toys with no barcode' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'),
+                                                          'Barcode labels for toys with no barcode' + plan('Pro+'), 'Staff commission rules and report',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our toy shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ts_feat_pricing">See what each plan includes</a>'),
@@ -137,7 +137,7 @@ c = dict(
                ('branch', 'g', 'Two branch toy store', 'Each branch with its own stock, and one owner view of both.')]),
     plans=('Which plan fits your toy shop?', 'Every plan includes the 1,000+ product catalog, age groups, model and colour variants, barcode billing and offline billing.',
            [('Basic', 'One toy shop', 'One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy toy store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy toy store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, profit dashboard and audit trail.'),
             ('Enterprise', 'A toy store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Toy shop POS software questions', [
         ('Which is the best toy shop POS software in Pakistan?', 'The best toy shop POS software is the one built for the way a toy shop sells. Check five things: a ready product list, stock for each model and colour, fast barcode billing for the Eid rush, udhaar on a ledger, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

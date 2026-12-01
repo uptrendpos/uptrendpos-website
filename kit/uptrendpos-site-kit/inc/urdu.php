@@ -258,6 +258,7 @@ function utpk_ur_map() {
 		'<strong>FBR POS integration</strong><small>FBR invoice number and QR on every bill</small>' => '<strong>FBR POS انٹیگریشن</strong><small>ہر بل پر FBR انوائس نمبر اور QR کوڈ</small>',
 		'>FBR integration<'                                    => '>FBR انٹیگریشن<',
 		'>Pricing<'                                            => '>قیمتیں<',
+		'>Features<'                                           => '>فیچرز<', // 1.7.8
 		'>Download<'                                           => '>ڈاؤن لوڈ<',
 		'>About<'                                              => '>ہمارے بارے میں<',
 		'>Contact<'                                            => '>رابطہ<',

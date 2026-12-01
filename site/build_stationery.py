@@ -75,7 +75,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier, like a bundle with a printing fault', 'A4 print of PO and GRN', 'Expenses like rent and loading in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Barcode labels for items with no barcode' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'),
+                                                          'Barcode labels for items with no barcode' + plan('Pro+'), 'Staff commission rules and report',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our stationery shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="st_feat_pricing">See what each plan includes</a>'),
@@ -138,7 +138,7 @@ c = dict(
                ('branch', 'g', 'Two branch stationery store', 'Each branch with its own stock, and one owner view of both.')]),
     plans=('Which plan fits your stationery shop?', 'Every plan includes the 200+ product catalog, box and piece units, A4 quotations, barcode billing and offline billing.',
            [('Basic', 'One stationery shop', 'One branch and up to 3 users. Catalog, units, billing, quotes, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy book and stationery store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy book and stationery store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, profit dashboard and audit trail.'),
             ('Enterprise', 'A stationery store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Stationery shop POS software questions', [
         ('Which is the best stationery shop POS software in Pakistan?', 'The best stationery shop POS software is the one built for the way a stationery shop sells. Check five things: a ready product list, box and piece units, A4 quotes for schools, udhaar on a ledger, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

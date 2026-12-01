@@ -74,7 +74,7 @@ c = dict(
                                                           'Returns to the supplier for faulty sheets', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
-                                                          'Barcode labels for fittings' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+                                                          'Barcode labels for fittings' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our glass shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="gl_feat_pricing">See what each plan includes</a>'),
     hardware=('Glass shop POS hardware you need',
@@ -136,7 +136,7 @@ c = dict(
                ('branch', 'g', 'Glass shop chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your glass shop?', 'Every plan includes A4 quotations, square feet and foot units, advance and udhaar on the ledger, and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One glass shop', 'One branch and up to 3 users. Quotes, billing, stock, udhaar, purchases and accounts.'),
-            ('Pro', 'A busy glass dealer', 'One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy glass dealer', 'One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'A glass shop chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Glass shop POS software questions', [
         ('Which is the best glass shop POS software in Pakistan?', 'The best glass shop POS software is the one built for the way a glass shop works. Check five things: A4 quotations that turn into a sale, square feet and foot units, advance on the customer ledger, udhaar for contractors, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

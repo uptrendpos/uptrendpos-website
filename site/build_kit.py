@@ -150,11 +150,11 @@ FIX = {
 # Plan change (Abdul, 20 Oct 2026): staff commission is now in Pro too (attendance + salary stay Pro)
 GLOBAL_FIX = [
  ('including staff attendance, salary and commission.', 'including staff attendance and salary.'),
- ('Adds qist plans, FBR invoices, barcode labels, profit reports and audit trail.', 'Adds qist plans, FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
- ('Adds FBR invoices, barcode labels, profit reports and audit trail.', 'Adds FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
- ('Adds barcode labels, FBR invoices, profit reports and audit trail.', 'Adds barcode labels, FBR invoices, staff commission, profit reports and audit trail.'),
- ('Adds FBR invoices, profit reports and audit trail.', 'Adds FBR invoices, staff commission, profit reports and audit trail.'),
- ('<li>Attendance, salary and staff commission <em class="utp-ptag">Pro</em></li>', '<li>Staff commission on sales <em class="utp-ptag">Pro+</em></li><li>Attendance and salary <em class="utp-ptag">Pro</em></li>'),
+ ('Adds qist plans, FBR invoices, barcode labels, profit reports and audit trail.', 'Adds qist plans, FBR invoices, barcode labels, profit reports and audit trail.'),
+ ('Adds FBR invoices, barcode labels, profit reports and audit trail.', 'Adds FBR invoices, barcode labels, profit reports and audit trail.'),
+ ('Adds barcode labels, FBR invoices, profit reports and audit trail.', 'Adds barcode labels, FBR invoices, profit reports and audit trail.'),
+ ('Adds FBR invoices, profit reports and audit trail.', 'Adds FBR invoices, profit reports and audit trail.'),
+ ('<li>Attendance, salary and staff commission <em class="utp-ptag">Pro</em></li>', '<li>Staff commission on sales</li><li>Attendance and salary <em class="utp-ptag">Pro</em></li>'),
 ]
 
 

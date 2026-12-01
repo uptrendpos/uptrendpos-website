@@ -72,7 +72,7 @@ c = dict(
                                                           'Returns to the supplier for expired or damaged stock', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
-                                                          'Barcode labels for loose items' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+                                                          'Barcode labels for loose items' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our fertilizer shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ag_feat_pricing">See what each plan includes</a>'),
     hardware=('Fertilizer shop POS hardware you need',
@@ -134,7 +134,7 @@ c = dict(
                ('branch', 'g', 'Agri shop chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your agri shop?', 'Every plan includes bag, kg and bottle units, batch and expiry alerts, farmer udhaar on the ledger, and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One agri shop', 'One branch and up to 3 users. Billing, stock, expiry, udhaar, purchases and accounts.'),
-            ('Pro', 'A busy agri dealer', 'One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy agri dealer', 'One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'An agri shop chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Fertilizer shop POS software questions', [
         ('Which is the best fertilizer shop POS software in Pakistan?', 'The best fertilizer shop POS software is the one built for the way an agri shop works. Check five things: bag and kg units, batch and expiry alerts for sprays and seed, udhaar for farmers till the harvest, supplier ledgers, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

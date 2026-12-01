@@ -69,7 +69,7 @@ c = dict(
                ('layers', 'y', 'Stock and variants', ['Variant generator: flavour x size, model x colour', 'Units: pack, piece, box, carton, crate, bottle', 'Batch number and expiry date on purchase',
                                                       'Low stock alerts and demand list', 'Damage, sample and stock audit entries', 'Categories and brands for your own items']),
                ('cash', 't', 'Cash and staff', ['Cash sessions: open and close the drawer per shift', 'Own login and access for each staff member', 'Cashier records for every bill',
-                                                'Staff commission rules and report' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Staff attendance and salary' + plan('Enterprise')]),
+                                                'Staff commission rules and report', 'Audit trail of deletes and changes' + plan('Pro+'), 'Staff attendance and salary' + plan('Enterprise')]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier for damaged stock', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('book', 'b', 'Customers and accounts', ['Customer list with phone number', 'Udhaar on the customer ledger for regular buyers', 'Statements as PDF, print or WhatsApp',
@@ -135,7 +135,7 @@ c = dict(
                ('branch', 'g', 'Small chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your shop?', 'Every plan includes the variant generator, pack and piece units, cash sessions, supplier ledgers and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One shop', 'One branch and up to 3 users. Billing, variants, stock, cash sessions, purchases and accounts.'),
-            ('Pro', 'A busy shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'A small chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Vape shop POS software questions', [
         ('Which is the best vape shop POS software in Pakistan?', 'The best vape shop POS software is the one built for the way your shop works. Check five things: flavours and sizes as variants, pack and piece units, fast barcode billing, cash sessions for each shift, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

@@ -66,7 +66,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and stock', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                       'Damage, sample and stock audit entries', 'Returns to the supplier', 'Demand list of what to reorder']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for loose items' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our electrical store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="el_feat_pricing">See what each plan includes</a>'),
@@ -129,7 +129,7 @@ c = dict(
                ('layers', 'g', 'Electrical store chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your electrical shop?', 'Every plan includes coil, box and piece units, A4 quotes, udhaar and unlimited bills. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One electrical shop', 'One branch and up to 3 users. Units, quotes, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy electrical store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
+            ('Pro', 'A busy electrical store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.'),
             ('Enterprise', 'An electrical store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Electrical store POS software questions', [
         ('Which is the best electrical store POS software in Pakistan?', 'The best electrical store POS software is the one built for coils and boxes, not groceries. Check five things: wire by the meter, box to piece selling, A4 quotes, udhaar for electricians and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

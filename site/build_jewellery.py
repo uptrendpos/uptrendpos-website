@@ -72,7 +72,7 @@ c = dict(
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
-                                                          'Barcode labels for small tags' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+                                                          'Barcode labels for small tags' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our jewellery shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="jw_feat_pricing">See what each plan includes</a>'),
     hardware=('Jewellery shop POS hardware you need',
@@ -134,7 +134,7 @@ c = dict(
                ('branch', 'g', 'Jewellery chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your jewellery shop?', 'Every plan includes the daily gold rate and making charge on the bill, weights in grams and the variant generator. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One jewellery shop', 'One branch and up to 3 users. Billing, designs, udhaar, purchases and accounts.'),
-            ('Pro', 'A busy jeweller', 'One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy jeweller', 'One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'A jewellery chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Jewellery shop POS software questions', [
         ('Which is the best jewellery shop POS software in Pakistan?', 'The best jewellery shop POS software is the one built for the way a gold shop sells, not for fixed-price items. Check five things: gold rate and making charge on the bill, weights in grams, designs in every size, udhaar and qist, and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

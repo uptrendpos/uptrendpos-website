@@ -34,256 +34,263 @@
  },
  {
   "order": 5,
+  "slug": "pos-software-features",
+  "kind": "core",
+  "status": "queued",
+  "note": "2 Dec 2026: Urdu twin of the new features page (live 2 Dec). Keep the business filter chips (data-fx keys stay English)."
+ },
+ {
+  "order": 6,
   "slug": "about-uptrendpos",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 6,
+  "order": 7,
   "slug": "contact-us",
   "kind": "core",
   "status": "queued",
   "note": "English page has a Google Maps <iframe>; the site refuses iframes in page code, so the Urdu page keeps the \"Get directions\" button and drops the map frame (check: iframe count 1 -> 0 is expected)."
  },
  {
-  "order": 7,
+  "order": 8,
   "slug": "grocery-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 8,
+  "order": 9,
   "slug": "pharmacy-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 9,
+  "order": 10,
   "slug": "mobile-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 10,
+  "order": 11,
   "slug": "electronics-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 11,
+  "order": 12,
   "slug": "solar-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 12,
+  "order": 13,
   "slug": "clothing-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 13,
+  "order": 14,
   "slug": "cosmetics-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 14,
+  "order": 15,
   "slug": "shoe-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 15,
+  "order": 16,
   "slug": "baby-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 16,
+  "order": 17,
   "slug": "tailor-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 17,
+  "order": 18,
   "slug": "jewellery-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 18,
+  "order": 19,
   "slug": "hardware-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 19,
+  "order": 20,
   "slug": "auto-parts-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 20,
+  "order": 21,
   "slug": "meat-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 21,
+  "order": 22,
   "slug": "crockery-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 22,
+  "order": 23,
   "slug": "paint-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 23,
+  "order": 24,
   "slug": "electrical-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 24,
+  "order": 25,
   "slug": "battery-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 25,
+  "order": 26,
   "slug": "furniture-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 26,
+  "order": 27,
   "slug": "tyre-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 27,
+  "order": 28,
   "slug": "glass-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 28,
+  "order": 29,
   "slug": "perfume-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 29,
+  "order": 30,
   "slug": "watch-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 30,
+  "order": 31,
   "slug": "bag-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 31,
+  "order": 32,
   "slug": "undergarments-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 32,
+  "order": 33,
   "slug": "artificial-jewellery-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 33,
+  "order": 34,
   "slug": "vehicle-showroom-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 34,
+  "order": 35,
   "slug": "toy-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 35,
+  "order": 36,
   "slug": "sports-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 36,
+  "order": 37,
   "slug": "stationery-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 37,
+  "order": 38,
   "slug": "fertilizer-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 38,
+  "order": 39,
   "slug": "veterinary-store-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 39,
+  "order": 40,
   "slug": "vape-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },
  {
-  "order": 40,
+  "order": 41,
   "slug": "support",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 41,
+  "order": 42,
   "slug": "restaurant-pos-software",
   "kind": "type",
   "status": "queued",
   "note": "added 1 Dec 2026 (new business type)"
  },
  {
-  "order": 42,
+  "order": 43,
   "slug": "coal-yard-software",
   "kind": "type",
   "status": "queued",
   "note": "added 1 Dec 2026 (new business type)"
  },
  {
-  "order": 43,
+  "order": 44,
   "slug": "carpet-shop-pos-software",
   "kind": "type",
   "status": "queued",
   "note": "added 1 Dec 2026 (new business type)"
  },
  {
-  "order": 44,
+  "order": 45,
   "slug": "privacy-policy",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 45,
+  "order": 46,
   "slug": "terms-and-conditions",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 46,
+  "order": 47,
   "slug": "one-time-license-terms",
   "kind": "core",
   "status": "queued",

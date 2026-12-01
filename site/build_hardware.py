@@ -68,7 +68,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and stock', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                       'Damage, sample and stock audit entries', 'Returns to the supplier', 'Demand list of what to reorder']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for loose items' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our hardware store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="hw_feat_pricing">See what each plan includes</a>'),
@@ -131,7 +131,7 @@ c = dict(
                ('layers', 'g', 'Hardware store chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your hardware shop?', 'Every plan includes quick search, bag, foot, box and piece units, A4 quotes and udhaar. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One hardware shop', 'One branch and up to 3 users. Units, quotes, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy hardware store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
+            ('Pro', 'A busy hardware store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.'),
             ('Enterprise', 'A hardware store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Hardware store POS software questions', [
         ('Which is the best hardware store POS software in Pakistan?', 'The best hardware store POS software is the one built for thousands of items and many units, not a small grocery list. Check five things: quick search, bag, foot and box units, A4 quotes, udhaar for contractors and offline billing. UpTrendPos does all of them, and you can test it free for 7 days.'),

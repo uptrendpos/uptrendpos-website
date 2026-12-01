@@ -940,7 +940,7 @@ body.admin-bar .utp-nav{top:32px}
 /* drawer */
 .utp-nav .utn-drawer{display:none}
 @media (max-width:1180px){.utp-nav .utn-menu>li>a,.utp-nav .utn-menu>li>button{padding:10px 11px;font-size:14.5px}.utp-nav .utn-in{gap:16px}.utp-nav .utn-logo img{width:164px}}
-@media (max-width:1060px){
+@media (max-width:1260px){
   .utp-nav .utn-nav,.utp-nav .utn-cta .utn-btn{display:none}
   .utp-nav .utn-cta{margin-left:auto}
   .utp-nav .utn-burger{display:inline-flex}
@@ -1403,3 +1403,26 @@ em.utn-new::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40
 .utp-foot em.utn-new{padding:2px 7px 2px 6px;font-size:9.5px;margin-inline-start:6px}
 body.utp-ur-mode em.utn-new,.utp-urdu em.utn-new{text-transform:none;letter-spacing:0;font-family:'Jameel Noori Nastaleeq','UTP Urdu',Poppins,system-ui,sans-serif;font-size:12.5px;line-height:1.6;padding-top:0;padding-bottom:0}
 @media (prefers-reduced-motion:reduce){em.utn-new::before,em.utn-new::after{animation:none}}
+/* ================= 1.7.8 Features page (/pos-software-features/) ================= */
+.utp.utp-fx .utp-fx-best-sec{background:radial-gradient(600px 300px at 0% 0%,rgba(250,232,20,.12),transparent 70%),radial-gradient(500px 300px at 100% 100%,rgba(47,164,85,.10),transparent 70%)}
+.utp .utp-fx-best{position:relative;overflow:hidden;border-top:4px solid #FAE814}
+.utp .utp-fx-best:nth-child(3n+2){border-top-color:#2FA455}.utp .utp-fx-best:nth-child(3n){border-top-color:#2F7BD9}
+.utp .utp-fx-picker{padding-top:48px;padding-bottom:20px}
+.utp .utp-fx-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:1040px;margin:0 auto}
+.utp .utp-fx-chip{appearance:none;cursor:pointer;display:inline-flex;align-items:center;padding:11px 18px;border-radius:999px;background:#fff;border:1px solid var(--line);font:600 14px/1.2 'Poppins',system-ui,sans-serif;color:var(--navy);box-shadow:0 6px 16px rgba(22,28,82,.05);transition:background .2s,color .2s,border-color .2s,transform .2s}
+.utp .utp-fx-chip:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+.utp .utp-fx-chip.is-on{background:#024691;border-color:#024691;color:#fff;box-shadow:0 10px 24px rgba(2,70,145,.25)}
+.utp .utp-fx-count{text-align:center;margin:14px 0 0;font-weight:600;color:#1E8A43;min-height:1.4em}
+.utp .utp-fx-card{display:flex;flex-direction:column}
+.utp .utp-fx-card h3 .utp-ptag{font-size:10.5px}
+.utp .utp-fx-used{margin:auto 0 0;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;color:#64748b}
+.utp .utp-fx-used span{font-weight:600;color:var(--navy)}
+.utp .utp-fx-used a{color:#024691;text-decoration:underline;text-underline-offset:3px}
+.utp .utp-fx-card[hidden],.utp .utp-fx-group[hidden]{display:none!important}
+.utp .utp-fx-card.is-in{opacity:1;transform:none}
+@media (max-width:760px){.utp .utp-fx-chip{padding:9px 14px;font-size:13px}.utp .utp-fx-picker{padding-top:36px}}
+.utp.utp-fx .utp-jump ul{flex-wrap:wrap;justify-content:center;overflow:visible}
+@media (max-width:760px){.utp.utp-fx .utp-jump ul{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
+/* 1.7.8: six top links (Features added) - keep one line, burger a little earlier */
+.utp-nav .utn-menu>li>a,.utp-nav .utn-menu>li>button{white-space:nowrap}
+@media (max-width:1340px){.utp-nav .utn-menu>li>a,.utp-nav .utn-menu>li>button{padding:10px 10px;font-size:14.5px}.utp-nav .utn-in{gap:14px}}

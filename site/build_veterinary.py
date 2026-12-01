@@ -73,7 +73,7 @@ c = dict(
                                                           'Returns to the supplier for expired or damaged stock', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
-                                                          'Barcode labels for loose items' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+                                                          'Barcode labels for loose items' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our veterinary store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="vt_feat_pricing">See what each plan includes</a>'),
     hardware=('Veterinary store POS hardware you need',
@@ -135,7 +135,7 @@ c = dict(
                ('branch', 'g', 'Vet store chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your vet store?', 'Every plan includes box, strip and piece units, batch and expiry alerts, farmer udhaar on the ledger, and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One vet store', 'One branch and up to 3 users. Billing, stock, expiry, udhaar, purchases and accounts.'),
-            ('Pro', 'A busy vet store', 'One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy vet store', 'One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'A vet store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Veterinary store POS software questions', [
         ('Which is the best veterinary store POS software in Pakistan?', 'The best veterinary store POS software is the one built for the way a vet store works. Check five things: box, strip and piece units, batch and expiry alerts for animal medicines, udhaar for farmers, supplier ledgers, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

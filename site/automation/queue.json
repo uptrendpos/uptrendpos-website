@@ -374,5 +374,49 @@
    "glass-shop-pos-software"
   ],
   "status": "queued"
+ },
+ {
+  "order": 25,
+  "slug": "meat-shop-pos-software",
+  "name": "Poultry, Meat & Seafood",
+  "focus": "meat shop POS software",
+  "catalog": "0",
+  "mode": "update",
+  "specials": "UPDATE of a page that is already live (Abdul, 2 Dec 2026). Open its builder (pages.json 'builder'), keep every section, word, image and FAQ that is there, and ONLY add: (1) a 'Daily Weight Book' item in the features list and a short paragraph in the most fitting section: one screen per day with kg bought, sold, left and lost and the profit of the day, stock in, sell and close the day from the same place; (2) 'Weighing-scale barcodes: scan the label from your scale and the weight and price go on the bill'; (3) one FAQ 'Is there a daily weight book for chicken?' answering from FACTS; (4) a link to https://uptrendpos.com/pos-software-features/ with the text 'see all features'. Plan tags from FACTS 'Plan tags' (staff commission has NO tag now). Rebuild with daily.py build, the same gates apply, publish over the same URL. No new images needed unless a gate asks.",
+  "related": [],
+  "status": "queued"
+ },
+ {
+  "order": 26,
+  "slug": "fertilizer-shop-pos-software",
+  "name": "Agri Inputs (Seed, Fertilizer & Pesticides)",
+  "focus": "fertilizer shop POS software",
+  "catalog": "0",
+  "mode": "update",
+  "specials": "UPDATE of a page that is already live (Abdul, 2 Dec 2026). Open its builder (pages.json 'builder'), keep every section, word, image and FAQ that is there, and ONLY add: (1) a short block 'Buying grain from farmers?': many agri dealers also buy wheat, rice and other grain from farmers by kg or maund and sell it on; the Daily Weight Book shows kg bought, sold, left and lost each day with the profit; (2) 'Daily Weight Book' in the features list; (3) one FAQ 'Can I buy wheat or rice from farmers and sell it on?'; (4) a link to https://uptrendpos.com/pos-software-features/ with the text 'see all features'. Plan tags from FACTS 'Plan tags' (staff commission has NO tag now). Rebuild with daily.py build, the same gates apply, publish over the same URL. No new images needed unless a gate asks.",
+  "related": [],
+  "status": "queued"
+ },
+ {
+  "order": 27,
+  "slug": "hardware-store-pos-software",
+  "name": "Hardware, Sanitary & Building Material",
+  "focus": "hardware store POS software",
+  "catalog": "0",
+  "mode": "update",
+  "specials": "UPDATE of a page that is already live (Abdul, 2 Dec 2026). Open its builder (pages.json 'builder'), keep every section, word, image and FAQ that is there, and ONLY add: (1) 'Price lists and offers with dates' (dealer and retail prices) and 'Discount limits for each cashier (% and Rs)' in the features list (every plan); (2) 'Sales orders: book a bulk order now, deliver later' with plan('Enterprise'); (3) 'Your signature and your team's signatures on quotations'; (4) a link to https://uptrendpos.com/pos-software-features/ with the text 'see all features'. Plan tags from FACTS 'Plan tags' (staff commission has NO tag now). Rebuild with daily.py build, the same gates apply, publish over the same URL. No new images needed unless a gate asks.",
+  "related": [],
+  "status": "queued"
+ },
+ {
+  "order": 28,
+  "slug": "furniture-shop-pos-software",
+  "name": "Furniture Shop",
+  "focus": "furniture shop POS software",
+  "catalog": "0",
+  "mode": "update",
+  "specials": "UPDATE of a page that is already live (Abdul, 2 Dec 2026). Open its builder (pages.json 'builder'), keep every section, word, image and FAQ that is there, and ONLY add: (1) 'Sales orders: take the order today, deliver the sofa later' with plan('Enterprise'); (2) 'Salesman on each sale' with plan('Enterprise'); (3) 'WhatsApp reminders for installments and udhaar' (every plan); (4) a link to https://uptrendpos.com/pos-software-features/ with the text 'see all features'. Plan tags from FACTS 'Plan tags' (staff commission has NO tag now). Rebuild with daily.py build, the same gates apply, publish over the same URL. No new images needed unless a gate asks.",
+  "related": [],
+  "status": "queued"
  }
 ]

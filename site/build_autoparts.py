@@ -69,7 +69,7 @@ c = dict(
                ('clock', 'n', 'Stock control', ['Low stock alerts', 'Demand list of what to reorder', 'Damage, sample and stock audit entries',
                                                 'Returns and bill edits keep the same invoice number', 'Stock transfer between branches' + soon()]),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for parts with no barcode' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our auto parts POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ap_feat_pricing">See what each plan includes</a>'),
@@ -132,7 +132,7 @@ c = dict(
                ('layers', 'g', 'Auto parts chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your auto parts shop?', 'Every plan includes search by name and code, box and litre units, supplier ledgers and udhaar. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One auto parts shop', 'One branch and up to 3 users. Search, units, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy auto parts store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
+            ('Pro', 'A busy auto parts store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.'),
             ('Enterprise', 'An auto parts chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Auto parts POS software questions', [
         ('Which is the best auto parts POS software in Pakistan?', 'The best auto parts POS software is the one built for thousands of parts with codes, not a short grocery list. Check five things: search by name or code, supplier ledgers, udhaar for mechanics, a demand list and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

@@ -74,7 +74,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like bottles, packing and rent in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Audit trail of deletes and changes' + plan('Pro+'),
                                                           'Barcode labels for your own bottles' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our perfume shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="pf_feat_pricing">See what each plan includes</a>'),
@@ -137,7 +137,7 @@ c = dict(
                ('branch', 'g', 'Perfume shop chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your perfume shop?', 'Every plan includes the 300+ product catalog, bottle size variants, loose attar by the ml, tester records and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One perfume shop', 'One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy perfume shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy perfume shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'A perfume shop chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Perfume shop POS software questions', [
         ('Which is the best perfume shop POS software in Pakistan?', 'The best perfume shop POS software is the one built for the way a perfume shop sells. Check five things: a ready product list, stock for every bottle size, loose attar by the ml, tester records, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

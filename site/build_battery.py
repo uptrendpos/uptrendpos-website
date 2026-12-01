@@ -74,7 +74,7 @@ c = dict(
                                                           'Returns to the supplier for dead batteries', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
-                                                          'Barcode labels for each battery' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'), 'Backup and restore'])],
+                                                          'Barcode labels for each battery' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our battery shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="bt_feat_pricing">See what each plan includes</a>'),
     hardware=('Battery shop POS hardware you need',
@@ -136,7 +136,7 @@ c = dict(
                ('branch', 'g', 'Battery chain', 'Each branch with its own stock, and one owner view of all of them.')]),
     plans=('Which plan fits your battery shop?', 'Every plan includes the variant generator, warranty notes on the sale, udhaar and offline billing. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One battery shop', 'One branch and up to 3 users. Billing, stock, udhaar, purchases and accounts.'),
-            ('Pro', 'A busy battery dealer', 'One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy battery dealer', 'One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, profit dashboard and audit trail.'),
             ('Enterprise', 'A battery chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Battery shop POS software questions', [
         ('Which is the best battery shop POS software in Pakistan?', 'The best battery shop POS software is the one built for the way a battery shop sells. Check five things: stock for every ampere and type, warranty notes on the bill, udhaar for mechanics, qist for big sales, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

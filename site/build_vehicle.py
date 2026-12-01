@@ -73,7 +73,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'Demand list of what to reorder', 'Print purchase orders and GRN on A4']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each salesman', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'More branches with their own stock', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our vehicle showroom software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="vh_feat_pricing">See what each plan includes</a>'),
@@ -136,7 +136,7 @@ c = dict(
                ('layers', 'g', 'Dealer with branches', 'Each branch with its own units and chassis numbers, and one owner view.')]),
     plans=('Which plan fits your showroom?', 'Every plan includes chassis tracking, warranty lookup, quotations and unlimited bills. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'A small dealer', 'One branch and up to 3 users. Models, chassis numbers, warranty lookup, quotes, billing, purchases and accounts.'),
-            ('Pro', 'A busy showroom on qist', 'One branch and up to 6 users. Adds qist plans with guarantor, FBR invoices, barcode labels, staff commission, profit reports and audit trail.'),
+            ('Pro', 'A busy showroom on qist', 'One branch and up to 6 users. Adds qist plans with guarantor, FBR invoices, barcode labels, profit reports and audit trail.'),
             ('Enterprise', 'A dealer with branches', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Vehicle showroom software questions', [
         ('Which is the best vehicle showroom software in Pakistan?', 'The best vehicle showroom software is the one built for units, not groceries. Check five things: chassis number tracking, warranty lookup, qist with a guarantor, A4 quotes and invoices, and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

@@ -287,6 +287,7 @@ function utpk_header_html() {
 	$demo   = utpk_wa_link( 'Hi, I want a free demo of UpTrendPos' );
 
 	$nav = array(
+		array( 'pos-software-features', 'Features' ), // 1.7.8, shown once the page is live
 		array( 'fbr-pos-integration', 'FBR integration' ),
 		array( 'pos-software-pricing', 'Pricing' ),
 		array( 'download-pos-software', 'Download' ),
@@ -331,7 +332,7 @@ function utpk_header_html() {
 	}
 	$h .= '</div></div></li>';
 	foreach ( $nav as $n ) {
-		if ( 'fbr-pos-integration' === $n[0] && ! utpk_is_live( $n[0] ) ) {
+		if ( in_array( $n[0], array( 'fbr-pos-integration', 'pos-software-features' ), true ) && ! utpk_is_live( $n[0] ) ) {
 			continue;
 		}
 		$on = $cur === $n[0] ? ' aria-current="page"' : '';
@@ -353,7 +354,7 @@ function utpk_header_html() {
 	}
 	$h .= '<a class="utn-all" href="' . esc_url( $hub ) . '">See all business types ' . utpk_ic( 'arrow', 16 ) . '</a></div></details>';
 	foreach ( $nav as $n ) {
-		if ( 'fbr-pos-integration' === $n[0] && ! utpk_is_live( $n[0] ) ) {
+		if ( in_array( $n[0], array( 'fbr-pos-integration', 'pos-software-features' ), true ) && ! utpk_is_live( $n[0] ) ) {
 			continue;
 		}
 		$h .= '<a class="utn-dl" href="' . utpk_u( '/' . $n[0] . '/' ) . '">' . esc_html( $n[1] ) . utpk_ic( 'arrow', 16 ) . '</a>';
@@ -555,6 +556,12 @@ function utpk_output_pass( $html ) {
 	if ( ! is_string( $html ) || '' === $html ) {
 		return $html;
 	}
+	// 1.7.8 (2 Dec 2026): staff commission is in every plan now (app plan lists). Old page code still carries the Pro+ tag.
+	$html = str_replace(
+		array( 'Staff commission rules and report <em class="utp-ptag">Pro+</em>', 'Staff commission <em class="utp-ptag">Pro+</em>', 'Attendance, salary and staff commission <em class="utp-ptag">Enterprise</em>', 'Staff commission on sales <em class="utp-ptag">Pro+</em>' ),
+		array( 'Staff commission rules and report', 'Staff commission', 'Attendance and salary <em class="utp-ptag">Enterprise</em>', 'Staff commission on sales' ),
+		$html
+	);
 	if ( utpk_opt( 'auto_lists' ) ) {
 		$html = utpk_fill_industry_lists( $html );
 	}

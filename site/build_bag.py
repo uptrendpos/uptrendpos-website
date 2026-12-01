@@ -75,7 +75,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like rent and carriage in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Barcode labels for bags and trolleys' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'),
+                                                          'Barcode labels for bags and trolleys' + plan('Pro+'), 'Staff commission rules and report',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our bag shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="bg_feat_pricing">See what each plan includes</a>'),
@@ -138,7 +138,7 @@ c = dict(
                ('branch', 'g', 'Two branch bag shop', 'Each branch with its own stock, and one owner view of both.')]),
     plans=('Which plan fits your bag shop?', 'Every plan includes the 680+ product catalog, model variants, same bill exchanges, barcode billing and offline billing.',
            [('Basic', 'One bag shop', 'One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy luggage shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, qist, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy luggage shop', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, qist, profit dashboard and audit trail.'),
             ('Enterprise', 'A bag shop chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Bag shop POS software questions', [
         ('Which is the best bag shop POS software in Pakistan?', 'The best bag shop POS software is the one built for the way a bag shop sells. Check five things: a ready product list, stock for every model and colour, clean exchanges, barcode billing, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.7.7
+Version: 1.7.8
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.7.8 (2 Dec 2026) =
+* New core page POS Software Features (/pos-software-features/): page list, schema name, llms.txt, header nav "Features" (shown once live, Urdu فیچرز). Business filter chips (JS) and features page CSS.
+* Staff commission is in every plan (app plan lists): llms facts rewritten per plan, pricing stage text, and the old "Pro+" tag on staff commission lines is dropped on output.
+
 = 1.7.7 (1 Dec 2026) =
 * Urdu: the "New" tag now shows as نیا in the mobile drawer and footer too (map key no longer overlaps the item name key).
 

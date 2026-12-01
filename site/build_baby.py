@@ -67,7 +67,7 @@ c = dict(
                ('book', 'n', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar khata for regular families', 'Statements as PDF, print or WhatsApp',
                                                       'Bill on WhatsApp as a picture or PDF', 'Loyalty points for regular buyers' + soon()]),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for items without a barcode' + plan('Pro+'), 'More branches with their own stock', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our baby store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="bb_feat_pricing">See what each plan includes</a>'),
@@ -130,7 +130,7 @@ c = dict(
                ('layers', 'g', 'Baby store chain', 'Each branch with its own stock and batches, and one owner view.')]),
     plans=('Which plan fits your baby store?', 'Every plan includes pack and piece units, diaper size stock, batch and expiry alerts, and unlimited bills. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One baby store', 'One branch and up to 3 users. Units, sizes, expiry, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy baby store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, staff commission, profit reports and audit trail.'),
+            ('Pro', 'A busy baby store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, profit reports and audit trail.'),
             ('Enterprise', 'A baby store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Baby store POS software questions', [
         ('Which is the best baby store POS software in Pakistan?', 'The best baby store POS software is the one built for packs and sizes, not just bills. Check five things: pack and piece selling, stock for every diaper size, batch and expiry alerts, barcode billing and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

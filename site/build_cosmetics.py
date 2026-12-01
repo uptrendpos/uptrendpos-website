@@ -69,7 +69,7 @@ c = dict(
                ('book', 'n', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar khata for regular buyers', 'Statements as PDF, print or WhatsApp',
                                                       'Bill on WhatsApp as a picture or PDF', 'Loyalty points and deals' + soon()]),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report' + plan('Pro+'), 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'More branches with their own stock', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our cosmetics store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="cs_feat_pricing">See what each plan includes</a>'),
@@ -132,7 +132,7 @@ c = dict(
                ('layers', 'g', 'Beauty store chain', 'Each branch with its own stock and batches, and one owner view.')]),
     plans=('Which plan fits your beauty store?', 'Every plan includes the 5,500+ product catalog, shade stock, batch and expiry alerts, and unlimited bills. Plans change by branches, users and a few advanced tools.',
            [('Basic', 'One cosmetics shop', 'One branch and up to 3 users. Catalog, shades, expiry, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy beauty store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, staff commission, profit reports and audit trail.'),
+            ('Pro', 'A busy beauty store', 'One branch and up to 6 users. Adds barcode labels, FBR invoices, profit reports and audit trail.'),
             ('Enterprise', 'A beauty store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Cosmetics store POS software questions', [
         ('Which is the best cosmetics store POS software in Pakistan?', 'The best cosmetics store POS software is the one built for beauty stock, not groceries. Check five things: ready product list, stock for every shade, batch and expiry alerts, barcode billing and offline billing. UpTrendPos does all five, and you can test it free for 7 days.'),

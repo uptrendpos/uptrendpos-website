@@ -41,3 +41,8 @@ For the slug:
 ## 6. Final message (this is Abdul's notification, keep it short, Roman Urdu + English)
 "Aaj ka page live: <Name> <url>. Backup OK. Media clean (<n> removed). Queue: <k> pages baqi."
 On failure: what stopped, at which step, and that nothing was published (or which page was).
+
+## Update entries (Abdul, 2 Dec 2026)
+A queue entry with "mode": "update" is a page that is ALREADY live. Do not rewrite it: open its builder from pages.json, add only
+what the entry's "specials" lists, keep every other word, section, image and FAQ, run `daily.py build <slug>` (same gates) and
+publish over the same URL with POST /utpk/v1/page. Report it as "Page updated: <name> <url> (added: ...)".

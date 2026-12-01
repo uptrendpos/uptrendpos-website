@@ -139,7 +139,7 @@ groups = [
     ('shield', 'g', 'Staff, branches and safety', [
         'Staff logins with their own access', 'Open and close cash sessions per shift', 'Cashier records of what each person collected',
         'Audit trail of deletes and changes' + plan('Pro+'), 'Period lock so closed days stay closed', 'Backup and restore',
-        'More branches with their own stock and prices', 'Attendance, salary and staff commission' + plan('Enterprise')]),
+        'More branches with their own stock and prices', 'Attendance and salary' + plan('Enterprise')]),
 ]
 featsec = ('  <section class="utp-sec" id="utp-features" aria-labelledby="utp-feat-title">\n    <div class="utp-wrap">\n'
            + head('Features', 'utp-feat-title', 'Grocery store POS software features, in full detail',

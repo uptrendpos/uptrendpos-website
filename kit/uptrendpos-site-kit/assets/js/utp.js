@@ -146,7 +146,7 @@
     pricing: [['Paying before you try', 'check', 'b', '7-day free trial', 'Test every feature first', '7-day trial'],
       ['Limits on bills', 'doc', 'g', 'Unlimited invoices', 'On every plan', 'Unlimited bills'],
       ['Stuck on a small plan', 'layers', 'y', 'Move up any time', 'Your data stays the same', 'Move up any time'],
-      ['Staff commission done by hand', 'users', 'b', 'Staff commission', 'On Pro and Enterprise', 'Staff commission'],
+      ['Staff commission done by hand', 'users', 'b', 'Staff commission', 'In every plan', 'Staff commission'],
       ['Second shop, second software', 'store', 'g', 'Up to 2 branches', 'Own stock and prices for each', 'Up to 2 branches'],
       ['Paying for every update', 'star', 'y', 'Free updates', 'New features on every plan', 'Free updates']],
     downloads: [['Stuck on one computer', 'store', 'b', 'Windows app', 'Full counter with scanner and printer', 'Windows app'],
@@ -294,7 +294,7 @@
       };
       if (burger) burger.addEventListener('click', function () { setMenu(!nav.classList.contains('is-menu')); });
       nav.querySelectorAll('.utn-drawer a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-      window.addEventListener('resize', function () { if (window.innerWidth > 1060) setMenu(false); });
+      window.addEventListener('resize', function () { if (window.innerWidth > 1260) setMenu(false); });
 
       nav.querySelectorAll('a').forEach(function (a) {
         a.addEventListener('click', function () {
@@ -344,6 +344,29 @@
 
     /* ================= Hero stages ================= */
     root.querySelectorAll('.utp-stage[data-stage]').forEach(buildStage);
+
+    /* ================= 1.7.8 Features page: filter by business ================= */
+    var fxChips = root.querySelectorAll('.utp-fx-chip');
+    if (fxChips.length) {
+      var fxCount = root.querySelector('.utp-fx-count');
+      var fxUr = root.classList.contains('utp-urdu');
+      var fxApply = function (key) {
+        var shown = 0;
+        root.querySelectorAll('.utp-fx-group').forEach(function (g) {
+          var vis = 0;
+          g.querySelectorAll('.utp-fx-card').forEach(function (c) {
+            var ok = key === 'all' || (' ' + c.getAttribute('data-biz') + ' ').indexOf(' ' + key + ' ') > -1;
+            c.hidden = !ok;
+            if (ok) { vis++; c.classList.add('is-in'); }
+          });
+          g.hidden = vis === 0;
+          shown += vis;
+        });
+        fxChips.forEach(function (b) { var on = b.getAttribute('data-fx') === key; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+        if (fxCount) fxCount.textContent = key === 'all' ? '' : (fxUr ? shown + ' فیچرز آپ کے کاروبار کے لیے' : shown + ' features for this business');
+      };
+      fxChips.forEach(function (b) { b.addEventListener('click', function () { fxApply(b.getAttribute('data-fx')); }); });
+    }
 
     /* ================= Scroll reveal + showcase tilt ================= */
     var canMove = MOTION && !reduce && !inEditor && 'IntersectionObserver' in window;

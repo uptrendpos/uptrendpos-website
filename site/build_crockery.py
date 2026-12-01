@@ -74,7 +74,7 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier, like a carton that came broken', 'A4 print of PO and GRN', 'Expenses like rent and loading in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Barcode labels for sets and pieces' + plan('Pro+'), 'Staff commission rules and report' + plan('Pro+'),
+                                                          'Barcode labels for sets and pieces' + plan('Pro+'), 'Staff commission rules and report',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our crockery shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="cr_feat_pricing">See what each plan includes</a>'),
@@ -137,7 +137,7 @@ c = dict(
                ('branch', 'g', 'Two branch crockery store', 'Each branch with its own stock, and one owner view of both.')]),
     plans=('Which plan fits your crockery shop?', 'Every plan includes the 2,000+ product catalog, carton, set and piece units, breakage records, barcode billing and offline billing.',
            [('Basic', 'One crockery shop', 'One branch and up to 3 users. Catalog, units, billing, purchases, udhaar and accounts.'),
-            ('Pro', 'A busy crockery store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, qist, staff commission, profit dashboard and audit trail.'),
+            ('Pro', 'A busy crockery store', 'One branch and up to 6 users. Adds FBR invoices, barcode labels, qist, profit dashboard and audit trail.'),
             ('Enterprise', 'A household store chain', 'Up to 2 branches and 9 users, with every module, including staff attendance and salary.')]),
     faq=('Crockery shop POS software questions', [
         ('Which is the best crockery shop POS software in Pakistan?', 'The best crockery shop POS software is the one built for the way a crockery shop sells. Check five things: a ready product list, carton, set and piece units, breakage records, barcode billing, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.'),

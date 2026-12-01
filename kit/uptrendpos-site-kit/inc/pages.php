@@ -109,6 +109,7 @@ function utpk_core_page_list() {
 		'support'               => 'Support',
 		'terms-and-conditions'  => 'Terms & Conditions',
 		'one-time-license-terms' => 'One-Time License Terms', // 1.7.4
+		'pos-software-features'  => 'POS Software Features', // 1.7.8
 	);
 }
 
