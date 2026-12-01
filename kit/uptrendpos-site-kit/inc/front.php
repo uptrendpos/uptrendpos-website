@@ -167,6 +167,9 @@ function utpk_sprite() {
 		'hammer'   => '<path d="M14 6l4 4M3 21l9-9M12.5 4.5l4-1.5 4.5 4.5-1.5 4-3 0-4-4z"/>',
 		'brush'    => '<path d="M14.5 4.5l5 5L11 18l-5-5z"/><path d="M6 13c-2 0-3 1.5-3 3.2 0 1.6-.5 2.6-1 3.3 3 .2 6.2-.6 7-3.5"/>',
 		'window'   => '<rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/>',
+		'food'     => '<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10"/><path d="M17 3c-2 1.5-3 4-3 7h3v11"/>', // 1.7.5 restaurants
+		'coal'     => '<path d="M3 19h18"/><path d="M5 19l2.5-5 3 1.5L13 10l3.5 3 2.5 6"/><path d="M12 4c1.5 1.5 1.5 3 0 4.5"/>', // 1.7.5 coal yard
+		'rug'      => '<rect x="5" y="4" width="14" height="16" rx="1"/><path d="M8 7h8v10H8zM5 4v-1M9 4v-1M13 4v-1M17 4v-1M7 20v1M11 20v1M15 20v1M19 20v1"/>', // 1.7.5 carpet
 		'sofa'     => '<path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2zM5 18v2M19 18v2"/>',
 		'car'      => '<path d="M5 16h14v-4l-2-5H7l-2 5z"/><path d="M3 12h18M5 16v3M19 16v3"/><circle cx="8" cy="13.5" r=".8"/><circle cx="16" cy="13.5" r=".8"/>',
 		'tyre'     => '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/>',

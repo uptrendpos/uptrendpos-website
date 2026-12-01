@@ -1363,5 +1363,70 @@
   "sec": "vape shop software, pan shop billing software, vape shop POS Pakistan",
   "builder": "build_vape.py",
   "images": "gen_vape.py"
+ },
+ {
+  "n": "restaurant-pos-software",
+  "src": "pages/website_restaurant_v1.html",
+  "url": "/industries/restaurant-pos-software/",
+  "stage": "restaurant",
+  "stage_items": [
+   [
+    "Wrong order in the kitchen",
+    "printer",
+    "b",
+    "Kitchen slip",
+    "Every item, size and note",
+    "KOT"
+   ],
+   [
+    "Tables mixed up",
+    "pin",
+    "g",
+    "Table number",
+    "On every dine-in order",
+    "Tables"
+   ],
+   [
+    "Prices only on the wall",
+    "layers",
+    "y",
+    "Menu with sizes",
+    "Fixed price for each choice",
+    "Menu"
+   ],
+   [
+    "Cash short at night",
+    "clock",
+    "y",
+    "Cash session",
+    "Each shift closes its drawer",
+    "Cash"
+   ],
+   [
+    "Raw stock goes missing",
+    "box",
+    "t",
+    "Raw stock",
+    "Kg, litre and wastage",
+    "Stock"
+   ],
+   [
+    "Load-shedding stops billing",
+    "offline",
+    "t",
+    "Bills keep running",
+    "Sync when back online",
+    "Offline"
+   ]
+  ],
+  "cap": "",
+  "label": "",
+  "upd": true,
+  "title": "Restaurant POS Software in Pakistan | UpTrendPos",
+  "desc": "Restaurant POS software for Pakistani restaurants, fast food and bakeries: table number on orders, kitchen slips, menu sizes and deals, and fast bills.",
+  "kw": "restaurant POS software",
+  "sec": "restaurant billing software, fast food POS software, restaurant software Pakistan",
+  "builder": "build_restaurant.py",
+  "images": "gen_restaurant.py"
  }
 ]

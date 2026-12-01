@@ -132,6 +132,15 @@
    "line": "Flavours and sizes as variants"
   },
   {
+   "slug": "restaurant-pos-software",
+   "name": "Restaurant, Fast Food & Bakery",
+   "audience": "Restaurant, fast food, cafe and bakery owners",
+   "group": "daily",
+   "icon": "food",
+   "line": "Table numbers and kitchen slips",
+   "short": "Restaurant & Fast Food"
+  },
+  {
    "slug": "pharmacy-pos-software",
    "name": "Pharmacy & Medical Store",
    "audience": "Pharmacy and medical store owners",
@@ -335,6 +344,23 @@
    "icon": "car",
    "line": "Chassis, warranty and qist",
    "short": "Vehicle Showroom"
+  },
+  {
+   "slug": "coal-yard-software",
+   "name": "Coal Yard",
+   "audience": "Coal yard and coal depot owners",
+   "group": "hardware",
+   "icon": "coal",
+   "line": "Sell by ton, maund and bag"
+  },
+  {
+   "slug": "carpet-shop-pos-software",
+   "name": "Carpet, Rug & Flooring",
+   "audience": "Carpet, rug and flooring shop owners",
+   "group": "hardware",
+   "icon": "rug",
+   "line": "Square feet, sizes and fitting",
+   "short": "Carpet & Flooring"
   },
   {
    "slug": "toy-shop-pos-software",

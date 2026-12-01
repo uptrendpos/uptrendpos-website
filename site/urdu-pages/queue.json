@@ -251,18 +251,39 @@
  },
  {
   "order": 41,
+  "slug": "restaurant-pos-software",
+  "kind": "type",
+  "status": "queued",
+  "note": "added 1 Dec 2026 (new business type)"
+ },
+ {
+  "order": 42,
+  "slug": "coal-yard-software",
+  "kind": "type",
+  "status": "queued",
+  "note": "added 1 Dec 2026 (new business type)"
+ },
+ {
+  "order": 43,
+  "slug": "carpet-shop-pos-software",
+  "kind": "type",
+  "status": "queued",
+  "note": "added 1 Dec 2026 (new business type)"
+ },
+ {
+  "order": 44,
   "slug": "privacy-policy",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 42,
+  "order": 45,
   "slug": "terms-and-conditions",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 43,
+  "order": 46,
   "slug": "one-time-license-terms",
   "kind": "core",
   "status": "queued",

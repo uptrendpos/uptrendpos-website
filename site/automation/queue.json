@@ -334,5 +334,35 @@
   ],
   "status": "published",
   "published": "2026-11-26"
+ },
+ {
+  "order": 22,
+  "slug": "coal-yard-software",
+  "name": "Coal Yard",
+  "focus": "coal yard software",
+  "catalog": "0",
+  "specials": "Sell coal by the ton, maund, kg, bag, truck or trolley (UOM, stock shown in ton); quality lab values on each coal item (GCV kcal/kg and basis, ash, moisture, sulphur, volatile matter, fixed carbon, lab report no); lot / shipment no, vessel, mine / source, port / route and GD import doc no for imported coal; coal rank, origin, size and best use (brick kiln, industry, home) on the item; bag weight and packing; supplier / importer ledger; udhaar for brick kilns and factories; A4 invoice and quotation for bulk buyers; Coming soon only: weighbridge ticket per truck (gross / tare / net), moisture deduction, freight. No serial or warranty. Root key 2 letters 'cy'. Use the meat page (kg units) and glass page (quotations) as patterns.",
+  "related": [
+   "hardware-store-pos-software",
+   "fertilizer-shop-pos-software",
+   "glass-shop-pos-software",
+   "tyre-shop-pos-software"
+  ],
+  "status": "queued"
+ },
+ {
+  "order": 23,
+  "slug": "carpet-shop-pos-software",
+  "name": "Carpet, Rug & Flooring",
+  "focus": "carpet shop POS software",
+  "catalog": "0",
+  "specials": "Sell carpet and flooring by the square foot or metre (roll cut and wall-to-wall) and rugs by the piece; rug sizes and designs / colours as variants with the variant generator; quotation first: measure the room, send an A4 quotation on WhatsApp, convert to a sale in one tap; fitting charge added on the bill as a service line (write 'fitting charge', never 'installation charge'); advance on the order and udhaar on the customer ledger; returns keep the same invoice number. No serial or warranty, no catalog count. Root key 2 letters 'cp'. Use the glass page (quotations) and the clothing page (variants) as patterns.",
+  "related": [
+   "furniture-shop-pos-software",
+   "hardware-store-pos-software",
+   "paint-store-pos-software",
+   "glass-shop-pos-software"
+  ],
+  "status": "queued"
  }
 ]
