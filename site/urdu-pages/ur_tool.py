@@ -30,7 +30,7 @@ URDU = re.compile(r'[؀-ۿ]')
 RUN = re.compile(r'(?<![A-Za-z0-9.@])(?:Rs\s)?[A-Za-z0-9][A-Za-z0-9.,+%:/@-]*(?:\s[A-Za-z0-9][A-Za-z0-9.,+%:/@-]*)*')
 ALLOW = {'UpTrendPos', 'POS', 'FBR', 'QR', 'IMEI', 'KOT', 'PRA', 'SRB', 'GCV', 'GD', 'CCTV', 'LED', 'USB', 'Type-C', 'NTN', 'STRN', 'API', 'PDF', 'CSV',
          'Excel', 'Rs', 'EV', 'EVs', 'ID', 'PIN', 'SMS', 'OTP', 'HTTPS', 'PECA', 'Tier-1', 'Tier', 'GPS', 'UPS', 'AC', 'DC', 'LCD',
-         'Enterprise', 'Basic', 'Pro', 'Premium', 'Custom', 'Enterprise+', 'A4', 'mm', 'kg', 'KG', 'ft', 'IMEIs', 'HD', 'WiFi', 'Wi-Fi', 'SKU', 'GST', 'Mac', 'iPhone', 'iPad'}
+         'Enterprise', 'Basic', 'Pro', 'Pro+', 'Premium', 'Custom', 'Enterprise+', 'A4', 'mm', 'kg', 'KG', 'ft', 'IMEIs', 'HD', 'WiFi', 'Wi-Fi', 'SKU', 'GST', 'Mac', 'iPhone', 'iPad'}
 FORBID = ['FBR approved', 'FBR-approved', 'certified', 'AGR',
           'free plan', 'iOS app', 'ElOERP', 'EloERP', 'customers trust us', 'منظور شدہ', 'سرٹیفائیڈ',
           'مفت پلان', 'آئی او ایس ایپ']
@@ -341,7 +341,8 @@ def cmd_check(en, ur):
     if ur_chars < 0.85 * (ur_chars + lat):
         errs.append('page is not mostly Urdu (%d Urdu letters, %d Latin)' % (ur_chars, lat))
     for f in FORBID:
-        if f.lower() in raw.lower():
+        # whole-word match (2 Dec 2026): 'AGR' must not fire on English attribute values like data-biz="agri"
+        if re.search(r'(?<![A-Za-z])' + re.escape(f) + r'(?![A-Za-z])', raw, re.I):
             errs.append('forbidden phrase: %s' % f)
     m = FEE_AMOUNT.search(raw)
     if m:

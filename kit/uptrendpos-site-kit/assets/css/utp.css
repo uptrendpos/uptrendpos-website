@@ -1421,6 +1421,9 @@ body.utp-ur-mode em.utn-new,.utp-urdu em.utn-new{text-transform:none;letter-spac
 .utp .utp-fx-card[hidden],.utp .utp-fx-group[hidden]{display:none!important}
 .utp .utp-fx-card.is-in{opacity:1;transform:none}
 @media (max-width:760px){.utp .utp-fx-chip{padding:9px 14px;font-size:13px}.utp .utp-fx-picker{padding-top:36px}}
+/* 1.7.9: Urdu features page - Nastaleeq needs a bigger size on the filter chips */
+.utp.utp-urdu .utp-fx-chip{font-family:'Jameel Noori Nastaleeq','Poppins',system-ui,sans-serif;font-size:16px;line-height:1.6;padding:8px 18px}
+@media (max-width:760px){.utp.utp-urdu .utp-fx-chip{font-size:15px;padding:6px 14px}}
 .utp.utp-fx .utp-jump ul{flex-wrap:wrap;justify-content:center;overflow:visible}
 @media (max-width:760px){.utp.utp-fx .utp-jump ul{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
 /* 1.7.8: six top links (Features added) - keep one line, burger a little earlier */
