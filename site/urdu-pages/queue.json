@@ -304,5 +304,12 @@
   "kind": "core",
   "status": "queued",
   "note": "added 30 Nov 2026 (one-time license terms page)"
+ },
+ {
+  "order": 49,
+  "slug": "delete-account",
+  "kind": "core",
+  "status": "queued",
+  "note": "added 3 Dec 2026 (account deletion page, Google Play data-deletion URL)"
  }
 ]
