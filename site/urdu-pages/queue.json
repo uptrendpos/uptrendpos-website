@@ -36,8 +36,10 @@
   "order": 5,
   "slug": "pos-software-features",
   "kind": "core",
-  "status": "queued",
-  "note": "2 Dec 2026: Urdu twin of the new features page (live 2 Dec). Keep the business filter chips (data-fx keys stay English)."
+  "status": "published",
+  "note": "2 Dec 2026: Urdu twin of the new features page (live 2 Dec). Keep the business filter chips (data-fx keys stay English).",
+  "published": "2026-12-02",
+  "url": "https://uptrendpos.com/ur/pos-software-features/"
  },
  {
   "order": 6,
