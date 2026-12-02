@@ -423,7 +423,7 @@ function utpk_footer_html() {
 	$f .= '</ul><p class="uf-note">Support in Urdu and English on WhatsApp, phone and email.</p></div></div>';
 
 	$f .= '<div class="uf-bottom"><p>&copy; <span data-utp-year>' . esc_html( gmdate( 'Y' ) ) . '</span> UpTrendPos. All rights reserved. Made in Sahiwal, Pakistan.</p><ul class="uf-legal">';
-	$f .= '<li><a href="' . utpk_u( '/privacy-policy/' ) . '">Privacy Policy</a></li><li><a href="' . utpk_u( '/terms-and-conditions/' ) . '">Terms &amp; Conditions</a></li>' . ( utpk_is_live( 'one-time-license-terms' ) ? '<li><a href="' . utpk_u( '/one-time-license-terms/' ) . '">License Terms</a></li>' : '' ) . '<li><a href="' . utpk_u( '/support/' ) . '">Support</a></li>';
+	$f .= '<li><a href="' . utpk_u( '/privacy-policy/' ) . '">Privacy Policy</a></li><li><a href="' . utpk_u( '/terms-and-conditions/' ) . '">Terms &amp; Conditions</a></li>' . ( utpk_is_live( 'one-time-license-terms' ) ? '<li><a href="' . utpk_u( '/one-time-license-terms/' ) . '">License Terms</a></li>' : '' ) . ( utpk_is_live( 'delete-account' ) ? '<li><a href="' . utpk_u( '/delete-account/' ) . '">Delete Account</a></li>' : '' ) . '<li><a href="' . utpk_u( '/support/' ) . '">Support</a></li>';
 	$blog = (int) get_option( 'page_for_posts' );
 	if ( $blog && 'publish' === get_post_status( $blog ) ) {
 		$f .= '<li><a href="' . esc_url( get_permalink( $blog ) ) . '">Blog</a></li>';

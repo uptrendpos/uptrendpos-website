@@ -293,6 +293,7 @@ function utpk_ur_map() {
 		'>Privacy Policy<'                                     => '>پرائیویسی پالیسی<',
 		'>Terms &amp; Conditions<'                             => '>شرائط و ضوابط<',
 		'>License Terms<'                                      => '>لائسنس کی شرائط<',
+		'>Delete Account<'                                     => '>اکاؤنٹ ڈیلیٹ کریں<',
 		'>Support<'                                            => '>سپورٹ<',
 		'>Blog<'                                               => '>بلاگ<',
 	);
