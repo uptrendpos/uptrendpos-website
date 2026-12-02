@@ -395,6 +395,15 @@
    "short": "Stationery & Books"
   },
   {
+   "slug": "printing-studio-pos-software",
+   "name": "Printing & Photo Studio",
+   "audience": "Printing press, photo studio and custom print shop owners",
+   "group": "gifts",
+   "icon": "print",
+   "line": "Print jobs, photos and custom orders",
+   "short": "Printing Studio"
+  },
+  {
    "slug": "fertilizer-shop-pos-software",
    "name": "Agri Inputs (Seed, Fertilizer & Pesticides)",
    "audience": "Seed, fertilizer and pesticide dealers",

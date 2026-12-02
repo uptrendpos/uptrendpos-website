@@ -281,18 +281,25 @@
  },
  {
   "order": 45,
+  "slug": "printing-studio-pos-software",
+  "kind": "type",
+  "status": "queued",
+  "note": "added 2 Dec 2026 (new business type); only after the English page is live"
+ },
+ {
+  "order": 46,
   "slug": "privacy-policy",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 46,
+  "order": 47,
   "slug": "terms-and-conditions",
   "kind": "core",
   "status": "queued"
  },
  {
-  "order": 47,
+  "order": 48,
   "slug": "one-time-license-terms",
   "kind": "core",
   "status": "queued",

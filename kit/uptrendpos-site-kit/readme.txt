@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.7.9
+Version: 1.8.0
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.8.0 (2 Dec 2026) =
+* New business type: Printing & Photo Studio (registry + printer icon).
+
 = 1.7.9 (2 Dec 2026) =
 * Urdu features page: filter chips use Jameel Noori Nastaleeq at 15-16px.
 

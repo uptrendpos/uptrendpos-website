@@ -378,6 +378,21 @@
  },
  {
   "order": 25,
+  "slug": "printing-studio-pos-software",
+  "name": "Printing & Photo Studio",
+  "focus": "printing press software",
+  "catalog": "0",
+  "specials": "New business type (Abdul, 2 Dec 2026; app v1.2.8 'Printing Studio'). Write ONLY what FACTS 'Printing & Photo Studio' says. Product fields in 4 groups the owner switches on in Product Fields (each field can show on Add Product and on the counter): Printing (print product, print method, paper / media, page size, print colour, sides, lamination, minimum order in pieces); Photo Studio (studio service, photo print size, album type, delivered as); Custom Order / Job Card (name or text to print, font / writing style, size width x height, quantity in pieces, photo / design received by, design, design approval, delivery method, delivery address / city); Gift & Decor Item (item type, material, size, colour, finish, light / power, personalization, occasion, packing, article / design no). Business tools in the drawer: Appointments (book time slots for photo shoots and assign staff) and Job Cards (track each custom order with its status). Plus every-plan basics: quotations, advance and udhaar on the customer ledger, WhatsApp bill and order slip, PO/GRN for paper, ink and blanks (mugs, frames, shields), reports. No catalog count (0). No online design tool, no web-to-print or customer upload portal, no machine (printer) integration: do not claim them; anything not in FACTS goes only with the Coming soon tag. Root key 2 letters 'ps'. Patterns: tailor page (orders with status, slips), restaurant page (fields per group, newest hand-built pattern), stationery page (same group).",
+  "related": [
+   "stationery-shop-pos-software",
+   "toy-shop-pos-software",
+   "tailor-shop-pos-software",
+   "mobile-shop-pos-software"
+  ],
+  "status": "queued"
+ },
+ {
+  "order": 26,
   "slug": "meat-shop-pos-software",
   "name": "Poultry, Meat & Seafood",
   "focus": "meat shop POS software",
@@ -388,7 +403,7 @@
   "status": "queued"
  },
  {
-  "order": 26,
+  "order": 27,
   "slug": "fertilizer-shop-pos-software",
   "name": "Agri Inputs (Seed, Fertilizer & Pesticides)",
   "focus": "fertilizer shop POS software",
@@ -399,7 +414,7 @@
   "status": "queued"
  },
  {
-  "order": 27,
+  "order": 28,
   "slug": "hardware-store-pos-software",
   "name": "Hardware, Sanitary & Building Material",
   "focus": "hardware store POS software",
@@ -410,7 +425,7 @@
   "status": "queued"
  },
  {
-  "order": 28,
+  "order": 29,
   "slug": "furniture-shop-pos-software",
   "name": "Furniture Shop",
   "focus": "furniture shop POS software",

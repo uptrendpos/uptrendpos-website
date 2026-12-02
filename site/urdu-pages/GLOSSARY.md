@@ -78,7 +78,7 @@ Electronics, Appliances & CCTV = الیکٹرونکس، ہوم اپلائنسز 
 Hardware, Sanitary & Building Material = ہارڈویئر، سینیٹری اور بلڈنگ میٹریل · Paint Store = پینٹ اسٹور · Glass & Aluminium = گلاس اور ایلومینیم شاپ · Furniture Shop = فرنیچر شاپ · Auto Spare Parts = آٹو اسپیئر پارٹس · Tyre Shop = ٹائر شاپ · Vehicle Showroom = وہیکل شوروم
 Toys & Gift Shop = کھلونے اور گفٹ شاپ · Sports Goods = اسپورٹس کا سامان · Stationery & Book Shop = اسٹیشنری اور بک شاپ
 Agri Inputs (Seed, Fertilizer & Pesticides) = بیج، کھاد اور زرعی ادویات · Veterinary Store = ویٹرنری میڈیکل اسٹور
-Restaurant, Fast Food & Bakery = ریسٹورنٹ، فاسٹ فوڈ اور بیکری · Coal Yard = کوئلہ ڈپو (کول یارڈ) · Carpet, Rug & Flooring = قالین، رگ اور فلورنگ شاپ
+Restaurant, Fast Food & Bakery = ریسٹورنٹ، فاسٹ فوڈ اور بیکری · Coal Yard = کوئلہ ڈپو (کول یارڈ) · Carpet, Rug & Flooring = قالین، رگ اور فلورنگ شاپ · Printing & Photo Studio = پرنٹنگ اور فوٹو اسٹوڈیو
 (1 Dec 2026: when a new type gets its Urdu twin, also add it by hand to /ur/ and /ur/industries/ lists - a person does this, not the daily run.)
 
 ## SEO in Urdu
