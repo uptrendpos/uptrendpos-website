@@ -1,0 +1,696 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "p",
+   "en": "About us",
+   "ur": "ہمارے بارے میں"
+  },
+  {
+   "id": "u1",
+   "tag": "h1",
+   "en": "About UpTrendPos: POS software made in [[s1]]Pakistan.[[/s1]]",
+   "ur": "UpTrendPos کے بارے میں: [[s1]]پاکستان[[/s1]] میں بنا POS سافٹ ویئر۔"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "UpTrendPos is POS and accounting software for Pakistani shops. We build it in Sahiwal for real counters: fast billing, clear udhaar, stock you can trust, and FBR invoices, even when the internet or light goes off.",
+   "ur": "UpTrendPos پاکستانی دکانوں کے لیے POS اور اکاؤنٹنگ سافٹ ویئر ہے۔ ہم اسے ساہیوال میں اصل کاؤنٹرز کے لیے بناتے ہیں: تیز بلنگ، صاف ادھار، قابلِ بھروسہ اسٹاک اور FBR انوائس، چاہے انٹرنیٹ یا بجلی چلی جائے۔"
+  },
+  {
+   "id": "u3",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]] [[s3]] Talk to our team [[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]] [[s3]] ہماری ٹیم سے بات کریں [[/a2]]"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "Built in Sahiwal · Support in Urdu and English",
+   "ur": "ساہیوال میں بنا · اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u5",
+   "tag": "li",
+   "en": "Built in Sahiwal, Punjab",
+   "ur": "ساہیوال، پنجاب میں بنا"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Works without internet",
+   "ur": "انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "FBR-ready invoices",
+   "ur": "FBR ریڈی انوائس"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]30+ Business Types",
+   "ur": "[[s1]][[s2]][[/s1]]30+ کاروبار کی اقسام"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Windows, Android & Web",
+   "ur": "[[s1]][[s2]][[/s1]]ونڈوز، اینڈرائیڈ اور ویب"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]17,000+ Medicines Ready for Pharmacies",
+   "ur": "[[s1]][[s2]][[/s1]]فارمیسی کے لیے 17,000+ ادویات تیار"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]One Account on Every Device",
+   "ur": "[[s1]][[s2]][[/s1]]ہر ڈیوائس پر ایک ہی اکاؤنٹ"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Support in Urdu & English",
+   "ur": "[[s1]][[s2]][[/s1]]اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Free Updates",
+   "ur": "[[s1]][[s2]][[/s1]]مفت اپڈیٹس"
+  },
+  {
+   "id": "u14",
+   "tag": "span",
+   "en": "Our story",
+   "ur": "ہماری کہانی"
+  },
+  {
+   "id": "u15",
+   "tag": "h2",
+   "en": "Why we built UpTrendPos",
+   "ur": "ہم نے UpTrendPos کیوں بنایا"
+  },
+  {
+   "id": "u16",
+   "tag": "p",
+   "en": "Many shops in Pakistan still write sales in a register. Others pay for software that stops working when the internet goes off. Udhaar gets lost, stock runs out without warning, and the owner never knows the real profit.",
+   "ur": "پاکستان میں بہت سی دکانیں آج بھی فروخت رجسٹر میں لکھتی ہیں۔ کچھ ایسے سافٹ ویئر کے پیسے دیتی ہیں جو انٹرنیٹ جاتے ہی بند ہو جاتا ہے۔ ادھار کا حساب گم ہو جاتا ہے، اسٹاک بغیر بتائے ختم ہو جاتا ہے، اور مالک کو اصل منافع کبھی پتا نہیں چلتا۔"
+  },
+  {
+   "id": "u17",
+   "tag": "p",
+   "en": "We started UpTrendPos to fix these daily problems. Our team in Sahiwal, Punjab builds, tests and supports the software ourselves. Every feature starts from a real shop: how they sell by pack and piece, how they give udhaar, and how they deal with load-shedding.",
+   "ur": "ہم نے روزانہ کے یہی مسئلے حل کرنے کے لیے UpTrendPos شروع کیا۔ ساہیوال، پنجاب میں ہماری ٹیم یہ سافٹ ویئر خود بناتی، ٹیسٹ کرتی اور سپورٹ کرتی ہے۔ ہر فیچر ایک اصل دکان سے شروع ہوتا ہے: وہ پیک اور پیس میں کیسے بیچتے ہیں، ادھار کیسے دیتے ہیں، اور لوڈشیڈنگ سے کیسے نمٹتے ہیں۔"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "Made for Pakistani shops, not copied from a foreign product",
+   "ur": "پاکستانی دکانوں کے لیے بنا، کسی غیر ملکی پروڈکٹ کی نقل نہیں"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "Built and supported by one local team",
+   "ur": "ایک ہی مقامی ٹیم بناتی اور سپورٹ کرتی ہے"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "New features come from what shop owners ask for",
+   "ur": "نئے فیچرز وہی آتے ہیں جو دکاندار مانگتے ہیں"
+  },
+  {
+   "id": "u21",
+   "tag": "span",
+   "en": "Mission and vision",
+   "ur": "مشن اور وژن"
+  },
+  {
+   "id": "u22",
+   "tag": "h2",
+   "en": "What we stand for",
+   "ur": "ہمارا مقصد"
+  },
+  {
+   "id": "u23",
+   "tag": "h3",
+   "en": "Our mission",
+   "ur": "ہمارا مشن"
+  },
+  {
+   "id": "u24",
+   "tag": "p",
+   "en": "Give every Pakistani shop simple software that keeps billing, stock and accounts in order, with or without internet, and with real people to help on WhatsApp.",
+   "ur": "ہر پاکستانی دکان کو ایسا آسان سافٹ ویئر دینا جو بلنگ، اسٹاک اور حسابات ٹھیک رکھے، انٹرنیٹ ہو یا نہ ہو، اور واٹس ایپ پر مدد کے لیے اصل لوگ موجود ہوں۔"
+  },
+  {
+   "id": "u25",
+   "tag": "h3",
+   "en": "Our vision",
+   "ur": "ہمارا وژن"
+  },
+  {
+   "id": "u26",
+   "tag": "p",
+   "en": "A Pakistan where small and growing shops run on clean digital records, know their real profit every day, and are ready for FBR rules without stress.",
+   "ur": "ایسا پاکستان جہاں چھوٹی اور بڑھتی ہوئی دکانیں صاف ڈیجیٹل ریکارڈ پر چلیں، ہر دن اپنا اصل منافع جانیں، اور بغیر پریشانی کے FBR کے قواعد کے لیے تیار ہوں۔"
+  },
+  {
+   "id": "u27",
+   "tag": "span",
+   "en": "What makes us different",
+   "ur": "ہمیں کیا چیز مختلف بناتی ہے"
+  },
+  {
+   "id": "u28",
+   "tag": "h2",
+   "en": "Why shops choose UpTrendPos",
+   "ur": "دکاندار UpTrendPos کیوں چنتے ہیں"
+  },
+  {
+   "id": "u29",
+   "tag": "p",
+   "en": "Every feature is built around the problems shop owners in Pakistan face every day.",
+   "ur": "ہر فیچر ان مسئلوں کے گرد بنا ہے جن کا سامنا پاکستان کے دکاندار ہر روز کرتے ہیں۔"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Works without internet",
+   "ur": "انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Billing keeps running during load-shedding. Sales sync to your account when the internet is back.",
+   "ur": "لوڈشیڈنگ میں بھی بلنگ چلتی رہتی ہے۔ انٹرنیٹ واپس آنے پر فروخت آپ کے اکاؤنٹ میں سنک ہو جاتی ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "h3",
+   "en": "Udhaar khata built in",
+   "ur": "ادھار کھاتہ ساتھ موجود"
+  },
+  {
+   "id": "u33",
+   "tag": "p",
+   "en": "Every credit sale goes into the customer's ledger. See who owes you money in one tap.",
+   "ur": "ہر ادھار فروخت گاہک کے کھاتے میں چلی جاتی ہے۔ ایک ٹیپ میں دیکھیں کس نے آپ کے پیسے دینے ہیں۔"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "FBR-ready invoices",
+   "ur": "FBR ریڈی انوائس"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Registered shops add their FBR POS ID once. Bills then carry the FBR invoice number and QR code.",
+   "ur": "FBR میں رجسٹرڈ دکانیں اپنی FBR POS ID ایک بار ڈالتی ہیں۔ اس کے بعد بلوں پر FBR انوائس نمبر اور QR کوڈ آتا ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "h3",
+   "en": "Ready setup for your shop",
+   "ur": "آپ کی دکان کے لیے تیار سیٹ اپ"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "Choose from 30+ business types. Each one opens with the right fields, units and reports.",
+   "ur": "30+ کاروبار کی اقسام میں سے چنیں۔ ہر ایک صحیح فیلڈز، یونٹس اور رپورٹس کے ساتھ کھلتی ہے۔"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Accounts done for you",
+   "ur": "حسابات خود بخود"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Every sale, purchase and expense goes into your accounts on its own. Check profit any day.",
+   "ur": "ہر فروخت، خریداری اور خرچہ خود بخود آپ کے حسابات میں چلا جاتا ہے۔ کسی بھی دن منافع چیک کریں۔"
+  },
+  {
+   "id": "u40",
+   "tag": "h3",
+   "en": "Your data, only yours",
+   "ur": "آپ کا ڈیٹا، صرف آپ کا"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "Each shop's data is kept separate. Only the staff you allow can see it.",
+   "ur": "ہر دکان کا ڈیٹا الگ رکھا جاتا ہے۔ اسے صرف وہی عملہ دیکھ سکتا ہے جسے آپ اجازت دیں۔"
+  },
+  {
+   "id": "u42",
+   "tag": "span",
+   "en": "Who we build for",
+   "ur": "ہم کس کے لیے بناتے ہیں"
+  },
+  {
+   "id": "u43",
+   "tag": "h2",
+   "en": "Made for every kind of shop",
+   "ur": "ہر قسم کی دکان کے لیے بنا"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "From a small kiryana store to a pharmacy with three branches, the app opens with a setup made for your business.",
+   "ur": "چھوٹے کریانہ اسٹور سے لے کر تین برانچوں والی فارمیسی تک، ایپ آپ کے کاروبار کے لیے بنے سیٹ اپ کے ساتھ کھلتی ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "div",
+   "en": "[[a1]]Grocery & Kiryana Store[[/a1]] [[a2]]Pharmacy & Medical Store[[/a2]] [[a3]]Clothing & Garments[[/a3]] [[a4]]Shoes & Footwear[[/a4]] [[a5]]Tailoring & Boutique[[/a5]] [[a6]]Mobile, Computer & Printer Shop[[/a6]] [[a7]]Electronics, Appliances & CCTV[[/a7]] [[a8]]Solar Shop[[/a8]] [[a9]]Hardware & Sanitary[[/a9]] [[a10]]Cosmetics & Beauty Store[[/a10]] [[a11]]Auto Spare Parts[[/a11]] [[a12]]Baby & Diaper Store[[/a12]]",
+   "ur": "[[a1]]کریانہ اسٹور اور مارٹ[[/a1]] [[a2]]فارمیسی اور میڈیکل اسٹور[[/a2]] [[a3]]کپڑے اور گارمنٹس[[/a3]] [[a4]]جوتوں کی دکان[[/a4]] [[a5]]ٹیلر شاپ اور بوتیک[[/a5]] [[a6]]موبائل، کمپیوٹر اور پرنٹر شاپ[[/a6]] [[a7]]الیکٹرونکس، ہوم اپلائنسز اور CCTV[[/a7]] [[a8]]سولر شاپ[[/a8]] [[a9]]ہارڈویئر اور سینیٹری[[/a9]] [[a10]]کاسمیٹکس اور بیوٹی اسٹور[[/a10]] [[a11]]آٹو اسپیئر پارٹس[[/a11]] [[a12]]بے بی شاپ اور ڈائپر اسٹور[[/a12]]"
+  },
+  {
+   "id": "u46",
+   "tag": "p",
+   "en": "[[a1]]See all 30+ business types[[/a1]]",
+   "ur": "[[a1]]تمام 30+ کاروبار کی اقسام دیکھیں[[/a1]]"
+  },
+  {
+   "id": "u47",
+   "tag": "span",
+   "en": "Our team",
+   "ur": "ہماری ٹیم"
+  },
+  {
+   "id": "u48",
+   "tag": "h2",
+   "en": "The team behind UpTrendPos",
+   "ur": "UpTrendPos کے پیچھے ٹیم"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "One small team in Sahiwal plans, builds, tests and supports UpTrendPos, so you always talk to people who know it inside out.",
+   "ur": "ساہیوال میں ایک چھوٹی ٹیم UpTrendPos کی منصوبہ بندی کرتی، اسے بناتی، ٹیسٹ کرتی اور سپورٹ کرتی ہے، اس لیے آپ ہمیشہ ان لوگوں سے بات کرتے ہیں جو اسے اندر باہر سے جانتے ہیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Product and planning",
+   "ur": "پروڈکٹ اور منصوبہ بندی"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Decides what to build next, based on what shop owners tell us.",
+   "ur": "دکانداروں کی باتوں کی بنیاد پر طے کرتی ہے کہ آگے کیا بنانا ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "h3",
+   "en": "App development",
+   "ur": "ایپ ڈیولپمنٹ"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "Builds and tests the Windows, Android and web apps before every update.",
+   "ur": "ہر اپڈیٹ سے پہلے ونڈوز، اینڈرائیڈ اور ویب ایپس بناتی اور ٹیسٹ کرتی ہے۔"
+  },
+  {
+   "id": "u54",
+   "tag": "h3",
+   "en": "Setup and support",
+   "ur": "سیٹ اپ اور سپورٹ"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Loads your products, connects printers, trains your staff and answers on WhatsApp.",
+   "ur": "آپ کی پروڈکٹس ڈالتی ہے، پرنٹر جوڑتی ہے، آپ کے عملے کو ٹریننگ دیتی ہے اور واٹس ایپ پر جواب دیتی ہے۔"
+  },
+  {
+   "id": "u56",
+   "tag": "h3",
+   "en": "Sales and partners",
+   "ur": "سیلز اور پارٹنرز"
+  },
+  {
+   "id": "u57",
+   "tag": "p",
+   "en": "Gives free demos and works with partners who bring new shops to us.",
+   "ur": "مفت ڈیمو دیتی ہے اور ان پارٹنرز کے ساتھ کام کرتی ہے جو نئی دکانیں ہمارے پاس لاتے ہیں۔"
+  },
+  {
+   "id": "u58",
+   "tag": "span",
+   "en": "How we support you",
+   "ur": "ہم آپ کی مدد کیسے کرتے ہیں"
+  },
+  {
+   "id": "u59",
+   "tag": "h2",
+   "en": "From demo to daily use, we are with you",
+   "ur": "ڈیمو سے روزانہ کے استعمال تک، ہم آپ کے ساتھ ہیں"
+  },
+  {
+   "id": "u60",
+   "tag": "p",
+   "en": "Support is in Urdu or English, by WhatsApp, phone or email.",
+   "ur": "سپورٹ اردو یا انگریزی میں ہے، واٹس ایپ، فون یا ای میل پر۔"
+  },
+  {
+   "id": "u61",
+   "tag": "h3",
+   "en": "Free demo",
+   "ur": "مفت ڈیمو"
+  },
+  {
+   "id": "u62",
+   "tag": "p",
+   "en": "See UpTrendPos working with your type of shop before you decide.",
+   "ur": "فیصلہ کرنے سے پہلے UpTrendPos کو اپنی قسم کی دکان کے ساتھ چلتا ہوا دیکھیں۔"
+  },
+  {
+   "id": "u63",
+   "tag": "h3",
+   "en": "Setup help",
+   "ur": "سیٹ اپ میں مدد"
+  },
+  {
+   "id": "u64",
+   "tag": "p",
+   "en": "We help you add products, connect your scanner and printer, and set up branches.",
+   "ur": "ہم پروڈکٹس ڈالنے، اسکینر اور پرنٹر جوڑنے، اور برانچیں سیٹ کرنے میں آپ کی مدد کرتے ہیں۔"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "Staff training",
+   "ur": "عملے کی ٹریننگ"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Your staff learn billing, returns and udhaar in a short session.",
+   "ur": "آپ کا عملہ ایک مختصر سیشن میں بلنگ، واپسی اور ادھار سیکھ لیتا ہے۔"
+  },
+  {
+   "id": "u67",
+   "tag": "h3",
+   "en": "Ongoing help",
+   "ur": "مسلسل مدد"
+  },
+  {
+   "id": "u68",
+   "tag": "p",
+   "en": "Message us on WhatsApp any time you are stuck. Updates are free.",
+   "ur": "جب بھی کہیں اٹکیں، ہمیں واٹس ایپ پر میسج کریں۔ اپڈیٹس مفت ہیں۔"
+  },
+  {
+   "id": "u69",
+   "tag": "span",
+   "en": "Our customers",
+   "ur": "ہمارے گاہک"
+  },
+  {
+   "id": "u70",
+   "tag": "h2",
+   "en": "Shops that trust us",
+   "ur": "دکانیں جو ہم پر بھروسہ کرتی ہیں"
+  },
+  {
+   "id": "u71",
+   "tag": "p",
+   "en": "Real shops use our software every day for billing, stock and udhaar.",
+   "ur": "اصل دکانیں ہر روز بلنگ، اسٹاک اور ادھار کے لیے ہمارا سافٹ ویئر استعمال کرتی ہیں۔"
+  },
+  {
+   "id": "u72",
+   "tag": "span",
+   "en": "Visit or call us",
+   "ur": "ہمارے پاس آئیں یا کال کریں"
+  },
+  {
+   "id": "u73",
+   "tag": "h2",
+   "en": "Our office in Sahiwal",
+   "ur": "ساہیوال میں ہمارا دفتر"
+  },
+  {
+   "id": "u74",
+   "tag": "p",
+   "en": "House No 193/A, Umer Block, Shadab Town, Sahiwal 57000, Punjab, Pakistan",
+   "ur": "مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال 57000, پنجاب، پاکستان"
+  },
+  {
+   "id": "u75",
+   "tag": "p",
+   "en": "Call or WhatsApp: [[a1]]0319 2223292[[/a1]] or [[a2]]0315 1777384[[/a2]] · Email: [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "کال یا واٹس ایپ: [[a1]]0319 2223292[[/a1]] یا [[a2]]0315 1777384[[/a2]] · ای میل: [[a3]]sales@uptrendpos.com[[/a3]]"
+  },
+  {
+   "id": "u76",
+   "tag": "p",
+   "en": "[[a1]]Get directions on Google Maps[[/a1]]",
+   "ur": "[[a1]]گوگل میپس پر راستہ دیکھیں[[/a1]]"
+  },
+  {
+   "id": "u77",
+   "tag": "div",
+   "en": "[[a1]]Contact us[[/a1]] [[s2]]Free demo and setup questions[[/s2]]",
+   "ur": "[[a1]]رابطہ کریں[[/a1]] [[s2]]مفت ڈیمو اور سیٹ اپ کے سوالات[[/s2]]"
+  },
+  {
+   "id": "u78",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u79",
+   "tag": "h2",
+   "en": "Questions about UpTrendPos",
+   "ur": "UpTrendPos کے بارے میں سوالات"
+  },
+  {
+   "id": "u80",
+   "tag": "summary",
+   "en": "Who makes UpTrendPos?",
+   "ur": "UpTrendPos کون بناتا ہے؟"
+  },
+  {
+   "id": "u81",
+   "tag": "p",
+   "en": "UpTrendPos is made by its own team in Sahiwal, Punjab. The same team plans, builds, tests and supports the software, so when you call or message us you talk to people who know exactly how it works and why each feature is there.",
+   "ur": "UpTrendPos ساہیوال، پنجاب میں اس کی اپنی ٹیم بناتی ہے۔ یہی ٹیم سافٹ ویئر کی منصوبہ بندی کرتی، اسے بناتی، ٹیسٹ کرتی اور سپورٹ کرتی ہے، اس لیے جب آپ ہمیں کال یا میسج کرتے ہیں تو آپ ان لوگوں سے بات کرتے ہیں جو ٹھیک ٹھیک جانتے ہیں کہ یہ کیسے کام کرتا ہے اور ہر فیچر کیوں موجود ہے۔"
+  },
+  {
+   "id": "u82",
+   "tag": "summary",
+   "en": "Where is your office?",
+   "ur": "آپ کا دفتر کہاں ہے؟"
+  },
+  {
+   "id": "u83",
+   "tag": "p",
+   "en": "Our office is at House No 193/A, Umer Block, Shadab Town, Sahiwal 57000, Punjab, Pakistan. You can visit us, call us or message us on WhatsApp at 0319 2223292, or call 0315 1777384. We help shops in every city of Pakistan on WhatsApp, phone and email.",
+   "ur": "ہمارا دفتر مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال 57000, پنجاب، پاکستان میں ہے۔ آپ ہمارے پاس آ سکتے ہیں، کال کر سکتے ہیں یا واٹس ایپ پر میسج کر سکتے ہیں: 0319 2223292, یا 0315 1777384 پر کال کریں۔ ہم پاکستان کے ہر شہر کی دکانوں کی واٹس ایپ، فون اور ای میل پر مدد کرتے ہیں۔"
+  },
+  {
+   "id": "u84",
+   "tag": "summary",
+   "en": "Does UpTrendPos work without internet?",
+   "ur": "کیا UpTrendPos انٹرنیٹ کے بغیر چلتا ہے؟"
+  },
+  {
+   "id": "u85",
+   "tag": "p",
+   "en": "Yes. The Windows and Android apps keep billing offline during load-shedding or a weak signal. Every sale is saved on your device first and syncs to your account when the internet comes back, with no double entries. You need internet only for the first login.",
+   "ur": "جی ہاں۔ ونڈوز اور اینڈرائیڈ ایپس لوڈشیڈنگ یا کمزور سگنل میں بھی آف لائن بلنگ جاری رکھتی ہیں۔ ہر فروخت پہلے آپ کی ڈیوائس پر محفوظ ہوتی ہے اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتی ہے، بغیر کسی ڈبل انٹری کے۔ انٹرنیٹ صرف پہلی بار لاگ اِن کے لیے چاہیے۔"
+  },
+  {
+   "id": "u86",
+   "tag": "summary",
+   "en": "Is UpTrendPos integrated with FBR?",
+   "ur": "کیا UpTrendPos کی FBR کے ساتھ انٹیگریشن ہے؟"
+  },
+  {
+   "id": "u87",
+   "tag": "p",
+   "en": "Yes. Shops registered with FBR as Tier-1 retailers can add their FBR POS ID, and each bill then shows an FBR invoice number and QR code. See [[a1]]how FBR POS integration works[[/a1]] or the official [[a2]]FBR website[[/a2]].",
+   "ur": "جی ہاں۔ جو دکانیں FBR میں Tier-1 ریٹیلر کے طور پر رجسٹرڈ ہیں وہ اپنی FBR POS ID ڈال سکتی ہیں، اور پھر ہر بل پر FBR انوائس نمبر اور QR کوڈ آتا ہے۔ دیکھیں [[a1]]FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]] یا FBR کی سرکاری [[a2]]ویب سائٹ[[/a2]]۔"
+  },
+  {
+   "id": "u88",
+   "tag": "summary",
+   "en": "Which devices does it run on?",
+   "ur": "یہ کن ڈیوائسز پر چلتا ہے؟"
+  },
+  {
+   "id": "u89",
+   "tag": "p",
+   "en": "UpTrendPos runs on Windows computers, Android phones and tablets, and in any web browser, including on a Mac or iPhone. One account works on all your devices, so the owner can check sales from the phone while staff bill on the counter PC. See the [[a1]]download page[[/a1]].",
+   "ur": "UpTrendPos ونڈوز کمپیوٹرز، اینڈرائیڈ فونز اور ٹیبلٹس پر، اور کسی بھی ویب براؤزر میں چلتا ہے، Mac یا iPhone پر بھی۔ ایک اکاؤنٹ آپ کی تمام ڈیوائسز پر چلتا ہے، اس لیے مالک فون سے فروخت دیکھ سکتا ہے جبکہ عملہ کاؤنٹر کے کمپیوٹر پر بل بناتا ہے۔ [[a1]]ڈاؤن لوڈ کا صفحہ[[/a1]] دیکھیں۔"
+  },
+  {
+   "id": "u90",
+   "tag": "summary",
+   "en": "How can I try it?",
+   "ur": "میں اسے کیسے آزما سکتا ہوں؟"
+  },
+  {
+   "id": "u91",
+   "tag": "p",
+   "en": "Start a 7-day free trial at live.uptrendpos.com, or ask for a free demo on WhatsApp and we will show it working for your type of shop. Plans start at Rs 1,000 a month; see every plan on our [[a1]]pricing page[[/a1]].",
+   "ur": "live.uptrendpos.com پر 7 دن کی مفت آزمائش شروع کریں، یا واٹس ایپ پر مفت ڈیمو مانگیں اور ہم اسے آپ کی قسم کی دکان کے لیے چلا کر دکھائیں گے۔ پلان Rs 1,000 ماہانہ سے شروع ہوتے ہیں؛ تمام پلان ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u92",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]20 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لائیو ایپ سے ملا کر لکھا اور چیک کیا۔ آخری اپڈیٹ [[t2]]3 دسمبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u96",
+   "tag": "h2",
+   "en": "See it working in your own shop",
+   "ur": "اسے اپنی دکان میں چلتا ہوا دیکھیں"
+  },
+  {
+   "id": "u97",
+   "tag": "p",
+   "en": "Start free for 7 days, or message us and we will show you how it works for your business.",
+   "ur": "7 دن مفت شروع کریں، یا ہمیں میسج کریں اور ہم دکھائیں گے کہ یہ آپ کے کاروبار کے لیے کیسے کام کرتا ہے۔"
+  },
+  {
+   "id": "u98",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Explore features[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]فیچرز دیکھیں[[/a2]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "About UpTrendPos: POS Software Company in Pakistan",
+   "ur": "UpTrendPos کے بارے میں: پاکستان کی POS سافٹ ویئر کمپنی | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Meet UpTrendPos, the POS and accounting software team in Sahiwal. Built for Pakistani shops: offline billing, udhaar, stock and FBR invoices.",
+   "ur": "UpTrendPos سے ملیں، ساہیوال کی POS اور اکاؤنٹنگ سافٹ ویئر ٹیم۔ پاکستانی دکانوں کے لیے بنا: آف لائن بلنگ، ادھار، اسٹاک اور FBR انوائس۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "UpTrendPos, about UpTrendPos, POS software company in Pakistan, UpTrend POS",
+   "ur": "UpTrendPos کے بارے میں, پاکستان کی POS سافٹ ویئر کمپنی, ساہیوال POS سافٹ ویئر, UpTrendPos"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Built in Sahiwal, Help in Urdu and English, 30+ business types, Free updates, In-app notifications, Double-entry accounts.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد اس کے ٹولز۔ یہ دکان کے عام مسئلے اور ان کا حل دکھاتا ہے: ساہیوال میں بنا، اردو اور انگریزی میں مدد، 30+ کاروبار کی اقسام، مفت اپڈیٹس، ایپ میں نوٹیفکیشنز، ڈبل انٹری حسابات۔"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "UpTrendPos at a glance",
+   "ur": "UpTrendPos ایک نظر میں"
+  },
+  {
+   "id": "a5",
+   "attr": "alt",
+   "en": "A paper udhaar register next to the UpTrendPos udhaar khata on a phone",
+   "ur": "کاغذی ادھار رجسٹر کے ساتھ فون پر UpTrendPos کا ادھار کھاتہ"
+  },
+  {
+   "id": "a6",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a11",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a12",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a13",
+   "attr": "alt",
+   "en": "UpTrendPos customer logo",
+   "ur": "UpTrendPos کے گاہک کا لوگو"
+  },
+  {
+   "id": "a14",
+   "attr": "alt",
+   "en": "Hamza Pharmacy logo, an UpTrendPos customer",
+   "ur": "ہمزہ فارمیسی کا لوگو، UpTrendPos کا گاہک"
+  },
+  {
+   "id": "a15",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}

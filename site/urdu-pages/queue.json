@@ -45,7 +45,9 @@
   "order": 6,
   "slug": "about-uptrendpos",
   "kind": "core",
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-03",
+  "url": "https://uptrendpos.com/ur/about-uptrendpos/"
  },
  {
   "order": 7,
