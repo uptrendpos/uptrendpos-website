@@ -358,7 +358,8 @@
    "glass-shop-pos-software",
    "tyre-shop-pos-software"
   ],
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-02"
  },
  {
   "order": 24,
