@@ -1428,5 +1428,70 @@
   "sec": "restaurant billing software, fast food POS software, restaurant software Pakistan",
   "builder": "build_restaurant.py",
   "images": "gen_restaurant.py"
+ },
+ {
+  "n": "coal-yard-software",
+  "src": "pages/website_coal_v1.html",
+  "url": "/industries/coal-yard-software/",
+  "stage": "coal",
+  "stage_items": [
+   [
+    "Ton, maund and bag mixed up",
+    "ruler",
+    "b",
+    "Units on one bill",
+    "Ton, maund, kg or bag",
+    "Units"
+   ],
+   [
+    "Stock left unknown",
+    "book",
+    "g",
+    "Daily Weight Book",
+    "Bought, sold, left, lost",
+    "Weight"
+   ],
+   [
+    "Lab reports lost",
+    "doc",
+    "y",
+    "Quality on the item",
+    "GCV, ash and moisture",
+    "Quality"
+   ],
+   [
+    "Lots and ships mixed",
+    "layers",
+    "t",
+    "Lot and shipment",
+    "Vessel, mine and GD no",
+    "Lots"
+   ],
+   [
+    "Kiln udhaar for months",
+    "users",
+    "y",
+    "Udhaar ledger",
+    "Statements on WhatsApp",
+    "Udhaar"
+   ],
+   [
+    "Load-shedding stops billing",
+    "offline",
+    "t",
+    "Bills keep running",
+    "Sync when back online",
+    "Offline"
+   ]
+  ],
+  "cap": "",
+  "label": "",
+  "upd": true,
+  "title": "Coal Yard Software in Pakistan | UpTrendPos",
+  "desc": "Coal yard software for Pakistani coal depots and traders: bill by ton, maund or bag, GCV and ash on each coal, lot details and udhaar for brick kilns.",
+  "kw": "coal yard software",
+  "sec": "coal depot software, coal business software Pakistan, coal stock software",
+  "builder": "build_coal.py",
+  "images": "gen_coal.py"
  }
 ]
