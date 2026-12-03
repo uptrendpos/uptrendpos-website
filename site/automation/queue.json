@@ -375,7 +375,10 @@
    "glass-shop-pos-software"
   ],
   "status": "published",
-  "published": "2026-12-03"
+  "published": "2026-12-03",
+  "card_en": "Square feet, rug sizes and room quotes.",
+  "name_ur": "\u0642\u0627\u0644\u06cc\u0646\u060c \u0631\u06af \u0627\u0648\u0631 \u0641\u0644\u0648\u0631\u0646\u06af \u0634\u0627\u067e",
+  "card_ur": "\u0645\u0631\u0628\u0639 \u0641\u0679\u060c \u0631\u06af \u06a9\u06d2 \u0633\u0627\u0626\u0632 \u0627\u0648\u0631 \u06a9\u0645\u0631\u06d2 \u06a9\u06cc \u06a9\u0648\u0679\u06cc\u0634\u0646\u06d4"
  },
  {
   "order": 25,
@@ -390,7 +393,10 @@
    "tailor-shop-pos-software",
    "mobile-shop-pos-software"
   ],
-  "status": "queued"
+  "status": "queued",
+  "card_en": "Job cards, appointments and print order details.",
+  "name_ur": "\u067e\u0631\u0646\u0679\u0646\u06af \u0627\u0648\u0631 \u0641\u0648\u0679\u0648 \u0627\u0633\u0679\u0648\u0688\u06cc\u0648",
+  "card_ur": "\u062c\u0627\u0628 \u06a9\u0627\u0631\u0688\u060c \u0627\u067e\u0627\u0626\u0646\u0679\u0645\u0646\u0679 \u0627\u0648\u0631 \u067e\u0631\u0646\u0679 \u0622\u0631\u0688\u0631 \u06a9\u06cc \u062a\u0641\u0635\u06cc\u0644\u06d4"
  },
  {
   "order": 26,

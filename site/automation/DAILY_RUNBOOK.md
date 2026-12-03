@@ -38,8 +38,25 @@ For the slug:
 5. POST `/utpk/v1/media-cleanup` body `{"apply":true}`.
 6. `python3 site/automation/daily.py mark <slug>`, append a line to LOG.md in the website repo (date, slug, words, density, URL), commit and push.
 
+## 5b. Cards on Home and the industries hub, English and Urdu (Abdul, 3 Dec 2026; NEW pages only, not "mode": "update")
+After step 5 confirmed the new page is live:
+1. Before editing, GET `/utpk/v1/source?slug=home`, `?slug=industries`, `?slug=ur` and `?slug=industries&lang=ur` and compare each
+   `md5` with `md5sum` of assets/pages/home.html, industries.html, ur.html, ur/industries.html. Any mismatch: skip 5b, report it
+   (someone changed a live page by hand; Abdul syncs it first).
+2. `python3 site/automation/add_cards.py <slug>` (card text = queue fields card_en, name_ur, card_ur). Exit code 2: skip 5b, report.
+3. `ASSETS=/home/claude/assets bash /home/claude/site/urdu-pages/build_font.sh` -> must print "0 mismatches".
+4. Commit + push the asset repo ("Cards <date>: <slug>"), wait until raw GitHub serves the same md5 for the 4 files.
+5. The backup from step 2 counts if it is from this run. POST `/utpk/v1/page` for exactly these 4 and nothing else:
+   `{"slug":"home","html_url":"<raw>/pages/home.html","publish":true}`, `{"slug":"industries","html_url":"<raw>/pages/industries.html","publish":true}`,
+   `{"slug":"ur","html_url":"<raw>/pages/ur.html","publish":true}`,
+   `{"slug":"industries","lang":"ur","title":"کاروبار کے مطابق POS سافٹ ویئر","html_url":"<raw>/pages/ur/industries.html","publish":true}`.
+   Then POST `/utpk/v1/font` {} -> installed:true.
+6. GET `/utpk/v1/check` for `/`, `/industries/`, `/ur/`, `/ur/industries/`: status 200, 1 H1, canonical self, robots index, hreflang paired;
+   and `/utpk/v1/source` md5 of each = the pushed file.
+Report it as "Cards added: Home + hub (EN/UR)". The Urdu twin of the page itself stays in the Urdu queue (separate task).
+
 ## 6. Final message (this is Abdul's notification, keep it short, Roman Urdu + English)
-"Aaj ka page live: <Name> <url>. Backup OK. Media clean (<n> removed). Queue: <k> pages baqi."
+"Aaj ka page live: <Name> <url>. Backup OK. Media clean (<n> removed). Cards added: Home + hub (EN/UR). Queue: <k> pages baqi."
 On failure: what stopped, at which step, and that nothing was published (or which page was).
 
 ## Update entries (Abdul, 2 Dec 2026)

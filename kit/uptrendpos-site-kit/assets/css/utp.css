@@ -1323,7 +1323,11 @@ html[dir="rtl"] .utp{margin-left:0;margin-right:calc(50% - var(--utp-vw,100vw) /
 .utp.utp-urdu .utp-ind-list a,.utp.utp-urdu .utp-ind-list span{line-height:1.9}
 .utp.utp-urdu .utp-step h3{margin-top:4px}
 /* header and footer on /ur/ */
-body.utp-ur-mode .utp-nav,body.utp-ur-mode .utp-foot{direction:rtl}
+/* 1.8.2 (Abdul, 3 Dec 2026): the header keeps the English layout on Urdu pages (logo left, buttons right); only the words change.
+   The Industries dropdown and the mobile drawer stay right-to-left so the Urdu lists read naturally. */
+body.utp-ur-mode .utp-nav{direction:ltr}
+body.utp-ur-mode .utp-nav .utn-mega,body.utp-ur-mode .utp-nav .utn-drawer{direction:rtl}
+body.utp-ur-mode .utp-foot{direction:rtl}
 body.utp-ur-mode .utp-nav a,body.utp-ur-mode .utp-nav button,body.utp-ur-mode .utp-nav p,body.utp-ur-mode .utp-nav span,body.utp-ur-mode .utp-nav strong,body.utp-ur-mode .utp-nav small,body.utp-ur-mode .utp-nav summary,
 body.utp-ur-mode .utp-foot a,body.utp-ur-mode .utp-foot p,body.utp-ur-mode .utp-foot li,body.utp-ur-mode .utp-foot span{font-family:'Jameel Noori Nastaleeq','Poppins',system-ui,sans-serif;letter-spacing:0!important;text-transform:none!important}
 body.utp-ur-mode .utp-nav .utn-top a[href*="wa.me"],body.utp-ur-mode .utp-nav a[href^="tel"],body.utp-ur-mode .utp-foot a[href^="tel"]{direction:ltr;unicode-bidi:isolate;font-family:'Poppins',system-ui,sans-serif}
@@ -1331,9 +1335,8 @@ body.utp-ur-mode .utp-nav bdi,body.utp-ur-mode .utp-foot bdi{unicode-bidi:isolat
 body.utp-ur-mode .utp-nav .utn-menu>li>a,body.utp-ur-mode .utp-nav .utn-menu>li>button{font-size:18px;font-weight:400}
 body.utp-ur-mode .utp-nav .utn-btn{font-size:18px;font-weight:400;line-height:1.5}
 body.utp-ur-mode .utp-nav .utn-lang span{font-family:'Poppins',system-ui,sans-serif}
-body.utp-ur-mode .utp-nav .utn-cta{margin-left:0;margin-right:auto}
 body.utp-ur-mode .utp-nav .utn-mega strong,body.utp-ur-mode .utp-nav .utn-mega small{line-height:1.8}
-body.utp-ur-mode .utp-nav svg:has(use[href="#utk-arrow"]),body.utp-ur-mode .utp-foot svg:has(use[href="#utk-arrow"]){transform:scaleX(-1)}
+body.utp-ur-mode .utp-nav .utn-mega svg:has(use[href="#utk-arrow"]),body.utp-ur-mode .utp-nav .utn-drawer svg:has(use[href="#utk-arrow"]),body.utp-ur-mode .utp-foot svg:has(use[href="#utk-arrow"]){transform:scaleX(-1)}
 body.utp-ur-mode .utp-foot .uf-cta-title{font-weight:400;line-height:1.8}
 body.utp-ur-mode .utp-foot p,body.utp-ur-mode .utp-foot li{line-height:1.95;font-size:17px}
 body.utp-ur-mode .utp-foot .uf-h{font-size:18px;font-weight:400}

@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.8.2 (3 Dec 2026) =
+* Urdu pages: the header keeps the English layout (logo left, buttons right); only the words are Urdu. Industries dropdown and mobile drawer stay right-to-left.
+* Full-width page block uses the exact (fractional) screen width, so no 1px light line at the screen edges on phones.
+
 = 1.8.1 (3 Dec 2026) =
 * New core page /delete-account/ (account and data deletion, Google Play URL); footer link, llms.txt, Urdu label.
 

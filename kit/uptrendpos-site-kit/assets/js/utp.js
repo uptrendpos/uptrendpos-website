@@ -330,7 +330,7 @@
 
     /* ================= Full width + no gap above the page ================= */
     function layout() {
-      root.style.setProperty('--utp-vw', document.documentElement.clientWidth + 'px');
+      root.style.setProperty('--utp-vw', (document.documentElement.getBoundingClientRect().width || document.documentElement.clientWidth) + 'px'); // 1.8.2: fractional width, no 1px edge gap on phones
       if (!nav) return;
       root.style.marginTop = '';
       var ab = document.getElementById('wpadminbar');
