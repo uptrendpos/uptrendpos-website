@@ -53,8 +53,10 @@
   "order": 7,
   "slug": "contact-us",
   "kind": "core",
-  "status": "queued",
-  "note": "English page has a Google Maps <iframe>; the site refuses iframes in page code, so the Urdu page keeps the \"Get directions\" button and drops the map frame (check: iframe count 1 -> 0 is expected)."
+  "status": "published",
+  "note": "English page has a Google Maps <iframe>; the site refuses iframes in page code, so the Urdu page keeps the \"Get directions\" button and drops the map frame (check: iframe count 1 -> 0 is expected).",
+  "published": "2026-12-04",
+  "url": "https://uptrendpos.com/ur/contact-us/"
  },
  {
   "order": 8,

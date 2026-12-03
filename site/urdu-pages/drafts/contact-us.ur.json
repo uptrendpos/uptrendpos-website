@@ -1,0 +1,564 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "p",
+   "en": "Contact us",
+   "ur": "رابطہ کریں"
+  },
+  {
+   "id": "u1",
+   "tag": "h1",
+   "en": "Book a free POS software demo on [[s1]]WhatsApp.[[/s1]]",
+   "ur": "[[s1]]واٹس ایپ[[/s1]] پر مفت POS سافٹ ویئر ڈیمو بُک کریں۔"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "Book a free POS software demo and see UpTrendPos working for your type of shop. Message us on WhatsApp, call or fill the form. We answer questions about setup, prices and FBR in Urdu or English.",
+   "ur": "مفت POS سافٹ ویئر ڈیمو بُک کریں اور دیکھیں کہ UpTrendPos آپ کی قسم کی دکان کے لیے کیسے کام کرتا ہے۔ ہمیں واٹس ایپ پر میسج کریں، کال کریں یا فارم بھریں۔ ہم سیٹ اپ، قیمتوں اور FBR کے بارے میں آپ کے سوالوں کے جواب اردو یا انگریزی میں دیتے ہیں۔"
+  },
+  {
+   "id": "u3",
+   "tag": "div",
+   "en": "[[a1]] [[s2]] WhatsApp us [[/a1]] [[a3]] [[s4]] Call 0319 2223292 [[/a3]]",
+   "ur": "[[a1]] [[s2]] واٹس ایپ کریں [[/a1]] [[a3]] [[s4]] کال کریں 0319 2223292 [[/a3]]"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "Free for every shop · No card needed · Urdu or English",
+   "ur": "ہر دکان کے لیے مفت · کارڈ کی ضرورت نہیں · اردو یا انگریزی"
+  },
+  {
+   "id": "u5",
+   "tag": "li",
+   "en": "Demo for your shop type",
+   "ur": "آپ کی قسم کی دکان کے لیے ڈیمو"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Setup help",
+   "ur": "سیٹ اپ میں مدد"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u8",
+   "tag": "span",
+   "en": "Talk to us",
+   "ur": "ہم سے بات کریں"
+  },
+  {
+   "id": "u9",
+   "tag": "h2",
+   "en": "Four easy ways to reach UpTrendPos",
+   "ur": "UpTrendPos سے رابطے کے چار آسان طریقے"
+  },
+  {
+   "id": "u10",
+   "tag": "p",
+   "en": "Pick the one you like. The same team answers all of them.",
+   "ur": "جو طریقہ آپ کو پسند ہو، وہ چنیں۔ سب کا جواب ایک ہی ٹیم دیتی ہے۔"
+  },
+  {
+   "id": "u11",
+   "tag": "h3",
+   "en": "WhatsApp",
+   "ur": "واٹس ایپ"
+  },
+  {
+   "id": "u12",
+   "tag": "p",
+   "en": "Send a message any time. Fastest way to book your demo.",
+   "ur": "کسی بھی وقت میسج بھیجیں۔ ڈیمو بُک کرنے کا سب سے تیز طریقہ۔"
+  },
+  {
+   "id": "u14",
+   "tag": "h3",
+   "en": "Phone",
+   "ur": "فون"
+  },
+  {
+   "id": "u15",
+   "tag": "p",
+   "en": "Call our sales team on 0319 2223292 or 0315 1777384 and talk to a real person.",
+   "ur": "ہماری سیلز ٹیم کو 0319 2223292 یا 0315 1777384 پر کال کریں اور ایک اصل انسان سے بات کریں۔"
+  },
+  {
+   "id": "u17",
+   "tag": "h3",
+   "en": "Email",
+   "ur": "ای میل"
+  },
+  {
+   "id": "u18",
+   "tag": "p",
+   "en": "Best for quotes, documents and bigger setups.",
+   "ur": "کوٹیشن، دستاویزات اور بڑے سیٹ اپ کے لیے بہترین۔"
+  },
+  {
+   "id": "u19",
+   "tag": "span",
+   "en": "sales@uptrendpos.com",
+   "ur": "sales@uptrendpos.com"
+  },
+  {
+   "id": "u20",
+   "tag": "h3",
+   "en": "Office",
+   "ur": "دفتر"
+  },
+  {
+   "id": "u21",
+   "tag": "p",
+   "en": "House No 193/A, Umer Block, Shadab Town, Sahiwal 57000.",
+   "ur": "مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال 57000۔"
+  },
+  {
+   "id": "u22",
+   "tag": "span",
+   "en": "Open in Google Maps",
+   "ur": "گوگل میپس میں کھولیں"
+  },
+  {
+   "id": "u23",
+   "tag": "h2",
+   "en": "Request a free POS software demo",
+   "ur": "مفت POS سافٹ ویئر ڈیمو کی درخواست دیں"
+  },
+  {
+   "id": "u24",
+   "tag": "p",
+   "en": "Tell us about your shop. We will message you on WhatsApp to fix a time.",
+   "ur": "ہمیں اپنی دکان کے بارے میں بتائیں۔ ہم وقت طے کرنے کے لیے آپ کو واٹس ایپ پر میسج کریں گے۔"
+  },
+  {
+   "id": "u25",
+   "tag": "span",
+   "en": "In your demo",
+   "ur": "آپ کے ڈیمو میں"
+  },
+  {
+   "id": "u26",
+   "tag": "h2",
+   "en": "What you see in a free POS software demo",
+   "ur": "مفت POS سافٹ ویئر ڈیمو میں آپ کیا دیکھیں گے"
+  },
+  {
+   "id": "u27",
+   "tag": "p",
+   "en": "Every free POS software demo is made for your type of business. A pharmacy sees batch and expiry. A clothing shop sees sizes and colours. A kiryana store sees udhaar and fast billing. See the full feature list on our [[a1]]POS software home page[[/a1]].",
+   "ur": "ہر مفت POS سافٹ ویئر ڈیمو آپ کے کاروبار کی قسم کے مطابق ہوتا ہے۔ فارمیسی کو بیچ اور ایکسپائری دکھائی جاتی ہے۔ کپڑوں کی دکان کو سائز اور رنگ۔ کریانہ اسٹور کو ادھار اور تیز بلنگ۔ فیچرز کی پوری فہرست ہمارے [[a1]]POS سافٹ ویئر ہوم پیج[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u28",
+   "tag": "li",
+   "en": "Fast billing with barcode and receipt printing",
+   "ur": "بارکوڈ اور رسید پرنٹ کے ساتھ تیز بلنگ"
+  },
+  {
+   "id": "u29",
+   "tag": "li",
+   "en": "Stock alerts and purchase orders",
+   "ur": "اسٹاک الرٹس اور پرچیز آرڈر"
+  },
+  {
+   "id": "u30",
+   "tag": "li",
+   "en": "Udhaar ledger and customer payments",
+   "ur": "ادھار کھاتہ اور گاہکوں کی ادائیگیاں"
+  },
+  {
+   "id": "u31",
+   "tag": "li",
+   "en": "Sales and profit reports",
+   "ur": "فروخت اور منافع کی رپورٹس"
+  },
+  {
+   "id": "u32",
+   "tag": "li",
+   "en": "Billing without internet, then auto sync",
+   "ur": "انٹرنیٹ کے بغیر بلنگ، پھر خود بخود سنک"
+  },
+  {
+   "id": "u33",
+   "tag": "li",
+   "en": "FBR invoices with QR code (Pro and Enterprise)",
+   "ur": "QR کوڈ کے ساتھ FBR انوائس (Pro اور Enterprise)"
+  },
+  {
+   "id": "u34",
+   "tag": "li",
+   "en": "The plan that fits your shop, with clear prices",
+   "ur": "آپ کی دکان کے لیے مناسب پلان، صاف قیمتوں کے ساتھ"
+  },
+  {
+   "id": "u35",
+   "tag": "a",
+   "en": "See plans and prices",
+   "ur": "پلان اور قیمتیں دیکھیں"
+  },
+  {
+   "id": "u36",
+   "tag": "span",
+   "en": "What happens next",
+   "ur": "آگے کیا ہوتا ہے"
+  },
+  {
+   "id": "u37",
+   "tag": "h2",
+   "en": "From your message to your first sale",
+   "ur": "آپ کے میسج سے پہلی فروخت تک"
+  },
+  {
+   "id": "u38",
+   "tag": "p",
+   "en": "Here is how we help every shop after you contact us.",
+   "ur": "آپ کے رابطے کے بعد ہم ہر دکان کی اس طرح مدد کرتے ہیں۔"
+  },
+  {
+   "id": "u39",
+   "tag": "h3",
+   "en": "We reply",
+   "ur": "ہم جواب دیتے ہیں"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Our team replies on WhatsApp or calls you back to ask about your shop.",
+   "ur": "ہماری ٹیم واٹس ایپ پر جواب دیتی ہے یا آپ کو واپس کال کر کے آپ کی دکان کے بارے میں پوچھتی ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "h3",
+   "en": "Free demo",
+   "ur": "مفت ڈیمو"
+  },
+  {
+   "id": "u42",
+   "tag": "p",
+   "en": "We show UpTrendPos working for your business type and answer every question.",
+   "ur": "ہم آپ کے کاروبار کی قسم کے لیے UpTrendPos چلا کر دکھاتے ہیں اور ہر سوال کا جواب دیتے ہیں۔"
+  },
+  {
+   "id": "u43",
+   "tag": "h3",
+   "en": "Setup help",
+   "ur": "سیٹ اپ میں مدد"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "We help you add products, connect your scanner and printer, and set up branches.",
+   "ur": "ہم پروڈکٹس ڈالنے، اسکینر اور پرنٹر جوڑنے اور برانچیں سیٹ کرنے میں آپ کی مدد کرتے ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "h3",
+   "en": "Start selling",
+   "ur": "فروخت شروع کریں"
+  },
+  {
+   "id": "u46",
+   "tag": "p",
+   "en": "Your staff learn billing, returns and udhaar. Then you make your first sale.",
+   "ur": "آپ کا عملہ بلنگ، ریٹرن اور ادھار سیکھتا ہے۔ پھر آپ اپنی پہلی فروخت کرتے ہیں۔"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Want to try it yourself first? [[a1]]Start the 7-day free trial[[/a1]] or get the app from the [[a2]]download page[[/a2]].",
+   "ur": "پہلے خود آزمانا چاہتے ہیں؟ [[a1]]7 دن کی مفت آزمائش شروع کریں[[/a1]] یا [[a2]]ڈاؤن لوڈ پیج[[/a2]] سے ایپ لیں۔"
+  },
+  {
+   "id": "u48",
+   "tag": "span",
+   "en": "Be ready",
+   "ur": "تیار رہیں"
+  },
+  {
+   "id": "u49",
+   "tag": "h2",
+   "en": "Keep these ready for a quick setup",
+   "ur": "جلدی سیٹ اپ کے لیے یہ چیزیں تیار رکھیں"
+  },
+  {
+   "id": "u50",
+   "tag": "p",
+   "en": "You do not need anything to watch the demo. When you decide to start, these make setup faster.",
+   "ur": "ڈیمو دیکھنے کے لیے آپ کو کچھ نہیں چاہیے۔ جب آپ شروع کرنے کا فیصلہ کریں تو یہ چیزیں سیٹ اپ کو تیز کر دیتی ہیں۔"
+  },
+  {
+   "id": "u51",
+   "tag": "li",
+   "en": "Your product list with sale price (Excel or a clear photo)",
+   "ur": "فروخت کی قیمت کے ساتھ آپ کی پروڈکٹس کی فہرست (Excel یا صاف تصویر)"
+  },
+  {
+   "id": "u52",
+   "tag": "li",
+   "en": "Shop name, address, phone and logo for your bills",
+   "ur": "بلوں کے لیے دکان کا نام، پتہ، فون اور لوگو"
+  },
+  {
+   "id": "u53",
+   "tag": "li",
+   "en": "Number of branches, counters and staff logins",
+   "ur": "برانچوں، کاؤنٹرز اور عملے کے لاگ اِن کی تعداد"
+  },
+  {
+   "id": "u54",
+   "tag": "li",
+   "en": "Your printer and scanner model, if you already have them",
+   "ur": "آپ کے پرنٹر اور اسکینر کا ماڈل، اگر پہلے سے موجود ہیں"
+  },
+  {
+   "id": "u55",
+   "tag": "li",
+   "en": "Opening udhaar balances of regular customers",
+   "ur": "مستقل گاہکوں کے ادھار کے ابتدائی بیلنس"
+  },
+  {
+   "id": "u56",
+   "tag": "span",
+   "en": "For FBR sellers",
+   "ur": "FBR والے دکانداروں کے لیے"
+  },
+  {
+   "id": "u57",
+   "tag": "h2",
+   "en": "FBR setup details",
+   "ur": "FBR سیٹ اپ کی تفصیلات"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "If your shop is registered for FBR POS, keep your NTN or STRN, POS registration number, POS terminal ID and API token ready. You add them once in UpTrendPos. See [[a1]]how FBR POS integration works[[/a1]].",
+   "ur": "اگر آپ کی دکان FBR POS کے لیے رجسٹرڈ ہے تو اپنا NTN یا STRN، POS رجسٹریشن نمبر، POS ٹرمینل ID اور API ٹوکن تیار رکھیں۔ یہ آپ UpTrendPos میں ایک بار ڈالتے ہیں۔ دیکھیں [[a1]]FBR POS انٹیگریشن کیسے کام کرتا ہے[[/a1]]۔"
+  },
+  {
+   "id": "u59",
+   "tag": "p",
+   "en": "Check the official rules on the [[a1]]Federal Board of Revenue website[[/a1]].",
+   "ur": "سرکاری قواعد [[a1]]فیڈرل بورڈ آف ریونیو کی ویب سائٹ[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u60",
+   "tag": "span",
+   "en": "Our office",
+   "ur": "ہمارا دفتر"
+  },
+  {
+   "id": "u61",
+   "tag": "h2",
+   "en": "Visit the UpTrendPos team in Sahiwal",
+   "ur": "ساہیوال میں UpTrendPos ٹیم سے ملیں"
+  },
+  {
+   "id": "u62",
+   "tag": "p",
+   "en": "House No 193/A, Umer Block, Shadab Town, Sahiwal 57000, Punjab, Pakistan.",
+   "ur": "مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال 57000, پنجاب، پاکستان۔"
+  },
+  {
+   "id": "u63",
+   "tag": "p",
+   "en": "We help shops all over Pakistan on WhatsApp, phone and email.",
+   "ur": "ہم پورے پاکستان کی دکانوں کی واٹس ایپ، فون اور ای میل پر مدد کرتے ہیں۔"
+  },
+  {
+   "id": "u64",
+   "tag": "div",
+   "en": "[[a1]]0319 2223292[[/a1]] [[a2]]sales@uptrendpos.com[[/a2]]",
+   "ur": "[[a1]]0319 2223292[[/a1]] [[a2]]sales@uptrendpos.com[[/a2]]"
+  },
+  {
+   "id": "u65",
+   "tag": "a",
+   "en": "[[s1]] Get directions",
+   "ur": "[[s1]] راستہ دیکھیں"
+  },
+  {
+   "id": "u66",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u67",
+   "tag": "h2",
+   "en": "Free POS software demo questions",
+   "ur": "مفت POS سافٹ ویئر ڈیمو کے بارے میں سوالات"
+  },
+  {
+   "id": "u68",
+   "tag": "summary",
+   "en": "Is the demo really free?",
+   "ur": "کیا ڈیمو واقعی مفت ہے؟"
+  },
+  {
+   "id": "u69",
+   "tag": "p",
+   "en": "Yes. The free POS software demo costs nothing and you do not have to buy anything after it. We show you the software, answer your questions and suggest the right plan. You decide later, in your own time.",
+   "ur": "جی ہاں۔ مفت POS سافٹ ویئر ڈیمو پر کوئی خرچ نہیں اور اس کے بعد آپ کو کچھ خریدنا ضروری نہیں۔ ہم آپ کو سافٹ ویئر دکھاتے ہیں، آپ کے سوالوں کے جواب دیتے ہیں اور مناسب پلان بتاتے ہیں۔ فیصلہ آپ بعد میں، اپنے وقت پر کریں۔"
+  },
+  {
+   "id": "u70",
+   "tag": "summary",
+   "en": "How do I book a demo?",
+   "ur": "ڈیمو کیسے بُک کروں؟"
+  },
+  {
+   "id": "u71",
+   "tag": "p",
+   "en": "Send us a WhatsApp message on 0319 2223292, call us on 0319 2223292 or 0315 1777384, or fill the form on this page. Tell us your business type and city. Our team replies and fixes a time that suits you.",
+   "ur": "ہمیں 0319 2223292, پر واٹس ایپ میسج بھیجیں، 0319 2223292 یا 0315 1777384, پر کال کریں یا اس پیج پر فارم بھریں۔ ہمیں اپنے کاروبار کی قسم اور شہر بتائیں۔ ہماری ٹیم جواب دے کر آپ کی سہولت کا وقت طے کرتی ہے۔"
+  },
+  {
+   "id": "u72",
+   "tag": "summary",
+   "en": "Do you help shops outside Sahiwal?",
+   "ur": "کیا آپ ساہیوال سے باہر کی دکانوں کی مدد کرتے ہیں؟"
+  },
+  {
+   "id": "u73",
+   "tag": "p",
+   "en": "Yes. Our office is in Sahiwal, but we help shops all over Pakistan on WhatsApp, phone and email. UpTrendPos works on Windows, Android and the web, so you can start from any city.",
+   "ur": "جی ہاں۔ ہمارا دفتر ساہیوال میں ہے، لیکن ہم پورے پاکستان کی دکانوں کی واٹس ایپ، فون اور ای میل پر مدد کرتے ہیں۔ UpTrendPos ونڈوز، اینڈرائیڈ اور ویب پر چلتا ہے، اس لیے آپ کسی بھی شہر سے شروع کر سکتے ہیں۔"
+  },
+  {
+   "id": "u74",
+   "tag": "summary",
+   "en": "Can I try the software myself?",
+   "ur": "کیا میں سافٹ ویئر خود آزما سکتا ہوں؟"
+  },
+  {
+   "id": "u75",
+   "tag": "p",
+   "en": "Yes. Start the 7-day free trial on the web and test billing, stock and udhaar with your own products. You can still ask us for a demo or setup help during the trial.",
+   "ur": "جی ہاں۔ ویب پر 7 دن کی مفت آزمائش شروع کریں اور اپنی پروڈکٹس کے ساتھ بلنگ، اسٹاک اور ادھار ٹیسٹ کریں۔ آزمائش کے دوران بھی آپ ہم سے ڈیمو یا سیٹ اپ میں مدد مانگ سکتے ہیں۔"
+  },
+  {
+   "id": "u76",
+   "tag": "summary",
+   "en": "What do I need for FBR setup?",
+   "ur": "FBR سیٹ اپ کے لیے مجھے کیا چاہیے؟"
+  },
+  {
+   "id": "u77",
+   "tag": "p",
+   "en": "FBR invoices come with the Pro and Enterprise plans. Keep your NTN or STRN, POS registration number, POS terminal ID and API token ready. We help you add them and test your first FBR invoice.",
+   "ur": "FBR انوائس Pro اور Enterprise پلان کے ساتھ آتی ہے۔ اپنا NTN یا STRN، POS رجسٹریشن نمبر، POS ٹرمینل ID اور API ٹوکن تیار رکھیں۔ ہم انہیں ڈالنے اور آپ کی پہلی FBR انوائس ٹیسٹ کرنے میں مدد کرتے ہیں۔"
+  },
+  {
+   "id": "u78",
+   "tag": "summary",
+   "en": "Which printer and scanner should I buy?",
+   "ur": "مجھے کون سا پرنٹر اور اسکینر خریدنا چاہیے؟"
+  },
+  {
+   "id": "u79",
+   "tag": "p",
+   "en": "Most shops use an 80mm thermal receipt printer and a USB barcode scanner. Send us a WhatsApp message before you buy and we will tell you what works best with UpTrendPos for your counter.",
+   "ur": "زیادہ تر دکانیں 80mm تھرمل رسید پرنٹر اور USB بارکوڈ اسکینر استعمال کرتی ہیں۔ خریدنے سے پہلے ہمیں واٹس ایپ میسج بھیجیں، ہم بتائیں گے کہ آپ کے کاؤنٹر کے لیے UpTrendPos کے ساتھ کیا بہترین چلتا ہے۔"
+  },
+  {
+   "id": "u80",
+   "tag": "summary",
+   "en": "Do you give support after I buy?",
+   "ur": "کیا خریدنے کے بعد آپ سپورٹ دیتے ہیں؟"
+  },
+  {
+   "id": "u81",
+   "tag": "p",
+   "en": "Yes. After setup, you can message or call our team in Urdu or English when you need help. We also train your staff on billing, returns and udhaar so your counter runs smoothly.",
+   "ur": "جی ہاں۔ سیٹ اپ کے بعد جب بھی مدد چاہیے، آپ ہماری ٹیم کو اردو یا انگریزی میں میسج یا کال کر سکتے ہیں۔ ہم آپ کے عملے کو بلنگ، ریٹرن اور ادھار کی ٹریننگ بھی دیتے ہیں تاکہ آپ کا کاؤنٹر آسانی سے چلے۔"
+  },
+  {
+   "id": "u82",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]20 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لائیو ایپ سے ملا کر لکھا اور چیک کیا۔ آخری اپڈیٹ [[t2]]4 دسمبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u85",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u86",
+   "tag": "h2",
+   "en": "Your free POS software demo is one message away",
+   "ur": "آپ کا مفت POS سافٹ ویئر ڈیمو بس ایک میسج دور ہے"
+  },
+  {
+   "id": "u87",
+   "tag": "p",
+   "en": "Tell us your business type and we will show you how UpTrendPos works for it.",
+   "ur": "ہمیں اپنے کاروبار کی قسم بتائیں، ہم آپ کو دکھائیں گے کہ UpTrendPos اس کے لیے کیسے کام کرتا ہے۔"
+  },
+  {
+   "id": "u88",
+   "tag": "div",
+   "en": "[[a1]]Book on WhatsApp[[/a1]] [[a2]]About UpTrendPos[[/a2]]",
+   "ur": "[[a1]]واٹس ایپ پر بُک کریں[[/a1]] [[a2]]UpTrendPos کے بارے میں[[/a2]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Free POS Software Demo on WhatsApp | Contact UpTrendPos",
+   "ur": "مفت POS سافٹ ویئر ڈیمو واٹس ایپ پر | UpTrendPos سے رابطہ"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Book a free POS software demo on WhatsApp or call 0319 2223292 or 0315 1777384. See UpTrendPos for your shop type and get help with setup, prices and FBR.",
+   "ur": "واٹس ایپ پر مفت POS سافٹ ویئر ڈیمو بُک کریں یا 0319 2223292 اور 0315 1777384 پر کال کریں۔ اپنی دکان کے لیے UpTrendPos دیکھیں، سیٹ اپ اور FBR میں مدد لیں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "free POS software demo, contact UpTrendPos, POS software demo, UpTrendPos phone number",
+   "ur": "مفت POS سافٹ ویئر ڈیمو, UpTrendPos سے رابطہ, POS سافٹ ویئر ڈیمو, UpTrendPos فون نمبر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Free demo on WhatsApp, Urdu or English, Setup help, Help in every city, Support tickets, Mon to Sat, 10 to 7.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد اس کے ٹولز۔ یہ دکان کے عام مسئلے اور ان کا حل دکھاتا ہے: واٹس ایپ پر مفت ڈیمو، اردو یا انگریزی، سیٹ اپ میں مدد، ہر شہر میں مدد، سپورٹ ٹکٹس، پیر سے ہفتہ، 10 سے 7۔"
+  },
+  {
+   "id": "a4",
+   "attr": "title",
+   "en": "UpTrendPos office location in Shadab Town, Sahiwal",
+   "ur": "شاداب ٹاؤن، ساہیوال میں UpTrendPos کے دفتر کا مقام"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
