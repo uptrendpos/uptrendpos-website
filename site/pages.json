@@ -1493,5 +1493,70 @@
   "sec": "coal depot software, coal business software Pakistan, coal stock software",
   "builder": "build_coal.py",
   "images": "gen_coal.py"
+ },
+ {
+  "n": "carpet-shop-pos-software",
+  "src": "pages/website_carpet_v1.html",
+  "url": "/industries/carpet-shop-pos-software/",
+  "stage": "carpet",
+  "stage_items": [
+   [
+    "Roll stock is a guess",
+    "ruler",
+    "b",
+    "Sq ft and metre units",
+    "Stock drops by the cut",
+    "Units"
+   ],
+   [
+    "Rug sizes mixed up",
+    "layers",
+    "g",
+    "Size x colour variants",
+    "Own stock for each",
+    "Rugs"
+   ],
+   [
+    "Room rates on rough slips",
+    "doc",
+    "y",
+    "A4 room quotations",
+    "Sale in one tap",
+    "Quotes"
+   ],
+   [
+    "Fitting charge forgotten",
+    "tag",
+    "t",
+    "Fitting charge line",
+    "On the quote and bill",
+    "Fitting"
+   ],
+   [
+    "Advance slip lost",
+    "book",
+    "y",
+    "Advance on the ledger",
+    "Balance on the final bill",
+    "Advance"
+   ],
+   [
+    "Load-shedding stops billing",
+    "offline",
+    "b",
+    "Bills keep running",
+    "Sync when back online",
+    "Offline"
+   ]
+  ],
+  "cap": "",
+  "label": "",
+  "upd": true,
+  "title": "Carpet Shop POS Software in Pakistan | UpTrendPos",
+  "desc": "Carpet shop POS software for Pakistani carpet, rug and flooring shops: sell by sq ft or metre, rug sizes as variants, room quotes and fitting charge.",
+  "kw": "carpet shop POS software",
+  "sec": "carpet shop software, rug shop billing software, flooring shop POS Pakistan",
+  "builder": "build_carpet.py",
+  "images": "gen_carpet.py"
  }
 ]
