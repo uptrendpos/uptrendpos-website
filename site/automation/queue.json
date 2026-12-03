@@ -374,7 +374,8 @@
    "paint-store-pos-software",
    "glass-shop-pos-software"
   ],
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-03"
  },
  {
   "order": 25,
