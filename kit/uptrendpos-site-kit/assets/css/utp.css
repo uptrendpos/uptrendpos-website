@@ -1327,7 +1327,7 @@ html[dir="rtl"] .utp{margin-left:0;margin-right:calc(50% - var(--utp-vw,100vw) /
    The Industries dropdown and the mobile drawer stay right-to-left so the Urdu lists read naturally. */
 body.utp-ur-mode .utp-nav{direction:ltr}
 body.utp-ur-mode .utp-nav .utn-mega,body.utp-ur-mode .utp-nav .utn-drawer{direction:rtl}
-body.utp-ur-mode .utp-foot{direction:rtl}
+body.utp-ur-mode .utp-foot{direction:ltr} /* 1.8.3: footer keeps the English layout on Urdu pages too */
 body.utp-ur-mode .utp-nav a,body.utp-ur-mode .utp-nav button,body.utp-ur-mode .utp-nav p,body.utp-ur-mode .utp-nav span,body.utp-ur-mode .utp-nav strong,body.utp-ur-mode .utp-nav small,body.utp-ur-mode .utp-nav summary,
 body.utp-ur-mode .utp-foot a,body.utp-ur-mode .utp-foot p,body.utp-ur-mode .utp-foot li,body.utp-ur-mode .utp-foot span{font-family:'Jameel Noori Nastaleeq','Poppins',system-ui,sans-serif;letter-spacing:0!important;text-transform:none!important}
 body.utp-ur-mode .utp-nav .utn-top a[href*="wa.me"],body.utp-ur-mode .utp-nav a[href^="tel"],body.utp-ur-mode .utp-foot a[href^="tel"]{direction:ltr;unicode-bidi:isolate;font-family:'Poppins',system-ui,sans-serif}
@@ -1336,7 +1336,7 @@ body.utp-ur-mode .utp-nav .utn-menu>li>a,body.utp-ur-mode .utp-nav .utn-menu>li>
 body.utp-ur-mode .utp-nav .utn-btn{font-size:18px;font-weight:400;line-height:1.5}
 body.utp-ur-mode .utp-nav .utn-lang span{font-family:'Poppins',system-ui,sans-serif}
 body.utp-ur-mode .utp-nav .utn-mega strong,body.utp-ur-mode .utp-nav .utn-mega small{line-height:1.8}
-body.utp-ur-mode .utp-nav .utn-mega svg:has(use[href="#utk-arrow"]),body.utp-ur-mode .utp-nav .utn-drawer svg:has(use[href="#utk-arrow"]),body.utp-ur-mode .utp-foot svg:has(use[href="#utk-arrow"]){transform:scaleX(-1)}
+body.utp-ur-mode .utp-nav .utn-mega svg:has(use[href="#utk-arrow"]),body.utp-ur-mode .utp-nav .utn-drawer svg:has(use[href="#utk-arrow"]){transform:scaleX(-1)}
 body.utp-ur-mode .utp-foot .uf-cta-title{font-weight:400;line-height:1.8}
 body.utp-ur-mode .utp-foot p,body.utp-ur-mode .utp-foot li{line-height:1.95;font-size:17px}
 body.utp-ur-mode .utp-foot .uf-h{font-size:18px;font-weight:400}
@@ -1437,3 +1437,9 @@ body.utp-ur-mode em.utn-new,.utp-urdu em.utn-new{text-transform:none;letter-spac
 .utp .utp-doc-steps{counter-reset:ds;list-style:none;margin:6px 0 14px;padding:0}
 .utp .utp-doc-steps li{counter-increment:ds;position:relative;padding:10px 12px 10px 52px;margin:0 0 8px;background:#f4f7fd;border:1px solid #e2e8f4;border-radius:12px;line-height:1.55}
 .utp .utp-doc-steps li:before{content:counter(ds);position:absolute;left:12px;top:9px;width:28px;height:28px;border-radius:8px;background:#1f63e0;color:#fff;font-weight:700;font-size:14px;line-height:28px;text-align:center}
+/* 1.8.3: header and footer use the English (left-to-right) layout on Urdu pages; each Urdu text line still takes its own
+   right-to-left order (so "UpTrendPos" or a number inside an Urdu sentence stays in the right place). Links with phone,
+   email, WhatsApp and map stay left-to-right. */
+body.utp-ur-mode .utp-nav :is(a,button,span,p,strong,small,summary):not([href^="tel"]):not([href*="wa.me"]):not([href^="mailto"]):not(.utn-logo),
+body.utp-ur-mode .utp-foot :is(p,a,span,li):not([href^="tel"]):not([href*="wa.me"]):not([href^="mailto"]):not([href^="https://maps"]):not(.uf-logo){unicode-bidi:plaintext}
+body.utp-ur-mode .utp-foot :is(p,li,a,span,.uf-h){text-align:left}

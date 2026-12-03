@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.8.3 (3 Dec 2026) =
+* Urdu pages: the footer also keeps the English layout; every Urdu line in the header and footer keeps its own right-to-left word order.
+
 = 1.8.2 (3 Dec 2026) =
 * Urdu pages: the header keeps the English layout (logo left, buttons right); only the words are Urdu. Industries dropdown and mobile drawer stay right-to-left.
 * Full-width page block uses the exact (fractional) screen width, so no 1px light line at the screen edges on phones.
