@@ -1,0 +1,1992 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Grocery & Kiryana[[/s1]]",
+   "ur": "[[s1]]کریانہ اسٹور اور مارٹ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Grocery & kiryana",
+   "ur": "کریانہ اسٹور اور مارٹ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Grocery store POS software for [[s1]]kiryana shops.[[/s1]]",
+   "ur": "کریانہ اسٹور کا POS سافٹ ویئر، [[s1]]ہر کریانہ دکان کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is grocery store POS software for kiryana shops, general stores and marts in Pakistan. Start with 7,000+ grocery products already loaded. Sell by carton, pack, piece or kg, keep every udhaar in a khata and get stock and expiry alerts. Start on your phone with a small Type-C printer, or on a PC. Billing keeps running when the internet is off.",
+   "ur": "UpTrendPos پاکستان میں کریانہ دکانوں، جنرل اسٹورز اور مارٹس کے لیے کریانہ اسٹور POS سافٹ ویئر ہے۔ 7,000+ گروسری پروڈکٹس پہلے سے تیار ملتی ہیں۔ کارٹن، پیک، پیس یا کلو میں بیچیں، ہر ادھار کھاتے میں رکھیں اور اسٹاک اور ایکسپائری کے الرٹس پائیں۔ فون اور چھوٹے Type-C پرنٹر سے شروع کریں، یا کمپیوٹر پر۔ انٹرنیٹ بند ہو تب بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]] [[s3]] Free demo on WhatsApp [[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]] [[s3]] واٹس ایپ پر مفت ڈیمو [[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Kiryana demo in Urdu or English · Setup help on WhatsApp",
+   "ur": "اردو یا انگریزی میں کریانہ ڈیمو · واٹس ایپ پر سیٹ اپ میں مدد"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Works offline",
+   "ur": "آف لائن چلتا ہے"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "FBR-ready invoices",
+   "ur": "FBR ریڈی انوائس"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Windows, Android & Web",
+   "ur": "ونڈوز، اینڈرائیڈ اور ویب"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]7,000 products ready",
+   "ur": "[[s1]][[s2]][[/s1]]7,000 پروڈکٹس تیار"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Sell by carton, pack, piece or kg",
+   "ur": "[[s1]][[s2]][[/s1]]کارٹن، پیک، پیس یا کلو میں بیچیں"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Print from your phone",
+   "ur": "[[s1]][[s2]][[/s1]]فون سے پرنٹ کریں"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]واٹس ایپ پر بل"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Expiry alerts",
+   "ur": "[[s1]][[s2]][[/s1]]ایکسپائری الرٹس"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode billing",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ بلنگ"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR code",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR کوڈ"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Phone billing[[/a1]]",
+   "ur": "[[a1]]فون بلنگ[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u27",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "h2",
+   "en": "Common problems kiryana store owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر کریانہ اسٹور مالکان کے عام مسائل"
+  },
+  {
+   "id": "u29",
+   "tag": "p",
+   "en": "Running a grocery store in Pakistan is hard work. You sell hundreds of items, deal with daily rush, distributors, rate changes and udhaar. When all of this is on paper, mistakes happen every day. Good grocery store POS software fixes these problems first.",
+   "ur": "پاکستان میں کریانہ اسٹور چلانا محنت کا کام ہے۔ آپ سیکڑوں چیزیں بیچتے ہیں، روز کا رش، ڈسٹری بیوٹرز، ریٹ کی تبدیلیاں اور ادھار سنبھالتے ہیں۔ جب یہ سب کاغذ پر ہو تو ہر روز غلطیاں ہوتی ہیں۔ اچھا کریانہ اسٹور POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u30",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u31",
+   "tag": "h3",
+   "en": "Udhaar gets lost in the register",
+   "ur": "ادھار رجسٹر میں گم ہو جاتا ہے"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Pages tear, names get mixed and customers argue about the total.",
+   "ur": "صفحے پھٹ جاتے ہیں، نام آپس میں مل جاتے ہیں اور گاہک کل رقم پر بحث کرتے ہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "p",
+   "en": "Every credit sale goes into the customer khata on its own.",
+   "ur": "ہر ادھار فروخت خود بخود گاہک کے کھاتے میں چلی جاتی ہے۔"
+  },
+  {
+   "id": "u34",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u35",
+   "tag": "h3",
+   "en": "Long lines at rush hour",
+   "ur": "رش کے وقت لمبی لائنیں"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Writing and adding bills by hand is slow, so customers leave.",
+   "ur": "ہاتھ سے بل لکھنا اور جوڑنا سست ہے، اس لیے گاہک چلے جاتے ہیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "Scan or search, and the bill is ready in seconds.",
+   "ur": "اسکین کریں یا تلاش کریں، اور بل چند سیکنڈ میں تیار۔"
+  },
+  {
+   "id": "u38",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u39",
+   "tag": "h3",
+   "en": "Stock expires on the shelf",
+   "ur": "اسٹاک شیلف پر ہی ایکسپائر ہو جاتا ہے"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Biscuits, oil and milk packs expire before anyone sees them.",
+   "ur": "بسکٹ، تیل اور دودھ کے پیک کسی کے دیکھنے سے پہلے ایکسپائر ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "Expiry alerts show what to sell first or return.",
+   "ur": "ایکسپائری الرٹس بتاتے ہیں کہ کیا پہلے بیچنا ہے یا واپس کرنا ہے۔"
+  },
+  {
+   "id": "u42",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u43",
+   "tag": "h3",
+   "en": "Wrong prices and missing bills",
+   "ur": "غلط قیمتیں اور گم شدہ بل"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Old rates, double billing and lost slips eat your profit.",
+   "ur": "پرانے ریٹ، ڈبل بلنگ اور گم ہوئی پرچیاں آپ کا منافع کھا جاتی ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "p",
+   "en": "One price list, and every bill is saved with its own number.",
+   "ur": "ایک ہی قیمتوں کی فہرست، اور ہر بل اپنے نمبر کے ساتھ محفوظ۔"
+  },
+  {
+   "id": "u46",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u47",
+   "tag": "h3",
+   "en": "Cash does not match",
+   "ur": "کیش پورا نہیں ہوتا"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "At night the drawer is short and nobody knows why.",
+   "ur": "رات کو دراز میں پیسے کم ہوتے ہیں اور کسی کو پتا نہیں کیوں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Cash sessions show what each cashier collected.",
+   "ur": "کیش سیشن بتاتے ہیں کہ ہر کیشئر نے کتنا وصول کیا۔"
+  },
+  {
+   "id": "u50",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u51",
+   "tag": "h3",
+   "en": "No idea of real profit",
+   "ur": "اصل منافع کا پتا نہیں"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Sales look good, but expenses and udhaar hide the real number.",
+   "ur": "فروخت اچھی لگتی ہے، مگر اخراجات اور ادھار اصل رقم چھپا دیتے ہیں۔"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "Profit, expenses and udhaar on one screen, every day.",
+   "ur": "منافع، اخراجات اور ادھار ایک ہی اسکرین پر، ہر روز۔"
+  },
+  {
+   "id": "u54",
+   "tag": "span",
+   "en": "Made for small shops",
+   "ur": "چھوٹی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u55",
+   "tag": "h2",
+   "en": "No computer? Run your kiryana store from your phone",
+   "ur": "کمپیوٹر نہیں؟ اپنا کریانہ اسٹور فون سے چلائیں"
+  },
+  {
+   "id": "u56",
+   "tag": "p",
+   "en": "Many small kiryana shops have no computer and no printer. With our grocery store POS software, your Android phone is enough to start. Add a printer later, or never.",
+   "ur": "بہت سی چھوٹی کریانہ دکانوں میں نہ کمپیوٹر ہوتا ہے نہ پرنٹر۔ ہمارے کریانہ اسٹور POS سافٹ ویئر کے ساتھ شروع کرنے کے لیے آپ کا اینڈرائیڈ فون کافی ہے۔ پرنٹر بعد میں لگائیں، یا کبھی نہیں۔"
+  },
+  {
+   "id": "u58",
+   "tag": "h3",
+   "en": "Print receipts from your phone with a Type-C printer",
+   "ur": "Type-C پرنٹر کے ذریعے فون سے رسید پرنٹ کریں"
+  },
+  {
+   "id": "u59",
+   "tag": "p",
+   "en": "Buy a small thermal receipt printer and connect it to your phone with a USB Type-C cable. Make the bill in the app and tap Print. Your customer gets a proper paper receipt, just like at a big mart.",
+   "ur": "ایک چھوٹا تھرمل رسید پرنٹر خریدیں اور اسے USB Type-C کیبل سے اپنے فون سے جوڑیں۔ ایپ میں بل بنائیں اور پرنٹ دبائیں۔ آپ کے گاہک کو بالکل بڑے مارٹ کی طرح پکی کاغذی رسید ملتی ہے۔"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "No computer, laptop or tablet needed",
+   "ur": "کمپیوٹر، لیپ ٹاپ یا ٹیبلٹ کی ضرورت نہیں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Plug the cable in and print the bill",
+   "ur": "کیبل لگائیں اور بل پرنٹ کریں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Shop name, items, total and thank-you line on every receipt",
+   "ur": "ہر رسید پر دکان کا نام، آئٹمز، کل رقم اور شکریہ کی لائن"
+  },
+  {
+   "id": "u63",
+   "tag": "a",
+   "en": "Ask which printer to buy before you spend",
+   "ur": "پیسے خرچ کرنے سے پہلے پوچھ لیں کہ کون سا پرنٹر خریدنا ہے"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "No printer? Send the bill and reports on WhatsApp",
+   "ur": "پرنٹر نہیں؟ بل اور رپورٹس واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Not ready to buy a printer? Send the bill to your customer on WhatsApp as a picture or a PDF. You can also send an udhaar customer their khata statement, and share your day report from the same phone.",
+   "ur": "ابھی پرنٹر خریدنے کو تیار نہیں؟ بل اپنے گاہک کو واٹس ایپ پر تصویر یا PDF کی صورت میں بھیجیں۔ آپ ادھار والے گاہک کو اس کے کھاتے کا اسٹیٹمنٹ بھی بھیج سکتے ہیں، اور اسی فون سے اپنی دن کی رپورٹ بھی شیئر کر سکتے ہیں۔"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Customer gets a clear bill on WhatsApp",
+   "ur": "گاہک کو واٹس ایپ پر صاف بل ملتا ہے"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Udhaar customers see exactly what they owe",
+   "ur": "ادھار والے گاہک دیکھتے ہیں کہ ان کے ذمے ٹھیک کتنا ہے"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "No paper, no lost slips, no fights about the total",
+   "ur": "نہ کاغذ، نہ گم پرچیاں، نہ کل رقم پر جھگڑے"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our grocery store POS software",
+   "ur": "ہمارے کریانہ اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete grocery store POS software made for Pakistani shops. Billing, stock, udhaar, purchases and accounts are all connected, so you enter each thing only once.",
+   "ur": "UpTrendPos پاکستانی دکانوں کے لیے بنا مکمل کریانہ اسٹور POS سافٹ ویئر ہے۔ بلنگ، اسٹاک، ادھار، خریداری اور حسابات سب آپس میں جڑے ہیں، اس لیے ہر چیز صرف ایک بار درج کرنی پڑتی ہے۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Make fast, correct bills",
+   "ur": "تیز اور درست بل بنائیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Bill a full trolley in seconds at rush hour",
+   "ur": "رش کے وقت پوری ٹرالی کا بل چند سیکنڈ میں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Right price every time, no calculator",
+   "ur": "ہر بار صحیح قیمت، کیلکولیٹر کی ضرورت نہیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Print it or send it on WhatsApp",
+   "ur": "پرنٹ کریں یا واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "See your stock live",
+   "ur": "اپنا اسٹاک لائیو دیکھیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Stock goes down with every sale",
+   "ur": "ہر فروخت پر اسٹاک کم ہوتا ہے"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Stock goes up when goods arrive",
+   "ur": "مال آنے پر اسٹاک بڑھ جاتا ہے"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Alerts before items run out or expire",
+   "ur": "چیزیں ختم یا ایکسپائر ہونے سے پہلے الرٹس"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Keep every udhaar safe",
+   "ur": "ہر ادھار محفوظ رکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Credit sales go to the khata on their own",
+   "ur": "ادھار فروخت خود بخود کھاتے میں جاتی ہے"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Take full or part payments",
+   "ur": "پوری یا جزوی ادائیگی لیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Send the statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Handle suppliers and purchases",
+   "ur": "سپلائرز اور خریداری سنبھالیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Purchase orders and goods received",
+   "ur": "پرچیز آرڈر اور مال کی وصولی"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "What you owe each distributor",
+   "ur": "ہر ڈسٹری بیوٹر کو آپ نے کتنا دینا ہے"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Returns to the supplier on record",
+   "ur": "سپلائر کو واپسی کا ریکارڈ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Know your daily profit",
+   "ur": "اپنا روز کا منافع جانیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Sales, expenses and profit for the day",
+   "ur": "دن کی فروخت، اخراجات اور منافع"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "This week and this month side by side",
+   "ur": "یہ ہفتہ اور یہ مہینہ ساتھ ساتھ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Reports on your phone, anywhere",
+   "ur": "فون پر رپورٹس، کہیں بھی"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Grow to more counters and branches",
+   "ur": "مزید کاؤنٹرز اور برانچوں تک بڑھیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Staff logins for every cashier",
+   "ur": "ہر کیشئر کا اپنا لاگ اِن"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Each branch keeps its own stock",
+   "ur": "ہر برانچ کا اپنا اسٹاک"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "The owner sees everything in one account",
+   "ur": "مالک ایک ہی اکاؤنٹ میں سب کچھ دیکھتا ہے"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Grocery store POS software features, in full detail",
+   "ur": "کریانہ اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a kiryana store or mart gets in UpTrendPos. All of it is built and working in the app today. Choose Grocery and Kiryana when you sign up, and these tools open ready for your shop.",
+   "ur": "یہ ہے وہ سب کچھ جو کریانہ اسٹور یا مارٹ کو UpTrendPos میں ملتا ہے۔ یہ سب آج ایپ میں بنا ہوا ہے اور چل رہا ہے۔ سائن اپ کرتے وقت کریانہ اسٹور چنیں، اور یہ ٹولز آپ کی دکان کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Barcode scanning with any USB scanner",
+   "ur": "کسی بھی USB اسکینر سے بارکوڈ اسکیننگ"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Search items by name in a few letters",
+   "ur": "چند حروف لکھ کر نام سے آئٹم تلاش کریں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Sell by carton, pack, piece or kg",
+   "ur": "کارٹن، پیک، پیس یا کلو میں بیچیں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Cash, bank or udhaar payment",
+   "ur": "کیش، بینک یا ادھار ادائیگی"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u109",
+   "tag": "h3",
+   "en": "Stock and inventory",
+   "ur": "اسٹاک اور انوینٹری"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Ready catalog of 7,000+ grocery products",
+   "ur": "7,000+ گروسری پروڈکٹس کا تیار کیٹلاگ"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Live stock that moves with every sale and purchase",
+   "ur": "لائیو اسٹاک جو ہر فروخت اور خریداری کے ساتھ بدلتا ہے"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Low stock and out of stock alerts",
+   "ur": "کم اسٹاک اور اسٹاک ختم ہونے کے الرٹس"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Expiring and expired item alerts",
+   "ur": "ایکسپائر ہونے والی اور ایکسپائر شدہ چیزوں کے الرٹس"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Batch-wise stock and expiry report",
+   "ur": "بیچ وار اسٹاک اور ایکسپائری رپورٹ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Demand list of items to reorder",
+   "ur": "دوبارہ منگوانے والی چیزوں کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Categories, brands and units",
+   "ur": "کیٹیگریز، برانڈز اور یونٹس"
+  },
+  {
+   "id": "u119",
+   "tag": "h3",
+   "en": "Udhaar khata and customers",
+   "ur": "ادھار کھاتہ اور گاہک"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Every credit sale goes to the customer ledger",
+   "ur": "ہر ادھار فروخت گاہک کے کھاتے میں جاتی ہے"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Full or part payments, any time",
+   "ur": "پوری یا جزوی ادائیگی، کسی بھی وقت"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Opening udhaar for your old customers",
+   "ur": "پرانے گاہکوں کا شروع کا ادھار"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Khata statement as PDF, print or WhatsApp",
+   "ur": "کھاتے کا اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Udhaar age: 0-7, 8-15, 16-30 and 30+ days",
+   "ur": "ادھار کی عمر: 0-7, 8-15, 16-30 اور 30+ دن"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Each customer's bills and payments in one place",
+   "ur": "ہر گاہک کے بل اور ادائیگیاں ایک جگہ"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Installments (kist) for big items [[e1]]Pro+[[/e1]]",
+   "ur": "بڑی چیزوں کے لیے قسطیں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Supplier records and supplier ledger",
+   "ur": "سپلائر کا ریکارڈ اور سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، مال کی وصولی کی رسید اور خریداری کا بل"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Purchase returns to the supplier",
+   "ur": "سپلائر کو خریداری کی واپسی"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Supplier payments and balance due",
+   "ur": "سپلائر کو ادائیگیاں اور باقی رقم"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Credit days per supplier and payable age",
+   "ur": "ہر سپلائر کے ادھار کے دن اور واجب ادائیگی کی عمر"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Print purchase orders and GRN on A4",
+   "ur": "پرچیز آرڈر اور مال وصولی کی رسید A4 پر پرنٹ کریں"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Average cost updates on its own, so profit stays right",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے، اس لیے منافع درست رہتا ہے"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Reports and accounts",
+   "ur": "رپورٹس اور حسابات"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Daily sales report and sales history",
+   "ur": "روزانہ فروخت کی رپورٹ اور فروخت کی ہسٹری"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Profit and loss and monthly closing [[e1]]Pro+[[/e1]]",
+   "ur": "نفع و نقصان اور ماہانہ کلوزنگ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Day book, trial balance and balance sheet",
+   "ur": "روزنامچہ، ٹرائل بیلنس اور بیلنس شیٹ"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Cash flow, receivables and payables",
+   "ur": "کیش فلو، وصولیاں اور ادائیگیاں"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Reports as PDF to save or share",
+   "ur": "رپورٹس PDF میں، محفوظ کرنے یا شیئر کرنے کے لیے"
+  },
+  {
+   "id": "u143",
+   "tag": "h3",
+   "en": "Staff, branches and safety",
+   "ur": "عملہ، برانچیں اور حفاظت"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Staff logins with their own access",
+   "ur": "عملے کے اپنے اختیارات کے ساتھ لاگ اِن"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "Open and close cash sessions per shift",
+   "ur": "ہر شفٹ کے لیے کیش سیشن کھولیں اور بند کریں"
+  },
+  {
+   "id": "u146",
+   "tag": "li",
+   "en": "Cashier records of what each person collected",
+   "ur": "کیشئر کا ریکارڈ کہ ہر شخص نے کتنا وصول کیا"
+  },
+  {
+   "id": "u147",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u148",
+   "tag": "li",
+   "en": "Period lock so closed days stay closed",
+   "ur": "پیریڈ لاک تاکہ بند دن بند ہی رہیں"
+  },
+  {
+   "id": "u149",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ریسٹور"
+  },
+  {
+   "id": "u150",
+   "tag": "li",
+   "en": "More branches with their own stock and prices",
+   "ur": "مزید برانچیں، اپنے اسٹاک اور قیمتوں کے ساتھ"
+  },
+  {
+   "id": "u151",
+   "tag": "li",
+   "en": "Staff commission on sales [[e1]]Pro+[[/e1]]",
+   "ur": "فروخت پر عملے کا کمیشن [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "Attendance and salary [[e1]]Enterprise[[/e1]]",
+   "ur": "حاضری اور تنخواہ [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. Everything else is in every plan of our grocery store POS software. [[a2]]See what each plan includes[[/a2]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ باقی سب کچھ ہمارے کریانہ اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a2]]دیکھیں ہر پلان میں کیا شامل ہے[[/a2]]"
+  },
+  {
+   "id": "u154",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u155",
+   "tag": "h2",
+   "en": "Grocery store POS hardware you need to get started",
+   "ur": "شروع کرنے کے لیے کریانہ اسٹور POS ہارڈویئر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "You do not need a costly branded machine. Our grocery store POS software works with common devices from any computer market in Pakistan. Start with a phone and add the rest when your shop grows.",
+   "ur": "آپ کو کسی مہنگی برانڈڈ مشین کی ضرورت نہیں۔ ہمارا کریانہ اسٹور POS سافٹ ویئر پاکستان کی کسی بھی کمپیوٹر مارکیٹ میں ملنے والی عام ڈیوائسز کے ساتھ چلتا ہے۔ فون سے شروع کریں اور دکان بڑھنے پر باقی چیزیں لگائیں۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Start here. Billing, udhaar, stock and reports all run on the phone.",
+   "ur": "یہاں سے شروع کریں۔ بلنگ، ادھار، اسٹاک اور رپورٹس سب فون پر چلتے ہیں۔"
+  },
+  {
+   "id": "u159",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable and prints receipts.",
+   "ur": "USB Type-C کیبل سے فون میں لگتا ہے اور رسیدیں پرنٹ کرتا ہے۔"
+  },
+  {
+   "id": "u161",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Windows 10 or 11 for a busy counter with many items.",
+   "ur": "بہت سی چیزوں والے مصروف کاؤنٹر کے لیے ونڈوز 10 یا 11۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "A thermal printer by USB for the PC counter. No ink needed.",
+   "ur": "کمپیوٹر کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u165",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u166",
+   "tag": "p",
+   "en": "Plug and play. Scan packed items and bill in seconds.",
+   "ur": "لگائیں اور چلائیں۔ پیک شدہ چیزیں اسکین کریں اور سیکنڈوں میں بل بنائیں۔"
+  },
+  {
+   "id": "u167",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u168",
+   "tag": "p",
+   "en": "Print price stickers for loose and packed items. [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی اور پیک شدہ چیزوں کے لیے قیمت کے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u169",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will tell you if it works with our grocery store POS software.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم بتائیں گے کہ وہ ہمارے کریانہ اسٹور POS سافٹ ویئر کے ساتھ چلتا ہے یا نہیں۔"
+  },
+  {
+   "id": "u170",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u171",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u172",
+   "tag": "p",
+   "en": "Our grocery store POS software works on all three setups. Pick the one that fits your shop today. All three use the same account, so you can add a PC later and nothing is lost.",
+   "ur": "ہمارا کریانہ اسٹور POS سافٹ ویئر تینوں سیٹ اپس پر چلتا ہے۔ وہ چنیں جو آج آپ کی دکان کے لیے ٹھیک ہے۔ تینوں ایک ہی اکاؤنٹ استعمال کرتے ہیں، اس لیے بعد میں کمپیوٹر لگائیں تو کچھ ضائع نہیں ہوتا۔"
+  },
+  {
+   "id": "u173",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u174",
+   "tag": "p",
+   "en": "For a small shop run by the owner",
+   "ur": "اس چھوٹی دکان کے لیے جسے مالک خود چلاتا ہے"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Bills on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Udhaar khata, stock and day report",
+   "ur": "ادھار کھاتہ، اسٹاک اور دن کی رپورٹ"
+  },
+  {
+   "id": "u178",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u179",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u180",
+   "tag": "p",
+   "en": "For a busy small shop that needs paper receipts",
+   "ur": "اس مصروف چھوٹی دکان کے لیے جسے کاغذی رسید چاہیے"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والے سیٹ اپ کی ہر چیز"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل والا چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u184",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u185",
+   "tag": "p",
+   "en": "For marts with many items and staff",
+   "ur": "زیادہ چیزوں اور عملے والے مارٹس کے لیے"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "USB barcode scanner and 80mm printer",
+   "ur": "USB بارکوڈ اسکینر اور 80mm پرنٹر"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "Owner checks sales on the phone app",
+   "ur": "مالک فون ایپ پر فروخت دیکھتا ہے"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "Not sure what to buy? See the [[a1]]POS hardware guide[[/a1]] or get the app from the [[a2]]download page[[/a2]].",
+   "ur": "پتا نہیں کیا خریدنا ہے؟ [[a1]]POS ہارڈویئر گائیڈ[[/a1]] دیکھیں یا [[a2]]ڈاؤن لوڈ کے صفحے[[/a2]] سے ایپ لیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u191",
+   "tag": "h2",
+   "en": "How grocery store POS software works, from stock-in to profit",
+   "ur": "کریانہ اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، مال آنے سے منافع تک"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "This is the full daily cycle of a kiryana store in our grocery store POS software. Each step feeds the next one, so stock, udhaar and accounts always match.",
+   "ur": "یہ ہمارے کریانہ اسٹور POS سافٹ ویئر میں کریانہ اسٹور کا پورا روزانہ کا چکر ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے، اس لیے اسٹاک، ادھار اور حسابات ہمیشہ برابر رہتے ہیں۔"
+  },
+  {
+   "id": "u193",
+   "tag": "li",
+   "en": "[[s1]]Buy stock[[/s1]][[s2]]Make a purchase order. When goods arrive, save the GRN. Stock goes up and the supplier ledger updates.[[/s2]]",
+   "ur": "[[s1]]اسٹاک خریدیں[[/s1]][[s2]]پرچیز آرڈر بنائیں۔ مال آئے تو وصولی کی رسید محفوظ کریں۔ اسٹاک بڑھ جاتا ہے اور سپلائر کا کھاتہ اپڈیٹ ہو جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "li",
+   "en": "[[s1]]Sell at the counter[[/s1]][[s2]]Scan or search the item, pick the unit (carton, pack, piece or kg) and choose cash or udhaar.[[/s2]]",
+   "ur": "[[s1]]کاؤنٹر پر بیچیں[[/s1]][[s2]]آئٹم اسکین کریں یا تلاش کریں، یونٹ چنیں (کارٹن، پیک، پیس یا کلو) اور کیش یا ادھار چنیں۔[[/s2]]"
+  },
+  {
+   "id": "u195",
+   "tag": "li",
+   "en": "[[s1]]Print or send the bill[[/s1]][[s2]]Print a receipt, or send the bill on WhatsApp as a picture or PDF.[[/s2]]",
+   "ur": "[[s1]]بل پرنٹ کریں یا بھیجیں[[/s1]][[s2]]رسید پرنٹ کریں، یا بل واٹس ایپ پر تصویر یا PDF کی صورت میں بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]Collect udhaar[[/s1]][[s2]]When a customer pays, save the payment. The khata updates and you can send the new statement.[[/s2]]",
+   "ur": "[[s1]]ادھار وصول کریں[[/s1]][[s2]]جب گاہک ادائیگی کرے تو اسے محفوظ کریں۔ کھاتہ اپڈیٹ ہو جاتا ہے اور آپ نیا اسٹیٹمنٹ بھیج سکتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, expenses and profit go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، اخراجات اور منافع خود بخود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "p",
+   "en": "Getting started with our grocery store POS software takes four steps: sign up, add your items, connect your printer and make your first bill. Send us your item list in Excel or a clear photo and our team helps you load it.",
+   "ur": "ہمارے کریانہ اسٹور POS سافٹ ویئر سے شروع کرنے کے چار قدم ہیں: سائن اپ کریں، اپنی چیزیں شامل کریں، پرنٹر جوڑیں اور پہلا بل بنائیں۔ اپنی چیزوں کی فہرست Excel میں یا صاف تصویر میں بھیجیں، ہماری ٹیم اسے لوڈ کرنے میں مدد کرتی ہے۔"
+  },
+  {
+   "id": "u199",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ کے لیے تیار"
+  },
+  {
+   "id": "u200",
+   "tag": "h2",
+   "en": "Keep billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u201",
+   "tag": "p",
+   "en": "Light goes, the UPS beeps and the internet drops right when the shop is full. Your counter should not stop. That is why our grocery store POS software is built offline-first. Bills save on your phone or PC first and sync to your account on their own when the internet comes back. Nothing is entered twice.",
+   "ur": "بجلی جاتی ہے، UPS بیپ کرتا ہے اور انٹرنیٹ عین اس وقت بند ہوتا ہے جب دکان بھری ہو۔ آپ کا کاؤنٹر رکنا نہیں چاہیے۔ اسی لیے ہمارا کریانہ اسٹور POS سافٹ ویئر آف لائن فرسٹ بنا ہے۔ بل پہلے آپ کے فون یا کمپیوٹر پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر خود بخود آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔ کچھ بھی دو بار درج نہیں ہوتا۔"
+  },
+  {
+   "id": "u202",
+   "tag": "strong",
+   "en": "Your counter",
+   "ur": "آپ کا کاؤنٹر"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Bills save on the phone or PC, even offline",
+   "ur": "بل فون یا کمپیوٹر پر محفوظ، آف لائن بھی"
+  },
+  {
+   "id": "u204",
+   "tag": "strong",
+   "en": "Your account",
+   "ur": "آپ کا اکاؤنٹ"
+  },
+  {
+   "id": "u205",
+   "tag": "span",
+   "en": "Sales sync when the internet is back",
+   "ur": "انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے"
+  },
+  {
+   "id": "u206",
+   "tag": "strong",
+   "en": "Owner's phone",
+   "ur": "مالک کا فون"
+  },
+  {
+   "id": "u207",
+   "tag": "span",
+   "en": "See today's sales from home",
+   "ur": "آج کی فروخت گھر بیٹھے دیکھیں"
+  },
+  {
+   "id": "u208",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar sales need internet, so the khata stays the same on every device.",
+   "ur": "کیش بل آف لائن چلتے ہیں۔ ادھار فروخت کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر کھاتہ ایک جیسا رہے۔"
+  },
+  {
+   "id": "u209",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فوائد"
+  },
+  {
+   "id": "u210",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos in your grocery store, every day",
+   "ur": "آپ کے کریانہ اسٹور میں UpTrendPos کے بڑے فوائد، ہر روز"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "Small changes at the counter add up to real money by the end of the month. This is what shop owners get from grocery store POS software that fits their shop.",
+   "ur": "کاؤنٹر پر چھوٹی چھوٹی تبدیلیاں مہینے کے آخر تک اصل پیسوں میں بدل جاتی ہیں۔ دکان کے مطابق کریانہ اسٹور POS سافٹ ویئر سے دکانداروں کو یہ ملتا ہے۔"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "[[s1]]Faster checkout[[/s1]][[s2]]Customers do not wait at rush hour, so fewer walk away.[[/s2]]",
+   "ur": "[[s1]]تیز چیک آؤٹ[[/s1]][[s2]]رش کے وقت گاہک انتظار نہیں کرتے، اس لیے کم لوگ واپس جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "[[s1]]No udhaar forgotten[[/s1]][[s2]]Every rupee of credit is on record with the date and the bill.[[/s2]]",
+   "ur": "[[s1]]کوئی ادھار نہیں بھولتا[[/s1]][[s2]]ادھار کا ہر روپیہ تاریخ اور بل کے ساتھ ریکارڈ میں ہے۔[[/s2]]"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "[[s1]]Less money lost to expiry[[/s1]][[s2]]You see expiring items in time to sell them first or return them.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری سے کم نقصان[[/s1]][[s2]]ایکسپائر ہونے والی چیزیں آپ وقت پر دیکھ لیتے ہیں تاکہ انہیں پہلے بیچ سکیں یا واپس کر سکیں۔[[/s2]]"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "[[s1]]The right stock order[[/s1]][[s2]]The demand list tells you what to buy before the shelf is empty.[[/s2]]",
+   "ur": "[[s1]]صحیح اسٹاک آرڈر[[/s1]][[s2]]ڈیمانڈ لسٹ بتاتی ہے کہ شیلف خالی ہونے سے پہلے کیا خریدنا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "[[s1]]Cash that matches[[/s1]][[s2]]Each shift has its own cash session, so shortages show up the same day.[[/s2]]",
+   "ur": "[[s1]]برابر کیش[[/s1]][[s2]]ہر شفٹ کا اپنا کیش سیشن ہوتا ہے، اس لیے کمی اسی دن سامنے آ جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "[[s1]]Real profit, every day[[/s1]][[s2]]Sales, cost and expenses come together, so you know what you earned.[[/s2]]",
+   "ur": "[[s1]]اصل منافع، ہر روز[[/s1]][[s2]]فروخت، لاگت اور اخراجات ایک ساتھ آتے ہیں، اس لیے آپ جانتے ہیں کہ کتنا کمایا۔[[/s2]]"
+  },
+  {
+   "id": "u218",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u219",
+   "tag": "h2",
+   "en": "Reports a kiryana owner checks every day",
+   "ur": "وہ رپورٹس جو کریانہ مالک ہر روز دیکھتا ہے"
+  },
+  {
+   "id": "u220",
+   "tag": "p",
+   "en": "You do not need to sit at the shop to know how the day went. Our grocery store POS software puts these reports on your phone. Open the app at home or send the report to yourself on WhatsApp.",
+   "ur": "دن کیسا گزرا، یہ جاننے کے لیے آپ کو دکان پر بیٹھنے کی ضرورت نہیں۔ ہمارا کریانہ اسٹور POS سافٹ ویئر یہ رپورٹس آپ کے فون پر دیتا ہے۔ گھر پر ایپ کھولیں یا رپورٹ واٹس ایپ پر خود کو بھیج دیں۔"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "[[s1]]Today's sales and profit[[/s1]][[s2]]Sales, bills, profit and cash in the drawer for the day, with this week and this month next to it.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]دن کی فروخت، بل، منافع اور دراز میں کیش، ساتھ میں اس ہفتے اور اس مہینے کے اعداد۔[[/s2]]"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]Every customer who owes you, sorted by how old the udhaar is: 0-7, 8-15, 16-30 and 30+ days.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر وہ گاہک جس کے ذمے آپ کے پیسے ہیں، ادھار کی عمر کے حساب سے: 0-7, 8-15, 16-30 اور 30+ دن۔[[/s2]]"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Low stock, expiring items and what to reorder before your distributor comes.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]کم اسٹاک، ایکسپائر ہونے والی چیزیں اور ڈسٹری بیوٹر کے آنے سے پہلے کیا منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u224",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Batch and expiry",
+   "ur": "بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Supplier payables",
+   "ur": "سپلائرز کی واجب ادائیگیاں"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشنز"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Balance sheet",
+   "ur": "بیلنس شیٹ"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Cash flow",
+   "ur": "کیش فلو"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Safe shop data and FBR-ready invoices",
+   "ur": "دکان کا محفوظ ڈیٹا اور FBR ریڈی انوائس"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "Your sales, udhaar and supplier records are business secrets. Bigger stores also need FBR invoices. Our grocery store POS software takes care of both.",
+   "ur": "آپ کی فروخت، ادھار اور سپلائرز کا ریکارڈ کاروباری راز ہیں۔ بڑے اسٹورز کو FBR انوائس بھی چاہیے۔ ہمارا کریانہ اسٹور POS سافٹ ویئر دونوں کا خیال رکھتا ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Your shop data stays yours",
+   "ur": "آپ کی دکان کا ڈیٹا آپ ہی کا رہتا ہے"
+  },
+  {
+   "id": "u241",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی سب دکانوں سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u242",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کے لاگ اِن کو اجازت ہے"
+  },
+  {
+   "id": "u243",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u244",
+   "tag": "li",
+   "en": "Period lock stops changes to closed days",
+   "ur": "پیریڈ لاک بند دنوں میں تبدیلی روکتا ہے"
+  },
+  {
+   "id": "u245",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ریسٹور"
+  },
+  {
+   "id": "u246",
+   "tag": "li",
+   "en": "Bills save on the device first, then sync to your account",
+   "ur": "بل پہلے ڈیوائس پر محفوظ ہوتے ہیں، پھر آپ کے اکاؤنٹ میں سنک"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "FBR-ready receipts for marts",
+   "ur": "مارٹس کے لیے FBR ریڈی رسیدیں"
+  },
+  {
+   "id": "u248",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u249",
+   "tag": "li",
+   "en": "Buyers can check the bill on the FBR verification site",
+   "ur": "خریدار FBR کی تصدیقی ویب سائٹ پر بل چیک کر سکتے ہیں"
+  },
+  {
+   "id": "u250",
+   "tag": "li",
+   "en": "Add your FBR POS details once, then every bill is reported",
+   "ur": "اپنی FBR POS تفصیلات ایک بار درج کریں، پھر ہر بل رپورٹ ہوتا ہے"
+  },
+  {
+   "id": "u251",
+   "tag": "li",
+   "en": "The FBR POS service fee is added to the bill as the rule says",
+   "ur": "FBR POS سروس فیس قاعدے کے مطابق بل میں شامل ہوتی ہے"
+  },
+  {
+   "id": "u252",
+   "tag": "li",
+   "en": "Your shop name, logo and address on thermal or A4 invoices",
+   "ur": "تھرمل یا A4 انوائس پر آپ کی دکان کا نام، لوگو اور پتا"
+  },
+  {
+   "id": "u253",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور معمول کے مطابق بل بنائیں"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Read more about the [[a1]]FBR invoice and QR code on every receipt[[/a1]], or the rules on the official [[a2]]Federal Board of Revenue website[[/a2]].",
+   "ur": "[[a1]]ہر رسید پر FBR انوائس اور QR کوڈ[[/a1]] کے بارے میں مزید پڑھیں، یا قواعد سرکاری [[a2]]فیڈرل بورڈ آف ریونیو کی ویب سائٹ[[/a2]] پر دیکھیں۔"
+  },
+  {
+   "id": "u255",
+   "tag": "span",
+   "en": "Every grocery business",
+   "ur": "ہر گروسری کاروبار"
+  },
+  {
+   "id": "u256",
+   "tag": "h2",
+   "en": "Grocery store POS software for every kind of grocery business",
+   "ur": "ہر طرح کے گروسری کاروبار کے لیے کریانہ اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "From a one-man kiryana shop in a street to a supermarket with many counters, UpTrendPos grocery store POS software fits the way you sell.",
+   "ur": "گلی کی ایک آدمی والی کریانہ دکان سے لے کر کئی کاؤنٹرز والی سپر مارکیٹ تک، UpTrendPos کا کریانہ اسٹور POS سافٹ ویئر آپ کے بیچنے کے طریقے پر فٹ آتا ہے۔"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "Small kiryana shop",
+   "ur": "چھوٹی کریانہ دکان"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Run the whole shop on a phone. Print with a Type-C printer or send bills on WhatsApp, and keep the udhaar khata.",
+   "ur": "پوری دکان فون پر چلائیں۔ Type-C پرنٹر سے پرنٹ کریں یا واٹس ایپ پر بل بھیجیں، اور ادھار کھاتہ رکھیں۔"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "General store and mini mart",
+   "ur": "جنرل اسٹور اور منی مارٹ"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Barcode billing, stock and expiry alerts, and a separate login for each helper at the counter.",
+   "ur": "بارکوڈ بلنگ، اسٹاک اور ایکسپائری الرٹس، اور کاؤنٹر پر ہر مددگار کا الگ لاگ اِن۔"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "Supermarket and departmental store",
+   "ur": "سپر مارکیٹ اور ڈیپارٹمنٹل اسٹور"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Many counters, cash sessions per shift, barcode labels and FBR invoices for a Tier-1 store.",
+   "ur": "کئی کاؤنٹرز، ہر شفٹ کے کیش سیشن، بارکوڈ لیبل اور Tier-1 اسٹور کے لیے FBR انوائس۔"
+  },
+  {
+   "id": "u264",
+   "tag": "h3",
+   "en": "Wholesale kiryana",
+   "ur": "ہول سیل کریانہ"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "Sell by carton and bag, give quotations first, and keep udhaar for the shopkeepers you supply.",
+   "ur": "کارٹن اور بوری میں بیچیں، پہلے کوٹیشن دیں، اور جن دکانداروں کو مال دیتے ہیں ان کا ادھار رکھیں۔"
+  },
+  {
+   "id": "u266",
+   "tag": "h3",
+   "en": "Grocery chain with branches",
+   "ur": "برانچوں والی گروسری چین"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "Each branch keeps its own stock and prices. The owner sees all branches from one account.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور اپنی قیمتیں۔ مالک ایک ہی اکاؤنٹ سے سب برانچیں دیکھتا ہے۔"
+  },
+  {
+   "id": "u268",
+   "tag": "h3",
+   "en": "Phone order and home delivery shop",
+   "ur": "فون آرڈر اور ہوم ڈیلیوری والی دکان"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Take the order on a call, send the bill on WhatsApp, and collect cash or add it to the khata.",
+   "ur": "کال پر آرڈر لیں، بل واٹس ایپ پر بھیجیں، اور کیش لیں یا کھاتے میں ڈال دیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u271",
+   "tag": "h2",
+   "en": "Which plan fits your grocery store?",
+   "ur": "آپ کے کریانہ اسٹور کے لیے کون سا پلان ٹھیک ہے؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Every plan of our grocery store POS software has unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہمارے کریانہ اسٹور POS سافٹ ویئر کے ہر پلان میں بل لامحدود ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u274",
+   "tag": "h3",
+   "en": "One kiryana shop",
+   "ur": "ایک کریانہ دکان"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, stock, udhaar, purchases, expenses and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، اسٹاک، ادھار، خریداری، اخراجات اور حسابات۔"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u277",
+   "tag": "h3",
+   "en": "A busy mart",
+   "ur": "ایک مصروف مارٹ"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds barcode labels, FBR invoices, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں بارکوڈ لیبل، FBR انوائس، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u280",
+   "tag": "h3",
+   "en": "A small grocery chain",
+   "ur": "ایک چھوٹی گروسری چین"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچیں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، عملے کی حاضری اور تنخواہ سمیت۔"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u283",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u284",
+   "tag": "h2",
+   "en": "Grocery store POS software questions",
+   "ur": "کریانہ اسٹور POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "Which is the best grocery store POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا کریانہ اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "The best grocery store POS software is the one that fits a kiryana counter. Check five things: it sells by pack, piece and kg, keeps udhaar, works offline, prints from a phone, and your staff find it easy. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا کریانہ اسٹور POS سافٹ ویئر وہ ہے جو کریانہ کاؤنٹر پر فٹ آئے۔ پانچ چیزیں دیکھیں: پیک، پیس اور کلو میں بیچتا ہو، ادھار رکھتا ہو، آف لائن چلتا ہو، فون سے پرنٹ کرتا ہو، اور آپ کے عملے کو آسان لگے۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "Is UpTrendPos good for a small kiryana shop?",
+   "ur": "کیا UpTrendPos چھوٹی کریانہ دکان کے لیے اچھا ہے؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Yes. A small shop can run the full system on one Android phone. Make bills, keep the udhaar khata and check stock on the phone. Add a small Type-C printer for paper receipts, or send bills on WhatsApp. You can move to a PC later without losing any data.",
+   "ur": "جی ہاں۔ چھوٹی دکان پورا سسٹم ایک اینڈرائیڈ فون پر چلا سکتی ہے۔ فون پر بل بنائیں، ادھار کھاتہ رکھیں اور اسٹاک دیکھیں۔ کاغذی رسید کے لیے چھوٹا Type-C پرنٹر لگائیں، یا بل واٹس ایپ پر بھیجیں۔ بعد میں کوئی ڈیٹا کھوئے بغیر کمپیوٹر پر جا سکتے ہیں۔"
+  },
+  {
+   "id": "u289",
+   "tag": "summary",
+   "en": "Do I need to enter all my grocery products myself?",
+   "ur": "کیا مجھے اپنی ساری گروسری پروڈکٹس خود درج کرنی ہوں گی؟"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "No. UpTrendPos comes with a catalog of 7,000+ grocery products. Search, pick the items you sell and add them to your shop. Then set your own prices and stock when goods arrive. Missing an item? Add it yourself in a minute. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "نہیں۔ UpTrendPos کے ساتھ 7,000+ گروسری پروڈکٹس کا کیٹلاگ آتا ہے۔ تلاش کریں، جو چیزیں آپ بیچتے ہیں انہیں چنیں اور اپنی دکان میں شامل کریں۔ پھر مال آنے پر اپنی قیمتیں اور اسٹاک لگائیں۔ کوئی چیز نہیں ملی؟ ایک منٹ میں خود شامل کریں۔ آپ UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی نام یا کیٹیگری سے کوئی بھی پروڈکٹ شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u291",
+   "tag": "summary",
+   "en": "Can I print receipts from my phone without a computer?",
+   "ur": "کیا میں کمپیوٹر کے بغیر فون سے رسید پرنٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Yes. Connect a small thermal receipt printer to your Android phone with a USB Type-C cable, make the bill and tap Print. No computer, laptop or tablet is needed. Message us before you buy a printer and we will tell you which one works well.",
+   "ur": "جی ہاں۔ چھوٹا تھرمل رسید پرنٹر USB Type-C کیبل سے اپنے اینڈرائیڈ فون سے جوڑیں، بل بنائیں اور پرنٹ دبائیں۔ کمپیوٹر، لیپ ٹاپ یا ٹیبلٹ کی ضرورت نہیں۔ پرنٹر خریدنے سے پہلے ہمیں میسج کریں، ہم بتائیں گے کہ کون سا اچھا چلتا ہے۔"
+  },
+  {
+   "id": "u293",
+   "tag": "summary",
+   "en": "I have no printer. How does my customer get a bill?",
+   "ur": "میرے پاس پرنٹر نہیں۔ گاہک کو بل کیسے ملے گا؟"
+  },
+  {
+   "id": "u294",
+   "tag": "p",
+   "en": "Send the bill on WhatsApp. After the sale, tap Send and the bill goes to the customer as a picture or a PDF. You can also send khata statements to udhaar customers and share your day report from the same phone, with no printer at all.",
+   "ur": "بل واٹس ایپ پر بھیجیں۔ فروخت کے بعد بھیجیں دبائیں اور بل گاہک کو تصویر یا PDF کی صورت میں چلا جاتا ہے۔ آپ اسی فون سے ادھار والے گاہکوں کو کھاتے کے اسٹیٹمنٹ بھی بھیج سکتے ہیں اور اپنی دن کی رپورٹ بھی شیئر کر سکتے ہیں، بالکل بغیر پرنٹر کے۔"
+  },
+  {
+   "id": "u295",
+   "tag": "summary",
+   "en": "Does it work during load-shedding or without internet?",
+   "ur": "کیا یہ لوڈشیڈنگ میں یا انٹرنیٹ کے بغیر چلتا ہے؟"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later, with no double entries. Udhaar sales need internet so that every device shows the same khata.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جائے تو ونڈوز اور اینڈرائیڈ ایپس پر کیش بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود بخود سنک ہو جاتے ہیں، کوئی ڈبل انٹری نہیں۔ ادھار فروخت کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک ہی کھاتہ نظر آئے۔"
+  },
+  {
+   "id": "u297",
+   "tag": "summary",
+   "en": "Can I sell atta by bag and sugar by kg?",
+   "ur": "کیا میں آٹا بوری میں اور چینی کلو میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u298",
+   "tag": "p",
+   "en": "Yes. Set the units for each item once, such as carton, pack, piece or kg. At the counter, pick the unit and type the quantity, like 2.5 kg. The bill and your stock both use the right unit, so the stock count stays correct.",
+   "ur": "جی ہاں۔ ہر چیز کے یونٹس ایک بار سیٹ کریں، جیسے کارٹن، پیک، پیس یا کلو۔ کاؤنٹر پر یونٹ چنیں اور مقدار لکھیں، جیسے 2.5 کلو۔ بل اور آپ کا اسٹاک دونوں صحیح یونٹ استعمال کرتے ہیں، اس لیے اسٹاک کی گنتی درست رہتی ہے۔"
+  },
+  {
+   "id": "u299",
+   "tag": "summary",
+   "en": "How does this kiryana store software keep udhaar?",
+   "ur": "یہ کریانہ اسٹور سافٹ ویئر ادھار کیسے رکھتا ہے؟"
+  },
+  {
+   "id": "u300",
+   "tag": "p",
+   "en": "Every credit sale goes into that customer's khata on its own. You see the total each customer owes and how old the udhaar is. When they pay, save a full or part payment and send the updated statement on WhatsApp, so there is no argument.",
+   "ur": "ہر ادھار فروخت خود بخود اس گاہک کے کھاتے میں چلی جاتی ہے۔ آپ دیکھتے ہیں کہ ہر گاہک کے ذمے کل کتنا ہے اور ادھار کتنا پرانا ہے۔ جب وہ ادائیگی کریں تو پوری یا جزوی ادائیگی محفوظ کریں اور اپڈیٹ شدہ اسٹیٹمنٹ واٹس ایپ پر بھیجیں، تاکہ کوئی بحث نہ ہو۔"
+  },
+  {
+   "id": "u301",
+   "tag": "summary",
+   "en": "Can it track expiry dates of grocery items?",
+   "ur": "کیا یہ گروسری چیزوں کی ایکسپائری تاریخیں ٹریک کر سکتا ہے؟"
+  },
+  {
+   "id": "u302",
+   "tag": "p",
+   "en": "Yes. Add the expiry date when stock comes in. The dashboard shows expiring and expired items, and the batch-wise report lists each batch with its date. Sell the oldest stock first, or return it to the supplier before it becomes a loss.",
+   "ur": "جی ہاں۔ مال آنے پر ایکسپائری تاریخ درج کریں۔ ڈیش بورڈ ایکسپائر ہونے والی اور ایکسپائر شدہ چیزیں دکھاتا ہے، اور بیچ وار رپورٹ ہر بیچ کو اس کی تاریخ کے ساتھ دکھاتی ہے۔ سب سے پرانا اسٹاک پہلے بیچیں، یا نقصان بننے سے پہلے سپلائر کو واپس کر دیں۔"
+  },
+  {
+   "id": "u303",
+   "tag": "summary",
+   "en": "Does UpTrendPos support FBR invoices?",
+   "ur": "کیا UpTrendPos میں FBR انوائس ہیں؟"
+  },
+  {
+   "id": "u304",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. If your store is registered with FBR for POS, add your FBR details once. Each bill then prints an FBR invoice number and a QR code that buyers can check. Shops not on FBR POS can keep it off.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ اگر آپ کا اسٹور POS کے لیے FBR میں رجسٹرڈ ہے تو اپنی FBR تفصیلات ایک بار درج کریں۔ پھر ہر بل پر FBR انوائس نمبر اور QR کوڈ پرنٹ ہوتا ہے جسے خریدار چیک کر سکتے ہیں۔ جو دکانیں FBR POS پر نہیں، وہ اسے بند رکھ سکتی ہیں۔"
+  },
+  {
+   "id": "u305",
+   "tag": "summary",
+   "en": "How much does grocery store POS software cost?",
+   "ur": "کریانہ اسٹور POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u306",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one shop, Pro suits a busy mart and Enterprise suits a mart with two branches. You can pay monthly or yearly, and every new shop gets a 7-day free trial first. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک دکان کے لیے، Pro مصروف مارٹ کے لیے اور Enterprise دو برانچوں والے مارٹ کے لیے ہے۔ آپ ماہانہ یا سالانہ ادائیگی کر سکتے ہیں، اور ہر نئی دکان کو پہلے 7 دن کی مفت آزمائش ملتی ہے۔ ساری قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u307",
+   "tag": "summary",
+   "en": "Can I use more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ استعمال کر سکتا ہوں؟"
+  },
+  {
+   "id": "u308",
+   "tag": "p",
+   "en": "Yes. Add more counters with separate staff logins, and each branch keeps its own stock and prices. The owner sees every counter and branch from one account. Branch and user limits depend on your plan, and we can quote for more.",
+   "ur": "جی ہاں۔ الگ الگ عملے کے لاگ اِن کے ساتھ مزید کاؤنٹرز شامل کریں، اور ہر برانچ کا اپنا اسٹاک اور اپنی قیمتیں ہوتی ہیں۔ مالک ایک ہی اکاؤنٹ سے ہر کاؤنٹر اور برانچ دیکھتا ہے۔ برانچوں اور یوزرز کی حد آپ کے پلان پر منحصر ہے، اور زیادہ کے لیے ہم قیمت بتا سکتے ہیں۔"
+  },
+  {
+   "id": "u309",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u310",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ چیزیں بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u311",
+   "tag": "div",
+   "en": "[[a1]]Pharmacy & Medical Store[[/a1]] [[a2]]Baby & Diaper Store[[/a2]] [[a3]]Crockery & Household Shop[[/a3]] [[a4]]Poultry, Meat & Seafood[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]فارمیسی اور میڈیکل اسٹور[[/a1]] [[a2]]بے بی شاپ اور ڈائپر اسٹور[[/a2]] [[a3]]کراکری اور گھریلو سامان[[/a3]] [[a4]]پولٹری، گوشت اور سی فوڈ[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u312",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]20 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]20 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u313",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u314",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u315",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u316",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your kiryana store for 7 days",
+   "ur": "اپنے کریانہ اسٹور میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u317",
+   "tag": "p",
+   "en": "Start on your phone today, or message us and we will set it up with you. Simple grocery store POS software, made for Pakistani shops.",
+   "ur": "آج ہی اپنے فون پر شروع کریں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کریں گے۔ آسان کریانہ اسٹور POS سافٹ ویئر، پاکستانی دکانوں کے لیے بنا۔"
+  },
+  {
+   "id": "u318",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u319",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Grocery Store POS Software in Pakistan | UpTrendPos",
+   "ur": "کریانہ اسٹور POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Grocery store POS software for kiryana shops in Pakistan. Bill on your phone, print with a Type-C printer, send bills on WhatsApp and track udhaar.",
+   "ur": "کریانہ دکانوں کے لیے POS سافٹ ویئر: فون پر بل بنائیں، Type-C پرنٹر سے پرنٹ کریں، بل واٹس ایپ پر بھیجیں اور ادھار کھاتہ رکھیں۔ 7 دن مفت آزمائیں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "grocery store POS software, kiryana store software, udhaar khata, kiryana POS",
+   "ur": "کریانہ اسٹور POS سافٹ ویئر, کریانہ اسٹور سافٹ ویئر, ادھار کھاتہ ایپ, گروسری اسٹور بلنگ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 7,000+ products ready, Loose and pack sale, Udhaar khata, Print from your phone, Low stock + demand list, Phone camera scanner.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 7,000+ پروڈکٹس تیار، کھلی اور پیک فروخت، ادھار کھاتہ، فون سے پرنٹ، کم اسٹاک اور ڈیمانڈ لسٹ، فون کیمرہ اسکینر۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Grocery highlights",
+   "ur": "کریانہ اسٹور کی اہم باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Grocery store POS software: Android phone running UpTrendPos connected to a small thermal receipt printer with a USB Type-C cable, printing a kiryana bill",
+   "ur": "کریانہ اسٹور POS سافٹ ویئر: UpTrendPos والا اینڈرائیڈ فون USB Type-C کیبل سے چھوٹے تھرمل رسید پرنٹر سے جڑا ہوا، کریانہ کا بل پرنٹ کرتے ہوئے"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "No printer: UpTrendPos sends the kiryana bill as a picture and the udhaar khata statement as a PDF on WhatsApp",
+   "ur": "پرنٹر نہیں: UpTrendPos کریانہ کا بل تصویر کی صورت میں اور ادھار کھاتے کا اسٹیٹمنٹ PDF کی صورت میں واٹس ایپ پر بھیجتا ہے"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Grocery store POS hardware for a kiryana shop: Android phone, Type-C receipt printer, Windows PC, 80mm thermal printer and barcode scanner",
+   "ur": "کریانہ دکان کے لیے POS ہارڈویئر: اینڈرائیڈ فون، Type-C رسید پرنٹر، ونڈوز کمپیوٹر، 80mm تھرمل پرنٹر اور بارکوڈ اسکینر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How kiryana store software works: buy stock, sell at the counter, print or send the bill, collect udhaar and see profit",
+   "ur": "کریانہ اسٹور سافٹ ویئر کیسے کام کرتا ہے: اسٹاک خریدیں، کاؤنٹر پر بیچیں، بل پرنٹ کریں یا بھیجیں، ادھار وصول کریں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "alt",
+   "en": "Kiryana store software reports: today's sales and profit, udhaar to collect, low stock and demand list on phone and tablet",
+   "ur": "کریانہ اسٹور سافٹ ویئر کی رپورٹس: آج کی فروخت اور منافع، وصول کرنے والا ادھار، کم اسٹاک اور ڈیمانڈ لسٹ، فون اور ٹیبلٹ پر"
+  },
+  {
+   "id": "a12",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
