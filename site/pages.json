@@ -1558,5 +1558,70 @@
   "sec": "carpet shop software, rug shop billing software, flooring shop POS Pakistan",
   "builder": "build_carpet.py",
   "images": "gen_carpet.py"
+ },
+ {
+  "n": "printing-studio-pos-software",
+  "src": "pages/website_printing_v1.html",
+  "url": "/industries/printing-studio-pos-software/",
+  "stage": "printing",
+  "stage_items": [
+   [
+    "Order details lost in chats",
+    "doc",
+    "b",
+    "Job card per order",
+    "Name, size and quantity",
+    "Jobs"
+   ],
+   [
+    "Printed before approval",
+    "check",
+    "g",
+    "Design approval field",
+    "Print only after yes",
+    "Approval"
+   ],
+   [
+    "Which job is ready?",
+    "clock",
+    "y",
+    "Status on job cards",
+    "Pending and ready at a glance",
+    "Status"
+   ],
+   [
+    "Photo shoots clash",
+    "cal",
+    "t",
+    "Appointments by time slot",
+    "Staff on every shoot",
+    "Shoots"
+   ],
+   [
+    "Advance slip lost",
+    "book",
+    "y",
+    "Advance on the ledger",
+    "Balance on the final bill",
+    "Advance"
+   ],
+   [
+    "Load-shedding stops billing",
+    "offline",
+    "b",
+    "Bills keep running",
+    "Sync when back online",
+    "Offline"
+   ]
+  ],
+  "cap": "",
+  "label": "",
+  "upd": true,
+  "title": "Printing Press Software in Pakistan | UpTrendPos",
+  "desc": "Printing press software for Pakistani print shops and photo studios: job cards with status, photo shoot appointments, print details, quotes and advances.",
+  "kw": "printing press software",
+  "sec": "photo studio software, printing shop billing software, print shop POS Pakistan",
+  "builder": "build_printing.py",
+  "images": "gen_printing.py"
  }
 ]
