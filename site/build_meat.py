@@ -44,8 +44,10 @@ c = dict(
                     'Sell by the kg or the gram, with stock in kg',
                     'Set each item with a rate per kg: whole chicken, boneless, mutton, beef, mince or fish. At the counter, type the weight shown on your own scale, like 1.25 kg or 750 grams, and the bill works out the amount. '
                     'Stock goes down by the exact weight sold. Your shop starts with an empty list, so you add only what you sell. '
-                    'Packed items like frozen nuggets or spices can be bought by the carton and sold by the pack or piece on the same bill.',
-                    ['Kg and gram on one bill', 'Rate per kg on each item', 'Stock down by the exact weight', 'Carton, pack and piece for packed items']),
+                    'Packed items like frozen nuggets or spices can be bought by the carton and sold by the pack or piece on the same bill. '
+                    'The Daily Weight Book shows one screen per day with the kg you bought, sold, have left and lost, and the profit of the day. '
+                    'Stock in, sell and close the day from the same place. If your scale prints barcode labels, scan the label and the weight and price go on the bill.',
+                    ['Kg and gram on one bill', 'Rate per kg on each item', 'Stock down by the exact weight', 'Carton, pack and piece for packed items', 'Daily Weight Book for every day']),
                    ('uptrendpos-meat-shop-udhaar-cash.webp',
                     'Hotel udhaar ledger and a shift cash session closing in meat shop POS software',
                     'Udhaar for hotels, and a cash drawer for every shift',
@@ -64,11 +66,13 @@ c = dict(
     features=('Meat shop POS software features, in full detail',
               'Here is everything a poultry, meat or seafood shop gets in UpTrendPos. Choose Poultry, Meat and Seafood when you sign up and these tools open ready for you.',
               [('bill', 'g', 'Billing at the counter', ['Search by name or scan a barcode on packed items', WT + ' in kg or grams', 'Quick bill and calculator',
-                                                        'Discount on the bill', 'Hold a bill and serve the next customer', 'Cash, bank or udhaar']),
+                                                        'Discount on the bill', 'Hold a bill and serve the next customer', 'Cash, bank or udhaar',
+                                                        'Weighing-scale barcodes: scan the label from your scale and the weight and price go on the bill']),
                ('doc', 'b', 'Bills and quotes', ['Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF', 'Returns and bill edits keep the same invoice number',
                                                  'A4 quotation for hotels, caterers and wedding orders', 'Convert a quote to a sale in one tap', 'Bills without the UpTrendPos badge' + plan('Pro+')]),
                ('layers', 'y', 'Items and stock', ['Units: kg, gram, carton, pack and piece on one bill', 'Variant generator: cut x type, like boneless x skinless', 'Categories for chicken, mutton, beef and fish',
-                                                   'Batch number and expiry date for frozen packs', 'Low stock alerts and demand list', 'Stock audit, damage and adjustment entries']),
+                                                   'Batch number and expiry date for frozen packs', 'Low stock alerts and demand list', 'Stock audit, damage and adjustment entries',
+                                                   'Daily Weight Book: kg bought, sold, left and lost, with the profit of the day']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
                                                      'Customer installments (qist)' + plan('Pro+'), 'Special rates for hotels and caterers' + soon(), 'Delivery scheduling' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
@@ -77,7 +81,8 @@ c = dict(
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
                                                           'Barcode labels for packed items' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our meat shop POS software. '
-              '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="mt_feat_pricing">See what each plan includes</a>'),
+              '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="mt_feat_pricing">See what each plan includes</a> or '
+              '<a class="utp-link" href="https://uptrendpos.com/pos-software-features/" data-track="mt_feat_all">see all features</a>.'),
     hardware=('Meat shop POS hardware you need',
               'You do not need costly machines. Our meat shop POS software works with common devices you can buy in any computer market in Pakistan, next to the scale you already use.',
               ('uptrendpos-meat-shop-pos-hardware.webp', 'Meat shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer'),
@@ -146,6 +151,7 @@ c = dict(
         ('Can I change the chicken rate every day?', 'Yes. Change the rate per kg on the item and every new bill uses it. Old bills keep the rate they were made with.'),
         ('Can hotels and caterers buy on udhaar?', 'Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp.'),
         ('Can I check the cash of each shift?', 'Yes. Each shift opens a cash session with the opening cash and closes it with the count. The owner sees sales and cash for every shift and cashier.'),
+        ('Is there a daily weight book for chicken?', 'Yes. The Daily Weight Book shows one screen per day with the kg you bought, sold, have left and lost, and the profit of the day. You stock in, sell and close the day from the same place. It works for every item you sell by weight, like chicken, mutton, beef and fish.'),
         ('How do I record meat that spoiled?', 'Enter it as damage with the weight. Stock goes down and the loss shows in your accounts, so your stock count stays true.'),
         ('Do you have a ready list of meat items?', 'No. Your shop starts with an empty list and you add only what you sell, like whole chicken, boneless, mutton, beef, mince and fish. You can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.'),
         ('Does it work during load-shedding?', 'Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.'),
