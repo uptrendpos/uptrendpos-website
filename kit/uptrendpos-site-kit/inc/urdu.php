@@ -294,6 +294,12 @@ function utpk_ur_map() {
 		'>Terms &amp; Conditions<'                             => '>شرائط و ضوابط<',
 		'>License Terms<'                                      => '>لائسنس کی شرائط<',
 		'>Delete Account<'                                     => '>اکاؤنٹ ڈیلیٹ کریں<',
+		'>Follow us<'                                          => '>ہمیں فالو کریں<',
+		'>See UpTrendPos on Instagram<'                        => '>انسٹاگرام پر UpTrendPos دیکھیں<',
+		'>New features, shop setups and tips, every week.<'    => '>ہر ہفتے نئے فیچرز، دکانوں کے سیٹ اپ اور مفید باتیں۔<',
+		'<span>Follow</span>'                                  => '<span>فالو کریں</span>',
+		'>See all posts on Instagram<'                         => '>انسٹاگرام پر تمام پوسٹس دیکھیں<',
+		'>Instagram</small>'                                   => '>انسٹاگرام</small>',
 		'>Support<'                                            => '>سپورٹ<',
 		'>Blog<'                                               => '>بلاگ<',
 	);

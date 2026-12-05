@@ -449,6 +449,9 @@ add_action( 'wp_footer', function () {
 	if ( ! did_action( 'wp_body_open' ) ) {
 		echo utpk_sprite(); // phpcs:ignore WordPress.Security.EscapeOutput -- theme without wp_body_open
 	}
+	if ( function_exists( 'utpk_ig_html' ) ) {
+		echo utpk_ig_html(); // phpcs:ignore WordPress.Security.EscapeOutput -- 1.8.5 Instagram slider above the footer
+	}
 	if ( utpk_opt( 'footer' ) ) {
 		echo utpk_footer_html(); // phpcs:ignore WordPress.Security.EscapeOutput
 	}
