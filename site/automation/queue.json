@@ -109,7 +109,7 @@
    "veterinary-store-pos-software"
   ],
   "status": "published",
-  "published": "2026-11-02"
+  "published": "2026-12-05"
  },
  {
   "order": 8,
@@ -408,7 +408,8 @@
   "mode": "update",
   "specials": "UPDATE of a page that is already live (Abdul, 2 Dec 2026). Open its builder (pages.json 'builder'), keep every section, word, image and FAQ that is there, and ONLY add: (1) a 'Daily Weight Book' item in the features list and a short paragraph in the most fitting section: one screen per day with kg bought, sold, left and lost and the profit of the day, stock in, sell and close the day from the same place; (2) 'Weighing-scale barcodes: scan the label from your scale and the weight and price go on the bill'; (3) one FAQ 'Is there a daily weight book for chicken?' answering from FACTS; (4) a link to https://uptrendpos.com/pos-software-features/ with the text 'see all features'. Plan tags from FACTS 'Plan tags' (staff commission has NO tag now). Rebuild with daily.py build, the same gates apply, publish over the same URL. No new images needed unless a gate asks.",
   "related": [],
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-05"
  },
  {
   "order": 27,
