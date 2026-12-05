@@ -1,0 +1,1914 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Pharmacy & Medical Store[[/s1]]",
+   "ur": "[[s1]]فارمیسی اور میڈیکل اسٹور[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Pharmacy & medical store",
+   "ur": "فارمیسی اور میڈیکل اسٹور"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Pharmacy POS software for [[s1]]medical stores.[[/s1]]",
+   "ur": "فارمیسی POS سافٹ ویئر، [[s1]]میڈیکل اسٹورز کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is pharmacy POS software for medical stores in Pakistan. Pick from 17,000+ medicines already loaded, search by salt or brand, sell by box, strip or tablet, and get batch and expiry alerts. Billing keeps running when the internet is off.",
+   "ur": "UpTrendPos پاکستان کے میڈیکل اسٹورز کے لیے فارمیسی POS سافٹ ویئر ہے۔ پہلے سے موجود 17,000+ ادویات میں سے چنیں، سالٹ یا برانڈ سے تلاش کریں، ڈبہ، پتہ یا گولی میں بیچیں، اور بیچ اور ایکسپائری کے الرٹس پائیں۔ انٹرنیٹ بند ہو تب بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free pharmacy demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] فارمیسی کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Medicine catalog in every plan · Demo in Urdu or English",
+   "ur": "ادویات کا کیٹلاگ ہر پلان میں · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "17,000+ medicines loaded",
+   "ur": "17,000+ ادویات پہلے سے موجود"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Batch and expiry alerts",
+   "ur": "بیچ اور ایکسپائری الرٹس"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Works offline",
+   "ur": "آف لائن چلتا ہے"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]17,000+ medicines loaded",
+   "ur": "[[s1]][[s2]][[/s1]]17,000+ ادویات پہلے سے موجود"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Search by salt or brand",
+   "ur": "[[s1]][[s2]][[/s1]]سالٹ یا برانڈ سے تلاش"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Box, strip or tablet",
+   "ur": "[[s1]][[s2]][[/s1]]ڈبہ، پتہ یا گولی"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Batch and expiry alerts",
+   "ur": "[[s1]][[s2]][[/s1]]بیچ اور ایکسپائری الرٹس"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Rx and controlled checks",
+   "ur": "[[s1]][[s2]][[/s1]]نسخے اور کنٹرولڈ دوا کی جانچ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Rack number on every item",
+   "ur": "[[s1]][[s2]][[/s1]]ہر آئٹم پر ریک نمبر"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Medicine catalog[[/a1]]",
+   "ur": "[[a1]]ادویات کا کیٹلاگ[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems medical store owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر میڈیکل اسٹور مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A medical store sells thousands of items with batches, expiry dates and strict rules. Paper registers and simple billing apps cannot keep up. Good pharmacy POS software fixes these problems first.",
+   "ur": "میڈیکل اسٹور ہزاروں چیزیں بیچتا ہے، جن کے بیچ، ایکسپائری تاریخیں اور سخت قواعد ہوتے ہیں۔ کاغذی رجسٹر اور سادہ بلنگ ایپس ساتھ نہیں دے پاتیں۔ اچھا فارمیسی POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Typing thousands of medicines",
+   "ur": "ہزاروں ادویات ٹائپ کرنا"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A new medical store can spend weeks entering medicine names by hand. Most pharmacy software in Pakistan starts you with an empty list.",
+   "ur": "نیا میڈیکل اسٹور ادویات کے نام ہاتھ سے لکھنے میں ہفتے لگا سکتا ہے۔ پاکستان میں زیادہ تر فارمیسی سافٹ ویئر خالی لسٹ سے شروع کرواتے ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Pick from 17,000+ medicines already loaded. Search, tick and add.",
+   "ur": "پہلے سے موجود 17,000+ ادویات میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Wrong strength given",
+   "ur": "غلط طاقت کی دوا دے دی"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Two strengths of one medicine look the same in a quick search.",
+   "ur": "جلدی کی تلاش میں ایک ہی دوا کی دو طاقتیں ایک جیسی لگتی ہیں۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Strength and form show on every search result, so the right one is picked.",
+   "ur": "تلاش کے ہر نتیجے پر طاقت اور شکل نظر آتی ہے، اس لیے صحیح دوا چنی جاتی ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Expiry found too late",
+   "ur": "ایکسپائری کا دیر سے پتا چلنا"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Syrups, drops and injections expire on the shelf before anyone checks.",
+   "ur": "شربت، ڈراپس اور انجیکشن کسی کے دیکھنے سے پہلے شیلف پر ہی ایکسپائر ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Batch-wise expiry alerts show what expires in the next 30 days.",
+   "ur": "بیچ وار ایکسپائری الرٹس بتاتے ہیں کہ اگلے 30 دن میں کیا ایکسپائر ہو رہا ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Box, strip or tablet mix-up",
+   "ur": "ڈبہ، پتہ یا گولی کی گڑبڑ"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Selling loose tablets from a strip breaks the stock count.",
+   "ur": "پتے میں سے کھلی گولیاں بیچنے سے اسٹاک کی گنتی بگڑ جاتی ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Set packing once, like 1 box = 10 strips. Sell any unit, stock stays right.",
+   "ur": "پیکنگ ایک بار سیٹ کریں، جیسے 1 ڈبہ = 10 پتے۔ کسی بھی یونٹ میں بیچیں، اسٹاک درست رہتا ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Controlled medicine without a check",
+   "ur": "کنٹرولڈ دوا بغیر جانچ کے"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A busy counter can sell a controlled medicine without looking at the prescription.",
+   "ur": "رش والے کاؤنٹر پر نسخہ دیکھے بغیر کنٹرولڈ دوا بک سکتی ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Rx items show a red badge. Controlled items need a \"prescription checked\" tick.",
+   "ur": "نسخے والی ادویات پر سرخ نشان آتا ہے۔ کنٹرولڈ ادویات پر \"نسخہ چیک کیا\" کا ٹک لازمی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Medicine not found on the shelf",
+   "ur": "شیلف پر دوا نہیں ملتی"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Helpers waste time looking through racks while the customer waits.",
+   "ur": "گاہک انتظار کرتا ہے اور ہیلپر ریکوں میں ڈھونڈنے میں وقت ضائع کرتے ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Every item keeps its rack number, shown right at billing.",
+   "ur": "ہر آئٹم کا ریک نمبر محفوظ رہتا ہے اور بلنگ کے وقت سامنے آتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Ready on day one",
+   "ur": "پہلے دن سے تیار"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "17,000+ medicines already loaded in our pharmacy POS software",
+   "ur": "ہمارے فارمیسی POS سافٹ ویئر میں 17,000+ ادویات پہلے سے موجود"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "The hardest part of starting a medical store system is entering the medicines. With UpTrendPos you skip it. The medicine catalog comes with every plan.",
+   "ur": "میڈیکل اسٹور کا سسٹم شروع کرنے کا سب سے مشکل کام ادویات درج کرنا ہے۔ UpTrendPos کے ساتھ یہ کام نہیں کرنا پڑتا۔ ادویات کا کیٹلاگ ہر پلان کے ساتھ ملتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Search, tick and add the medicines you sell",
+   "ur": "جو ادویات آپ بیچتے ہیں، تلاش کریں، ٹک کریں اور شامل کریں"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Type a medicine or salt name, tick the ones you keep, and add them to your pharmacy in one go. Each medicine comes with its form, strength and salt. Not in the list? Add your own product in a minute.",
+   "ur": "دوا یا سالٹ کا نام لکھیں، جو ادویات آپ رکھتے ہیں ان پر ٹک کریں، اور ایک ہی بار میں اپنی فارمیسی میں شامل کر لیں۔ ہر دوا کے ساتھ اس کی شکل، طاقت اور سالٹ آتا ہے۔ لسٹ میں نہیں ہے؟ ایک منٹ میں اپنی پروڈکٹ خود شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "17,000+ medicines in a global catalog, in every plan",
+   "ur": "گلوبل کیٹلاگ میں 17,000+ ادویات، ہر پلان میں"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Comes from the internet once, then works offline and online",
+   "ur": "انٹرنیٹ سے ایک بار آتا ہے، پھر آف لائن اور آن لائن دونوں میں چلتا ہے"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "You set your own price, stock, packing and rack when stock comes in",
+   "ur": "اسٹاک آنے پر اپنی قیمت، اسٹاک، پیکنگ اور ریک آپ خود سیٹ کرتے ہیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "On the next order, your rack, alert level and settings come back as they were",
+   "ur": "اگلے آرڈر پر آپ کا ریک، الرٹ لیول اور سیٹنگز ویسے ہی واپس آ جاتی ہیں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Search by salt, sell the right strength, catch expiry early",
+   "ur": "سالٹ سے تلاش کریں، صحیح طاقت بیچیں، ایکسپائری جلد پکڑیں"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "A customer asks for a salt, not a brand? Search the salt and see every brand you have, with strength, form and stock. Expiry alerts show each batch that will expire soon, so you sell it first or return it to the distributor.",
+   "ur": "گاہک برانڈ کی بجائے سالٹ مانگتا ہے؟ سالٹ تلاش کریں اور آپ کے پاس موجود ہر برانڈ اس کی طاقت، شکل اور اسٹاک کے ساتھ دیکھیں۔ ایکسپائری الرٹس ہر وہ بیچ دکھاتے ہیں جو جلد ایکسپائر ہوگا، تاکہ آپ اسے پہلے بیچ دیں یا ڈسٹری بیوٹر کو واپس کر دیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Search by medicine, salt, brand, batch or barcode",
+   "ur": "دوا، سالٹ، برانڈ، بیچ یا بارکوڈ سے تلاش"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Strength and form chips on every result",
+   "ur": "ہر نتیجے پر طاقت اور شکل کے چپس"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Red Rx badge, and a prescription tick for controlled medicines",
+   "ur": "نسخے والی دوا پر سرخ نشان، اور کنٹرولڈ ادویات کے لیے نسخے کا ٹک"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Batch-wise expiry list for the next 30 days",
+   "ur": "اگلے 30 دن کی بیچ وار ایکسپائری لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our pharmacy POS software",
+   "ur": "ہمارے فارمیسی POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete pharmacy POS software made for Pakistani medical stores. The catalog, billing, batches, purchases and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی میڈیکل اسٹورز کے لیے بنا مکمل فارمیسی POS سافٹ ویئر ہے۔ کیٹلاگ، بلنگ، بیچ، خریداری اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Start fast",
+   "ur": "جلدی شروع کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Pick medicines from the catalog",
+   "ur": "کیٹلاگ سے ادویات چنیں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "No long data entry",
+   "ur": "لمبی ڈیٹا انٹری نہیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Add your own items any time",
+   "ur": "اپنے آئٹمز کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Bill in seconds",
+   "ur": "سیکنڈوں میں بل"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Search by salt or brand",
+   "ur": "سالٹ یا برانڈ سے تلاش"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Sell by box, strip or tablet",
+   "ur": "ڈبہ، پتہ یا گولی میں بیچیں"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Print or send the bill on WhatsApp",
+   "ur": "بل پرنٹ کریں یا واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Stop expiry losses",
+   "ur": "ایکسپائری کا نقصان روکیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Batch and expiry on every purchase",
+   "ur": "ہر خریداری پر بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Oldest batch sells first",
+   "ur": "پرانا بیچ پہلے بکتا ہے"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Alerts before items expire",
+   "ur": "ایکسپائر ہونے سے پہلے الرٹس"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Sell safely",
+   "ur": "محفوظ طریقے سے بیچیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Rx badge on prescription medicines",
+   "ur": "نسخے والی ادویات پر نشان"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Prescription tick for controlled items",
+   "ur": "کنٹرولڈ آئٹمز کے لیے نسخے کا ٹک"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "DRAP registration number on record",
+   "ur": "ڈریپ رجسٹریشن نمبر ریکارڈ میں"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Handle distributors",
+   "ur": "ڈسٹری بیوٹرز سنبھالیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Purchase orders and stock received",
+   "ur": "پرچیز آرڈر اور وصول شدہ اسٹاک"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Returns of expired stock",
+   "ur": "ایکسپائرڈ اسٹاک کی واپسی"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "What you owe each distributor",
+   "ur": "ہر ڈسٹری بیوٹر کو آپ نے کتنا دینا ہے"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Pharmacy POS software features, in full detail",
+   "ur": "فارمیسی POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a medical store or pharmacy gets in UpTrendPos. All of it is built and working in the app today. Choose Pharmacy when you sign up and these tools open ready for you.",
+   "ur": "یہ سب کچھ ہے جو میڈیکل اسٹور یا فارمیسی کو UpTrendPos میں ملتا ہے۔ یہ سب ایپ میں آج بنا ہوا اور چل رہا ہے۔ سائن اپ کرتے وقت فارمیسی چنیں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Medicine catalog and product details",
+   "ur": "ادویات کا کیٹلاگ اور پروڈکٹ کی تفصیل"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "17,000+ medicine global catalog in every plan",
+   "ur": "ہر پلان میں 17,000+ ادویات کا گلوبل کیٹلاگ"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Add your own medicines and products",
+   "ur": "اپنی ادویات اور پروڈکٹس شامل کریں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Dosage form, strength and generic salt",
+   "ur": "دوا کی شکل، طاقت اور جنرک سالٹ"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Rx status, age group and therapeutic class",
+   "ur": "نسخے کی حیثیت، عمر کا گروپ اور علاج کی کلاس"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "DRAP registration number field",
+   "ur": "ڈریپ رجسٹریشن نمبر کا خانہ"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "16 product types: tablets, syrups, injections, cold-chain, surgical, devices and more",
+   "ur": "16 پروڈکٹ اقسام: گولیاں، شربت، انجیکشن، ٹھنڈے میں رکھنے والی ادویات، سرجیکل، ڈیوائسز اور مزید"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Add your own options to any dropdown",
+   "ur": "کسی بھی ڈراپ ڈاؤن میں اپنے آپشن شامل کریں"
+  },
+  {
+   "id": "u108",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Search by medicine, salt, brand, batch or barcode",
+   "ur": "دوا، سالٹ، برانڈ، بیچ یا بارکوڈ سے تلاش"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Strength and form shown on search results",
+   "ur": "تلاش کے نتائج پر طاقت اور شکل"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Sell by box, strip or tablet",
+   "ur": "ڈبہ، پتہ یا گولی میں بیچیں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Quick bill and calculator on the counter",
+   "ur": "کاؤنٹر پر فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Cash, bank or udhaar payment",
+   "ur": "نقد، بینک یا ادھار ادائیگی"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice, or send on WhatsApp",
+   "ur": "تھرمل رسید یا A4 انوائس، یا واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر وہی انوائس نمبر رہتا ہے"
+  },
+  {
+   "id": "u117",
+   "tag": "h3",
+   "en": "Batch, expiry and stock",
+   "ur": "بیچ، ایکسپائری اور اسٹاک"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Batch number and expiry date on every purchase",
+   "ur": "ہر خریداری پر بیچ نمبر اور ایکسپائری تاریخ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Oldest expiry sells first (FEFO)",
+   "ur": "جس کی ایکسپائری پہلے، وہ پہلے بکتا ہے"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Expiring in 30 days and expired alerts",
+   "ur": "30 دن میں ایکسپائر ہونے والی اور ایکسپائرڈ چیزوں کے الرٹس"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Rack or shelf number on every item",
+   "ur": "ہر آئٹم پر ریک یا شیلف نمبر"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Low stock alert level per item",
+   "ur": "ہر آئٹم کا اپنا کم اسٹاک الرٹ لیول"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Damage, expired and stock audit entries",
+   "ur": "خراب، ایکسپائرڈ اور اسٹاک آڈٹ کی انٹریز"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Stock value at cost and sale price",
+   "ur": "لاگت اور فروخت کی قیمت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u126",
+   "tag": "h3",
+   "en": "Distributors and purchases",
+   "ur": "ڈسٹری بیوٹرز اور خریداری"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Packing per purchase, like 1 box = 10 strips",
+   "ur": "ہر خریداری پر پیکنگ، جیسے 1 ڈبہ = 10 پتے"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Return expired or damaged stock to the distributor",
+   "ur": "ایکسپائرڈ یا خراب اسٹاک ڈسٹری بیوٹر کو واپس کریں"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Distributor ledger and balance due",
+   "ur": "ڈسٹری بیوٹر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Credit days and payable age per distributor",
+   "ur": "ہر ڈسٹری بیوٹر کے ادھار کے دن اور واجبات کی مدت"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Print purchase orders and GRN on A4",
+   "ur": "پرچیز آرڈر اور جی آر این A4 پر پرنٹ کریں"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Average cost updates on its own, so profit stays right",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے، اس لیے منافع درست رہتا ہے"
+  },
+  {
+   "id": "u134",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Khata for regular customers and patients",
+   "ur": "مستقل گاہکوں اور مریضوں کا کھاتہ"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Credit accounts for clinics and doctors you supply",
+   "ur": "جن کلینکس اور ڈاکٹروں کو آپ مال دیتے ہیں ان کے ادھار اکاؤنٹس"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Full or part payments, any time",
+   "ur": "پوری یا جزوی ادائیگی، کسی بھی وقت"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Khata statement as PDF, print or WhatsApp",
+   "ur": "کھاتے کا اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Udhaar age: 0-7, 8-15, 16-30 and 30+ days",
+   "ur": "ادھار کی مدت: 0-7, 8-15, 16-30 اور 30+ دن"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Customer bills and payments in one place",
+   "ur": "گاہک کے بل اور ادائیگیاں ایک جگہ"
+  },
+  {
+   "id": "u141",
+   "tag": "h3",
+   "en": "Reports, staff and safety",
+   "ur": "رپورٹس، عملہ اور حفاظت"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Daily sales report and sales history",
+   "ur": "روز کی فروخت کی رپورٹ اور فروخت کی ہسٹری"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Batch-wise stock and expiry report",
+   "ur": "بیچ وار اسٹاک اور ایکسپائری رپورٹ"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "Staff logins and cash sessions per shift",
+   "ur": "عملے کے لاگ اِن اور ہر شفٹ کے کیش سیشن"
+  },
+  {
+   "id": "u146",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u147",
+   "tag": "li",
+   "en": "More branches with their own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u148",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. Everything else is in every plan of our pharmacy POS software. [[a2]]See what each plan includes[[/a2]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ باقی سب کچھ ہمارے فارمیسی POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a2]]دیکھیں ہر پلان میں کیا شامل ہے[[/a2]]"
+  },
+  {
+   "id": "u150",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u151",
+   "tag": "h2",
+   "en": "Pharmacy POS hardware you need",
+   "ur": "فارمیسی POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "You do not need costly machines. Our pharmacy POS software works with common devices from any computer market in Pakistan. Start with what you have.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا فارمیسی POS سافٹ ویئر پاکستان کی کسی بھی کمپیوٹر مارکیٹ میں ملنے والی عام ڈیوائسز کے ساتھ چلتا ہے۔ جو آپ کے پاس ہے اسی سے شروع کریں۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "For the main counter with many medicines and fast billing.",
+   "ur": "بہت سی ادویات اور تیز بلنگ والے مین کاؤنٹر کے لیے۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "For a small medical store, or for the owner to check sales and expiry from home.",
+   "ur": "چھوٹے میڈیکل اسٹور کے لیے، یا مالک کے لیے کہ گھر سے فروخت اور ایکسپائری دیکھے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u159",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u161",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Scan the barcode on the medicine box and bill in seconds.",
+   "ur": "دوا کے ڈبے کا بارکوڈ اسکین کریں اور سیکنڈوں میں بل بنائیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "Print stickers for items that have no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "جن آئٹمز پر بارکوڈ نہیں ان کے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u165",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u166",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u167",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u168",
+   "tag": "p",
+   "en": "Our pharmacy POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا فارمیسی POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a small medical store run by the owner",
+   "ur": "اس چھوٹے میڈیکل اسٹور کے لیے جسے مالک خود چلاتا ہے"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Bills on WhatsApp as a picture or PDF",
+   "ur": "بل واٹس ایپ پر تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Catalog, expiry alerts and day report",
+   "ur": "کیٹلاگ، ایکسپائری الرٹس اور دن کی رپورٹ"
+  },
+  {
+   "id": "u174",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u175",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "p",
+   "en": "For a busy small store that needs receipts",
+   "ur": "اس مصروف چھوٹے اسٹور کے لیے جسے رسیدیں چاہییں"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u180",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "For pharmacies with many items and staff",
+   "ur": "زیادہ آئٹمز اور عملے والی فارمیسیوں کے لیے"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "USB barcode scanner and 80mm printer",
+   "ur": "USB بارکوڈ اسکینر اور 80mm پرنٹر"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "Owner checks sales and expiry on the phone",
+   "ur": "مالک فون پر فروخت اور ایکسپائری دیکھتا ہے"
+  },
+  {
+   "id": "u185",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u186",
+   "tag": "h2",
+   "en": "How pharmacy POS software works, from catalog to profit",
+   "ur": "فارمیسی POS سافٹ ویئر کیسے کام کرتا ہے، کیٹلاگ سے منافع تک"
+  },
+  {
+   "id": "u187",
+   "tag": "p",
+   "en": "This is the full daily cycle of a medical store in UpTrendPos pharmacy POS software. Each step feeds the next, so batches, stock and accounts always match.",
+   "ur": "یہ UpTrendPos فارمیسی POS سافٹ ویئر میں میڈیکل اسٹور کا پورا روزانہ چکر ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے، اس لیے بیچ، اسٹاک اور حسابات ہمیشہ ملتے رہتے ہیں۔"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "[[s1]]Pick your medicines[[/s1]][[s2]]Search the 17,000+ catalog, tick the medicines you sell and add them. Add any missing product yourself.[[/s2]]",
+   "ur": "[[s1]]اپنی ادویات چنیں[[/s1]][[s2]]17,000+ کیٹلاگ میں تلاش کریں، جو ادویات آپ بیچتے ہیں ان پر ٹک کریں اور شامل کریں۔ جو پروڈکٹ نہ ملے وہ خود شامل کریں۔[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your distributor with batch, expiry, packing, rack, cost and sale price.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]ڈسٹری بیوٹر سے آنے والے مال کا جی آر این بیچ، ایکسپائری، پیکنگ، ریک، لاگت اور فروخت کی قیمت کے ساتھ محفوظ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "li",
+   "en": "[[s1]]Sell at the counter[[/s1]][[s2]]Search by salt or brand, choose box, strip or tablet, and check the Rx badge before you save.[[/s2]]",
+   "ur": "[[s1]]کاؤنٹر پر بیچیں[[/s1]][[s2]]سالٹ یا برانڈ سے تلاش کریں، ڈبہ، پتہ یا گولی چنیں، اور محفوظ کرنے سے پہلے نسخے کا نشان دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "li",
+   "en": "[[s1]]Watch the alerts[[/s1]][[s2]]See expiring batches, low stock and the demand list. Return expired stock to the distributor.[[/s2]]",
+   "ur": "[[s1]]الرٹس دیکھیں[[/s1]][[s2]]ایکسپائر ہونے والے بیچ، کم اسٹاک اور ڈیمانڈ لسٹ دیکھیں۔ ایکسپائرڈ اسٹاک ڈسٹری بیوٹر کو واپس کریں۔[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u194",
+   "tag": "h2",
+   "en": "Keep your medical store billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی میڈیکل اسٹور کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Medical stores stay open late, and many run 24 hours. Light and internet can go at any time. Our pharmacy POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "میڈیکل اسٹور رات دیر تک کھلے رہتے ہیں، اور بہت سے 24 گھنٹے چلتے ہیں۔ بجلی اور انٹرنیٹ کسی بھی وقت جا سکتے ہیں۔ ہمارا فارمیسی POS سافٹ ویئر آف لائن کو سامنے رکھ کر بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u196",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and expiry from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے فروخت اور ایکسپائری دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar sales need internet, so the khata stays the same on every device.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار فروخت کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر کھاتہ ایک جیسا رہے۔"
+  },
+  {
+   "id": "u200",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u201",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your medical store",
+   "ur": "آپ کے میڈیکل اسٹور کے لیے UpTrendPos کے اہم فائدے"
+  },
+  {
+   "id": "u202",
+   "tag": "p",
+   "en": "Small changes at the counter save money every month. This is what pharmacy owners get from pharmacy POS software that fits the way they work.",
+   "ur": "کاؤنٹر پر چھوٹی تبدیلیاں ہر مہینے پیسے بچاتی ہیں۔ یہ وہ ہے جو فارمیسی مالکان کو ان کے کام کے طریقے کے مطابق فارمیسی POS سافٹ ویئر سے ملتا ہے۔"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Faster counter[[/s1]][[s2]]Salt search and strength chips cut the time to find the right medicine.[[/s2]]",
+   "ur": "[[s1]]تیز کاؤنٹر[[/s1]][[s2]]سالٹ سے تلاش اور طاقت کے چپس صحیح دوا ڈھونڈنے کا وقت کم کرتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Less expiry loss[[/s1]][[s2]]You see expiring batches in time to sell them first or return them.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری سے کم نقصان[[/s1]][[s2]]ایکسپائر ہونے والے بیچ وقت پر نظر آتے ہیں، تاکہ آپ انہیں پہلے بیچیں یا واپس کریں۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Safer selling[[/s1]][[s2]]Rx and controlled medicines are flagged before the bill is saved.[[/s2]]",
+   "ur": "[[s1]]محفوظ فروخت[[/s1]][[s2]]نسخے والی اور کنٹرولڈ ادویات بل محفوظ ہونے سے پہلے نمایاں ہو جاتی ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Right stock, right time[[/s1]][[s2]]Low stock alerts and the demand list make ordering simple.[[/s2]]",
+   "ur": "[[s1]]صحیح اسٹاک، صحیح وقت پر[[/s1]][[s2]]کم اسٹاک الرٹس اور ڈیمانڈ لسٹ سے آرڈر کرنا آسان ہو جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Fewer mistakes[[/s1]][[s2]]Packing is set once, so box, strip and tablet sales never break stock.[[/s2]]",
+   "ur": "[[s1]]کم غلطیاں[[/s1]][[s2]]پیکنگ ایک بار سیٹ ہوتی ہے، اس لیے ڈبہ، پتہ اور گولی کی فروخت سے اسٹاک کبھی نہیں بگڑتا۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت اور اخراجات ایک جگہ آتے ہیں، اس لیے آپ جانتے ہیں کہ آپ کتنا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u210",
+   "tag": "h2",
+   "en": "Reports a pharmacy owner checks every day",
+   "ur": "وہ رپورٹس جو فارمیسی مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "Our pharmacy POS software keeps these reports ready. Check them from the counter or from home. Send any report to yourself or your partner on WhatsApp.",
+   "ur": "ہمارا فارمیسی POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں۔ کوئی بھی رپورٹ اپنے آپ کو یا اپنے پارٹنر کو واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Bills, sales, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]بل، فروخت، منافع اور دراز میں نقد، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "[[s1]]Expiry by batch[[/s1]][[s2]]Every batch that expires in the next 30 days, and what has already expired.[[/s2]]",
+   "ur": "[[s1]]بیچ کے حساب سے ایکسپائری[[/s1]][[s2]]ہر وہ بیچ جو اگلے 30 دن میں ایکسپائر ہوگا، اور جو پہلے ہی ایکسپائر ہو چکا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "[[s1]]Low stock and demand list[[/s1]][[s2]]What is low, what is out, and what to order from each distributor.[[/s2]]",
+   "ur": "[[s1]]کم اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]کیا کم ہے، کیا ختم ہے، اور ہر ڈسٹری بیوٹر سے کیا منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "[[s1]]Distributor payables[[/s1]][[s2]]What you owe each distributor and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]ڈسٹری بیوٹرز کے واجبات[[/s1]][[s2]]ہر ڈسٹری بیوٹر کو آپ نے کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u216",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Batch-wise stock",
+   "ur": "بیچ وار اسٹاک"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u227",
+   "tag": "span",
+   "en": "Safety, DRAP and FBR",
+   "ur": "حفاظت، ڈریپ اور FBR"
+  },
+  {
+   "id": "u228",
+   "tag": "h2",
+   "en": "Safe records, DRAP details and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ، ڈریپ کی تفصیل اور FBR ریڈی بل"
+  },
+  {
+   "id": "u229",
+   "tag": "p",
+   "en": "Medicine records must be correct and safe. Bigger pharmacies and chains also need FBR invoices. Our pharmacy POS software handles both.",
+   "ur": "ادویات کا ریکارڈ درست اور محفوظ ہونا چاہیے۔ بڑی فارمیسیوں اور چینز کو FBR انوائس بھی چاہیے۔ ہمارا فارمیسی POS سافٹ ویئر دونوں کام کرتا ہے۔"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "Correct and safe records",
+   "ur": "درست اور محفوظ ریکارڈ"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "DRAP registration number saved on each medicine",
+   "ur": "ہر دوا پر ڈریپ رجسٹریشن نمبر محفوظ"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Batch and expiry kept from purchase to sale",
+   "ur": "خریداری سے فروخت تک بیچ اور ایکسپائری کا ریکارڈ"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "Check medicine registration rules on the [[a1]]Drug Regulatory Authority of Pakistan[[/a1]] website.",
+   "ur": "ادویات کی رجسٹریشن کے قواعد [[a1]]ڈرگ ریگولیٹری اتھارٹی آف پاکستان[[/a1]] کی ویب سائٹ پر دیکھیں۔"
+  },
+  {
+   "id": "u238",
+   "tag": "h3",
+   "en": "FBR-ready bills for pharmacy chains",
+   "ur": "فارمیسی چینز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u239",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u240",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u241",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u242",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u243",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u245",
+   "tag": "span",
+   "en": "Every pharmacy",
+   "ur": "ہر فارمیسی"
+  },
+  {
+   "id": "u246",
+   "tag": "h2",
+   "en": "Pharmacy POS software for every kind of medical business",
+   "ur": "ہر قسم کے میڈیکل کاروبار کے لیے فارمیسی POS سافٹ ویئر"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "From a small medical store near a clinic to a chain with many branches, UpTrendPos pharmacy POS software fits the way you work.",
+   "ur": "کلینک کے قریب چھوٹے میڈیکل اسٹور سے لے کر بہت سی برانچوں والی چین تک، UpTrendPos فارمیسی POS سافٹ ویئر آپ کے کام کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Retail medical store",
+   "ur": "ریٹیل میڈیکل اسٹور"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "One counter, fast salt search, expiry alerts and a khata for regular customers.",
+   "ur": "ایک کاؤنٹر، تیز سالٹ سرچ، ایکسپائری الرٹس اور مستقل گاہکوں کا کھاتہ۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Pharmacy chain",
+   "ur": "فارمیسی چین"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Each branch with its own stock and batches, FBR bills, and one owner view.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور بیچ، FBR بل، اور مالک کے لیے ایک ہی نظر۔"
+  },
+  {
+   "id": "u252",
+   "tag": "h3",
+   "en": "Hospital or clinic pharmacy",
+   "ur": "ہسپتال یا کلینک کی فارمیسی"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Busy counter, Rx and controlled checks, and credit accounts for departments or doctors.",
+   "ur": "مصروف کاؤنٹر، نسخے اور کنٹرولڈ دوا کی جانچ، اور شعبوں یا ڈاکٹروں کے ادھار اکاؤنٹس۔"
+  },
+  {
+   "id": "u254",
+   "tag": "h3",
+   "en": "Medicine distributor counter",
+   "ur": "ادویات کے ڈسٹری بیوٹر کا کاؤنٹر"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Sell by box and carton, and keep udhaar for the pharmacies you supply.",
+   "ur": "ڈبے اور کارٹن میں بیچیں، اور جن فارمیسیوں کو مال دیتے ہیں ان کا ادھار رکھیں۔"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "Herbal and homeopathic store",
+   "ur": "ہربل اور ہومیوپیتھک اسٹور"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Use the herbal and homeopathic product type for these items.",
+   "ur": "ان آئٹمز کے لیے ہربل اور ہومیوپیتھک پروڈکٹ قسم استعمال کریں۔"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "Surgical and medical devices",
+   "ur": "سرجیکل اور میڈیکل ڈیوائسز"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Surgical items, devices and test kits, each with its own product type.",
+   "ur": "سرجیکل آئٹمز، ڈیوائسز اور ٹیسٹ کٹس، ہر ایک کی اپنی پروڈکٹ قسم۔"
+  },
+  {
+   "id": "u260",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u261",
+   "tag": "h2",
+   "en": "Which plan fits your pharmacy?",
+   "ur": "آپ کی فارمیسی کے لیے کون سا پلان؟"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Every plan includes the 17,000+ medicine catalog and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں 17,000+ ادویات کا کیٹلاگ اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے لحاظ سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u264",
+   "tag": "h3",
+   "en": "One medical store",
+   "ur": "ایک میڈیکل اسٹور"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, billing, batches, expiry, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، بلنگ، بیچ، ایکسپائری، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u267",
+   "tag": "h3",
+   "en": "A busy pharmacy",
+   "ur": "ایک مصروف فارمیسی"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u270",
+   "tag": "h3",
+   "en": "A pharmacy chain",
+   "ur": "فارمیسی چین"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u273",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u274",
+   "tag": "h2",
+   "en": "Pharmacy POS software questions",
+   "ur": "فارمیسی POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Which is the best pharmacy POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا فارمیسی POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "The best pharmacy POS software is the one built for a medical store counter. Check five things: medicines already loaded, salt search, batch and expiry alerts, box-strip-tablet selling and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا فارمیسی POS سافٹ ویئر وہ ہے جو میڈیکل اسٹور کے کاؤنٹر کے لیے بنا ہو۔ پانچ چیزیں دیکھیں: پہلے سے موجود ادویات، سالٹ سرچ، بیچ اور ایکسپائری الرٹس، ڈبہ-پتہ-گولی میں فروخت اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Do I need to type all medicines myself?",
+   "ur": "کیا مجھے ساری ادویات خود ٹائپ کرنی ہوں گی؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "No. UpTrendPos has a global catalog of 17,000+ medicines in every plan. Search, tick the ones you sell and add them to your pharmacy. If a product is missing, add it yourself in a minute. You then set your own prices and stock. A pharmacy can also add baby, grocery and general-store items from the full UpTrendPos catalog of 38,000+ products.",
+   "ur": "نہیں۔ UpTrendPos کے پاس ہر پلان میں 17,000+ ادویات کا گلوبل کیٹلاگ ہے۔ تلاش کریں، جو آپ بیچتے ہیں ان پر ٹک کریں اور انہیں اپنی فارمیسی میں شامل کریں۔ کوئی پروڈکٹ نہ ملے تو ایک منٹ میں خود شامل کریں۔ پھر اپنی قیمتیں اور اسٹاک آپ خود سیٹ کرتے ہیں۔ فارمیسی UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بے بی، گروسری اور جنرل اسٹور کے آئٹمز بھی شامل کر سکتی ہے۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Does the medicine catalog include prices?",
+   "ur": "کیا ادویات کے کیٹلاگ میں قیمتیں بھی ہیں؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "No. The catalog gives you medicine names, form, strength and salt. You set your own cost, sale price, stock, packing, rack and expiry when stock comes in through a GRN. On your next order, your saved rack and alert levels come back as they were.",
+   "ur": "نہیں۔ کیٹلاگ آپ کو ادویات کے نام، شکل، طاقت اور سالٹ دیتا ہے۔ جب جی آر این کے ذریعے اسٹاک آتا ہے تو اپنی لاگت، فروخت کی قیمت، اسٹاک، پیکنگ، ریک اور ایکسپائری آپ خود سیٹ کرتے ہیں۔ اگلے آرڈر پر آپ کا محفوظ ریک اور الرٹ لیول ویسے ہی واپس آ جاتے ہیں۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Can I search medicines by salt or generic name?",
+   "ur": "کیا میں سالٹ یا جنرک نام سے ادویات تلاش کر سکتا ہوں؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes. Type the salt and you see every brand you have with that salt, with strength, form and stock. You can also search by brand, batch or barcode. This helps when a customer asks for a cheaper brand of the same medicine.",
+   "ur": "جی ہاں۔ سالٹ لکھیں اور اس سالٹ والا آپ کے پاس موجود ہر برانڈ طاقت، شکل اور اسٹاک کے ساتھ نظر آتا ہے۔ آپ برانڈ، بیچ یا بارکوڈ سے بھی تلاش کر سکتے ہیں۔ یہ تب کام آتا ہے جب گاہک اسی دوا کا سستا برانڈ مانگے۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "How does this medical store software track expiry?",
+   "ur": "یہ میڈیکل اسٹور سافٹ ویئر ایکسپائری کیسے ٹریک کرتا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Enter the batch and expiry date when stock comes in. The dashboard shows expiring and expired items, and the batch-wise report lists every batch with its date. The oldest batch sells first, and you can return expired stock to the distributor.",
+   "ur": "اسٹاک آنے پر بیچ اور ایکسپائری تاریخ درج کریں۔ ڈیش بورڈ ایکسپائر ہونے والی اور ایکسپائرڈ چیزیں دکھاتا ہے، اور بیچ وار رپورٹ ہر بیچ کو اس کی تاریخ کے ساتھ دکھاتی ہے۔ پرانا بیچ پہلے بکتا ہے، اور ایکسپائرڈ اسٹاک آپ ڈسٹری بیوٹر کو واپس کر سکتے ہیں۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "Can I sell by box, strip and single tablet?",
+   "ur": "کیا میں ڈبہ، پتہ اور ایک گولی میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "Yes. Set the packing when you buy, for example 1 box = 10 strips and 1 strip = 10 tablets. At the counter, sell a box, a strip or loose tablets. The bill and your stock both use the right unit, so the stock count stays correct.",
+   "ur": "جی ہاں۔ خریدتے وقت پیکنگ سیٹ کریں، مثال کے طور پر 1 ڈبہ = 10 پتے اور 1 پتہ = 10 گولیاں۔ کاؤنٹر پر ڈبہ، پتہ یا کھلی گولیاں بیچیں۔ بل اور آپ کا اسٹاک دونوں صحیح یونٹ استعمال کرتے ہیں، اس لیے اسٹاک کی گنتی درست رہتی ہے۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "How are prescription and controlled medicines handled?",
+   "ur": "نسخے والی اور کنٹرولڈ ادویات کیسے سنبھالی جاتی ہیں؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Prescription medicines show a red Rx badge on search and on the bill. Controlled medicines need the cashier to tick \"prescription checked\" before the bill can be saved. This keeps the counter fast while making sure the check is never skipped.",
+   "ur": "نسخے والی ادویات پر تلاش میں اور بل پر سرخ نشان آتا ہے۔ کنٹرولڈ ادویات کے لیے بل محفوظ ہونے سے پہلے کیشئر کو \"نسخہ چیک کیا\" پر ٹک کرنا ہوتا ہے۔ اس سے کاؤنٹر تیز رہتا ہے اور یہ بھی یقینی بنتا ہے کہ جانچ کبھی نہ چھوٹے۔"
+  },
+  {
+   "id": "u289",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Yes. Our pharmacy POS software keeps cash billing running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later, with no double entries. Udhaar sales need internet so every device shows the same khata.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ہمارا فارمیسی POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلاتا رہتا ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں، کوئی دوہری انٹری نہیں۔ ادھار فروخت کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا کھاتہ نظر آئے۔"
+  },
+  {
+   "id": "u291",
+   "tag": "summary",
+   "en": "Does UpTrendPos support FBR invoices for pharmacies?",
+   "ur": "کیا UpTrendPos فارمیسیوں کے لیے FBR انوائس دیتا ہے؟"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. If your pharmacy is a Tier-1 retailer, add your FBR details once. Each bill then prints an FBR invoice number, QR code and the Re 1 POS fee. Pharmacies not on FBR POS can keep it off.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ اگر آپ کی فارمیسی Tier-1 ریٹیلر ہے تو اپنی FBR تفصیل ایک بار شامل کریں۔ پھر ہر بل پر FBR انوائس نمبر، QR کوڈ اور 1 روپیہ POS فیس پرنٹ ہوتی ہے۔ جو فارمیسیاں FBR POS پر نہیں، وہ اسے بند رکھ سکتی ہیں۔"
+  },
+  {
+   "id": "u293",
+   "tag": "summary",
+   "en": "How much does pharmacy POS software cost?",
+   "ur": "فارمیسی POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u294",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one medical store, Pro suits a busy pharmacy and Enterprise suits a shop with two branches. Every plan includes the medicine catalog. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک میڈیکل اسٹور کے لیے، Pro مصروف فارمیسی کے لیے اور Enterprise دو برانچوں والی دکان کے لیے ہے۔ ہر پلان میں ادویات کا کیٹلاگ شامل ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u295",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Yes. UpTrendPos pharmacy POS software lets you add counters with separate staff logins, and each branch keeps its own stock, batches and prices. The owner sees every branch from one account. Branch and user limits depend on your plan, and we can quote for more.",
+   "ur": "جی ہاں۔ UpTrendPos فارمیسی POS سافٹ ویئر میں آپ الگ عملہ لاگ اِن کے ساتھ کاؤنٹر شامل کر سکتے ہیں، اور ہر برانچ کا اپنا اسٹاک، بیچ اور قیمتیں ہوتی ہیں۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ برانچ اور یوزر کی حد آپ کے پلان پر منحصر ہے، اور زیادہ کے لیے ہم قیمت بتا سکتے ہیں۔"
+  },
+  {
+   "id": "u297",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u298",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Veterinary Store[[/a1]] [[a2]]Cosmetics & Beauty Store[[/a2]] [[a3]]Baby & Diaper Store[[/a3]] [[a4]]Grocery & Kiryana Store[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]ویٹرنری میڈیکل اسٹور[[/a1]] [[a2]]کاسمیٹکس اور بیوٹی اسٹور[[/a2]] [[a3]]بے بی شاپ اور ڈائپر اسٹور[[/a3]] [[a4]]کریانہ اسٹور اور مارٹ[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u300",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]20 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]20 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u301",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u302",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u303",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u304",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your medical store for 7 days",
+   "ur": "اپنے میڈیکل اسٹور میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u305",
+   "tag": "p",
+   "en": "Pick your medicines from the catalog today and make your first bill, or message us and we will set it up with you. Simple pharmacy POS software, made for Pakistani medical stores.",
+   "ur": "آج ہی کیٹلاگ سے اپنی ادویات چنیں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ فارمیسی POS سافٹ ویئر، پاکستانی میڈیکل اسٹورز کے لیے بنا ہوا۔"
+  },
+  {
+   "id": "u306",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u307",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Pharmacy POS Software in Pakistan | UpTrendPos",
+   "ur": "فارمیسی POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Pharmacy POS software for medical stores in Pakistan: 17,000+ medicines loaded, salt search, batch and expiry alerts, Rx checks and FBR invoices.",
+   "ur": "میڈیکل اسٹور کے لیے فارمیسی POS سافٹ ویئر: 17,000+ ادویات پہلے سے موجود، سالٹ سرچ، بیچ اور ایکسپائری الرٹس، نسخے کی جانچ اور FBR انوائس۔ 7 دن مفت۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "pharmacy POS software, medical store software, pharmacy software in Pakistan, medicine expiry tracking",
+   "ur": "فارمیسی POS سافٹ ویئر, میڈیکل اسٹور سافٹ ویئر, فارمیسی سافٹ ویئر پاکستان, ادویات کی ایکسپائری ٹریکنگ"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 17,000+ medicines loaded, Salt search, Batch and expiry alerts, Rx and controlled checks, Rack and shelf number, FBR invoice + QR code.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 17,000+ ادویات پہلے سے موجود، سالٹ سرچ، بیچ اور ایکسپائری الرٹس، نسخے اور کنٹرولڈ دوا کی جانچ، ریک اور شیلف نمبر، FBR انوائس اور QR کوڈ۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Pharmacy highlights",
+   "ur": "فارمیسی کی اہم باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Pharmacy POS software: Medical store software medicine catalog: search paracetamol, tick the medicines you sell and add them to your pharmacy",
+   "ur": "فارمیسی POS سافٹ ویئر: میڈیکل اسٹور سافٹ ویئر کا ادویات کیٹلاگ، پیراسیٹامول تلاش کریں، جو ادویات آپ بیچتے ہیں ان پر ٹک کریں اور فارمیسی میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Search medicines by salt to see every brand with strength and Rx badge, and batch-wise expiry alerts on phone",
+   "ur": "سالٹ سے ادویات تلاش کریں اور ہر برانڈ طاقت اور نسخے کے نشان کے ساتھ دیکھیں، اور فون پر بیچ وار ایکسپائری الرٹس"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Pharmacy POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and cold-chain items",
+   "ur": "فارمیسی POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور ٹھنڈے میں رکھنے والی ادویات"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How medical store software works: pick medicines, receive stock, sell fast, get alerts and see profit",
+   "ur": "میڈیکل اسٹور سافٹ ویئر کیسے کام کرتا ہے: ادویات چنیں، اسٹاک وصول کریں، تیزی سے بیچیں، الرٹس پائیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
