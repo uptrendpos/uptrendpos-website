@@ -198,32 +198,32 @@ function utpk_ig_html() {
 	$items  = 'profile' === $o['mode'] ? array() : utpk_ig_items();
 	$handle = $o['handle'] ?: 'uptrendpos';
 	if ( ! $items ) {
-		return utpk_ig_profile_html( $handle );
+		return ''; // 1.8.7: the Instagram profile embed no longer shows posts; show nothing rather than an empty box
 	}
-	$prof   = 'https://www.instagram.com/' . rawurlencode( $handle ) . '/';
-	$pic    = $o['account']['pic'] ?? '';
-	$ig     = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>';
-	$reel   = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
-	$h  = '<section class="utp-ig" aria-label="UpTrendPos on Instagram"><div class="ig-wrap">';
-	$h .= '<div class="ig-head"><div class="ig-title"><p class="ig-kick">Follow us</p><h2>See UpTrendPos on Instagram</h2><p class="ig-sub">New features, shop setups and tips from our team.</p></div>';
-	$h .= '<div class="ig-side"><a class="ig-prof" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_profile"><span class="ig-ring">'
-		. ( $pic ? '<img src="' . esc_url( $pic ) . '" width="52" height="52" alt="UpTrendPos Instagram" loading="lazy" decoding="async">' : '<span class="ig-mono">U</span>' )
-		. '</span><span class="ig-who"><strong>@' . esc_html( $handle ) . '</strong><small>Instagram</small></span></a>'
-		. '<a class="ig-follow" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_follow">' . $ig . '<span>Follow</span></a></div></div>';
-	$h .= '<div class="ig-stage"><button type="button" class="ig-nav ig-prev" aria-label="Previous posts"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>';
-	$h .= '<div class="ig-track" tabindex="0" role="list">';
+	$prof = 'https://www.instagram.com/' . rawurlencode( $handle ) . '/';
+	$pic  = $o['account']['pic'] ?? '';
+	if ( '' === $pic && get_site_icon_url( 120 ) ) {
+		$pic = get_site_icon_url( 120 );
+	}
+	$ig   = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>';
+	$reel = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
+	$cards = '';
 	foreach ( $items as $i => $p ) {
-		$cap = trim( preg_replace( '/\s+/', ' ', (string) $p['cap'] ) );
-		$alt = '' !== $cap ? wp_trim_words( $cap, 14, '…' ) : 'UpTrendPos Instagram post';
-		$h  .= '<a class="ig-card" role="listitem" href="' . esc_url( $p['link'] ) . '" target="_blank" rel="noopener" data-track="instagram_post">'
-			. '<img src="' . esc_url( $p['img'] ) . '" width="600" height="600" alt="' . esc_attr( $alt ) . '" loading="' . ( $i < 4 ? 'eager' : 'lazy' ) . '" decoding="async">'
-			. ( 'VIDEO' === $p['type'] ? '<span class="ig-badge" title="Reel">' . $reel . '</span>' : ( 'CAROUSEL_ALBUM' === $p['type'] ? '<span class="ig-badge ig-multi" title="Album"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="13" height="13" rx="2" fill="currentColor"/><path d="M4 16V6a2 2 0 0 1 2-2h10" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>' : '' ) )
-			. '<span class="ig-ov"><span class="ig-ic">' . $ig . '</span>' . ( '' !== $cap ? '<span class="ig-cap" dir="auto">' . esc_html( wp_trim_words( $cap, 18, '…' ) ) . '</span>' : '' )
-			. ( $p['ts'] ? '<span class="ig-date">' . esc_html( wp_date( 'j M Y', (int) $p['ts'] ) ) . '</span>' : '' ) . '</span></a>';
+		$cap    = trim( preg_replace( '/\s+/', ' ', (string) $p['cap'] ) );
+		$alt    = '' !== $cap ? wp_trim_words( $cap, 12, '…' ) : 'UpTrendPos post on Instagram';
+		$cards .= '<a class="igm-card" href="' . esc_url( $p['link'] ) . '" target="_blank" rel="noopener" data-track="instagram_post">'
+			. '<img src="' . esc_url( $p['img'] ) . '" width="600" height="750" alt="' . esc_attr( $alt ) . '" loading="lazy" decoding="async">'
+			. ( 'VIDEO' === $p['type'] ? '<span class="igm-badge">' . $reel . '</span>' : '' )
+			. '<span class="igm-ov">' . $ig . '</span></a>';
 	}
-	$h .= '</div><button type="button" class="ig-nav ig-next" aria-label="Next posts"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
-	$h .= '<div class="ig-bar"><span class="ig-prog"><i></i></span><a class="ig-more" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener">See all posts on Instagram</a></div>';
-	$h .= '</div></section>';
+	$n   = count( $items );
+	$dur = max( 24, $n * 5 ); // seconds for one full loop
+	$h   = '<section class="utp-igm" aria-label="UpTrendPos on Instagram"><div class="igm-wrap">';
+	$h  .= '<div class="igm-head"><a class="igm-prof" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_profile"><span class="igm-ring">'
+		. ( $pic ? '<img src="' . esc_url( $pic ) . '" width="44" height="44" alt="UpTrendPos" loading="lazy" decoding="async">' : '<span class="igm-mono">U</span>' )
+		. '</span><span class="igm-who"><strong>@' . esc_html( $handle ) . '</strong><small>Follow us on Instagram</small></span></a>'
+		. '<a class="igm-follow" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_follow">' . $ig . '<span>Follow</span></a></div>';
+	$h  .= '</div><div class="igm-strip" style="--igm-dur:' . (int) $dur . 's"><div class="igm-track">' . $cards . '<span class="igm-dup" aria-hidden="true">' . str_replace( array( 'data-track="instagram_post"', '<a ' ), array( 'tabindex="-1"', '<a ' ), $cards ) . '</span></div></div></section>';
 	if ( function_exists( 'utpk_is_ur' ) && utpk_is_ur() && function_exists( 'utpk_ur_tr' ) ) {
 		$h = utpk_ur_tr( $h );
 	}
@@ -269,6 +269,17 @@ add_action( 'rest_api_init', function () {
 			}
 			if ( in_array( $r->get_param( 'mode' ), array( 'profile', 'api', 'manual' ), true ) ) {
 				$o['mode'] = $r->get_param( 'mode' );
+			}
+			if ( is_array( $r->get_param( 'manual' ) ) ) {
+				$man = array();
+				foreach ( $r->get_param( 'manual' ) as $m ) {
+					$a = absint( $m['att'] ?? 0 );
+					$l = esc_url_raw( (string) ( $m['link'] ?? '' ) );
+					if ( $a && $l && preg_match( '#^https://(www\.)?instagram\.com/#', $l ) ) {
+						$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $l, 'cap' => sanitize_text_field( (string) ( $m['cap'] ?? '' ) ), 'reel' => ! empty( $m['reel'] ) );
+					}
+				}
+				$o['manual'] = $man;
 			}
 			if ( $r->get_param( 'handle' ) ) {
 				$o['handle'] = ltrim( sanitize_user( (string) $r->get_param( 'handle' ), true ), '@' );
@@ -319,7 +330,7 @@ add_action( 'admin_post_utpk_ig_save', function () {
 		$a    = absint( $a );
 		$link = esc_url_raw( wp_unslash( $_POST['ig_m_link'][ $i ] ?? '' ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 		if ( $a && $link && preg_match( '#^https://(www\.)?instagram\.com/#', $link ) ) {
-			$man[] = array( 'att' => $a, 'link' => $link, 'cap' => sanitize_text_field( wp_unslash( $_POST['ig_m_cap'][ $i ] ?? '' ) ), 'reel' => ! empty( $_POST['ig_m_reel'][ $i ] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+			$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $link, 'cap' => sanitize_text_field( wp_unslash( $_POST['ig_m_cap'][ $i ] ?? '' ) ), 'reel' => ! empty( $_POST['ig_m_reel'][ $i ] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 		}
 	}
 	$o['manual'] = $man;

@@ -302,6 +302,7 @@ function utpk_ur_map() {
 		'</span>Tips in Urdu and English<'                     => '</span>اردو اور انگلش میں مفید باتیں<',
 		'<span>Follow</span>'                                  => '<span>فالو کریں</span>',
 		'>See all posts on Instagram<'                         => '>انسٹاگرام پر تمام پوسٹس دیکھیں<',
+		'>Follow us on Instagram<'                             => '>انسٹاگرام پر ہمیں فالو کریں<',
 		'>Instagram</small>'                                   => '>انسٹاگرام</small>',
 		'>Support<'                                            => '>سپورٹ<',
 		'>Blog<'                                               => '>بلاگ<',
