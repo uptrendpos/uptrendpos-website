@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.8.1
+Version: 1.8.4
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.8.4 (5 Dec 2026) =
+* New screen UpTrendPos > Catalog Counts: type the app catalog number per business type (and the full catalog); the site shows the rounded figure on the type page, menus, Home/hub cards, Urdu pages and llms.txt. Change history, cache purge, REST /utpk/v1/catalog.
+
 = 1.8.3 (3 Dec 2026) =
 * Urdu pages: the footer also keeps the English layout; every Urdu line in the header and footer keeps its own right-to-left word order.
 

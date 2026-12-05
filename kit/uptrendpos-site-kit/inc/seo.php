@@ -106,6 +106,9 @@ function utpk_llms_txt() {
 	}
 	$txt .= "\n## Policies\n- [Privacy Policy](" . home_url( '/privacy-policy/' ) . ")\n- [Terms and Conditions](" . home_url( '/terms-and-conditions/' ) . ")\n" . ( utpk_is_live( 'one-time-license-terms' ) ? "- [One-Time License Terms](" . home_url( '/one-time-license-terms/' ) . ")\n" : '' ) . ( utpk_is_live( 'delete-account' ) ? "- [Delete Account](" . home_url( '/delete-account/' ) . ")\n" : '' );
 	$txt .= "\n## Facts\n- Free trial: 7 days. No free plan.\n- Plans (monthly, PKR): Basic 1,000 (1 branch, 3 users), Pro 2,000 (1 branch, 6 users), Enterprise 5,000 (2 branches, 9 users). A one-time license of the same plans is also sold (price on request). Unlimited invoices on all plans. Yearly billing: 10% off the first year.\n- Ready product catalogs (no prices or stock; the shop ticks what it sells and sets its own price): pharmacy 17,000+ medicines, grocery 7,000+, beauty and cosmetics 5,500+, crockery and household 2,000+, electronics, solar and CCTV 1,100+, toys and gifts 1,000+, clothing 950+, mobile and computer 700+, bags 680+, undergarments 400+, baby and diaper 350+, perfume 300+, sports 250+, shoes 200+, stationery 200+, watches 150+. Any shop can add products from the full UpTrendPos catalog of 38,000+ products by name or category.\n- Every plan: billing, returns, udhaar, stock, purchase orders and GRN, double-entry accounts, expenses, reports, price lists, staff commission, notes, bill design, backup and restore. Pro adds FBR invoices, barcode labels, installments, profit and loss dashboard, audit trail, bill share links and bills without our badge. Enterprise adds staff attendance and payroll, promotions, deals and bundles, sales orders, salesman, product photos, Excel import, tax engine, premium reports and fixed assets.\n- Web app: " . $b['app'] . "\n";
+	if ( function_exists( 'utpk_cat_llms' ) ) {
+		$txt = utpk_cat_llms( $txt ); // 1.8.4
+	}
 	return $txt;
 }
 

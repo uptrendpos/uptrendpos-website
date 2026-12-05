@@ -239,7 +239,7 @@ function utpk_menu_industries() {
 					$t['name'] = $it['label'];
 				}
 				if ( ! empty( $it['line'] ) ) {
-					$t['line'] = $it['line'];
+					$t['line'] = function_exists( 'utpk_cat_line' ) ? utpk_cat_line( $t['slug'], $it['line'] ) : $it['line'];
 				}
 				$t['badge'] = ! empty( $it['badge'] ) ? (string) $it['badge'] : ''; // 1.7.6 "New" tag
 				$items[] = $t;
@@ -571,6 +571,9 @@ function utpk_output_pass( $html ) {
 	}
 	if ( utpk_opt( 'alt' ) ) {
 		$html = utpk_alt_fill_html( $html );
+	}
+	if ( function_exists( 'utpk_catalog_pass' ) ) {
+		$html = utpk_catalog_pass( $html ); // 1.8.4 catalog counts (before Urdu link rewrite, hrefs still English)
 	}
 	if ( utpk_is_ur() ) {
 		$html = utpk_ur_links( $html ); // 1.7.0: Urdu pages link to Urdu pages

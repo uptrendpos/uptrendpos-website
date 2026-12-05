@@ -300,5 +300,9 @@ function utpk_ur_map() {
 }
 
 function utpk_ur_tr( $html ) {
-	return strtr( $html, utpk_ur_map() );
+	$map = utpk_ur_map();
+	if ( function_exists( 'utpk_cat_ur_map' ) ) {
+		$map = utpk_cat_ur_map( $map ); // 1.8.4 changed catalog lines keep their Urdu
+	}
+	return strtr( $html, $map );
 }

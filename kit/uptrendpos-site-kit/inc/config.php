@@ -115,6 +115,11 @@ function utpk_industries() {
 		if ( ! is_array( $d ) ) {
 			$d = array( 'groups' => array(), 'types' => array() );
 		}
+		if ( function_exists( 'utpk_cat_line' ) ) { // 1.8.4 catalog counts from UpTrendPos > Catalog Counts
+			foreach ( $d['types'] as $i => $t ) {
+				$d['types'][ $i ]['line'] = utpk_cat_line( $t['slug'], (string) $t['line'] );
+			}
+		}
 	}
 	return $d;
 }
