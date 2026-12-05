@@ -24,6 +24,7 @@ function utpk_ig_opt() {
 		'on'      => 0,
 		'mode'    => 'profile',
 		'token'   => '',
+		'feed'    => '', // 1.8.8 Behold JSON feed URL (https://feeds.behold.so/<id>)
 		'tok_at'  => 0,
 		'handle'  => 'uptrendpos',
 		'account' => array(),
@@ -60,7 +61,7 @@ function utpk_ig_store_img( $remote, $name ) {
 	$ed = wp_get_image_editor( $tmp );
 	$ok = '';
 	if ( ! is_wp_error( $ed ) ) {
-		$ed->resize( 600, 600, true );
+		$ed->resize( 600, 750, true ); // 4:5, like Instagram posts
 		$ed->set_quality( 82 );
 		$r = $ed->save( $file, 'image/webp' );
 		if ( ! is_wp_error( $r ) ) {
@@ -86,6 +87,9 @@ function utpk_ig_get( $path, $args ) {
 /** Pull account + latest posts from Instagram; keeps the last good posts if anything fails. */
 function utpk_ig_sync( $force = false ) {
 	$o = utpk_ig_opt();
+	if ( 'behold' === $o['mode'] ) {
+		return utpk_ig_sync_behold( $force );
+	}
 	if ( 'api' !== $o['mode'] || '' === $o['token'] ) {
 		return false;
 	}
@@ -160,6 +164,70 @@ function utpk_ig_sync( $force = false ) {
 	return true;
 }
 
+/**
+ * 1.8.8: Behold JSON feed. Behold keeps the Instagram login; we read its feed URL
+ * (free plan: 1,200 requests a month, posts refresh daily), so we pull at most every 6 hours
+ * and store images locally (page views never touch Behold).
+ */
+function utpk_ig_sync_behold( $force = false ) {
+	$o = utpk_ig_opt();
+	if ( ! preg_match( '#^https://feeds\.behold\.so/[A-Za-z0-9_-]+$#', (string) $o['feed'] ) ) {
+		return false;
+	}
+	if ( ! $force && time() - (int) $o['synced'] < 6 * HOUR_IN_SECONDS ) {
+		return true;
+	}
+	$r = wp_remote_get( $o['feed'], array( 'timeout' => 25 ) );
+	$b = is_wp_error( $r ) ? null : json_decode( wp_remote_retrieve_body( $r ), true );
+	$o['synced'] = time();
+	if ( ! is_array( $b ) || empty( $b['posts'] ) ) {
+		$o['error'] = is_wp_error( $r ) ? $r->get_error_message() : 'Feed answered ' . wp_remote_retrieve_response_code( $r ) . ' with no posts.';
+		utpk_ig_put( $o );
+		return false;
+	}
+	if ( ! empty( $b['username'] ) ) {
+		$o['handle'] = sanitize_user( $b['username'], true );
+	}
+	if ( ! empty( $b['profilePictureUrl'] ) ) {
+		$o['account']['pic'] = utpk_ig_store_img( $b['profilePictureUrl'], 'profile-' . gmdate( 'Ym' ) );
+	}
+	$posts = array();
+	foreach ( array_slice( (array) $b['posts'], 0, max( 4, min( 20, (int) $o['count'] ) ) ) as $m ) {
+		$src = $m['sizes']['medium']['mediaUrl'] ?? ( $m['sizes']['large']['mediaUrl'] ?? ( $m['thumbnailUrl'] ?? ( $m['mediaUrl'] ?? '' ) ) );
+		if ( '' === (string) $src || empty( $m['permalink'] ) ) {
+			continue;
+		}
+		$img = utpk_ig_store_img( $src, 'ig-' . preg_replace( '/\D/', '', (string) $m['id'] ) );
+		if ( '' === $img ) {
+			continue;
+		}
+		$posts[] = array(
+			'id'   => (string) $m['id'],
+			'link' => esc_url_raw( $m['permalink'] ),
+			'cap'  => wp_strip_all_tags( (string) ( $m['prunedCaption'] ?? ( $m['caption'] ?? '' ) ) ),
+			'type' => ! empty( $m['isReel'] ) || 'VIDEO' === ( $m['mediaType'] ?? '' ) ? 'VIDEO' : (string) ( $m['mediaType'] ?? 'IMAGE' ),
+			'ts'   => strtotime( (string) ( $m['timestamp'] ?? '' ) ) ?: time(),
+			'img'  => $img,
+		);
+	}
+	if ( $posts ) {
+		$o['posts'] = $posts;
+		list( $dir ) = utpk_ig_dir();
+		$keep = array_map( function ( $x ) { return basename( $x['img'] ); }, $posts );
+		foreach ( (array) glob( $dir . 'ig-*.webp' ) as $f ) {
+			if ( ! in_array( basename( $f ), $keep, true ) ) {
+				@unlink( $f ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
+			}
+		}
+		$o['error'] = '';
+	}
+	utpk_ig_put( $o );
+	if ( function_exists( 'utpk_purge_caches' ) ) {
+		utpk_purge_caches();
+	}
+	return (bool) $posts;
+}
+
 add_action( 'utpk_ig_cron', function () {
 	utpk_ig_sync();
 } );
@@ -182,7 +250,7 @@ function utpk_ig_items() {
 		}
 		return array_slice( $out, 0, 20 );
 	}
-	return array_slice( (array) $o['posts'], 0, max( 4, min( 20, (int) $o['count'] ) ) );
+	return array_slice( (array) $o['posts'], 0, max( 4, min( 20, (int) $o['count'] ) ) ); // api + behold
 }
 
 /* ---------- front ---------- */
@@ -192,7 +260,7 @@ function utpk_ig_html() {
 	if ( empty( $o['on'] ) ) {
 		return '';
 	}
-	if ( 'api' === $o['mode'] && '' !== $o['token'] && time() - (int) $o['synced'] > 6 * HOUR_IN_SECONDS && ! wp_next_scheduled( 'utpk_ig_now' ) ) {
+	if ( ( ( 'api' === $o['mode'] && '' !== $o['token'] ) || ( 'behold' === $o['mode'] && '' !== $o['feed'] ) ) && time() - (int) $o['synced'] > 6 * HOUR_IN_SECONDS && ! wp_next_scheduled( 'utpk_ig_now' ) ) {
 		wp_schedule_single_event( time() + 5, 'utpk_ig_now' ); // WP-Cron may not run on its own on this host
 	}
 	$items  = 'profile' === $o['mode'] ? array() : utpk_ig_items();
@@ -267,7 +335,12 @@ add_action( 'rest_api_init', function () {
 			if ( null !== $r->get_param( 'on' ) ) {
 				$o['on'] = $r->get_param( 'on' ) ? 1 : 0;
 			}
-			if ( in_array( $r->get_param( 'mode' ), array( 'profile', 'api', 'manual' ), true ) ) {
+			if ( $r->get_param( 'feed' ) && preg_match( '#^https://feeds\.behold\.so/[A-Za-z0-9_-]+$#', (string) $r->get_param( 'feed' ) ) ) {
+				$o['feed']   = (string) $r->get_param( 'feed' );
+				$o['mode']   = 'behold';
+				$o['synced'] = 0;
+			}
+			if ( in_array( $r->get_param( 'mode' ), array( 'profile', 'api', 'manual', 'behold' ), true ) ) {
 				$o['mode'] = $r->get_param( 'mode' );
 			}
 			if ( is_array( $r->get_param( 'manual' ) ) ) {
@@ -308,7 +381,7 @@ add_action( 'admin_post_utpk_ig_save', function () {
 	check_admin_referer( 'utpk_ig_save' );
 	$o          = utpk_ig_opt();
 	$o['on']    = empty( $_POST['ig_on'] ) ? 0 : 1;
-	$o['mode']  = isset( $_POST['ig_mode'] ) && in_array( $_POST['ig_mode'], array( 'manual', 'api', 'profile' ), true ) ? sanitize_key( $_POST['ig_mode'] ) : 'profile';
+	$o['mode']  = isset( $_POST['ig_mode'] ) && in_array( $_POST['ig_mode'], array( 'manual', 'api', 'profile', 'behold' ), true ) ? sanitize_key( $_POST['ig_mode'] ) : 'profile';
 	$o['count'] = isset( $_POST['ig_count'] ) ? max( 4, min( 20, absint( $_POST['ig_count'] ) ) ) : 12;
 	$h          = isset( $_POST['ig_handle'] ) ? sanitize_user( wp_unslash( $_POST['ig_handle'] ), true ) : '';
 	if ( '' !== $h ) {
@@ -318,6 +391,11 @@ add_action( 'admin_post_utpk_ig_save', function () {
 	if ( '' !== $tok && false === strpos( $tok, '•' ) ) {
 		$o['token']  = $tok;
 		$o['tok_at'] = time();
+		$o['synced'] = 0;
+	}
+	$feed = isset( $_POST['ig_feed'] ) ? trim( esc_url_raw( wp_unslash( $_POST['ig_feed'] ) ) ) : '';
+	if ( '' !== $feed && preg_match( '#^https://feeds\.behold\.so/[A-Za-z0-9_-]+$#', $feed ) && $feed !== $o['feed'] ) {
+		$o['feed']   = $feed;
 		$o['synced'] = 0;
 	}
 	if ( ! empty( $_POST['ig_forget'] ) ) {
@@ -336,7 +414,7 @@ add_action( 'admin_post_utpk_ig_save', function () {
 	$o['manual'] = $man;
 	utpk_ig_put( $o );
 	$msg = 'saved';
-	if ( 'api' === $o['mode'] && '' !== $o['token'] && ( ! empty( $_POST['ig_sync'] ) || 0 === (int) $o['synced'] ) ) {
+	if ( ( ( 'api' === $o['mode'] && '' !== $o['token'] ) || ( 'behold' === $o['mode'] && '' !== $o['feed'] ) ) && ( ! empty( $_POST['ig_sync'] ) || 0 === (int) $o['synced'] ) ) {
 		$msg = utpk_ig_sync( true ) ? 'synced' : 'error';
 	}
 	if ( function_exists( 'utpk_purge_caches' ) ) {
@@ -385,9 +463,12 @@ function utpk_ig_screen() {
 				<div class="ui-row"><label>Show above the footer</label><span class="ui-sw"><input type="checkbox" name="ig_on" value="1" id="ig_on" <?php checked( $o['on'] ); ?>><span onclick="document.getElementById('ig_on').click()"></span></span></div>
 				<div class="ui-row"><label>Instagram username</label><input type="text" name="ig_handle" value="<?php echo esc_attr( $o['handle'] ); ?>" placeholder="uptrendpos"></div>
 				<div class="ui-row"><label>Posts in the slider</label><input type="number" name="ig_count" min="4" max="20" value="<?php echo (int) $o['count']; ?>" style="min-width:90px"></div>
-				<div class="ui-row"><label>Where posts come from</label> <span class="ui-tabs"><label><input type="radio" name="ig_mode" value="profile" <?php checked( $o['mode'], 'profile' ); ?>><span>Username only (no setup)</span></label><label><input type="radio" name="ig_mode" value="api" <?php checked( $o['mode'], 'api' ); ?>><span>Automatic (Instagram API)</span></label><label><input type="radio" name="ig_mode" value="manual" <?php checked( $o['mode'], 'manual' ); ?>><span>Manual (pick images)</span></label></span></div>
+				<div class="ui-row"><label>Where posts come from</label> <span class="ui-tabs"><label><input type="radio" name="ig_mode" value="behold" <?php checked( $o['mode'], 'behold' ); ?>><span>Instagram feed link (easiest)</span></label><label><input type="radio" name="ig_mode" value="api" <?php checked( $o['mode'], 'api' ); ?>><span>Automatic (Instagram API)</span></label><label><input type="radio" name="ig_mode" value="manual" <?php checked( $o['mode'], 'manual' ); ?>><span>Manual (pick images)</span></label></span></div>
 			</div>
-			<div class="ui-card"><h2>Automatic: connect Instagram</h2><p>Needs a Business or Creator Instagram account. One-time setup, then new posts appear on their own (checked every hour; the token renews itself).</p>
+			<div class="ui-card"><h2>Easiest: Instagram feed link</h2><p>Instagram does not let any website read posts without one login. Behold (free) keeps that login for you: open behold.so, sign in with the @uptrendpos Instagram account, create a JSON feed, copy its link (https://feeds.behold.so/…) and paste it here. Posts then come on their own.</p>
+				<div class="ui-row"><label>Feed link</label><input type="url" name="ig_feed" value="<?php echo esc_attr( $o['feed'] ); ?>" placeholder="https://feeds.behold.so/…" style="min-width:420px"></div>
+			</div>
+			<div class="ui-card"><h2>Advanced: Instagram API token</h2><p>Needs a Business or Creator Instagram account. One-time setup, then new posts appear on their own (checked every hour; the token renews itself).</p>
 				<ol class="ui-steps">
 					<li>Instagram app: Settings &gt; Account type and tools &gt; switch to <strong>Professional (Business)</strong>.</li>
 					<li>Open <strong>developers.facebook.com</strong> &gt; My Apps &gt; Create app &gt; type <strong>Business</strong>.</li>
