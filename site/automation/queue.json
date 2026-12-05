@@ -377,8 +377,8 @@
   "status": "published",
   "published": "2026-12-03",
   "card_en": "Square feet, rug sizes and room quotes.",
-  "name_ur": "\u0642\u0627\u0644\u06cc\u0646\u060c \u0631\u06af \u0627\u0648\u0631 \u0641\u0644\u0648\u0631\u0646\u06af \u0634\u0627\u067e",
-  "card_ur": "\u0645\u0631\u0628\u0639 \u0641\u0679\u060c \u0631\u06af \u06a9\u06d2 \u0633\u0627\u0626\u0632 \u0627\u0648\u0631 \u06a9\u0645\u0631\u06d2 \u06a9\u06cc \u06a9\u0648\u0679\u06cc\u0634\u0646\u06d4"
+  "name_ur": "قالین، رگ اور فلورنگ شاپ",
+  "card_ur": "مربع فٹ، رگ کے سائز اور کمرے کی کوٹیشن۔"
  },
  {
   "order": 25,
@@ -395,8 +395,8 @@
   ],
   "status": "published",
   "card_en": "Job cards, appointments and print order details.",
-  "name_ur": "\u067e\u0631\u0646\u0679\u0646\u06af \u0627\u0648\u0631 \u0641\u0648\u0679\u0648 \u0627\u0633\u0679\u0648\u0688\u06cc\u0648",
-  "card_ur": "\u062c\u0627\u0628 \u06a9\u0627\u0631\u0688\u060c \u0627\u067e\u0627\u0626\u0646\u0679\u0645\u0646\u0679 \u0627\u0648\u0631 \u067e\u0631\u0646\u0679 \u0622\u0631\u0688\u0631 \u06a9\u06cc \u062a\u0641\u0635\u06cc\u0644\u06d4",
+  "name_ur": "پرنٹنگ اور فوٹو اسٹوڈیو",
+  "card_ur": "جاب کارڈ، اپائنٹمنٹ اور پرنٹ آرڈر کی تفصیل۔",
   "published": "2026-12-04"
  },
  {
@@ -443,5 +443,12 @@
   "specials": "UPDATE of a page that is already live (Abdul, 2 Dec 2026). Open its builder (pages.json 'builder'), keep every section, word, image and FAQ that is there, and ONLY add: (1) 'Sales orders: take the order today, deliver the sofa later' with plan('Enterprise'); (2) 'Salesman on each sale' with plan('Enterprise'); (3) 'WhatsApp reminders for installments and udhaar' (every plan); (4) a link to https://uptrendpos.com/pos-software-features/ with the text 'see all features'. Plan tags from FACTS 'Plan tags' (staff commission has NO tag now). Rebuild with daily.py build, the same gates apply, publish over the same URL. No new images needed unless a gate asks.",
   "related": [],
   "status": "queued"
+ },
+ {
+  "order": 30,
+  "slug": "auto-parts-pos-software",
+  "mode": "update",
+  "status": "queued",
+  "specials": "Update (Abdul, 5 Dec 2026): Auto Spare Parts now has a ready catalog of 1,129 products in the app (Add from Catalog shows '1129 ready products'). Add ONLY: (1) the figure '1,100+ products ready' in the hero line / intro and the catalog section (never the exact 1,129); (2) how it works, from the app screen: search by name or company, tick the parts you sell, tap 'Add to My Products', or pick categories and 'Add all'; categories such as Adhesives & Chemicals and Fuel & Air System; then set price and stock in Update Stock or GRN; the catalog has no prices or stock; (3) one FAQ 'Do I have to type all my parts?'. Keep everything else. Rebuild with daily.py build and publish over the same URL."
  }
 ]
