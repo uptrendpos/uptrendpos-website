@@ -40,6 +40,7 @@ function utpk_brand() {
 			'https://www.instagram.com/uptrendpos/',
 			'https://www.youtube.com/@UpTrendPos',
 			'https://www.linkedin.com/company/uptrendpos',
+			'https://www.tiktok.com/@uptrendpos', // 1.8.6
 		),
 		'support_days'  => array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday' ),
 		'support_open'  => '10:00',

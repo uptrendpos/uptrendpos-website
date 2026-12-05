@@ -187,6 +187,7 @@ function utpk_sprite() {
 		'ig' => '<path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 0 0 12 7.2zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17 5.8a1.1 1.1 0 1 0 0 2.3 1.1 1.1 0 0 0 0-2.3zM21.5 7.6c-.1-1.5-.4-2.9-1.5-4-1.1-1.1-2.5-1.4-4-1.5-1.6-.1-6.4-.1-8 0-1.5.1-2.9.4-4 1.5S2.6 6.1 2.5 7.6c-.1 1.6-.1 6.4 0 8 .1 1.5.4 2.9 1.5 4s2.5 1.4 4 1.5c1.6.1 6.4.1 8 0 1.5-.1 2.9-.4 4-1.5s1.4-2.5 1.5-4c.1-1.6.1-6.4 0-8zm-2 9.8a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7a3.2 3.2 0 0 1 1.8-1.8C7.6 3.7 10.6 3.8 12 3.8s4.4-.1 5.7.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7z"/>',
 		'yt' => '<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/>',
 		'in' => '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/>',
+		'tt' => '<path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1-2.6-2.6c0-1.72 1.66-3.01 3.37-2.48V9.66C7.18 9.2 4.16 11.88 4.16 15.3c0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/>', // 1.8.6 TikTok
 	);
 	$out = '<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">';
 	foreach ( $i as $k => $p ) {
@@ -392,7 +393,7 @@ function utpk_footer_html() {
 	$f .= '<div class="uf-grid"><div class="uf-brand"><a class="uf-logo" href="' . utpk_u( '/' ) . '" aria-label="UpTrendPos home"><img src="' . esc_url( UTPK_URL . 'assets/img/logo-white.webp' ) . '" width="600" height="120" loading="lazy" decoding="async" alt="UpTrendPos logo"></a>';
 	$f .= '<p class="uf-about">POS and accounting software for Pakistani shops. Fast billing, stock, udhaar and FBR invoices, even when the internet is off.</p>';
 	$f .= '<ul class="uf-platforms"><li>Windows</li><li>Android</li><li>Web</li></ul><ul class="uf-social">';
-	foreach ( array( array( 'fb', 'Facebook', 0 ), array( 'ig', 'Instagram', 1 ), array( 'yt', 'YouTube', 2 ), array( 'in', 'LinkedIn', 3 ) ) as $s ) {
+	foreach ( array( array( 'fb', 'Facebook', 0 ), array( 'ig', 'Instagram', 1 ), array( 'yt', 'YouTube', 2 ), array( 'in', 'LinkedIn', 3 ), array( 'tt', 'TikTok', 4 ) ) as $s ) {
 		$f .= '<li><a href="' . esc_url( $b['same_as'][ $s[2] ] ) . '" target="_blank" rel="noopener" aria-label="UpTrendPos on ' . esc_attr( $s[1] ) . '" data-track="footer_' . esc_attr( strtolower( $s[1] ) ) . '">' . utpk_ic( $s[0], 18 ) . '</a></li>';
 	}
 	$f .= '</ul></div>';

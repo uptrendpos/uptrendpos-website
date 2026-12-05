@@ -7,7 +7,9 @@
  *   (WP-Cron + lazy refresh) and every image saved locally as WebP, so pages never load
  *   Instagram scripts, cookies or expiring CDN links.
  * Source B (manual): pick images from the Media Library and paste the post links.
- * Nothing shows until there is at least one post. Off by default.
+ * Source C (default, 1.8.6): username only. Official Instagram profile embed in a phone frame,
+ *   loaded lazily when the visitor scrolls near it. No token, no setup; when a token is added the
+ *   slider of real posts takes over automatically.
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -20,7 +22,7 @@ function utpk_ig_opt() {
 	$o = get_option( 'utpk_ig', array() );
 	return wp_parse_args( is_array( $o ) ? $o : array(), array(
 		'on'      => 0,
-		'mode'    => 'api',
+		'mode'    => 'profile',
 		'token'   => '',
 		'tok_at'  => 0,
 		'handle'  => 'uptrendpos',
@@ -193,17 +195,17 @@ function utpk_ig_html() {
 	if ( 'api' === $o['mode'] && '' !== $o['token'] && time() - (int) $o['synced'] > 6 * HOUR_IN_SECONDS && ! wp_next_scheduled( 'utpk_ig_now' ) ) {
 		wp_schedule_single_event( time() + 5, 'utpk_ig_now' ); // WP-Cron may not run on its own on this host
 	}
-	$items = utpk_ig_items();
-	if ( ! $items ) {
-		return '';
-	}
+	$items  = 'profile' === $o['mode'] ? array() : utpk_ig_items();
 	$handle = $o['handle'] ?: 'uptrendpos';
+	if ( ! $items ) {
+		return utpk_ig_profile_html( $handle );
+	}
 	$prof   = 'https://www.instagram.com/' . rawurlencode( $handle ) . '/';
 	$pic    = $o['account']['pic'] ?? '';
 	$ig     = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>';
 	$reel   = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
 	$h  = '<section class="utp-ig" aria-label="UpTrendPos on Instagram"><div class="ig-wrap">';
-	$h .= '<div class="ig-head"><div class="ig-title"><p class="ig-kick">Follow us</p><h2>See UpTrendPos on Instagram</h2><p class="ig-sub">New features, shop setups and tips, every week.</p></div>';
+	$h .= '<div class="ig-head"><div class="ig-title"><p class="ig-kick">Follow us</p><h2>See UpTrendPos on Instagram</h2><p class="ig-sub">New features, shop setups and tips from our team.</p></div>';
 	$h .= '<div class="ig-side"><a class="ig-prof" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_profile"><span class="ig-ring">'
 		. ( $pic ? '<img src="' . esc_url( $pic ) . '" width="52" height="52" alt="UpTrendPos Instagram" loading="lazy" decoding="async">' : '<span class="ig-mono">U</span>' )
 		. '</span><span class="ig-who"><strong>@' . esc_html( $handle ) . '</strong><small>Instagram</small></span></a>'
@@ -228,6 +230,26 @@ function utpk_ig_html() {
 	return $h;
 }
 
+/** Username-only layout: our panel + the official Instagram profile embed inside a phone frame. */
+function utpk_ig_profile_html( $handle ) {
+	$prof = 'https://www.instagram.com/' . rawurlencode( $handle ) . '/';
+	$ig   = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>';
+	$ck   = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+	$h  = '<section class="utp-ig is-profile" aria-label="UpTrendPos on Instagram"><div class="ig-wrap ig-split">';
+	$h .= '<div class="ig-panel"><p class="ig-kick">Follow us</p><h2>See UpTrendPos on Instagram</h2><p class="ig-sub">New features, shop setups and tips from our team.</p>';
+	$h .= '<ul class="ig-points"><li><span>' . $ck . '</span>New features as soon as they go live</li><li><span>' . $ck . '</span>Real shop setups and short videos</li><li><span>' . $ck . '</span>Tips in Urdu and English</li></ul>';
+	$h .= '<div class="ig-side"><a class="ig-prof" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_profile"><span class="ig-ring">' . ( get_site_icon_url( 120 ) ? '<img src="' . esc_url( get_site_icon_url( 120 ) ) . '" width="52" height="52" alt="UpTrendPos" loading="lazy" decoding="async">' : '<span class="ig-mono">U</span>' ) . '</span><span class="ig-who"><strong>@' . esc_html( $handle ) . '</strong><small>Instagram</small></span></a>'
+		. '<a class="ig-follow" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_follow">' . $ig . '<span>Follow</span></a></div></div>';
+	$h .= '<div class="ig-phone-wrap"><div class="ig-glow"></div><div class="ig-phone"><span class="ig-notch"></span>'
+		. '<iframe class="ig-frame" src="about:blank" data-src="' . esc_url( $prof . 'embed/' ) . '" title="UpTrendPos latest Instagram posts" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" scrolling="yes"></iframe>'
+		. '<a class="ig-open" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener">See all posts on Instagram</a></div></div>';
+	$h .= '</div></section>';
+	if ( function_exists( 'utpk_is_ur' ) && utpk_is_ur() && function_exists( 'utpk_ur_tr' ) ) {
+		$h = utpk_ur_tr( $h );
+	}
+	return $h;
+}
+
 add_action( 'utpk_ig_now', function () {
 	utpk_ig_sync();
 } );
@@ -244,8 +266,14 @@ add_action( 'rest_api_init', function () {
 			$o = utpk_ig_opt();
 			if ( null !== $r->get_param( 'on' ) ) {
 				$o['on'] = $r->get_param( 'on' ) ? 1 : 0;
-				utpk_ig_put( $o );
 			}
+			if ( in_array( $r->get_param( 'mode' ), array( 'profile', 'api', 'manual' ), true ) ) {
+				$o['mode'] = $r->get_param( 'mode' );
+			}
+			if ( $r->get_param( 'handle' ) ) {
+				$o['handle'] = ltrim( sanitize_user( (string) $r->get_param( 'handle' ), true ), '@' );
+			}
+			utpk_ig_put( $o );
 			$ok = $r->get_param( 'sync' ) ? utpk_ig_sync( true ) : null;
 			if ( function_exists( 'utpk_purge_caches' ) ) {
 				utpk_purge_caches();
@@ -269,7 +297,7 @@ add_action( 'admin_post_utpk_ig_save', function () {
 	check_admin_referer( 'utpk_ig_save' );
 	$o          = utpk_ig_opt();
 	$o['on']    = empty( $_POST['ig_on'] ) ? 0 : 1;
-	$o['mode']  = isset( $_POST['ig_mode'] ) && 'manual' === $_POST['ig_mode'] ? 'manual' : 'api';
+	$o['mode']  = isset( $_POST['ig_mode'] ) && in_array( $_POST['ig_mode'], array( 'manual', 'api', 'profile' ), true ) ? sanitize_key( $_POST['ig_mode'] ) : 'profile';
 	$o['count'] = isset( $_POST['ig_count'] ) ? max( 4, min( 20, absint( $_POST['ig_count'] ) ) ) : 12;
 	$h          = isset( $_POST['ig_handle'] ) ? sanitize_user( wp_unslash( $_POST['ig_handle'] ), true ) : '';
 	if ( '' !== $h ) {
@@ -342,11 +370,11 @@ function utpk_ig_screen() {
 		<?php elseif ( 'error' === $m || '' !== $o['error'] ) : ?><div class="ui-msg err">Instagram said: <?php echo esc_html( $o['error'] ?: 'unknown error' ); ?>. The last good posts stay on the site.</div><?php endif; ?>
 		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 			<input type="hidden" name="action" value="utpk_ig_save"><?php wp_nonce_field( 'utpk_ig_save' ); ?>
-			<div class="ui-card"><h2>Show the widget</h2><p>Off by default. Nothing shows until there is at least one post.</p>
+			<div class="ui-card"><h2>Show the widget</h2><p>"Username only" needs nothing else: it shows Instagram's own live profile view (latest posts) in a phone frame. For the post slider, connect the API below; it takes over on its own.</p>
 				<div class="ui-row"><label>Show above the footer</label><span class="ui-sw"><input type="checkbox" name="ig_on" value="1" id="ig_on" <?php checked( $o['on'] ); ?>><span onclick="document.getElementById('ig_on').click()"></span></span></div>
 				<div class="ui-row"><label>Instagram username</label><input type="text" name="ig_handle" value="<?php echo esc_attr( $o['handle'] ); ?>" placeholder="uptrendpos"></div>
 				<div class="ui-row"><label>Posts in the slider</label><input type="number" name="ig_count" min="4" max="20" value="<?php echo (int) $o['count']; ?>" style="min-width:90px"></div>
-				<div class="ui-row"><label>Where posts come from</label><span class="ui-tabs"><label><input type="radio" name="ig_mode" value="api" <?php checked( $o['mode'], 'api' ); ?>><span>Automatic (Instagram API)</span></label><label><input type="radio" name="ig_mode" value="manual" <?php checked( $o['mode'], 'manual' ); ?>><span>Manual (pick images)</span></label></span></div>
+				<div class="ui-row"><label>Where posts come from</label> <span class="ui-tabs"><label><input type="radio" name="ig_mode" value="profile" <?php checked( $o['mode'], 'profile' ); ?>><span>Username only (no setup)</span></label><label><input type="radio" name="ig_mode" value="api" <?php checked( $o['mode'], 'api' ); ?>><span>Automatic (Instagram API)</span></label><label><input type="radio" name="ig_mode" value="manual" <?php checked( $o['mode'], 'manual' ); ?>><span>Manual (pick images)</span></label></span></div>
 			</div>
 			<div class="ui-card"><h2>Automatic: connect Instagram</h2><p>Needs a Business or Creator Instagram account. One-time setup, then new posts appear on their own (checked every hour; the token renews itself).</p>
 				<ol class="ui-steps">

@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.8.5
+Version: 1.8.6
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.8.6 (5 Dec 2026) =
+* Instagram "Username only" mode (default, no token): Instagram's own live profile view in a phone frame, lazy-loaded; the post slider takes over when the API is connected.
+* TikTok link in the footer social icons and in Organization sameAs.
+
 = 1.8.5 (5 Dec 2026) =
 * Instagram feed slider above the footer (UpTrendPos > Instagram Feed): official Instagram API (token auto-renews, hourly sync, images saved locally as WebP) or manual posts from the Media Library. Off by default; arrows, swipe, progress bar, gentle autoplay, Urdu labels. REST /utpk/v1/instagram.
 

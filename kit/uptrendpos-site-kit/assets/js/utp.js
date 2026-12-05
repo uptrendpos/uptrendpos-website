@@ -580,3 +580,8 @@
   if('IntersectionObserver' in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;}).observe(s);}
   timer=setInterval(function(){if(hold||!vis||document.hidden)return;var max=t.scrollWidth-t.clientWidth;t.scrollTo({left:t.scrollLeft>=max-4?0:t.scrollLeft+step(),behavior:'smooth'});},4500);
 })();
+
+/* 1.8.6 Instagram profile embed: load only when the visitor comes near it (keeps pages fast) */
+(function(){var f=document.querySelector('.utp-ig .ig-frame[data-src]');if(!f)return;
+function go(){if(f.dataset.src){f.src=f.dataset.src;f.removeAttribute('data-src');}}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){go();io.disconnect();}},{rootMargin:'600px 0px'});io.observe(f);}else{go();}})();
