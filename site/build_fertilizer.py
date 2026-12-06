@@ -1,7 +1,15 @@
 """Builds pages/website_fertilizer_v1.html - /industries/fertilizer-shop-pos-software/ (template v3 + content playbook). Catalog 0. Daily automation 24 Nov 2026.
 Queue specials: batch and expiry alerts for pesticides and seeds; bags and bottles via UOM; season-long udhaar for farmers (khata, statements on WhatsApp).
 No brand names, no crop advice, no health or yield claims, no serial or warranty claims. Special prices per customer group = Coming soon."""
-from industry import render, plan, soon, wa
+from industry import render, plan, soon, wa, groups_section
+
+ORDER = ['problems', 'usp', 'grain', 'caps', 'feats', 'hwsec', 'setups', 'proc', 'offline', 'bens', 'reps', 'duo', 'segs', 'plans', 'faq', 'rel']
+grain = groups_section('utp-grain', 'utp-grain-title', 'Buying grain from farmers?', 'Buy wheat and rice from farmers, sell it on, and see every day in kg',
+                       'Many agri dealers also buy wheat, rice and other grain from farmers by the kg or the maund and sell it on. '
+                       'Set the grain item to sell by weight, and the Daily Weight Book shows the kg you bought, sold, have left and lost each day, with the profit of the day.',
+                       [('truck', 'g', 'Buy grain from farmers', ['Wheat, rice and other grain by the kg or maund', 'Stock in from the Daily Weight Book', 'Sell it on from the same counter']),
+                        ('book', 'b', 'Daily Weight Book', ['One screen for each day', 'Kg bought, sold, left and lost', 'The profit of the day', 'Close the day when work is done'])],
+                       'In our fertilizer shop POS software, the Daily Weight Book works for every item set to sell by weight or measure.')
 
 K = 'fertilizer shop POS software'
 c = dict(
@@ -65,7 +73,8 @@ c = dict(
                ('doc', 'b', 'Bills and quotes', ['Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF', 'A4 quotation for big orders, sale in one tap',
                                                  'Returns and bill edits keep the same invoice number', 'Bills without the UpTrendPos badge' + plan('Pro+'), 'Season sale offers' + soon()]),
                ('cal', 'y', 'Stock, batch and expiry', ['Units: bag, kg, carton, bottle, litre, packet', 'Batch number and expiry date on purchase', 'Expiring and expired alerts',
-                                                        'Batch-wise stock and expiry report', 'Low stock alerts and demand list', 'Damage, sample and stock audit entries']),
+                                                        'Batch-wise stock and expiry report', 'Low stock alerts and demand list', 'Damage, sample and stock audit entries',
+                                                        'Daily Weight Book: kg bought, sold, left and lost, with the profit of the day']),
                ('cash', 't', 'Farmers and udhaar', ['Customer list with phone number', 'Season-long udhaar on the customer ledger', 'Payments in parts after the harvest',
                                                    'Statements as PDF, print or WhatsApp', 'Qist plans with guarantor' + plan('Pro+'), 'Special prices for farmer groups' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
@@ -74,7 +83,8 @@ c = dict(
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
                                                           'Barcode labels for loose items' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
               '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our fertilizer shop POS software. '
-              '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ag_feat_pricing">See what each plan includes</a>'),
+              '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ag_feat_pricing">See what each plan includes</a> or '
+              '<a class="utp-link" href="https://uptrendpos.com/pos-software-features/" data-track="ag_feat_all">see all features</a>.'),
     hardware=('Fertilizer shop POS hardware you need',
               'You do not need costly machines. Our fertilizer shop POS software works with common devices you can buy in any computer market in Pakistan.',
               ('uptrendpos-fertilizer-shop-pos-hardware.webp', 'Fertilizer shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer'),
@@ -142,6 +152,7 @@ c = dict(
         ('How do expiry alerts work for sprays and seed?', 'Enter the batch number and expiry date when stock comes in. UpTrendPos shows expiring and expired batches, and the batch-wise stock and expiry report shows what to sell first or return to the supplier.'),
         ('Can farmers buy on udhaar for the whole season?', 'Yes. Every unpaid sale goes on the farmer\'s customer ledger, and every payment sits on the same ledger. When the crop is sold, send the statement as PDF, print or WhatsApp and collect the balance.'),
         ('Can a farmer pay in parts after the harvest?', 'Yes. Receive any amount at any time on the customer ledger, and the balance updates on its own. On Pro and Enterprise plans you can also set qist plans with a guarantor.'),
+        ('Can I buy wheat or rice from farmers and sell it on?', 'Yes. In our fertilizer shop POS software, add the grain as an item that sells by weight, by the kg or the maund. Stock it in when you buy from the farmer and sell it on from the counter. The Daily Weight Book shows one screen per day with the kg you bought, sold, have left and lost, and the profit of the day.'),
         ('Do you have a ready list of seed, fertilizer and pesticide items?', 'No. Your shop starts with an empty list and you add only what you sell. The variant generator makes, for example, every pack size of one spray in one go. You can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.'),
         ('Can I return expired or damaged stock to the supplier?', 'Yes. Make a return to the supplier, and stock and the supplier balance update on their own. Stock that cannot go back is recorded as damage, so your stock stays true.'),
         ('Does it give advice on which spray or fertilizer to use?', 'No. UpTrendPos is software for billing, stock, udhaar and accounts. It does not give crop or spray advice.'),
@@ -150,6 +161,7 @@ c = dict(
         ('Can I run more than one counter or branch?', 'Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.')]),
     related=[('veterinary-store-pos-software', 'Veterinary Store'), ('meat-shop-pos-software', 'Poultry, Meat &amp; Seafood'),
              ('grocery-store-pos-software', 'Grocery &amp; Kiryana'), ('hardware-store-pos-software', 'Hardware &amp; Sanitary')],
+    custom=dict(grain=grain), order=ORDER,
     final=('Try UpTrendPos in your agri shop for 7 days',
            'Add your first seed, fertilizer and spray items today and make your first bill, or message us and we will set it up with you. Simple fertilizer shop POS software, made for Pakistani agri dealers.'),
 )
