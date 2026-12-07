@@ -1,0 +1,1878 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Mobile, Computer & Printer Shop[[/s1]]",
+   "ur": "[[s1]]موبائل، کمپیوٹر اور پرنٹر شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Mobile, computer & printer shop",
+   "ur": "موبائل، کمپیوٹر اور پرنٹر شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Mobile shop POS software for [[s1]]phone, computer and printer shops.[[/s1]]",
+   "ur": "موبائل شاپ POS سافٹ ویئر، [[s1]]فون، کمپیوٹر اور پرنٹر کی دکانوں کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is mobile shop POS software for phone, computer and printer shops in Pakistan. Start with 700+ products already loaded, save the IMEI or serial number of every phone from purchase to sale, sell on cash or qist, and check any phone's warranty in seconds.",
+   "ur": "UpTrendPos پاکستان میں فون، کمپیوٹر اور پرنٹر کی دکانوں کے لیے موبائل شاپ POS سافٹ ویئر ہے۔ پہلے سے موجود 700+ پروڈکٹس سے شروع کریں، ہر فون کا IMEI یا سیریل نمبر خریداری سے فروخت تک محفوظ رکھیں، نقد یا قسطوں پر بیچیں، اور کسی بھی فون کی وارنٹی سیکنڈوں میں چیک کریں۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free mobile shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] موبائل شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Product catalog ready on day one · Demo in Urdu or English",
+   "ur": "پہلے دن سے پروڈکٹ کیٹلاگ تیار · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "700+ products loaded",
+   "ur": "700+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "IMEI from purchase to sale",
+   "ur": "خریداری سے فروخت تک IMEI"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Qist plans",
+   "ur": "قسطوں کے پلان"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]700+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]700+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]IMEI and serial tracking",
+   "ur": "[[s1]][[s2]][[/s1]]IMEI اور سیریل نمبر ٹریکنگ"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Warranty lookup",
+   "ur": "[[s1]][[s2]][[/s1]]وارنٹی چیک"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Qist plans",
+   "ur": "[[s1]][[s2]][[/s1]]قسطوں کے پلان"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Accessories in seconds",
+   "ur": "[[s1]][[s2]][[/s1]]ایکسیسریز سیکنڈوں میں"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]واٹس ایپ پر بل"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Catalog and IMEI[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ اور IMEI[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]طریقہ کار[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems mobile shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر موبائل شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A phone shop sells costly items with IMEIs, warranties and monthly qist. One mistake can cost a whole day's profit. Good mobile shop POS software fixes these problems first.",
+   "ur": "فون کی دکان مہنگی چیزیں بیچتی ہے جن کے ساتھ IMEI، وارنٹی اور ماہانہ قسطیں ہوتی ہیں۔ ایک غلطی پورے دن کا منافع کھا سکتی ہے۔ اچھا موبائل شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Which phone did we sell him?",
+   "ur": "اسے کون سا فون بیچا تھا؟"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A customer comes back with a fault, and nobody can find which phone, which IMEI or which bill it was.",
+   "ur": "گاہک خرابی لے کر واپس آتا ہے، اور کسی کو پتا نہیں چلتا کہ وہ کون سا فون، کون سا IMEI یا کون سا بل تھا۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "The IMEI or serial number of every phone is saved from purchase to sale.",
+   "ur": "ہر فون کا IMEI یا سیریل نمبر خریداری سے فروخت تک محفوظ رہتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Warranty claims without proof",
+   "ur": "ثبوت کے بغیر وارنٹی کلیم"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Customers ask for warranty on a phone you are not sure you sold, or sold long ago.",
+   "ur": "گاہک ایسے فون پر وارنٹی مانگتے ہیں جس کے بارے میں آپ کو یقین نہیں کہ آپ نے بیچا تھا، یا بہت پہلے بیچا تھا۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Warranty lookup shows the sale, the bill and the warranty of any phone.",
+   "ur": "وارنٹی چیک کسی بھی فون کی فروخت، بل اور وارنٹی دکھاتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Qist kept in a diary",
+   "ur": "قسطیں ڈائری میں"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Monthly payments are written in a diary, and late payers are found too late.",
+   "ur": "ماہانہ ادائیگیاں ڈائری میں لکھی جاتی ہیں، اور دیر سے ادائیگی کرنے والوں کا بہت دیر سے پتا چلتا ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Qist plans with advance, markup and a monthly due date for every customer.",
+   "ur": "ہر گاہک کے لیے ایڈوانس، مارک اپ اور ماہانہ تاریخ کے ساتھ قسطوں کا پلان۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Typing hundreds of models",
+   "ur": "سینکڑوں ماڈل ٹائپ کرنا"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "A new shop spends days entering phone models, laptops and accessories by hand.",
+   "ur": "نئی دکان فون ماڈل، لیپ ٹاپ اور ایکسیسریز ہاتھ سے درج کرنے میں کئی دن لگا دیتی ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Pick from 700+ mobile and computer products already loaded. Search, tick and add.",
+   "ur": "پہلے سے موجود 700+ موبائل اور کمپیوٹر پروڈکٹس میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Stock does not match",
+   "ur": "اسٹاک پورا نہیں ملتا"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Phones and small accessories go missing, and the stock count is never right.",
+   "ur": "فون اور چھوٹی ایکسیسریز غائب ہو جاتی ہیں، اور اسٹاک کی گنتی کبھی درست نہیں ہوتی۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Every purchase and sale moves stock live, phone by phone and item by item.",
+   "ur": "ہر خریداری اور فروخت سے اسٹاک فوراً اپڈیٹ ہوتا ہے، فون بہ فون اور آئٹم بہ آئٹم۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Cash drawer short at night",
+   "ur": "رات کو کیش دراز میں کمی"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "With costly items and many staff, the drawer is short and nobody knows why.",
+   "ur": "مہنگی چیزیں اور زیادہ عملہ ہو تو دراز میں کیش کم نکلتا ہے اور کسی کو وجہ معلوم نہیں ہوتی۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Staff logins and cash sessions per shift show who sold what and who took cash.",
+   "ur": "عملے کے الگ لاگ اِن اور ہر شفٹ کا کیش سیشن دکھاتا ہے کہ کس نے کیا بیچا اور کس نے کیش لیا۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for phone shops",
+   "ur": "فون کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Catalog, IMEI and qist in one mobile shop POS software",
+   "ur": "ایک ہی موبائل شاپ POS سافٹ ویئر میں کیٹلاگ، IMEI اور قسطیں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps treat a phone like a packet of biscuits. A phone has an IMEI, a warranty and often a qist plan. UpTrendPos keeps all three on every sale.",
+   "ur": "زیادہ تر بلنگ ایپس فون کو بسکٹ کے پیکٹ کی طرح سمجھتی ہیں۔ فون کا IMEI ہوتا ہے، وارنٹی ہوتی ہے اور اکثر قسطوں کا پلان بھی۔ UpTrendPos ہر فروخت پر یہ تینوں ساتھ رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "700+ mobile and computer products, ready to pick",
+   "ur": "700+ موبائل اور کمپیوٹر پروڈکٹس، چننے کے لیے تیار"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a model or a size like 128GB, tick the products you sell and add them to your shop in one go. Phones, tablets, laptops and accessories are already in the list. Not there? Add your own product in a minute.",
+   "ur": "کوئی ماڈل یا 128GB جیسا سائز تلاش کریں، جو پروڈکٹس آپ بیچتے ہیں ان پر ٹک کریں اور ایک ساتھ اپنی دکان میں شامل کریں۔ فون، ٹیبلٹ، لیپ ٹاپ اور ایکسیسریز پہلے سے لسٹ میں ہیں۔ کوئی نہیں ملا؟ ایک منٹ میں اپنا پروڈکٹ خود شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "700+ mobile and computer products loaded",
+   "ur": "700+ موبائل اور کمپیوٹر پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Phones, tablets, laptops and accessories",
+   "ur": "فون، ٹیبلٹ، لیپ ٹاپ اور ایکسیسریز"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "You set your own price and stock when stock comes in",
+   "ur": "اسٹاک آنے پر اپنی قیمت اور اسٹاک آپ خود سیٹ کرتے ہیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Add your own products any time",
+   "ur": "اپنے پروڈکٹس کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "IMEI, warranty and qist on every phone",
+   "ur": "ہر فون پر IMEI، وارنٹی اور قسطیں"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Scan the IMEI when stock comes in and again when you sell. Later, type the IMEI to see the sale, the bill, the customer and the warranty. Sell on qist with an advance and a monthly plan.",
+   "ur": "اسٹاک آنے پر IMEI اسکین کریں اور بیچتے وقت دوبارہ۔ بعد میں IMEI ٹائپ کریں تو فروخت، بل، گاہک اور وارنٹی سامنے آ جاتی ہے۔ ایڈوانس اور ماہانہ پلان کے ساتھ قسطوں پر بیچیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "IMEI or serial number saved from purchase to sale",
+   "ur": "IMEI یا سیریل نمبر خریداری سے فروخت تک محفوظ"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Warranty lookup for any sold phone",
+   "ur": "ہر بکے ہوئے فون کی وارنٹی چیک"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Qist plans with advance, markup and monthly due [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور ماہانہ قسط کے ساتھ قسطوں کے پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Bill on WhatsApp or thermal receipt",
+   "ur": "واٹس ایپ پر بل یا تھرمل رسید"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our mobile shop POS software",
+   "ur": "ہمارے موبائل شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete mobile shop POS software for Pakistani phone and computer shops. Catalog, IMEI, qist, accessories and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی فون اور کمپیوٹر کی دکانوں کے لیے مکمل موبائل شاپ POS سافٹ ویئر ہے۔ کیٹلاگ، IMEI، قسطیں، ایکسیسریز اور حسابات سب ایک ساتھ کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Start fast",
+   "ur": "جلدی شروع کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Pick from 700+ products",
+   "ur": "700+ پروڈکٹس میں سے چنیں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "No long data entry",
+   "ur": "لمبی ڈیٹا انٹری نہیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Add your own items",
+   "ur": "اپنے آئٹمز شامل کریں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Track every phone",
+   "ur": "ہر فون کا ریکارڈ"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "IMEI or serial on purchase",
+   "ur": "خریداری پر IMEI یا سیریل"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Same IMEI on the sale",
+   "ur": "فروخت پر وہی IMEI"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Find any phone later",
+   "ur": "بعد میں کوئی بھی فون تلاش کریں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Check warranty",
+   "ur": "وارنٹی چیک کریں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Warranty lookup module",
+   "ur": "وارنٹی چیک ماڈیول"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "See the bill and customer",
+   "ur": "بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Settle claims with proof",
+   "ur": "ثبوت کے ساتھ کلیم نمٹائیں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Sell on qist",
+   "ur": "قسطوں پر بیچیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Advance and monthly plan",
+   "ur": "ایڈوانس اور ماہانہ پلان"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Markup income kept apart",
+   "ur": "مارک اپ کی آمدنی الگ"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Qist age report",
+   "ur": "قسطوں کی مدت کی رپورٹ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Sell accessories fast",
+   "ur": "ایکسیسریز تیزی سے بیچیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Covers, chargers, cables",
+   "ur": "کور، چارجر، کیبل"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Bill on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روزانہ فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "فون پر رپورٹس"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Mobile shop POS software features, in full detail",
+   "ur": "موبائل شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a mobile or computer shop gets in UpTrendPos. Choose Mobile and Computer Shop when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو موبائل یا کمپیوٹر شاپ کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت موبائل اور کمپیوٹر شاپ چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Catalog and products",
+   "ur": "کیٹلاگ اور پروڈکٹس"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "700+ mobile and computer products loaded",
+   "ur": "700+ موبائل اور کمپیوٹر پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Phones, tablets, laptops and accessories",
+   "ur": "فون، ٹیبلٹ، لیپ ٹاپ اور ایکسیسریز"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Add your own products and models",
+   "ur": "اپنے پروڈکٹس اور ماڈل شامل کریں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Categories, brands and units",
+   "ur": "کیٹیگریز، برانڈز اور یونٹس"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Barcode labels for accessories [[e1]]Pro+[[/e1]]",
+   "ur": "ایکسیسریز کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "لاگت اور فروخت کی قیمت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "IMEI and serial numbers",
+   "ur": "IMEI اور سیریل نمبر"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "IMEI or serial number saved on purchase (GRN)",
+   "ur": "خریداری (GRN) پر IMEI یا سیریل نمبر محفوظ"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "The same IMEI is picked on the sale",
+   "ur": "فروخت پر وہی IMEI چنا جاتا ہے"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Search any phone by IMEI or serial",
+   "ur": "کوئی بھی فون IMEI یا سیریل سے تلاش کریں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Warranty lookup for sold phones",
+   "ur": "بکے ہوئے فونز کی وارنٹی چیک"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "See the supplier, the bill and the customer of each phone",
+   "ur": "ہر فون کا سپلائر، بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Used phone buy-back [[e1]]Coming soon[[/e1]]",
+   "ur": "پرانے فون کی خرید (بائی بیک) [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Scan or search items and IMEIs",
+   "ur": "آئٹمز اور IMEI اسکین یا تلاش کریں"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل روکیں اور اگلے گاہک کو سنبھالیں"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Cash, bank, udhaar or qist",
+   "ur": "نقد، بینک، ادھار یا قسط"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو والی A4 انوائس"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی شکل میں"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u122",
+   "tag": "h3",
+   "en": "Qist and udhaar",
+   "ur": "قسطیں اور ادھار"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Qist plan with advance, markup and months [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور مہینوں کے ساتھ قسطوں کا پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Monthly due dates and part payments",
+   "ur": "ماہانہ تاریخیں اور جزوی ادائیگیاں"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Markup income: earned and not yet earned",
+   "ur": "مارک اپ کی آمدنی: کمائی ہوئی اور ابھی باقی"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Qist age report [[e1]]Pro+[[/e1]]",
+   "ur": "قسطوں کی مدت کی رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Udhaar khata for regular customers",
+   "ur": "مستقل گاہکوں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u129",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، مال کی وصولی (GRN) اور پرچیز انوائس"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Print purchase orders and GRN on A4",
+   "ur": "پرچیز آرڈر اور GRN کا A4 پرنٹ"
+  },
+  {
+   "id": "u136",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Staff logins with their own access",
+   "ur": "عملے کے الگ لاگ اِن، ہر ایک کی اپنی رسائی"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "حذف اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "More branches with their own stock",
+   "ur": "اپنے الگ اسٹاک کے ساتھ مزید برانچیں"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ریسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. Everything else is in every plan of our mobile shop POS software. [[a2]]See what each plan includes[[/a2]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ باقی سب کچھ ہمارے موبائل شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a2]]دیکھیں ہر پلان میں کیا شامل ہے[[/a2]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Mobile shop POS hardware you need",
+   "ur": "موبائل شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly machines. Our mobile shop POS software works with common devices you can buy in any mobile market or computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا موبائل شاپ POS سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی موبائل مارکیٹ یا کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the main counter with many phones and fast billing.",
+   "ur": "بہت سے فونز اور تیز بلنگ والے مین کاؤنٹر کے لیے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and qist from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر بیٹھے فروخت اور قسطیں دیکھ سکے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "Scans the IMEI barcode on the phone box, so there are no typing mistakes.",
+   "ur": "فون کے ڈبے پر لگا IMEI بارکوڈ اسکین کرتا ہے، اس لیے ٹائپنگ کی کوئی غلطی نہیں ہوتی۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسید پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Print stickers for accessories that have no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "جن ایکسیسریز پر بارکوڈ نہیں ان کے لیے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]واٹس ایپ پر ہمیں ماڈل بھیجیں[[/a1]]، ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our mobile shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا موبائل شاپ POS سافٹ ویئر صرف فون پر، فون اور چھوٹے پرنٹر پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a small accessories counter",
+   "ur": "چھوٹے ایکسیسریز کاؤنٹر کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Bills on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی شکل میں"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Stock, sales and day report",
+   "ur": "اسٹاک، فروخت اور دن کی رپورٹ"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والا سب کچھ"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل والا چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذ کی رسید"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For shops with phones, laptops and staff",
+   "ur": "فون، لیپ ٹاپ اور عملے والی دکانوں کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "USB scanner for IMEI and 80mm printer",
+   "ur": "IMEI کے لیے USB اسکینر اور 80mm پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales and qist on the phone",
+   "ur": "مالک فون پر فروخت اور قسطیں دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "طریقہ کار"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How mobile shop POS software works, from stock to profit",
+   "ur": "موبائل شاپ POS سافٹ ویئر کیسے کام کرتا ہے، اسٹاک سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is the full daily cycle of a phone shop in UpTrendPos mobile shop POS software. Each step feeds the next, so IMEIs, stock, qist and accounts always match.",
+   "ur": "UpTrendPos موبائل شاپ POS سافٹ ویئر میں فون کی دکان کا پورا روزانہ چکر یہ ہے۔ ہر قدم اگلے قدم کو ڈیٹا دیتا ہے، اس لیے IMEI، اسٹاک، قسطیں اور حسابات ہمیشہ آپس میں ملتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier and scan the IMEI of every phone in the box.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]سپلائر کا GRN محفوظ کریں اور ڈبے میں موجود ہر فون کا IMEI اسکین کریں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Sell fast[[/s1]][[s2]]Scan the IMEI, add covers and chargers, and choose cash, bank, udhaar or qist.[[/s2]]",
+   "ur": "[[s1]]تیزی سے بیچیں[[/s1]][[s2]]IMEI اسکین کریں، کور اور چارجر شامل کریں، اور نقد، بینک، ادھار یا قسط چنیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Set the qist[[/s1]][[s2]]Take the advance and set the months. The plan shows every monthly due date.[[/s2]]",
+   "ur": "[[s1]]قسط سیٹ کریں[[/s1]][[s2]]ایڈوانس لیں اور مہینے سیٹ کریں۔ پلان ہر ماہانہ قسط کی تاریخ دکھاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Check warranty[[/s1]][[s2]]When a customer comes back, type the IMEI to see the sale, bill and warranty.[[/s2]]",
+   "ur": "[[s1]]وارنٹی چیک کریں[[/s1]][[s2]]گاہک واپس آئے تو IMEI ٹائپ کریں اور فروخت، بل اور وارنٹی دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost, qist and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت، قسطیں اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ کے لیے تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your mobile shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی موبائل شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "Light and internet can go at any time, even in a busy mobile market. Our mobile shop POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "بجلی اور انٹرنیٹ کسی بھی وقت جا سکتے ہیں، مصروف موبائل مارکیٹ میں بھی۔ ہمارا موبائل شاپ POS سافٹ ویئر آف لائن کو پہلے رکھ کر بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and qist from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر بیٹھے فروخت اور قسطیں دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar and qist need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے، تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your mobile shop",
+   "ur": "آپ کی موبائل شاپ کے لیے UpTrendPos کے اہم فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Costly stock needs tight control. This is what phone shop owners get from mobile shop POS software made for the way they work.",
+   "ur": "مہنگے اسٹاک پر سخت کنٹرول ضروری ہے۔ فون کی دکان کے مالکان کو ان کے کام کے طریقے کے مطابق بنے موبائل شاپ POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Every phone traced[[/s1]][[s2]]Each IMEI is linked to its supplier, its bill and its customer.[[/s2]]",
+   "ur": "[[s1]]ہر فون کا سراغ[[/s1]][[s2]]ہر IMEI اپنے سپلائر، اپنے بل اور اپنے گاہک سے جڑا ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Fewer warranty fights[[/s1]][[s2]]Warranty lookup gives you proof in seconds, not a search through old bills.[[/s2]]",
+   "ur": "[[s1]]وارنٹی پر کم جھگڑے[[/s1]][[s2]]وارنٹی چیک سیکنڈوں میں ثبوت دیتا ہے، پرانے بل ڈھونڈنے کی ضرورت نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]More sales on qist[[/s1]][[s2]]Offer monthly plans with confidence, and see every due date.[[/s2]]",
+   "ur": "[[s1]]قسطوں پر زیادہ فروخت[[/s1]][[s2]]اعتماد سے ماہانہ پلان پیش کریں، اور ہر قسط کی تاریخ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Fast first week[[/s1]][[s2]]700+ products are already loaded, so you start selling on day one.[[/s2]]",
+   "ur": "[[s1]]تیز پہلا ہفتہ[[/s1]][[s2]]700+ پروڈکٹس پہلے سے موجود ہیں، اس لیے آپ پہلے دن سے بیچنا شروع کرتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Cash that matches[[/s1]][[s2]]Each shift has its own cash session, so shortages show the same day.[[/s2]]",
+   "ur": "[[s1]]کیش جو پورا ملے[[/s1]][[s2]]ہر شفٹ کا اپنا کیش سیشن ہوتا ہے، اس لیے کمی اسی دن سامنے آ جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, markup and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، مارک اپ اور اخراجات ایک جگہ آتے ہیں، اس لیے آپ جانتے ہیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a mobile shop owner checks every day",
+   "ur": "وہ رپورٹس جو موبائل شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our mobile shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا موبائل شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Phones and accessories sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]بکنے والے فون اور ایکسیسریز، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Qist to collect[[/s1]][[s2]]Every qist customer, what is due this month and how old each due is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی قسطیں[[/s1]][[s2]]قسطوں والا ہر گاہک، اس مہینے کیا واجب ہے اور ہر قسط کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Phones and accessories in stock, what is low and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں موجود فون اور ایکسیسریز، کیا کم ہے اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Markup income",
+   "ur": "مارک اپ کی آمدنی"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری وار اخراجات"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Costly stock and customer data must stay safe. Big mobile shops in plazas and chains may also need FBR invoices. Our mobile shop POS software handles both.",
+   "ur": "مہنگا اسٹاک اور گاہکوں کا ڈیٹا محفوظ رہنا چاہیے۔ پلازوں اور چینز کی بڑی موبائل شاپس کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا موبائل شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی سب دکانوں سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "IMEI history kept from purchase to sale",
+   "ur": "خریداری سے فروخت تک IMEI کی ہسٹری محفوظ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "حذف اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ریسٹور"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "FBR-ready bills for big mobile shops",
+   "ur": "بڑی موبائل شاپس کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیلات"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "آف لائن بھی بلنگ جاری رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں؟ اسے بند رکھیں اور معمول کے مطابق بل بنائیں"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Mobile shop POS software for every kind of phone business",
+   "ur": "فون کے ہر قسم کے کاروبار کے لیے موبائل شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "From a small accessories counter to a big phone shop in a plaza, UpTrendPos mobile shop POS software fits the way you work.",
+   "ur": "چھوٹے ایکسیسریز کاؤنٹر سے لے کر پلازہ میں بڑی فون شاپ تک، UpTrendPos موبائل شاپ POS سافٹ ویئر آپ کے کام کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Mobile phone shop",
+   "ur": "موبائل فون شاپ"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "New phones with IMEI, accessories and qist plans on one counter.",
+   "ur": "ایک ہی کاؤنٹر پر IMEI والے نئے فون، ایکسیسریز اور قسطوں کے پلان۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Computer, laptop and printer shop",
+   "ur": "کمپیوٹر، لیپ ٹاپ اور پرنٹر شاپ"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Laptops, printers and parts with serial numbers, plus toner, ink, mouse and cables.",
+   "ur": "سیریل نمبر والے لیپ ٹاپ، پرنٹر اور پرزے، ساتھ میں ٹونر، انک، ماؤس اور کیبل۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Accessories counter",
+   "ur": "ایکسیسریز کاؤنٹر"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Covers, chargers and cables sold fast with quick bill and barcode.",
+   "ur": "فوری بل اور بارکوڈ سے کور، چارجر اور کیبل کی تیز فروخت۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Qist phone dealer",
+   "ur": "قسطوں پر فون بیچنے والا ڈیلر"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Phones on monthly plans, with advance, markup and due dates. [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور تاریخوں کے ساتھ ماہانہ پلان پر فون۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Shop in a mobile plaza",
+   "ur": "موبائل پلازہ میں دکان"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Many staff, cash sessions per shift and FBR bills where needed.",
+   "ur": "زیادہ عملہ، ہر شفٹ کا کیش سیشن اور جہاں ضرورت ہو FBR بل۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Mobile shop chain",
+   "ur": "موبائل شاپس کی چین"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Each branch with its own stock and IMEIs, and one owner view.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور IMEI، اور مالک کے لیے ایک ہی جگہ سب کا جائزہ۔"
+  },
+  {
+   "id": "u252",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u253",
+   "tag": "h2",
+   "en": "Which plan fits your mobile shop?",
+   "ur": "آپ کی موبائل شاپ کے لیے کون سا پلان بہتر ہے؟"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Every plan includes the 700+ product catalog, IMEI tracking and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں 700+ پروڈکٹس کا کیٹلاگ، IMEI ٹریکنگ اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے لحاظ سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "One mobile shop",
+   "ur": "ایک موبائل شاپ"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, IMEI, warranty lookup, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، IMEI، وارنٹی چیک، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A busy phone shop",
+   "ur": "مصروف فون شاپ"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds qist plans, FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ اس میں قسطوں کے پلان، FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل شامل ہوتے ہیں۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A mobile shop chain",
+   "ur": "موبائل شاپس کی چین"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "h2",
+   "en": "Mobile shop POS software questions",
+   "ur": "موبائل شاپ POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Which is the best mobile shop POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین موبائل شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "The best mobile shop POS software is the one built for phones, not groceries. Check five things: ready product list, IMEI tracking, warranty lookup, qist plans and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین موبائل شاپ POS سافٹ ویئر وہ ہے جو فون کے لیے بنا ہو، گروسری کے لیے نہیں۔ پانچ چیزیں دیکھیں: تیار پروڈکٹ لسٹ، IMEI ٹریکنگ، وارنٹی چیک، قسطوں کے پلان اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Do I need to type all phone models myself?",
+   "ur": "کیا مجھے تمام فون ماڈل خود ٹائپ کرنے ہوں گے؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "No. UpTrendPos comes with 700+ mobile and computer products. Search, tick the ones you sell and add them to your shop. If a model is missing, add it yourself in a minute. You set your own prices and stock. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "نہیں۔ UpTrendPos کے ساتھ 700+ موبائل اور کمپیوٹر پروڈکٹس آتے ہیں۔ تلاش کریں، جو آپ بیچتے ہیں ان پر ٹک کریں اور اپنی دکان میں شامل کریں۔ کوئی ماڈل نہ ہو تو ایک منٹ میں خود شامل کریں۔ قیمتیں اور اسٹاک آپ خود سیٹ کرتے ہیں۔ آپ UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی کوئی بھی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Does it save the IMEI of every phone?",
+   "ur": "کیا یہ ہر فون کا IMEI محفوظ کرتا ہے؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes. Save the IMEI or serial number when the phone comes in on the GRN, and the same IMEI is picked when you sell it. The phone can be traced from the supplier to the customer at any time.",
+   "ur": "جی ہاں۔ فون GRN پر آئے تو اس کا IMEI یا سیریل نمبر محفوظ کریں، اور بیچتے وقت وہی IMEI چنا جاتا ہے۔ فون کو کسی بھی وقت سپلائر سے گاہک تک ٹریس کیا جا سکتا ہے۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "How does warranty lookup work?",
+   "ur": "وارنٹی چیک کیسے کام کرتا ہے؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Type or scan the IMEI or serial number of a sold phone. You see when it was sold, the bill number, the customer and the warranty. This helps you handle claims with proof.",
+   "ur": "بکے ہوئے فون کا IMEI یا سیریل نمبر ٹائپ یا اسکین کریں۔ آپ دیکھتے ہیں کہ وہ کب بکا، بل نمبر، گاہک اور وارنٹی۔ اس سے آپ کلیم ثبوت کے ساتھ نمٹا سکتے ہیں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Can I sell phones on qist?",
+   "ur": "کیا میں فون قسطوں پر بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. Set the advance, the markup and the number of months. The plan shows every monthly due, and markup income is kept apart until it is earned.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ ایڈوانس، مارک اپ اور مہینوں کی تعداد سیٹ کریں۔ پلان ہر ماہانہ قسط دکھاتا ہے، اور مارک اپ کی آمدنی کمائی ہونے تک الگ رکھی جاتی ہے۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Can this mobile shop software also run a computer shop?",
+   "ur": "کیا یہ موبائل شاپ سافٹ ویئر کمپیوٹر شاپ بھی چلا سکتا ہے؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Yes. Laptops, tablets and parts work the same way, with serial numbers instead of IMEIs. Mouse, keyboards, cables and other accessories sell like normal items with quick bill.",
+   "ur": "جی ہاں۔ لیپ ٹاپ، ٹیبلٹ اور پرزے اسی طرح کام کرتے ہیں، IMEI کی جگہ سیریل نمبر کے ساتھ۔ ماؤس، کی بورڈ، کیبل اور دوسری ایکسیسریز فوری بل کے ساتھ عام آئٹمز کی طرح بکتی ہیں۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Can I sell printers, toner and ink too?",
+   "ur": "کیا میں پرنٹر، ٹونر اور انک بھی بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Yes. A printer is saved with its serial number, so you can look up the sale, the bill and the warranty later, just like a laptop. Toner, ink cartridges and paper sell as normal items, by piece or by pack, on the same bill.",
+   "ur": "جی ہاں۔ پرنٹر اپنے سیریل نمبر کے ساتھ محفوظ ہوتا ہے، اس لیے بعد میں آپ اس کی فروخت، بل اور وارنٹی دیکھ سکتے ہیں، بالکل لیپ ٹاپ کی طرح۔ ٹونر، انک کارٹریج اور کاغذ عام آئٹمز کی طرح، پیس یا پیک میں، اسی بل پر بکتے ہیں۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Can I sell accessories fast?",
+   "ur": "کیا میں ایکسیسریز تیزی سے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes. Scan the barcode or search the item, or use quick bill and the calculator. Covers, chargers and cables go on the same bill as the phone, and the bill can go on WhatsApp.",
+   "ur": "جی ہاں۔ بارکوڈ اسکین کریں یا آئٹم تلاش کریں، یا فوری بل اور کیلکولیٹر استعمال کریں۔ کور، چارجر اور کیبل فون والے بل پر ہی آ جاتے ہیں، اور بل واٹس ایپ پر جا سکتا ہے۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں کام کرتا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "Can I buy used phones from customers?",
+   "ur": "کیا میں گاہکوں سے پرانے فون خرید سکتا ہوں؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "Used phone buy-back is coming soon. Today you can run new phone sales with IMEI, accessories, qist, purchases, suppliers and full accounts in one place.",
+   "ur": "پرانے فون کی خرید (بائی بیک) جلد آ رہی ہے۔ آج آپ IMEI کے ساتھ نئے فون کی فروخت، ایکسیسریز، قسطیں، خریداری، سپلائرز اور مکمل حسابات ایک ہی جگہ چلا سکتے ہیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "How much does mobile shop POS software cost?",
+   "ur": "موبائل شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one mobile shop, Pro suits a busy phone shop with qist, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک موبائل شاپ کے لیے، Pro قسطوں والی مصروف فون شاپ کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے موزوں ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u289",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock and IMEIs. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ لاگ اِن اور کیش سیشن کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ اپنا اسٹاک اور IMEI الگ رکھتی ہے۔ مالک ایک ہی اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u291",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u292",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u293",
+   "tag": "div",
+   "en": "[[a1]]Electronics & CCTV Shop[[/a1]] [[a2]]Battery Shop[[/a2]] [[a3]]Electrical & LED Lighting[[/a3]] [[a4]]Watch Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]الیکٹرونکس اور CCTV شاپ[[/a1]] [[a2]]بیٹری شاپ[[/a2]] [[a3]]الیکٹریکل اور LED لائٹس[[/a3]] [[a4]]گھڑیوں کی دکان[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u294",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u297",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u298",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your mobile shop for 7 days",
+   "ur": "اپنی موبائل شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u299",
+   "tag": "p",
+   "en": "Pick your phones and accessories from the catalog today and make your first bill, or message us and we will set it up with you. Simple mobile shop POS software, made for Pakistani phone shops.",
+   "ur": "آج ہی کیٹلاگ سے اپنے فون اور ایکسیسریز چنیں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ موبائل شاپ POS سافٹ ویئر، پاکستانی فون شاپس کے لیے بنا۔"
+  },
+  {
+   "id": "u300",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u301",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Mobile Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "موبائل شاپ POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Mobile shop POS software for phone, computer and printer shops in Pakistan: 700+ products ready, IMEI from purchase to sale, warranty lookup and qist.",
+   "ur": "فون، کمپیوٹر اور پرنٹر شاپ کے لیے موبائل شاپ POS سافٹ ویئر: 700+ پروڈکٹس تیار، خریداری سے فروخت تک IMEI، وارنٹی چیک اور قسطیں۔ 7 دن مفت۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "mobile shop POS software, mobile shop software, computer shop software, IMEI tracking",
+   "ur": "موبائل شاپ POS سافٹ ویئر, موبائل شاپ سافٹ ویئر, کمپیوٹر شاپ سافٹ ویئر, IMEI ٹریکنگ"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 700+ products ready, IMEI from purchase to sale, Warranty lookup, Qist plans, Print from your phone, WhatsApp invoices.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 700+ پروڈکٹس تیار، خریداری سے فروخت تک IMEI، وارنٹی چیک، قسطوں کے پلان، فون سے پرنٹ، واٹس ایپ انوائس۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Mobile shop highlights",
+   "ur": "موبائل شاپ کی اہم باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Mobile shop software catalog of 700+ mobile and computer products: search 128GB, tick phones, tablets and laptops and add them to your shop",
+   "ur": "موبائل شاپ POS سافٹ ویئر کا 700+ موبائل اور کمپیوٹر پروڈکٹس والا کیٹلاگ: 128GB تلاش کریں، فون، ٹیبلٹ اور لیپ ٹاپ پر ٹک کریں اور اپنی دکان میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Warranty lookup by IMEI showing sale date, invoice and supplier, and a 6-month qist plan with paid and due months in mobile shop POS software",
+   "ur": "موبائل شاپ POS سافٹ ویئر میں IMEI سے وارنٹی چیک جو فروخت کی تاریخ، انوائس اور سپلائر دکھاتا ہے، اور 6 ماہ کا قسطوں کا پلان جس میں ادا شدہ اور باقی مہینے ہیں"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Mobile shop POS hardware: Windows PC, barcode scanner for IMEI, receipt printer, owner phone and small Type-C printer",
+   "ur": "موبائل شاپ POS ہارڈویئر: ونڈوز کمپیوٹر، IMEI کے لیے بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How mobile shop software works: receive stock with IMEI, sell fast, cash or qist, warranty check and see profit",
+   "ur": "موبائل شاپ سافٹ ویئر کیسے کام کرتا ہے: IMEI کے ساتھ اسٹاک وصول کریں، تیزی سے بیچیں، نقد یا قسط، وارنٹی چیک اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
