@@ -111,6 +111,7 @@ function utpk_core_page_list() {
 		'one-time-license-terms' => 'One-Time License Terms', // 1.7.4
 		'pos-software-features'  => 'POS Software Features', // 1.7.8
 		'delete-account'         => 'Delete Account', // 1.8.1
+		'pos-software-guide'     => 'POS Software User Guide', // 1.8.9
 	);
 }
 

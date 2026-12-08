@@ -80,6 +80,7 @@ function utpk_llms_txt() {
 	$core = array(
 		array( '/', 'Home', 'POS software in Pakistan: overview, features, plans, FAQ' ),
 		array( '/pos-software-features/', 'Features', 'Every UpTrendPos feature in plain words, the plan that has it and the businesses that use it' ),
+		array( '/pos-software-guide/', 'User guide', 'How to use UpTrendPos screen by screen: sales, udhaar, stock, purchases, barcodes, accounts, staff, FBR, bills and settings (also in Urdu)' ),
 		array( '/pos-software-pricing/', 'Pricing', 'Basic, Pro and Enterprise plans in PKR, one-time license option, 7-day free trial, plan comparison' ),
 		array( '/download-pos-software/', 'Download', 'Windows app, Android APK and web app' ),
 		array( '/fbr-pos-integration/', 'FBR POS integration', 'How FBR invoice numbers and QR codes work in UpTrendPos' ),

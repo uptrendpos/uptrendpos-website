@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.8.8
+Version: 1.8.9
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.8.9 (8 Dec 2026) =
+* User guide page /pos-software-guide/ (+ Urdu twin /ur/pos-software-guide/): core page, schema name, llms.txt line, footer Company link "User guide" (Urdu یوزر گائیڈ).
+* Guide CSS (.utp-gd: search box, grouped contents, zoomable screenshots, 2-column steps/points, mobile contents drawer, RTL) and JS (search filter, active section, contents toggle, lightbox).
+
 = 1.8.8 (5 Dec 2026) =
 * Instagram: new source "Instagram feed link" (Behold JSON feed): real @uptrendpos posts, pulled every 6 hours, images stored locally as 4:5 WebP.
 

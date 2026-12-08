@@ -1,7 +1,7 @@
 """Builds the core page /pos-software-features/ (Abdul, 2 Dec 2026): every UpTrendPos feature in one place, in plain words,
 with the plan that has it and the business types that use it most. Source: Abdul's 31 tenant-app drawer screenshots (app v1.2.8,
 Enterprise demo) and the Pay / upgrade plan lists (Basic 12, Pro 19, Enterprise 31 features). Internal tools (ledger checks) are
-left out on purpose. Output: assets repo pages/pos-software-features.html.
+left out on purpose. 8 Dec 2026: +19 cards from the full tenant screenshot audit (letterhead, picture on bills, bill barcode, tare, maund/ton, set-off, routes, expiry, ABC, shared barcode, sweep, budgets/YEC, 2-step, Urdu app, request a field, hold/exchange, shared counter). Output: assets repo pages/pos-software-features.html.
 Business filter: chips with data-fx="key" filter cards that carry data-biz="key key ..." (JS in Site Kit 1.7.8)."""
 import html as H
 import json
@@ -45,6 +45,8 @@ G = [
   ('bill', 'g', 'Fast billing, returns and udhaar', 'Search by name, scan a barcode or tap a quick button. Take cash, bank or udhaar on the same bill. A return or a bill edit keeps the same bill number, so your records never get messy.', '', ALL),
   ('bolt', 'y', 'Quick product buttons', 'Put up to 20 of your best sellers on the sale screen as big buttons. Tea, bread, a cold drink or a pizza deal goes on the bill with one tap.', '', ['grocery', 'food', 'meat', 'pharmacy']),
   ('pc', 'b', 'Keyboard shortcuts', 'F-keys for the sale screen and menus. A cashier on a computer bills without touching the mouse, which matters in the evening rush.', '', ALL),
+  ('bill', 'b', 'Hold, recall and exchange', 'Put a bill on hold while a customer fetches one more item, serve the next one, then recall it. Exchanges load the old bill, show what is already paid and settle only the difference, on the same bill number.', '', ALL),
+  ('users', 't', 'Shared counter for many cashiers', 'Several cashiers can sell on one counter in one cash session, while every bill still shows who made it. Logins with their own drawer keep their own cash.', '', ['grocery', 'food', 'pharmacy', 'fashion']),
   ('wifi', 't', 'Works without internet', 'Cash bills save on your PC or phone when the internet or light goes, and sync on their own when it is back. If two offline counters sell the last piece, the app shows it under Stock mismatches so you can fix it.', '', ALL),
   ('doc', 'n', 'Sales orders', 'Take an order today and deliver it later: a cake for Saturday, a sofa next week, a bulk order for a shop. The order waits until you deliver and bill it.', ENT, ['food', 'showroom', 'hardware', 'agri']),
   ('users', 'g', 'Salesman on each sale', 'Pick the salesman on every bill, so you know who sold what and pay commission on real sales.', ENT, ['fashion', 'electronics', 'showroom', 'hardware']),
@@ -54,12 +56,16 @@ G = [
   ('ruler', 'y', 'Daily Weight Book', 'One screen for every day: how many kg you bought, sold, have left and lost, with the profit of the day. Made for chicken and meat shops, and for dealers who buy wheat, rice or other grain from farmers and sell it on. Stock in, sell and close the day from the same place.', '', ['meat', 'agri', 'food']),
   ('scan', 'b', 'Weighing-scale barcodes', 'Your weighing scale prints a label with the weight or the price. Scan it at the counter and the right item, weight and amount go on the bill.', '', ['grocery', 'meat', 'food']),
   ('box', 't', 'Packing units', 'Buy by the carton and sell by the piece, or buy by the bag and sell by the kg. Box, strip, piece, kg and your own units, all on one product.', '', ['grocery', 'pharmacy', 'hardware', 'agri']),
+  ('box', 'b', 'Container weight (tare)', 'Weigh in a basket or crate? Pick the container in the weight box and its weight is taken off by itself, so the customer pays only for the goods.', '', ['grocery', 'meat', 'food', 'agri']),
+  ('ruler', 'n', 'Maund and ton display', 'Keep stock in kg and show it in maund (40 kg) or ton (1,000 kg) where your trade talks that way. Up to 3 decimals, so 1.250 kg is billed exactly.', '', ['agri', 'hardware', 'meat']),
  ]),
  ('fx-customers', 'Customers', 'Udhaar, installments and loyal customers',
   'Most shops in Pakistan run on trust and credit. These tools keep every rupee of udhaar and every installment on record.', [
   ('book', 'g', 'Customer ledger (udhaar khata)', 'Every customer has a clear khata: bills, udhaar, payments and balance. No more lost registers or arguments at the counter.', '', ALL),
   ('phone', 'g', 'WhatsApp payment reminders', 'Send udhaar and installment reminders on WhatsApp in one tap. Polite, clear and with the right amount.', '', ALL),
   ('star', 'y', 'Customer CRM', 'Contacts, order history and WhatsApp offers for your regular customers. Import or export your customer list any time.', '', ['grocery', 'fashion', 'beauty', 'electronics']),
+  ('sync', 'g', 'Party set-off', 'A customer who is also your supplier? Net his udhaar against what you owe him in one entry, with both ledgers updated.', '', ['agri', 'hardware', 'electronics', 'grocery']),
+  ('truck', 'b', 'Areas and routes', 'Group customers by area and route for recovery visits, filters and an area-wise sales report.', '', ['agri', 'grocery', 'pharmacy', 'hardware']),
   ('cal', 'b', 'Installments (qist)', 'Sell on installments with a plan for each customer, a recovery report by days late and a dashboard of what is due.', PRO, ['electronics', 'showroom']),
  ]),
  ('fx-stock', 'Stock and purchases', 'Know your stock without counting by hand',
@@ -69,8 +75,11 @@ G = [
   ('branch', 'n', 'Stock transfers between branches', 'Send stock from one branch and receive it at the other. Both branches stay correct.', '', ALL),
   ('truck', 't', 'Purchase orders and goods received', 'Order from suppliers, receive the goods, enter the supplier bill and pay. Average cost updates on its own.', '', ALL),
   ('search', 'g', 'Reorder list', 'Items running low, so you know exactly what to buy next and nothing runs out on a busy day.', '', ALL),
+  ('clock', 'y', 'Batch and expiry alerts', 'Every stock-in keeps its batch and expiry. See expired, 30-day and 90-day stock with its value before it turns into a loss.', '', ['pharmacy', 'grocery', 'beauty', 'agri']),
+  ('chart', 'n', 'Stock dashboard and ABC analysis', 'Stock value at cost and retail, turnover, days of stock, dead stock and an ABC list of the products that bring 80% of your sales.', '', ALL),
   ('tag', 'b', 'Size and colour products', 'Make every size and colour of a product in one go, each with its own barcode and stock.', '', ['fashion', 'hardware']),
   ('scan', 'y', 'Barcode and price labels', 'Make barcodes and print price labels for products that come without one.', PRO, ['grocery', 'fashion', 'beauty', 'pharmacy']),
+  ('scan', 'g', 'One barcode for many products', 'Ten flavours of one chips packet at the same price? Put one barcode on all of them. Each keeps its own stock and the sale screen asks which one with one tap.', PRO, ['grocery', 'beauty', 'fashion']),
  ]),
  ('fx-prices', 'Prices and offers', 'Price lists, deals and discount control',
   'Give the right price to the right customer, run offers with dates, and stop staff from giving away your profit.', [
@@ -85,6 +94,9 @@ G = [
   ('doc', 'y', 'Bill design', 'Your logo, header and footer on every bill, with ready bill styles.', '', ALL),
   ('phone', 'g', 'Bills on WhatsApp', 'Send the bill on WhatsApp right after the sale. Pro and Enterprise also share bills as online links.', '', ALL),
   ('star', 'n', 'Signatures and bill styles', 'Your signature and your team\'s signatures on quotations and bills.', '', ['hardware', 'showroom', 'agri']),
+  ('doc', 'n', 'Print on your own letterhead', 'Have printed letterhead paper? Turn it on and the app skips its own header and footer and leaves the space you set at the top and bottom, so A4 and A5 bills land neatly on your paper.', '', ALL),
+  ('star', 'b', 'Product picture on the bill', 'Add a photo from the camera or a file to one bill, for example the exact sofa, phone or suit the customer bought. Put it under the shop name, above the footer or beside the items. It is printed on that bill only and never fills your storage.', '', ['showroom', 'electronics', 'fashion', 'beauty']),
+  ('qr', 'y', 'Bill barcode, balance and amount in words', 'Each receipt can carry its own barcode: scan it in Sales History to reprint or return. Credit bills can show the previous balance and total due, the amount in words, and your NTN and STRN. Reprints can say DUPLICATE COPY.', '', ALL),
   ('qr', 'y', 'FBR invoices with QR code', 'FBR invoice number and QR code on each bill for shops that must report to FBR. Tax mode and digital invoices in one place.', PRO, ['pharmacy', 'grocery', 'fashion', 'electronics']),
   ('tax', 't', 'Tax engine', 'More than one tax rate when your products need it.', ENT, ['grocery', 'electronics']),
  ]),
@@ -94,6 +106,8 @@ G = [
   ('coin', 'b', 'Cash, bank and cheques', 'Bank and cash accounts, cash in hand, cash at each counter and cheques due.', '', ALL),
   ('chart', 'y', 'Expenses and income', 'Rent, bills and daily shop expenses, and every rupee in and out, by date.', '', ALL),
   ('book', 'n', 'Double-entry accounts', 'Vouchers, ledger, trial balance, profit and loss and balance sheet. Budgets, recurring vouchers and bank matching too.', '', ALL),
+  ('cash', 'b', 'Day-end bank sweep', 'Card and bank sales wait in a clearing account until you sweep them into the bank that got the money, so your bank balance matches the statement.', '', ALL),
+  ('book', 'n', 'Budgets, recurring entries and year-end close', 'Set a monthly budget per account, post rent or salary entries each month with one tap, tick off the bank statement, keep a cheque register and close the financial year step by step.', '', ALL),
   ('shield', 't', 'Approvals', 'Vouchers, reversals, purchase orders and stock changes can wait for the owner\'s OK.', '', ALL),
   ('box', 'g', 'Fixed assets', 'Keep your shop\'s fridges, generators, computers and furniture on record as assets.', ENT, ALL),
  ]),
@@ -116,6 +130,7 @@ G = [
   'Owners worry about staff deleting bills and data getting lost. These tools are built for that worry.', [
   ('shield', 'g', 'Audit trail', 'See who deleted or changed what, and when.', PRO, ALL),
   ('shield', 'b', 'Security log and alerts', 'FBR setting changes, role changes and tampering alerts in one log.', PRO, ALL),
+  ('shield', 'g', '2-step login and auto-lock', 'Ask for a 6-digit code from an authenticator app at login, for the owner and managers or for everyone. The app locks itself when nobody uses it, and unlocks with the password or the counter PIN.', '', ALL),
   ('bell' if 'bell' in ICON else 'spark', 'y', 'Alerts and morning briefing', 'Choose the alerts you want and get a morning briefing of your shop, with an alert history.', '', ALL),
   ('sync', 't', 'Sync and backup', 'See sync status, sync now, and back up or restore your data.', '', ALL),
   ('phone', 'n', 'Devices', 'See where your account is signed in and log out other devices.', '', ALL),
@@ -126,6 +141,8 @@ G = [
   ('layers', 'b', 'Product fields', 'Show or hide extra product fields for your business, like batch, size, karat or warranty.', '', ALL),
   ('doc', 'y', 'Import from Excel and product photos', 'Bring in your products and data from Excel, and add photos to products.', ENT, ALL),
   ('mode', 'n', 'Appearance and side menu', 'Colours and dark mode, and hide the side menu headings your business does not use.', '', ALL),
+  ('phone', 'g', 'Urdu app and Urdu bills', 'Use the whole app in Urdu or English with the same screens: side menu, Language, App Language. Bills and receipts can print in Urdu. Barcode labels, exports and what you type yourself stay as they are.', '', ALL),
+  ('search', 'y', 'Ask for a new field', 'Need a field your trade uses, like a shade number on paint? Request it from the add-product screen and we add it to your business type.', '', ALL),
   ('headset', 't', 'Help inside the app', 'Report a problem with screenshots from inside the app, and get app updates for Android, web and desktop.', '', ALL),
  ]),
 ]

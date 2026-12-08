@@ -187,6 +187,7 @@ function utpk_short_name( $post_id ) {
 		'one-time-license-terms' => 'One-Time License Terms',
 		'pos-software-features'  => 'Features',
 		'delete-account'         => 'Delete Account',
+		'pos-software-guide'     => 'User Guide',
 		'support'               => 'Support',
 		'fbr-pos-integration'   => 'FBR POS Integration',
 		'pos-software-pricing'  => 'Pricing',
