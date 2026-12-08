@@ -80,7 +80,7 @@ function utpk_llms_txt() {
 	$core = array(
 		array( '/', 'Home', 'POS software in Pakistan: overview, features, plans, FAQ' ),
 		array( '/pos-software-features/', 'Features', 'Every UpTrendPos feature in plain words, the plan that has it and the businesses that use it' ),
-		array( '/pos-software-guide/', 'User guide', 'How to use UpTrendPos screen by screen: sales, udhaar, stock, purchases, barcodes, accounts, staff, FBR, bills and settings (also in Urdu)' ),
+		array( '/pos-software-guide/', 'Help Center', 'Short step-by-step guides with screenshots for every UpTrendPos screen: sales, udhaar, stock, purchases, barcodes, accounts, staff, FBR, printing and settings (also in Urdu)' ),
 		array( '/pos-software-pricing/', 'Pricing', 'Basic, Pro and Enterprise plans in PKR, one-time license option, 7-day free trial, plan comparison' ),
 		array( '/download-pos-software/', 'Download', 'Windows app, Android APK and web app' ),
 		array( '/fbr-pos-integration/', 'FBR POS integration', 'How FBR invoice numbers and QR codes work in UpTrendPos' ),
@@ -95,6 +95,15 @@ function utpk_llms_txt() {
 			continue;
 		}
 		$txt .= '- [' . $c[1] . '](' . home_url( $c[0] ) . '): ' . $c[2] . "\n";
+	}
+	$topics = ''; // 1.9.1 Help Center topics that are live
+	foreach ( utpk_guide_list() as $gs => $gt ) {
+		if ( utpk_is_live( $gs ) ) {
+			$topics .= '- [' . $gt . '](' . home_url( '/pos-software-guide/' . $gs . '/' ) . ")\n";
+		}
+	}
+	if ( '' !== $topics && utpk_is_live( 'pos-software-guide' ) ) {
+		$txt .= "\n## Help Center topics\n" . $topics;
 	}
 	$types = '';
 	foreach ( utpk_live_industries() as $g ) {

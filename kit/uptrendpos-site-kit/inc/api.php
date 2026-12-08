@@ -271,6 +271,7 @@ function utpk_api_page( WP_REST_Request $r ) {
 	foreach ( utpk_industries()['types'] as $t ) {
 		$ok = $ok || $t['slug'] === $slug;
 	}
+	$ok = $ok || utpk_is_guide_slug( $slug ); // 1.9.1 Help Center topic
 	if ( ! $ok ) {
 		return new WP_Error( 'utpk_slug', 'Only business-type pages and main UpTrendPos pages can be written.', array( 'status' => 400 ) );
 	}
@@ -289,7 +290,8 @@ function utpk_api_page_ur( WP_REST_Request $r, $slug, $html, $pub ) {
 	foreach ( utpk_industries()['types'] as $t ) {
 		$type = $type || $t['slug'] === $slug;
 	}
-	if ( ( ! isset( $core[ $slug ] ) && ! $type ) || 'ur' === $slug ) {
+	$guide = utpk_is_guide_slug( $slug ); // 1.9.1
+	if ( ( ! isset( $core[ $slug ] ) && ! $type && ! $guide ) || 'ur' === $slug ) {
 		return new WP_Error( 'utpk_slug', 'Only business-type pages and main UpTrendPos pages can get an Urdu page.', array( 'status' => 400 ) );
 	}
 	if ( ! utpk_find_page( $slug ) || 'publish' !== get_post_status( utpk_find_page( $slug ) ) ) {
@@ -304,9 +306,9 @@ function utpk_api_page_ur( WP_REST_Request $r, $slug, $html, $pub ) {
 		if ( '' === $title || ! preg_match( '/[\x{0600}-\x{06FF}]/u', $title ) ) {
 			return new WP_Error( 'utpk_title', 'Send the Urdu page name as title.', array( 'status' => 400 ) );
 		}
-		$parent = $type ? utpk_ur_find( utpk_brand()['hub_slug'] ) : utpk_ur_home_id();
+		$parent = $type ? utpk_ur_find( utpk_brand()['hub_slug'] ) : ( $guide ? utpk_ur_find( 'pos-software-guide' ) : utpk_ur_home_id() );
 		if ( ! $parent || 'publish' !== get_post_status( $parent ) ) {
-			return new WP_Error( 'utpk_parent', $type ? 'Publish the Urdu industries hub (/ur/industries/) first.' : 'The Urdu Home page /ur/ is not live.', array( 'status' => 400 ) );
+			return new WP_Error( 'utpk_parent', $type ? 'Publish the Urdu industries hub (/ur/industries/) first.' : ( $guide ? 'Publish the Urdu Help Center (/ur/pos-software-guide/) first.' : 'The Urdu Home page /ur/ is not live.' ), array( 'status' => 400 ) );
 		}
 		$id = utpk_create_draft( $slug, $title, $parent, utpk_find_page( $slug ) );
 		if ( $id ) {
@@ -328,6 +330,13 @@ function utpk_api_page_write( $id, $slug, $html, $pub ) {
 		$hub    = get_page_by_path( utpk_brand()['hub_slug'] );
 		$parent = isset( utpk_core_page_list()[ $slug ] ) ? 0 : ( $hub ? (int) $hub->ID : 0 );
 		$name   = utpk_core_page_list()[ $slug ] ?? $slug; // 1.6.8: core pages get their real title, not the slug
+		if ( utpk_is_guide_slug( $slug ) ) { // 1.9.1 Help Center topic under /pos-software-guide/
+			$parent = utpk_find_page( 'pos-software-guide' );
+			if ( ! $parent || 'publish' !== get_post_status( $parent ) ) {
+				return new WP_Error( 'utpk_parent', 'Publish the Help Center (/pos-software-guide/) first.', array( 'status' => 400 ) );
+			}
+			$name = utpk_guide_list()[ $slug ];
+		}
 		foreach ( utpk_industries()['types'] as $t ) {
 			if ( $t['slug'] === $slug ) {
 				$name = $t['name'];

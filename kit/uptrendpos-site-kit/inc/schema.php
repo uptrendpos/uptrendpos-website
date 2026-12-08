@@ -187,7 +187,7 @@ function utpk_short_name( $post_id ) {
 		'one-time-license-terms' => 'One-Time License Terms',
 		'pos-software-features'  => 'Features',
 		'delete-account'         => 'Delete Account',
-		'pos-software-guide'     => 'User Guide',
+		'pos-software-guide'     => 'Help Center',
 		'support'               => 'Support',
 		'fbr-pos-integration'   => 'FBR POS Integration',
 		'pos-software-pricing'  => 'Pricing',
@@ -314,6 +314,42 @@ function utpk_schema_apply( $data ) {
 					$data['UtpBusinessTypes'] = $list;
 					$wp['mainEntity']         = array( '@id' => $list['@id'] );
 				}
+			}
+			// 1.9.1 Help Center: hub = CollectionPage with the topic list; each topic = TechArticle
+			$pname  = (string) get_post_field( 'post_name', $pid );
+			$parent = (int) wp_get_post_parent_id( $pid );
+			if ( 'pos-software-guide' === $pname && ( ! $parent || utpk_ur_is_twin( $pid ) ) ) {
+				$items = array();
+				foreach ( (array) get_pages( array( 'parent' => $pid, 'post_status' => 'publish', 'sort_column' => 'menu_order,post_title' ) ) as $p ) {
+					$items[] = array( '@type' => 'ListItem', 'position' => count( $items ) + 1, 'name' => wp_strip_all_tags( get_the_title( $p->ID ) ), 'url' => get_permalink( $p->ID ) );
+				}
+				if ( $items ) {
+					$wp['@type']           = 'CollectionPage';
+					$data['UtpGuideTopics'] = array( '@type' => 'ItemList', '@id' => $url . '#topics', 'name' => utpk_is_ur() ? 'UpTrendPos مدد کا مرکز' : 'UpTrendPos Help Center', 'numberOfItems' => count( $items ), 'itemListElement' => $items );
+					$wp['mainEntity']       = array( '@id' => $url . '#topics' );
+				}
+			} elseif ( $parent && 'pos-software-guide' === get_post_field( 'post_name', $parent ) ) {
+				$head = trim( preg_replace( '/\s*\|\s*UpTrendPos\s*$/u', '', (string) get_post_meta( $pid, 'rank_math_title', true ) ) );
+				$art  = array(
+					'@type'            => 'TechArticle',
+					'@id'              => $url . '#article',
+					'headline'         => mb_substr( '' !== $head ? $head : wp_strip_all_tags( get_the_title( $pid ) ), 0, 110 ),
+					'description'      => (string) get_post_meta( $pid, 'rank_math_description', true ),
+					'inLanguage'       => utpk_is_ur() ? 'ur-PK' : 'en-PK',
+					'datePublished'    => get_the_date( 'c', $pid ),
+					'dateModified'     => get_the_modified_date( 'c', $pid ),
+					'author'           => array( '@id' => utpk_home() . '#organization' ),
+					'publisher'        => array( '@id' => utpk_home() . '#organization' ),
+					'about'            => array( '@id' => utpk_home() . '#software' ),
+					'isPartOf'         => array( '@id' => $url . '#webpage' ),
+					'mainEntityOfPage' => array( '@id' => $url . '#webpage' ),
+					'proficiencyLevel' => 'Beginner',
+				);
+				$aimg = utpk_page_image( $pid );
+				if ( '' !== $aimg ) {
+					$art['image'] = $aimg;
+				}
+				$data['UtpArticle'] = $art;
 			}
 			$img = utpk_page_image( $pid );
 			if ( '' !== $img && empty( $wp['primaryImageOfPage'] ) ) {

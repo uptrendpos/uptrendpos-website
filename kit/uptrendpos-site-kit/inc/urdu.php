@@ -294,7 +294,7 @@ function utpk_ur_map() {
 		'>Terms &amp; Conditions<'                             => '>شرائط و ضوابط<',
 		'>License Terms<'                                      => '>لائسنس کی شرائط<',
 		'>Delete Account<'                                     => '>اکاؤنٹ ڈیلیٹ کریں<',
-		'>User guide<'                                         => '>یوزر گائیڈ<', // 1.8.9
+		'>Help center<'                                        => '>مدد کا مرکز<', // 1.9.1 (was User guide)
 		'>Follow us<'                                          => '>ہمیں فالو کریں<',
 		'>See UpTrendPos on Instagram<'                        => '>انسٹاگرام پر UpTrendPos دیکھیں<',
 		'>New features, shop setups and tips from our team.<'  => '>ہماری ٹیم کی طرف سے نئے فیچرز، دکانوں کے سیٹ اپ اور مفید باتیں۔<',

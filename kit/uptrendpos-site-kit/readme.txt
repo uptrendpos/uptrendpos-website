@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.0
+Version: 1.9.1
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,11 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.1 (8 Dec 2026) =
+* Help Center: /pos-software-guide/ becomes a hub (search over every topic, start-here steps, 6 topic cards, FAQ) and each topic gets its own page /pos-software-guide/<topic>/ (28 topics, EN + Urdu twins under /ur/pos-software-guide/). POST /page accepts the topic slugs (utpk_guide_list) and makes them as children of the hub.
+* Schema: hub = CollectionPage + ItemList of topics; topic = TechArticle. llms.txt lists live topics. Footer link renamed Help center (Urdu مدد کا مرکز).
+* CSS .utp-hc (hub + topic pages, step timeline, zoomable step pictures, RTL) and JS #utp-help (topic search with keyboard, step contents highlight, lightbox, phone side list).
+
 = 1.9.0 (8 Dec 2026) =
 * User guide on phones: a jump from the contents (or a #link) lands below the fixed header and the sticky contents bar; sticky bar sits under the header at every width; tapping outside closes the contents.
 

@@ -404,7 +404,7 @@ function utpk_footer_html() {
 		$company[] = array( '/fbr-pos-integration/', 'FBR POS integration' );
 	}
 	if ( utpk_is_live( 'pos-software-guide' ) ) {
-		$company[] = array( '/pos-software-guide/', 'User guide' ); // 1.8.9
+		$company[] = array( '/pos-software-guide/', 'Help center' ); // 1.8.9, renamed 1.9.1
 	}
 	$company[] = array( '/contact-us/', 'Contact us' );
 	foreach ( $company as $c ) {

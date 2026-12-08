@@ -44,6 +44,7 @@ CANON = [
     ('3. Dettol Soap 115 g', '3. Bath Soap 115 g'),
     ('N/S Spray, Syp & Drops are not returnable.', 'Goods once sold are exchanged with the bill only.'),
     ('Customer Walk through', 'Customer Walk-in'),
+    ('Punjabi Organic', 'Desi Farms'),
     ('e.g. Panadol 500mg Tablet', 'e.g. Cooking Oil 1 L Bottle'),
     ('e.g. Panadol — Tablet, Syrup, 500mg, 650mg', 'e.g. Tea — 95 g, 190 g, 475 g, 900 g'),
     ('Override price (from P7)', 'Override price'),
@@ -58,7 +59,7 @@ CANON = [
     ('Demo 01 Admin', 'Shop Owner'),
     ('demo01@uptrendpos.com', 'owner@yourshop.pk'),
 ]
-BRAND_WORDS = re.compile(r'(18,998|18998|\babd\b|mr ali|\bP7\b|dalda|kisan|lipton|supreme|7up|jup\b|pepsi|unilever|panadol|surf|excel|dettol|meezan|demo|walk through|0316|0312|0315|0234|02349|lahori|molfix|spray, syp)', re.I)
+BRAND_WORDS = re.compile(r'(punjabi organic|18,998|18998|\babd\b|mr ali|\bP7\b|dalda|kisan|lipton|supreme|7up|jup\b|pepsi|unilever|panadol|surf|dettol|meezan|demo|walk through|0316|0312|0315|0234|02349|lahori|molfix|spray, syp)', re.I)
 # Word-level swaps for lines that do not match a canonical line
 WORDS = {'demo92': 'Bilal', 'Demo92': 'Usman', 'Demo': 'Ahmed', 'Abd': 'Hamid', 'Ali': 'Ali Raza', 'Meezan': 'Bank',
          'Dalda': 'Ghee', 'Kisan': 'Desi', 'Lipton': 'Tea', 'Supreme': 'Family', '7up': 'Lemon', 'Panadol': 'Cooking',

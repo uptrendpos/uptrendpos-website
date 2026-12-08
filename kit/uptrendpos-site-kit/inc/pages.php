@@ -115,6 +115,53 @@ function utpk_core_page_list() {
 	);
 }
 
+/* 1.9.1 Help Center topics: child pages of /pos-software-guide/ (and of its Urdu twin). Slug => English page name.
+   A topic page is made by POST /page {slug} once the hub is live; it never collides with a core or business-type slug. */
+function utpk_guide_list() {
+	return array(
+		'how-to-create-your-shop' => 'Create your shop and log in',
+		'how-to-use-the-home-dashboard' => 'Read the home dashboard',
+		'how-to-use-the-app-in-urdu' => 'Use the app in Urdu',
+		'how-to-change-theme-and-menu' => 'Change colours, theme and side menu',
+		'how-to-make-a-sale' => 'Make a sale',
+		'how-to-return-or-exchange-a-sale' => 'Return or exchange a sale',
+		'how-to-make-sales-orders-and-quotations' => 'Sales orders and quotations',
+		'how-to-manage-customer-udhaar' => 'Give udhaar and collect payments',
+		'how-to-sell-on-installments' => 'Sell on installments (qist)',
+		'how-to-add-products' => 'Add products',
+		'how-to-set-up-categories-and-units' => 'Categories, units and product settings',
+		'how-to-check-stock' => 'Check stock and alerts',
+		'how-to-buy-stock-from-suppliers' => 'Buy stock from suppliers',
+		'how-to-print-barcode-labels' => 'Print barcode labels',
+		'how-to-set-prices-offers-and-discounts' => 'Prices, offers and discount limits',
+		'how-to-record-expenses-and-income' => 'Record expenses and income',
+		'how-to-manage-cash-and-bank' => 'Cash counter, bank and cheques',
+		'how-to-use-accounts-and-ledgers' => 'Accounts, ledgers and profit and loss',
+		'how-to-see-reports' => 'See reports',
+		'how-to-manage-staff-and-salaries' => 'Staff attendance, salary and commission',
+		'how-to-add-users-and-branches' => 'Users, access and branches',
+		'how-to-set-up-approvals' => 'Set up approvals',
+		'how-to-send-fbr-invoices' => 'FBR invoices and audit trail',
+		'how-to-set-up-printers-and-letterhead' => 'Printers, letterhead and picture on bills',
+		'how-to-design-bills-and-add-signature' => 'Bill design, e-signature and WhatsApp bills',
+		'how-to-use-alerts-notes-and-shortcuts' => 'Alerts, notes, quick buttons and shortcuts',
+		'how-to-sync-and-backup-data' => 'Sync, backup and security',
+		'how-to-update-the-app-and-get-help' => 'Updates, your plan and support',
+	);
+}
+
+function utpk_is_guide_slug( $slug ) {
+	if ( ! isset( utpk_guide_list()[ $slug ] ) || isset( utpk_core_page_list()[ $slug ] ) ) {
+		return false;
+	}
+	foreach ( utpk_industries()['types'] as $t ) {
+		if ( $t['slug'] === $slug ) {
+			return false;
+		}
+	}
+	return true;
+}
+
 function utpk_find_page( $slug ) {
 	$found = get_posts( array( 'post_type' => 'page', 'name' => $slug, 'post_status' => array( 'publish', 'draft', 'pending', 'private', 'future' ), 'numberposts' => 1, 'fields' => 'ids', 'suppress_filters' => true, 'meta_query' => array( array( 'key' => '_utpk_lang', 'compare' => 'NOT EXISTS' ) ) ) ); // 1.7.0: Urdu twins (/ur/...) share the post_name
 	return $found ? (int) $found[0] : 0;
