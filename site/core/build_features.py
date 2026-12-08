@@ -1,7 +1,7 @@
 """Builds the core page /pos-software-features/ (Abdul, 2 Dec 2026): every UpTrendPos feature in one place, in plain words,
 with the plan that has it and the business types that use it most. Source: Abdul's 31 tenant-app drawer screenshots (app v1.2.8,
 Enterprise demo) and the Pay / upgrade plan lists (Basic 12, Pro 19, Enterprise 31 features). Internal tools (ledger checks) are
-left out on purpose. 8 Dec 2026: +19 cards from the full tenant screenshot audit (letterhead, picture on bills, bill barcode, tare, maund/ton, set-off, routes, expiry, ABC, shared barcode, sweep, budgets/YEC, 2-step, Urdu app, request a field, hold/exchange, shared counter). Output: assets repo pages/pos-software-features.html.
+left out on purpose. 8 Dec 2026: +17 cards from the full tenant screenshot audit (letterhead, picture on bills, bill barcode, tare, maund/ton, set-off, routes, expiry, ABC, shared barcode, sweep, budgets/YEC, 2-step, Urdu app, request a field, hold/exchange, shared counter). Output: assets repo pages/pos-software-features.html.
 Business filter: chips with data-fx="key" filter cards that carry data-biz="key key ..." (JS in Site Kit 1.7.8)."""
 import html as H
 import json
