@@ -266,9 +266,15 @@ function utpk_has_type( $node, $type ) {
 function utpk_schema_apply( $data ) {
 	$webpage_key = null;
 	$has_crumb   = false;
+	$has_org     = false; // 1.9.3
+	$has_site    = false;
 	foreach ( $data as $key => $node ) {
 		if ( utpk_has_type( $node, 'Organization' ) || ( is_array( $node ) && isset( $node['@id'] ) && utpk_home() . '#organization' === $node['@id'] ) ) {
 			$data[ $key ] = array_merge( $node, utpk_schema_org() );
+			$has_org      = true;
+		}
+		if ( utpk_has_type( $node, 'WebSite' ) ) {
+			$has_site = true;
 		}
 		if ( is_array( $node ) && isset( $node['@id'] ) && is_string( $node['@id'] ) && '#webpage' === substr( $node['@id'], -8 ) ) {
 			$webpage_key = $key;
@@ -284,10 +290,27 @@ function utpk_schema_apply( $data ) {
 		}
 	}
 	$data['UtpSoftware'] = utpk_schema_software();
+	// 1.9.3: Rank Math sends no Organization / WebSite / WebPage nodes on this site, so the references
+	// (#organization, #website, #webpage) pointed at nothing. Add them when missing; JSON-LD only, nothing visible changes.
+	if ( ! $has_org ) {
+		$data['UtpOrg'] = utpk_schema_org();
+	}
+	if ( ! $has_site ) {
+		$data['UtpWebSite'] = array( '@type' => 'WebSite', '@id' => utpk_home() . '#website', 'url' => utpk_home(), 'name' => 'UpTrendPos', 'inLanguage' => array( 'en-PK', 'ur-PK' ), 'publisher' => array( '@id' => utpk_home() . '#organization' ) );
+	}
 
 	if ( is_singular() ) {
 		$pid = get_queried_object_id();
 		$url = get_permalink( $pid );
+		if ( null === $webpage_key && $url ) { // 1.9.3
+			$desc = trim( (string) get_post_meta( $pid, 'rank_math_description', true ) );
+			$node = array( '@type' => 'WebPage', '@id' => $url . '#webpage', 'url' => $url, 'name' => wp_strip_all_tags( wp_get_document_title() ), 'isPartOf' => array( '@id' => utpk_home() . '#website' ), 'datePublished' => get_the_date( 'c', $pid ), 'dateModified' => get_the_modified_date( 'c', $pid ) );
+			if ( '' !== $desc ) {
+				$node['description'] = $desc;
+			}
+			$data['UtpWebPage'] = $node;
+			$webpage_key        = 'UtpWebPage';
+		}
 
 		if ( null !== $webpage_key ) {
 			$wp                = $data[ $webpage_key ];

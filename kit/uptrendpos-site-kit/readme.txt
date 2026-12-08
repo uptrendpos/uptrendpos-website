@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.2
+Version: 1.9.3
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.3 (8 Dec 2026) =
+* Schema: add Organization, WebSite and WebPage nodes when Rank Math sends none, so every page now gets WebPage (language, reviewer, about, image) and BreadcrumbList, and hubs their CollectionPage. JSON-LD only; no visible change.
+
 = 1.9.2 (8 Dec 2026) =
 * Help Center schema works without a Rank Math WebPage node: topic pages get TechArticle + BreadcrumbList, the hub gets the ItemList of topics.
 
