@@ -315,42 +315,6 @@ function utpk_schema_apply( $data ) {
 					$wp['mainEntity']         = array( '@id' => $list['@id'] );
 				}
 			}
-			// 1.9.1 Help Center: hub = CollectionPage with the topic list; each topic = TechArticle
-			$pname  = (string) get_post_field( 'post_name', $pid );
-			$parent = (int) wp_get_post_parent_id( $pid );
-			if ( 'pos-software-guide' === $pname && ( ! $parent || utpk_ur_is_twin( $pid ) ) ) {
-				$items = array();
-				foreach ( (array) get_pages( array( 'parent' => $pid, 'post_status' => 'publish', 'sort_column' => 'menu_order,post_title' ) ) as $p ) {
-					$items[] = array( '@type' => 'ListItem', 'position' => count( $items ) + 1, 'name' => wp_strip_all_tags( get_the_title( $p->ID ) ), 'url' => get_permalink( $p->ID ) );
-				}
-				if ( $items ) {
-					$wp['@type']           = 'CollectionPage';
-					$data['UtpGuideTopics'] = array( '@type' => 'ItemList', '@id' => $url . '#topics', 'name' => utpk_is_ur() ? 'UpTrendPos مدد کا مرکز' : 'UpTrendPos Help Center', 'numberOfItems' => count( $items ), 'itemListElement' => $items );
-					$wp['mainEntity']       = array( '@id' => $url . '#topics' );
-				}
-			} elseif ( $parent && 'pos-software-guide' === get_post_field( 'post_name', $parent ) ) {
-				$head = trim( preg_replace( '/\s*\|\s*UpTrendPos\s*$/u', '', (string) get_post_meta( $pid, 'rank_math_title', true ) ) );
-				$art  = array(
-					'@type'            => 'TechArticle',
-					'@id'              => $url . '#article',
-					'headline'         => mb_substr( '' !== $head ? $head : wp_strip_all_tags( get_the_title( $pid ) ), 0, 110 ),
-					'description'      => (string) get_post_meta( $pid, 'rank_math_description', true ),
-					'inLanguage'       => utpk_is_ur() ? 'ur-PK' : 'en-PK',
-					'datePublished'    => get_the_date( 'c', $pid ),
-					'dateModified'     => get_the_modified_date( 'c', $pid ),
-					'author'           => array( '@id' => utpk_home() . '#organization' ),
-					'publisher'        => array( '@id' => utpk_home() . '#organization' ),
-					'about'            => array( '@id' => utpk_home() . '#software' ),
-					'isPartOf'         => array( '@id' => $url . '#webpage' ),
-					'mainEntityOfPage' => array( '@id' => $url . '#webpage' ),
-					'proficiencyLevel' => 'Beginner',
-				);
-				$aimg = utpk_page_image( $pid );
-				if ( '' !== $aimg ) {
-					$art['image'] = $aimg;
-				}
-				$data['UtpArticle'] = $art;
-			}
 			$img = utpk_page_image( $pid );
 			if ( '' !== $img && empty( $wp['primaryImageOfPage'] ) ) {
 				$data['UtpPageImage']     = array( '@type' => 'ImageObject', '@id' => $url . '#pageimage', 'url' => $img, 'contentUrl' => $img, 'width' => 1200, 'height' => 900 );
@@ -366,9 +330,70 @@ function utpk_schema_apply( $data ) {
 			$data[ $webpage_key ] = $wp;
 		}
 
+		$data = utpk_schema_guide( $data, $pid, $url, $webpage_key ); // 1.9.1
+
 		$faq = utpk_schema_faq_items( $pid );
 		if ( $url && $faq ) {
 			$data['UtpFAQ'] = array( '@type' => 'FAQPage', '@id' => $url . '#faq', 'isPartOf' => array( '@id' => $url . '#webpage' ), 'mainEntity' => $faq );
+		}
+	}
+	return $data;
+}
+
+/* 1.9.1 Help Center schema. Hub (/pos-software-guide/ and its Urdu twin): ItemList of topics (+ CollectionPage when a
+   WebPage node exists). Topic page: TechArticle + BreadcrumbList. Works with or without Rank Math's WebPage node. */
+function utpk_schema_guide( $data, $pid, $url, $webpage_key ) {
+	if ( ! $pid || ! $url ) {
+		return $data;
+	}
+	$pname  = (string) get_post_field( 'post_name', $pid );
+	$parent = (int) wp_get_post_parent_id( $pid );
+	$ur     = utpk_is_ur();
+	if ( 'pos-software-guide' === $pname && ( ! $parent || utpk_ur_is_twin( $pid ) ) ) {
+		$items = array();
+		foreach ( (array) get_pages( array( 'parent' => $pid, 'post_status' => 'publish', 'sort_column' => 'menu_order,post_title' ) ) as $p ) {
+			$items[] = array( '@type' => 'ListItem', 'position' => count( $items ) + 1, 'name' => wp_strip_all_tags( get_the_title( $p->ID ) ), 'url' => get_permalink( $p->ID ) );
+		}
+		if ( $items ) {
+			$data['UtpGuideTopics'] = array( '@type' => 'ItemList', '@id' => $url . '#topics', 'name' => $ur ? 'UpTrendPos مدد کا مرکز' : 'UpTrendPos Help Center', 'numberOfItems' => count( $items ), 'itemListElement' => $items );
+			if ( null !== $webpage_key && isset( $data[ $webpage_key ] ) ) {
+				$data[ $webpage_key ]['@type']      = 'CollectionPage';
+				$data[ $webpage_key ]['mainEntity'] = array( '@id' => $url . '#topics' );
+			}
+		}
+		return $data;
+	}
+	if ( ! $parent || 'pos-software-guide' !== get_post_field( 'post_name', $parent ) ) {
+		return $data;
+	}
+	$head = trim( preg_replace( '/\s*\|\s*UpTrendPos\s*$/u', '', (string) get_post_meta( $pid, 'rank_math_title', true ) ) );
+	$art  = array(
+		'@type'            => 'TechArticle',
+		'@id'              => $url . '#article',
+		'headline'         => mb_substr( '' !== $head ? $head : wp_strip_all_tags( get_the_title( $pid ) ), 0, 110 ),
+		'description'      => (string) get_post_meta( $pid, 'rank_math_description', true ),
+		'inLanguage'       => $ur ? 'ur-PK' : 'en-PK',
+		'datePublished'    => get_the_date( 'c', $pid ),
+		'dateModified'     => get_the_modified_date( 'c', $pid ),
+		'author'           => array( '@type' => 'Organization', 'name' => 'UpTrendPos', 'url' => utpk_home() ),
+		'publisher'        => array( '@id' => utpk_home() . '#organization' ),
+		'about'            => array( '@id' => utpk_home() . '#software' ),
+		'mainEntityOfPage' => $url,
+		'proficiencyLevel' => 'Beginner',
+	);
+	$img = utpk_page_image( $pid );
+	if ( '' !== $img ) {
+		$art['image'] = $img;
+	}
+	$data['UtpArticle'] = $art;
+	$has_crumb = false;
+	foreach ( $data as $node ) {
+		$has_crumb = $has_crumb || utpk_has_type( $node, 'BreadcrumbList' );
+	}
+	if ( ! $has_crumb ) {
+		$crumb = utpk_schema_breadcrumb( $pid );
+		if ( $crumb ) {
+			$data['UtpBreadcrumb'] = $crumb;
 		}
 	}
 	return $data;
