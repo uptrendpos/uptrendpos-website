@@ -134,6 +134,7 @@ def page(lang):
     trial = U + '/download-pos-software/' if en else U + '/ur/download-pos-software/'
     html = '''<div %(root)s data-seo-title="%(st)s" data-seo-desc="%(sd)s" data-seo-kw="%(sk)s" data-seo-robots="index">
 
+  <style>@media (max-width:1024px){.utp.utp-gd .gd-sec,.utp.utp-gd .gd-part-h{scroll-margin-top:150px}}</style>
   <section class="utp-hero utp-hero-sm" aria-labelledby="utp-h1">
     <div class="utp-wrap">
       <nav class="utp-crumb" aria-label="Breadcrumb"><ol><li><a href="%(home)s">%(ch)s</a></li><li><span aria-current="page">%(cr)s</span></li></ol></nav>
