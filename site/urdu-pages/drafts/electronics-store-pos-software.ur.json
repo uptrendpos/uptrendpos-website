@@ -1,0 +1,2088 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Electronics, Appliances & CCTV[[/s1]]",
+   "ur": "[[s1]]الیکٹرونکس، ہوم اپلائنسز اور CCTV[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Electronics, home appliances & CCTV",
+   "ur": "الیکٹرونکس، ہوم اپلائنسز اور CCTV"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Electronics store POS software for [[s1]]appliance and CCTV shops.[[/s1]]",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر، [[s1]]اپلائنسز اور CCTV شاپ کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is electronics store POS software for electronics, home appliance and CCTV shops in Pakistan. Start with 1,100+ products already loaded, keep the serial number of every TV, AC and camera, sell on cash or qist, and check any unit's warranty in seconds.",
+   "ur": "UpTrendPos پاکستان میں الیکٹرونکس، ہوم اپلائنسز اور CCTV دکانوں کے لیے الیکٹرونکس اسٹور POS سافٹ ویئر ہے۔ 1,100+ پروڈکٹس پہلے سے تیار ملتی ہیں، ہر ٹی وی، AC اور کیمرے کا سیریل نمبر محفوظ رہتا ہے، نقد یا قسطوں پر بیچیں، اور کسی بھی یونٹ کی وارنٹی چند سیکنڈ میں چیک کریں۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free electronics shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] الیکٹرونکس شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Product catalog ready on day one · Demo in Urdu or English",
+   "ur": "پہلے دن سے پروڈکٹ کیٹلاگ تیار · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "1,100+ products loaded",
+   "ur": "1,100+ پروڈکٹس تیار"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Serial from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Appliances on qist",
+   "ur": "اپلائنسز قسطوں پر"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]1,100+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]1,100+ پروڈکٹس تیار"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Serial on every unit",
+   "ur": "[[s1]][[s2]][[/s1]]ہر یونٹ پر سیریل"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Warranty lookup",
+   "ur": "[[s1]][[s2]][[/s1]]وارنٹی چیک"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Appliances on qist",
+   "ur": "[[s1]][[s2]][[/s1]]اپلائنسز قسطوں پر"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]CCTV quotations",
+   "ur": "[[s1]][[s2]][[/s1]]CCTV کوٹیشن"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Cable by the meter",
+   "ur": "[[s1]][[s2]][[/s1]]کیبل میٹر کے حساب سے"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Catalog and serials[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ اور سیریل[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]What you sell[[/a1]]",
+   "ur": "[[a1]]آپ کیا بیچتے ہیں[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]CCTV[[/a1]]",
+   "ur": "[[a1]]CCTV[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems electronics shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر الیکٹرونکس شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "An electronics or appliance shop sells costly units with warranties, often on qist. One lost serial number or a forgotten due can wipe out a week's profit. Good electronics store POS software fixes these problems first.",
+   "ur": "الیکٹرونکس یا اپلائنسز کی دکان مہنگے یونٹ وارنٹی کے ساتھ بیچتی ہے، اکثر قسطوں پر۔ ایک گم شدہ سیریل نمبر یا بھولی ہوئی قسط پورے ہفتے کا منافع کھا سکتی ہے۔ اچھا الیکٹرونکس اسٹور POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Which AC did we sell him?",
+   "ur": "اسے کون سا AC بیچا تھا؟"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A customer comes back with a fault, and nobody can find the serial number or the bill.",
+   "ur": "گاہک خرابی لے کر واپس آتا ہے، اور کسی کو سیریل نمبر یا بل نہیں ملتا۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "The serial number of every TV, AC, fridge and camera is saved from purchase to sale.",
+   "ur": "ہر ٹی وی، AC، فریج اور کیمرے کا سیریل نمبر خریداری سے فروخت تک محفوظ رہتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Warranty claims without proof",
+   "ur": "ثبوت کے بغیر وارنٹی کلیم"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Customers claim warranty on units you are not sure you sold, or sold long ago.",
+   "ur": "گاہک ایسے یونٹ پر وارنٹی مانگتے ہیں جس کا آپ کو یقین نہیں کہ آپ نے بیچا تھا، یا بہت پہلے بیچا تھا۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Warranty lookup by serial shows the sale, the bill, the customer and the warranty date.",
+   "ur": "سیریل سے وارنٹی چیک کریں: فروخت، بل، گاہک اور وارنٹی کی تاریخ سامنے آ جاتی ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Qist written in a diary",
+   "ur": "قسطیں ڈائری میں"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Appliances sell on monthly plans, but dues are kept in a diary and late payers are found too late.",
+   "ur": "اپلائنسز ماہانہ پلان پر بکتے ہیں، مگر قسطیں ڈائری میں لکھی جاتی ہیں اور دیر سے ادائیگی کرنے والوں کا بہت دیر سے پتا چلتا ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Qist plans with advance, markup and every monthly due date.",
+   "ur": "ایڈوانس، مارک اپ اور ہر ماہانہ قسط کی تاریخ کے ساتھ قسط پلان۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "CCTV quotes on paper",
+   "ur": "CCTV کوٹیشن کاغذ پر"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "You quote an 8 camera kit on a page, the customer comes back later, and the quote is gone.",
+   "ur": "آپ 8 کیمروں کی کٹ کی قیمت ایک کاغذ پر لکھ کر دیتے ہیں، گاہک بعد میں آتا ہے، اور کوٹیشن غائب ہوتی ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Make an A4 quotation, send it on WhatsApp and convert it to a sale in one tap.",
+   "ur": "A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں اور ایک ٹیپ میں سیل میں بدلیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Small items go missing",
+   "ur": "چھوٹی چیزیں غائب"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Remotes, plugs, cables and connectors sell all day but are never counted.",
+   "ur": "ریموٹ، پلگ، کیبل اور کنیکٹر سارا دن بکتے ہیں مگر کبھی گنے نہیں جاتے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Quick bill, barcode scanning and live stock for every small item.",
+   "ur": "ہر چھوٹی چیز کے لیے فوری بل، بارکوڈ اسکیننگ اور لائیو اسٹاک۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Hours lost typing products",
+   "ur": "پروڈکٹس لکھنے میں گھنٹوں کا ضیاع"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "A new shop spends days entering TVs, ACs, cameras and accessories by hand.",
+   "ur": "نئی دکان کئی دن ٹی وی، AC، کیمرے اور ایکسیسریز ہاتھ سے درج کرنے میں لگا دیتی ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Pick from 1,100+ products already loaded. Search, tick and add.",
+   "ur": "پہلے سے تیار 1,100+ پروڈکٹس میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for electronics shops",
+   "ur": "الیکٹرونکس دکانوں کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Catalog, serials and qist in one electronics store POS software",
+   "ur": "ایک ہی الیکٹرونکس اسٹور POS سافٹ ویئر میں کیٹلاگ، سیریل اور قسطیں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "A TV or an AC is not a packet of biscuits. Each unit has a serial number, a warranty and often a qist plan. UpTrendPos keeps all three on every sale.",
+   "ur": "ٹی وی یا AC بسکٹ کا پیکٹ نہیں ہے۔ ہر یونٹ کا سیریل نمبر ہوتا ہے، وارنٹی ہوتی ہے اور اکثر قسط پلان بھی۔ UpTrendPos ہر سیل پر تینوں محفوظ رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "1,100+ products, ready to pick",
+   "ur": "1,100+ پروڈکٹس، چننے کے لیے تیار"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a product like an LED TV, an AC or a camera, tick the ones you sell and add them to your shop in one go. Not in the list? Add your own product in a minute.",
+   "ur": "LED ٹی وی، AC یا کیمرے جیسی پروڈکٹ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور ایک ساتھ اپنی دکان میں شامل کریں۔ لسٹ میں نہیں؟ ایک منٹ میں اپنی پروڈکٹ خود شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "1,100+ electronics, appliance, solar and CCTV products loaded",
+   "ur": "1,100+ الیکٹرونکس، اپلائنسز، سولر اور CCTV پروڈکٹس تیار"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "TVs, ACs, fridges, cameras and accessories",
+   "ur": "ٹی وی، AC، فریج، کیمرے اور ایکسیسریز"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "You set your own price and stock when stock comes in",
+   "ur": "اسٹاک آنے پر اپنی قیمت اور اسٹاک آپ خود سیٹ کرتے ہیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Add your own products any time",
+   "ur": "اپنے پروڈکٹس کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Serial, warranty and qist on every unit",
+   "ur": "ہر یونٹ پر سیریل، وارنٹی اور قسط"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Scan the serial number when stock comes in and again when you sell. Later, type the serial to see the sale, the bill, the customer and the warranty. Sell appliances on qist with an advance and a monthly plan.",
+   "ur": "مال آنے پر سیریل نمبر اسکین کریں اور بیچتے وقت دوبارہ۔ بعد میں سیریل لکھیں تو فروخت، بل، گاہک اور وارنٹی سامنے آ جاتے ہیں۔ اپلائنسز ایڈوانس اور ماہانہ پلان کے ساتھ قسطوں پر بیچیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Serial number saved from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل نمبر محفوظ"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Warranty lookup for any sold unit",
+   "ur": "ہر بیچے گئے یونٹ کی وارنٹی چیک"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Qist plans with advance, markup and monthly due [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور ماہانہ قسط کے ساتھ قسطوں کے پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Bill on WhatsApp, thermal receipt or A4",
+   "ur": "بل واٹس ایپ پر، تھرمل رسید یا A4 پر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "What you sell",
+   "ur": "آپ کیا بیچتے ہیں"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "One electronics store POS software for TVs, appliances and CCTV",
+   "ur": "ٹی وی، اپلائنسز اور CCTV کے لیے ایک الیکٹرونکس اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "Electronics, home appliance and CCTV shops sell the same way: costly units with serial numbers and warranties, plus small items that sell fast. UpTrendPos handles all of it on one counter.",
+   "ur": "الیکٹرونکس، ہوم اپلائنسز اور CCTV دکانیں ایک ہی طرح بیچتی ہیں: سیریل نمبر اور وارنٹی والے مہنگے یونٹ، ساتھ میں تیزی سے بکنے والی چھوٹی چیزیں۔ UpTrendPos یہ سب ایک ہی کاؤنٹر پر سنبھالتا ہے۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "TVs and electronics",
+   "ur": "ٹی وی اور الیکٹرونکس"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "LED TVs, speakers and small electronics",
+   "ur": "LED ٹی وی، اسپیکر اور چھوٹی الیکٹرونکس"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Serial number on each costly unit",
+   "ur": "ہر مہنگے یونٹ پر سیریل نمبر"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Warranty lookup for every sold unit",
+   "ur": "ہر بیچے گئے یونٹ کی وارنٹی چیک"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Home appliances",
+   "ur": "ہوم اپلائنسز"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "ACs, fridges, washing machines and fans",
+   "ur": "AC، فریج، واشنگ مشین اور پنکھے"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Sell on cash, udhaar or qist",
+   "ur": "نقد، ادھار یا قسطوں پر بیچیں"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Serial and warranty on every appliance",
+   "ur": "ہر اپلائنس پر سیریل اور وارنٹی"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "CCTV and security",
+   "ur": "CCTV اور سیکیورٹی"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Cameras, DVRs, NVRs and hard disks",
+   "ur": "کیمرے، ڈی وی آر، این وی آر اور ہارڈ ڈسک"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Cable by the meter, connectors by the piece",
+   "ur": "کیبل میٹر کے حساب سے، کنیکٹر پیس کے حساب سے"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "A4 quotation for a full camera kit",
+   "ur": "پوری کیمرہ کٹ کی A4 کوٹیشن"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Accessories and small items",
+   "ur": "ایکسیسریز اور چھوٹی چیزیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Stabilizers, plugs, remotes and cables",
+   "ur": "اسٹیبلائزر، پلگ، ریموٹ اور کیبل"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Quick bill and barcode scanning",
+   "ur": "فوری بل اور بارکوڈ اسکیننگ"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Barcode labels for loose items [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Qist for appliances",
+   "ur": "اپلائنسز کے لیے قسطیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Advance and a monthly plan [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس اور ماہانہ پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Every due date on the plan",
+   "ur": "پلان پر ہر قسط کی تاریخ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Markup kept apart until earned",
+   "ur": "مارک اپ کمائی ہونے تک الگ رہتا ہے"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Quotations",
+   "ur": "کوٹیشن"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Send the quote on WhatsApp",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Convert the quote to a sale",
+   "ur": "کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "For CCTV shops",
+   "ur": "CCTV دکانوں کے لیے"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "CCTV shop software: quote the kit, sell it, track every serial",
+   "ur": "CCTV شاپ سافٹ ویئر: کٹ کی کوٹیشن دیں، بیچیں، ہر سیریل محفوظ رکھیں"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Most CCTV customers ask for a price for a full kit first. Make the quotation in our electronics store POS software, then sell the same kit with every camera and DVR serial saved.",
+   "ur": "زیادہ تر CCTV گاہک پہلے پوری کٹ کی قیمت پوچھتے ہیں۔ ہمارے الیکٹرونکس اسٹور POS سافٹ ویئر میں کوٹیشن بنائیں، پھر وہی کٹ ہر کیمرے اور ڈی وی آر کے سیریل کے ساتھ بیچیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "From quotation to warranty, all linked",
+   "ur": "کوٹیشن سے وارنٹی تک، سب جڑا ہوا"
+  },
+  {
+   "id": "u101",
+   "tag": "p",
+   "en": "Quote cameras, DVR, hard disk and cable by the meter. When the customer agrees, convert the quote to a sale. Later, type the DVR or camera serial to see the sale and the warranty.",
+   "ur": "کیمرے، ڈی وی آر، ہارڈ ڈسک اور میٹر کے حساب سے کیبل کی کوٹیشن دیں۔ گاہک مان جائے تو کوٹیشن کو سیل میں بدلیں۔ بعد میں ڈی وی آر یا کیمرے کا سیریل لکھیں تو فروخت اور وارنٹی سامنے آ جاتی ہے۔"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "A4 quotation for a full camera kit",
+   "ur": "پوری کیمرہ کٹ کی A4 کوٹیشن"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Convert the quotation to a sale",
+   "ur": "کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Camera and DVR serials saved on the sale",
+   "ur": "سیل پر کیمرے اور ڈی وی آر کے سیریل محفوظ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Cable sold by the meter",
+   "ur": "کیبل میٹر کے حساب سے فروخت"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Warranty lookup by serial number",
+   "ur": "سیریل نمبر سے وارنٹی چیک"
+  },
+  {
+   "id": "u107",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u108",
+   "tag": "h2",
+   "en": "What you can do with our electronics store POS software",
+   "ur": "ہمارے الیکٹرونکس اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u109",
+   "tag": "p",
+   "en": "UpTrendPos is complete electronics store POS software for Pakistani electronics, appliance and CCTV shops. Catalog, serials, qist, quotations and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی الیکٹرونکس، اپلائنسز اور CCTV دکانوں کے لیے مکمل الیکٹرونکس اسٹور POS سافٹ ویئر ہے۔ کیٹلاگ، سیریل، قسطیں، کوٹیشن اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u110",
+   "tag": "h3",
+   "en": "Start fast",
+   "ur": "جلدی شروع کریں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Pick from 1,100+ products",
+   "ur": "1,100+ پروڈکٹس میں سے چنیں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "No long data entry",
+   "ur": "لمبی ڈیٹا انٹری نہیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Add your own items",
+   "ur": "اپنے آئٹمز شامل کریں"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Track every unit",
+   "ur": "ہر یونٹ کا ریکارڈ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Serial on purchase",
+   "ur": "خریداری پر سیریل"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Same serial on the sale",
+   "ur": "سیل پر وہی سیریل"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Find any unit later",
+   "ur": "بعد میں کوئی بھی یونٹ تلاش کریں"
+  },
+  {
+   "id": "u118",
+   "tag": "h3",
+   "en": "Check warranty",
+   "ur": "وارنٹی چیک کریں"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Warranty lookup module",
+   "ur": "وارنٹی چیک ماڈیول"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "See the bill and customer",
+   "ur": "بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Settle claims with proof",
+   "ur": "ثبوت کے ساتھ کلیم نمٹائیں"
+  },
+  {
+   "id": "u122",
+   "tag": "h3",
+   "en": "Sell on qist",
+   "ur": "قسطوں پر بیچیں"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Advance and monthly plan",
+   "ur": "ایڈوانس اور ماہانہ پلان"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Markup income kept apart",
+   "ur": "مارک اپ کی آمدنی الگ"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Qist age report",
+   "ur": "قسطوں کی مدت کی رپورٹ"
+  },
+  {
+   "id": "u126",
+   "tag": "h3",
+   "en": "Quote CCTV kits",
+   "ur": "CCTV کٹ کی کوٹیشن"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "A4 quotation",
+   "ur": "A4 کوٹیشن"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Convert to a sale",
+   "ur": "سیل میں بدلیں"
+  },
+  {
+   "id": "u130",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u134",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u135",
+   "tag": "h2",
+   "en": "Electronics store POS software features, in full detail",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u136",
+   "tag": "p",
+   "en": "Here is everything an electronics, home appliance or CCTV shop gets in UpTrendPos. Choose Electronics, Solar, Home Appliances and CCTV when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو الیکٹرونکس، ہوم اپلائنسز یا CCTV دکان کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت «الیکٹرونکس، سولر، ہوم اپلائنسز اور CCTV» چنیں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u137",
+   "tag": "h3",
+   "en": "Catalog and products",
+   "ur": "کیٹلاگ اور پروڈکٹس"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "1,100+ electronics, appliance, solar and CCTV products loaded",
+   "ur": "1,100+ الیکٹرونکس، اپلائنسز، سولر اور CCTV پروڈکٹس تیار"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "TVs, ACs, fridges, cameras, DVRs and accessories",
+   "ur": "ٹی وی، AC، فریج، کیمرے، ڈی وی آر اور ایکسیسریز"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Add your own products and models",
+   "ur": "اپنے پروڈکٹس اور ماڈل شامل کریں"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Units like piece, set and meter",
+   "ur": "پیس، سیٹ اور میٹر جیسے یونٹس"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Barcode labels for small items [[e1]]Pro+[[/e1]]",
+   "ur": "چھوٹی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u144",
+   "tag": "h3",
+   "en": "Serial numbers and warranty",
+   "ur": "سیریل نمبر اور وارنٹی"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "Serial number saved on purchase (GRN)",
+   "ur": "خریداری (جی آر این) پر سیریل نمبر محفوظ"
+  },
+  {
+   "id": "u146",
+   "tag": "li",
+   "en": "The same serial is picked on the sale",
+   "ur": "سیل پر وہی سیریل منتخب ہوتا ہے"
+  },
+  {
+   "id": "u147",
+   "tag": "li",
+   "en": "Warranty lookup by serial number",
+   "ur": "سیریل نمبر سے وارنٹی چیک"
+  },
+  {
+   "id": "u148",
+   "tag": "li",
+   "en": "See the supplier, the bill and the customer of each unit",
+   "ur": "ہر یونٹ کا سپلائر، بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u149",
+   "tag": "li",
+   "en": "Serial history kept from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل کی ہسٹری محفوظ"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "Billing and quotations",
+   "ur": "بلنگ اور کوٹیشن"
+  },
+  {
+   "id": "u151",
+   "tag": "li",
+   "en": "Scan or search items and serials",
+   "ur": "چیزیں اور سیریل اسکین یا تلاش کریں"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u153",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u154",
+   "tag": "li",
+   "en": "A4 quotation, converted to a sale",
+   "ur": "A4 کوٹیشن، جو سیل میں بدل جاتی ہے"
+  },
+  {
+   "id": "u155",
+   "tag": "li",
+   "en": "Cash, bank, udhaar or qist",
+   "ur": "نقد، بینک، ادھار یا قسط"
+  },
+  {
+   "id": "u156",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u157",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u158",
+   "tag": "h3",
+   "en": "Qist and udhaar",
+   "ur": "قسطیں اور ادھار"
+  },
+  {
+   "id": "u159",
+   "tag": "li",
+   "en": "Qist plan with advance, markup and months [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور مہینوں کے ساتھ قسطوں کا پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u160",
+   "tag": "li",
+   "en": "Monthly due dates and part payments",
+   "ur": "ماہانہ تاریخیں اور جزوی ادائیگیاں"
+  },
+  {
+   "id": "u161",
+   "tag": "li",
+   "en": "Markup income: earned and not yet earned",
+   "ur": "مارک اپ کی آمدنی: کمائی ہوئی اور ابھی باقی"
+  },
+  {
+   "id": "u162",
+   "tag": "li",
+   "en": "Qist age report [[e1]]Pro+[[/e1]]",
+   "ur": "قسطوں کی مدت کی رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u163",
+   "tag": "li",
+   "en": "Udhaar khata for regular customers and dealers",
+   "ur": "مستقل گاہکوں اور ڈیلرز کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u165",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Print purchase orders and GRN on A4",
+   "ur": "پرچیز آرڈر اور جی آر این A4 پر پرنٹ کریں"
+  },
+  {
+   "id": "u172",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Staff logins with their own access",
+   "ur": "عملے کے اپنے اختیارات کے ساتھ لاگ اِن"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "More branches with their own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u179",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. Everything else is in every plan of our electronics store POS software. [[a2]]See what each plan includes[[/a2]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ باقی سب کچھ ہمارے الیکٹرونکس اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a2]]دیکھیں ہر پلان میں کیا شامل ہے[[/a2]]"
+  },
+  {
+   "id": "u180",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u181",
+   "tag": "h2",
+   "en": "Electronics store POS hardware you need",
+   "ur": "الیکٹرونکس اسٹور POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u182",
+   "tag": "p",
+   "en": "You do not need costly machines. Our electronics store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا الیکٹرونکس اسٹور POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u183",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u184",
+   "tag": "p",
+   "en": "For the main counter, quotations and A4 invoices.",
+   "ur": "مین کاؤنٹر، کوٹیشن اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u185",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u186",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and qist from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر بیٹھے فروخت اور قسطیں دیکھ سکے۔"
+  },
+  {
+   "id": "u187",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u188",
+   "tag": "p",
+   "en": "Scans the serial barcode on TV, AC and camera boxes, so there are no typing mistakes.",
+   "ur": "ٹی وی، AC اور کیمرے کے ڈبوں پر سیریل بارکوڈ اسکین کرتا ہے، اس لیے لکھنے کی کوئی غلطی نہیں ہوتی۔"
+  },
+  {
+   "id": "u189",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u190",
+   "tag": "p",
+   "en": "A thermal printer by USB for counter receipts. No ink needed.",
+   "ur": "کاؤنٹر رسیدوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u191",
+   "tag": "h3",
+   "en": "A4 printer",
+   "ur": "A4 پرنٹر"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Any normal printer for quotations, A4 invoices and statements.",
+   "ur": "کوٹیشن، A4 انوائس اور اسٹیٹمنٹ کے لیے کوئی بھی عام پرنٹر۔"
+  },
+  {
+   "id": "u193",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u194",
+   "tag": "p",
+   "en": "Print stickers for items that have no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "جن آئٹمز پر بارکوڈ نہیں ان کے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u197",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u198",
+   "tag": "p",
+   "en": "Our electronics store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا الیکٹرونکس اسٹور POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u199",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u200",
+   "tag": "p",
+   "en": "For a small CCTV or electronics dealer",
+   "ur": "چھوٹے CCTV یا الیکٹرونکس ڈیلر کے لیے"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp as PDF",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر PDF میں"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "Stock, sales and day report",
+   "ur": "اسٹاک، فروخت اور دن کی رپورٹ"
+  },
+  {
+   "id": "u204",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u205",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u206",
+   "tag": "p",
+   "en": "For a small shop that needs receipts",
+   "ur": "چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u210",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "For appliance showrooms with staff",
+   "ur": "عملے والے اپلائنس شوروم کے لیے"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "USB scanner for serials and A4 printer",
+   "ur": "سیریل کے لیے USB اسکینر اور A4 پرنٹر"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Owner checks sales and qist on the phone",
+   "ur": "مالک فون پر فروخت اور قسطیں دیکھتا ہے"
+  },
+  {
+   "id": "u215",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u216",
+   "tag": "h2",
+   "en": "How electronics store POS software works, from stock to profit",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، اسٹاک سے منافع تک"
+  },
+  {
+   "id": "u217",
+   "tag": "p",
+   "en": "This is the full daily cycle of an electronics or appliance shop in UpTrendPos electronics store POS software. Each step feeds the next, so serials, stock, qist and accounts always match.",
+   "ur": "UpTrendPos الیکٹرونکس اسٹور POS سافٹ ویئر میں الیکٹرونکس یا اپلائنسز کی دکان کا پورا روزانہ چکر یہ ہے۔ ہر قدم اگلے قدم سے جڑا ہے، اس لیے سیریل، اسٹاک، قسطیں اور حسابات ہمیشہ ملتے ہیں۔"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier and scan the serial number of every unit.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے جی آر این محفوظ کریں اور ہر یونٹ کا سیریل نمبر اسکین کریں۔[[/s2]]"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "[[s1]]Sell fast[[/s1]][[s2]]Scan the serial, add stabilizers and accessories, and send or print the bill.[[/s2]]",
+   "ur": "[[s1]]تیزی سے بیچیں[[/s1]][[s2]]سیریل اسکین کریں، اسٹیبلائزر اور ایکسیسریز شامل کریں، اور بل بھیجیں یا پرنٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "[[s1]]Cash or qist[[/s1]][[s2]]Take the advance and set the months. The plan shows every monthly due date.[[/s2]]",
+   "ur": "[[s1]]نقد یا قسط[[/s1]][[s2]]ایڈوانس لیں اور مہینے طے کریں۔ پلان ہر ماہانہ قسط کی تاریخ دکھاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "[[s1]]Check warranty[[/s1]][[s2]]When a customer comes back, type the serial to see the sale, bill and warranty.[[/s2]]",
+   "ur": "[[s1]]وارنٹی چیک کریں[[/s1]][[s2]]گاہک واپس آئے تو سیریل لکھیں، فروخت، بل اور وارنٹی سامنے آ جائے گی۔[[/s2]]"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost, qist and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت، قسطیں اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u223",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u224",
+   "tag": "h2",
+   "en": "Keep your electronics shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی الیکٹرونکس شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u225",
+   "tag": "p",
+   "en": "Light and internet can go at any time, even in a busy market. Our electronics store POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "بجلی اور انٹرنیٹ کسی بھی وقت جا سکتے ہیں، مصروف مارکیٹ میں بھی۔ ہمارا الیکٹرونکس اسٹور POS سافٹ ویئر آف لائن فرسٹ بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u226",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u227",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u228",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and qist from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر بیٹھے فروخت اور قسطیں دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u229",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar and qist need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے، تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u230",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u231",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your electronics shop",
+   "ur": "آپ کی الیکٹرونکس شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u232",
+   "tag": "p",
+   "en": "Costly stock needs tight control. This is what electronics and appliance shop owners get from electronics store POS software made for the way they work.",
+   "ur": "مہنگے اسٹاک کو سخت کنٹرول چاہیے۔ الیکٹرونکس اور اپلائنسز دکان مالکان کو ان کے کام کے طریقے کے مطابق بنے الیکٹرونکس اسٹور POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "[[s1]]Every unit traced[[/s1]][[s2]]Each serial is linked to its supplier, its bill and its customer.[[/s2]]",
+   "ur": "[[s1]]ہر یونٹ کا سراغ[[/s1]][[s2]]ہر سیریل اپنے سپلائر، اپنے بل اور اپنے گاہک سے جڑا ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "[[s1]]Fewer warranty fights[[/s1]][[s2]]Warranty lookup gives you proof in seconds, not a search through old bills.[[/s2]]",
+   "ur": "[[s1]]وارنٹی پر کم جھگڑے[[/s1]][[s2]]وارنٹی چیک سیکنڈوں میں ثبوت دیتا ہے، پرانے بل ڈھونڈنے کی ضرورت نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "[[s1]]More sales on qist[[/s1]][[s2]]Offer monthly plans on ACs, fridges and TVs, and see every due date.[[/s2]]",
+   "ur": "[[s1]]قسطوں پر زیادہ سیل[[/s1]][[s2]]AC، فریج اور ٹی وی پر ماہانہ پلان دیں، اور ہر قسط کی تاریخ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "[[s1]]Faster CCTV quotes[[/s1]][[s2]]Quote a full camera kit in minutes and turn it into a sale in one tap.[[/s2]]",
+   "ur": "[[s1]]تیز CCTV کوٹیشن[[/s1]][[s2]]پوری کیمرہ کٹ کی کوٹیشن منٹوں میں دیں اور ایک ٹیپ میں سیل میں بدلیں۔[[/s2]]"
+  },
+  {
+   "id": "u237",
+   "tag": "li",
+   "en": "[[s1]]Small items counted[[/s1]][[s2]]Remotes, plugs and cables are counted on every bill.[[/s2]]",
+   "ur": "[[s1]]چھوٹی چیزیں بھی گنی جائیں[[/s1]][[s2]]ریموٹ، پلگ اور کیبل ہر بل پر گنے جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u238",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, markup and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، مارک اپ اور اخراجات ایک جگہ آتے ہیں، اس لیے آپ جانتے ہیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u239",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u240",
+   "tag": "h2",
+   "en": "Reports an electronics shop owner checks every day",
+   "ur": "رپورٹس جو الیکٹرونکس شاپ مالک ہر روز دیکھتا ہے"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Our electronics store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا الیکٹرونکس اسٹور POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u242",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Units and accessories sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بیچے گئے یونٹ اور ایکسیسریز، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u243",
+   "tag": "li",
+   "en": "[[s1]]Qist to collect[[/s1]][[s2]]Every qist customer, what is due this month and how old each due is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی قسطیں[[/s1]][[s2]]قسطوں والا ہر گاہک، اس مہینے کیا واجب ہے اور ہر قسط کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u244",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]TVs, ACs and cameras in stock, what is low and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں ٹی وی، AC اور کیمرے، کیا کم ہے اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u245",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u247",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u248",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u249",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u250",
+   "tag": "li",
+   "en": "Markup income",
+   "ur": "مارک اپ کی آمدنی"
+  },
+  {
+   "id": "u251",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u252",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u253",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u254",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u255",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u256",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u257",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u258",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Costly stock and customer data must stay safe. Big showrooms, chains and shops in malls may also need FBR invoices. Our electronics store POS software handles both.",
+   "ur": "مہنگا اسٹاک اور گاہکوں کا ڈیٹا محفوظ رہنا چاہیے۔ بڑے شوروم، چینز اور مالز کی دکانوں کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا الیکٹرونکس اسٹور POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u261",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u262",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u263",
+   "tag": "li",
+   "en": "Serial history kept from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل کی ہسٹری محفوظ"
+  },
+  {
+   "id": "u264",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u266",
+   "tag": "h3",
+   "en": "FBR-ready bills for big showrooms",
+   "ur": "بڑے شوروم کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u267",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u268",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u269",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u270",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u271",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u273",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u274",
+   "tag": "h2",
+   "en": "Electronics store POS software for every kind of electronics business",
+   "ur": "ہر طرح کے الیکٹرونکس کاروبار کے لیے الیکٹرونکس اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "From a small CCTV counter to a big appliance showroom, UpTrendPos electronics store POS software fits the way you work.",
+   "ur": "چھوٹے CCTV کاؤنٹر سے بڑے اپلائنس شوروم تک، UpTrendPos الیکٹرونکس اسٹور POS سافٹ ویئر آپ کے کام کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u276",
+   "tag": "h3",
+   "en": "Electronics shop",
+   "ur": "الیکٹرونکس شاپ"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "TVs, speakers and small electronics with serials and warranty lookup.",
+   "ur": "سیریل اور وارنٹی چیک کے ساتھ ٹی وی، اسپیکر اور چھوٹی الیکٹرونکس۔"
+  },
+  {
+   "id": "u278",
+   "tag": "h3",
+   "en": "Home appliance showroom",
+   "ur": "ہوم اپلائنس شوروم"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "ACs, fridges and washing machines with serials, warranty and qist.",
+   "ur": "سیریل، وارنٹی اور قسطوں کے ساتھ AC، فریج اور واشنگ مشین۔"
+  },
+  {
+   "id": "u280",
+   "tag": "h3",
+   "en": "CCTV and security shop",
+   "ur": "CCTV اور سیکیورٹی شاپ"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Quotations for camera kits, serials on cameras and DVRs, cable by the meter.",
+   "ur": "کیمرہ کٹ کی کوٹیشن، کیمروں اور ڈی وی آر پر سیریل، میٹر کے حساب سے کیبل۔"
+  },
+  {
+   "id": "u282",
+   "tag": "h3",
+   "en": "Qist appliance dealer",
+   "ur": "قسطوں پر اپلائنس ڈیلر"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Monthly plans with advance, markup and due dates for every customer. [[e1]]Pro+[[/e1]]",
+   "ur": "ہر گاہک کے لیے ایڈوانس، مارک اپ اور قسط کی تاریخوں کے ساتھ ماہانہ پلان۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u284",
+   "tag": "h3",
+   "en": "Electronics plus solar",
+   "ur": "الیکٹرونکس کے ساتھ سولر"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Sell solar panels, inverters and batteries from the same 1,100+ catalog.",
+   "ur": "اسی 1,100+ کیٹلاگ سے سولر پینل، انورٹر اور بیٹریاں بیچیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "h3",
+   "en": "Showroom with branches",
+   "ur": "برانچوں والا شوروم"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Each branch with its own stock and serials, and one owner view.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور سیریل، اور مالک کے لیے ایک ہی ویو۔"
+  },
+  {
+   "id": "u288",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u289",
+   "tag": "h2",
+   "en": "Which plan fits your electronics shop?",
+   "ur": "آپ کی الیکٹرونکس شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Every plan includes the 1,100+ product catalog, serial tracking, warranty lookup and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں 1,100+ پروڈکٹس کا کیٹلاگ، سیریل ٹریکنگ، وارنٹی چیک اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u292",
+   "tag": "h3",
+   "en": "One electronics shop",
+   "ur": "ایک الیکٹرونکس شاپ"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, serials, warranty lookup, quotations, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، سیریل، وارنٹی چیک، کوٹیشن، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u294",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u295",
+   "tag": "h3",
+   "en": "A busy appliance showroom",
+   "ur": "مصروف اپلائنس شوروم"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds qist plans, FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ اس میں قسطوں کے پلان، FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل شامل ہوتے ہیں۔"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u298",
+   "tag": "h3",
+   "en": "A showroom chain",
+   "ur": "شوروم چین"
+  },
+  {
+   "id": "u299",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u300",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u301",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u302",
+   "tag": "h2",
+   "en": "Electronics store POS software questions",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u303",
+   "tag": "summary",
+   "en": "Which is the best electronics store POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا الیکٹرونکس اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u304",
+   "tag": "p",
+   "en": "The best electronics store POS software is the one built for costly units, not groceries. Check five things: ready product list, serial tracking, warranty lookup, qist plans and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا الیکٹرونکس اسٹور POS سافٹ ویئر وہ ہے جو مہنگے یونٹس کے لیے بنا ہو، کریانے کے لیے نہیں۔ پانچ چیزیں دیکھیں: تیار پروڈکٹ لسٹ، سیریل ٹریکنگ، وارنٹی چیک، قسط پلان اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u305",
+   "tag": "summary",
+   "en": "Is this also home appliance store software?",
+   "ur": "کیا یہ ہوم اپلائنسز اسٹور سافٹ ویئر بھی ہے؟"
+  },
+  {
+   "id": "u306",
+   "tag": "p",
+   "en": "Yes. ACs, fridges, washing machines, fans and other home appliances work the same way, with a serial number on each unit, warranty lookup and qist plans. One electronics store POS software runs the whole showroom.",
+   "ur": "جی ہاں۔ AC، فریج، واشنگ مشین، پنکھے اور دوسرے ہوم اپلائنسز اسی طرح چلتے ہیں، ہر یونٹ پر سیریل نمبر، وارنٹی چیک اور قسط پلان کے ساتھ۔ ایک الیکٹرونکس اسٹور POS سافٹ ویئر پورا شوروم چلاتا ہے۔"
+  },
+  {
+   "id": "u307",
+   "tag": "summary",
+   "en": "Can I use it for a CCTV shop?",
+   "ur": "کیا میں اسے CCTV شاپ کے لیے استعمال کر سکتا ہوں؟"
+  },
+  {
+   "id": "u308",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation for a full camera kit, convert it to a sale, and save the serial of every camera and DVR. Cable sells by the meter and connectors by the piece on the same bill.",
+   "ur": "جی ہاں۔ پوری کیمرہ کٹ کی A4 کوٹیشن بنائیں، اسے سیل میں بدلیں، اور ہر کیمرے اور ڈی وی آر کا سیریل محفوظ کریں۔ ایک ہی بل پر کیبل میٹر کے حساب سے اور کنیکٹر پیس کے حساب سے بکتے ہیں۔"
+  },
+  {
+   "id": "u309",
+   "tag": "summary",
+   "en": "Do I need to type all products myself?",
+   "ur": "کیا مجھے ساری پروڈکٹس خود لکھنی ہوں گی؟"
+  },
+  {
+   "id": "u310",
+   "tag": "p",
+   "en": "No. UpTrendPos comes with 1,100+ electronics, appliance, solar and CCTV products. Search, tick the ones you sell and add them to your shop. If a model is missing, add it yourself in a minute. You set your own prices and stock.",
+   "ur": "نہیں۔ UpTrendPos کے ساتھ 1,100+ الیکٹرونکس، اپلائنسز، سولر اور CCTV پروڈکٹس آتی ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور اپنی دکان میں شامل کریں۔ اگر کوئی ماڈل نہ ہو تو ایک منٹ میں خود شامل کریں۔ قیمت اور اسٹاک آپ خود طے کرتے ہیں۔"
+  },
+  {
+   "id": "u311",
+   "tag": "summary",
+   "en": "Does it save the serial number of every unit?",
+   "ur": "کیا یہ ہر یونٹ کا سیریل نمبر محفوظ کرتا ہے؟"
+  },
+  {
+   "id": "u312",
+   "tag": "p",
+   "en": "Yes. Save the serial number when the unit comes in on the GRN, and the same serial is picked when you sell it. Every TV, AC and camera can be traced from the supplier to the customer.",
+   "ur": "جی ہاں۔ یونٹ جی آر این پر آتے وقت سیریل نمبر محفوظ کریں، اور بیچتے وقت وہی سیریل منتخب ہوتا ہے۔ ہر ٹی وی، AC اور کیمرے کا سپلائر سے گاہک تک سراغ لگایا جا سکتا ہے۔"
+  },
+  {
+   "id": "u313",
+   "tag": "summary",
+   "en": "How does warranty lookup work?",
+   "ur": "وارنٹی چیک کیسے کام کرتا ہے؟"
+  },
+  {
+   "id": "u314",
+   "tag": "p",
+   "en": "Type or scan the serial number of a sold unit. You see when it was sold, the bill number, the customer and the warranty. This helps you handle claims with proof.",
+   "ur": "بیچے گئے یونٹ کا سیریل نمبر لکھیں یا اسکین کریں۔ آپ دیکھتے ہیں کہ وہ کب بکا، بل نمبر، گاہک اور وارنٹی۔ اس سے آپ کلیم ثبوت کے ساتھ نمٹا سکتے ہیں۔"
+  },
+  {
+   "id": "u315",
+   "tag": "summary",
+   "en": "Can I sell appliances on qist?",
+   "ur": "کیا میں اپلائنسز قسطوں پر بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u316",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. Set the advance, the markup and the number of months. The plan shows every monthly due, and markup income is kept apart until it is earned.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ ایڈوانس، مارک اپ اور مہینوں کی تعداد سیٹ کریں۔ پلان ہر ماہانہ قسط دکھاتا ہے، اور مارک اپ کی آمدنی کمائی ہونے تک الگ رکھی جاتی ہے۔"
+  },
+  {
+   "id": "u317",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u318",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u319",
+   "tag": "summary",
+   "en": "Can I sell to other dealers on udhaar?",
+   "ur": "کیا میں دوسرے ڈیلرز کو ادھار پر بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u320",
+   "tag": "p",
+   "en": "Yes. Open a khata for each dealer or regular customer. Sales on udhaar and part payments go into the khata, and you can send the statement as a PDF or on WhatsApp at any time.",
+   "ur": "جی ہاں۔ ہر ڈیلر یا مستقل گاہک کا کھاتہ کھولیں۔ ادھار کی سیل اور جزوی ادائیگیاں کھاتے میں جاتی ہیں، اور آپ کسی بھی وقت اسٹیٹمنٹ PDF میں یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u321",
+   "tag": "summary",
+   "en": "How much does electronics store POS software cost?",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u322",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one shop, Pro suits a busy showroom with qist, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک دکان کے لیے، Pro قسطوں والے مصروف شوروم کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u323",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u324",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock and serials. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشن کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ اپنا اسٹاک اور سیریل الگ رکھتی ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حدیں آپ کے پلان پر منحصر ہیں۔"
+  },
+  {
+   "id": "u325",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u326",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u327",
+   "tag": "div",
+   "en": "[[a1]]Solar Shop[[/a1]] [[a2]]Mobile, Computer & Printer Shop[[/a2]] [[a3]]Electrical & LED Lighting[[/a3]] [[a4]]Battery Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]سولر شاپ[[/a1]] [[a2]]موبائل، کمپیوٹر اور پرنٹر شاپ[[/a2]] [[a3]]الیکٹریکل اور LED لائٹس[[/a3]] [[a4]]بیٹری شاپ[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u328",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u329",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u330",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u331",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u332",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your electronics shop for 7 days",
+   "ur": "UpTrendPos کو اپنی الیکٹرونکس شاپ میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u333",
+   "tag": "p",
+   "en": "Pick your TVs, ACs and cameras from the catalog today and make your first bill, or message us and we will set it up with you. Simple electronics store POS software, made for Pakistani electronics shops.",
+   "ur": "آج ہی کیٹلاگ سے اپنے ٹی وی، AC اور کیمرے چنیں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان الیکٹرونکس اسٹور POS سافٹ ویئر، پاکستانی الیکٹرونکس دکانوں کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u334",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u335",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Electronics Store POS Software in Pakistan | UpTrendPos",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Electronics store POS software for electronics, home appliance and CCTV shops: 1,100+ products ready, serial numbers, warranty lookup and qist.",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر: الیکٹرونکس، ہوم اپلائنسز اور CCTV دکانوں کے لیے 1,100+ پروڈکٹس تیار، سیریل نمبر، وارنٹی چیک اور قسطیں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "electronics store POS software, home appliance shop software, CCTV shop software, electronics shop software",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر, ہوم اپلائنسز شاپ سافٹ ویئر, CCTV شاپ سافٹ ویئر, الیکٹرونکس شاپ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 1,100+ products ready, Serial tracking, Warranty lookup, CCTV quotations, Qist plans, Billing keeps working offline.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد اس کے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 1,100+ پروڈکٹس تیار، سیریل ٹریکنگ، وارنٹی چیک، CCTV کوٹیشن، قسط پلان، آف لائن بھی بلنگ جاری۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Electronics shop highlights",
+   "ur": "الیکٹرونکس شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Electronics store POS software: Electronics shop software catalog with 1,100+ products: search smart and tick LED TVs, inverter ACs and Wi-Fi cameras to add them to the shop",
+   "ur": "الیکٹرونکس اسٹور POS سافٹ ویئر: 1,100+ پروڈکٹس والا الیکٹرونکس شاپ کیٹلاگ، جہاں LED ٹی وی، انورٹر AC اور وائی فائی کیمرے تلاش کر کے ٹک کریں اور دکان میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Warranty lookup by AC serial number showing sale, invoice and supplier, and a 6-month appliance qist plan with paid and due months",
+   "ur": "AC کے سیریل نمبر سے وارنٹی چیک جس میں فروخت، انوائس اور سپلائر نظر آ رہے ہیں، اور 6 ماہ کا اپلائنس قسط پلان ادا شدہ اور باقی مہینوں کے ساتھ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "CCTV shop software A4 quotation for an 8 camera kit with DVR, hard disk and cable, and warranty lookup by DVR serial number",
+   "ur": "CCTV شاپ سافٹ ویئر میں 8 کیمروں کی کٹ کی A4 کوٹیشن، ڈی وی آر، ہارڈ ڈسک اور کیبل کے ساتھ، اور ڈی وی آر سیریل نمبر سے وارنٹی چیک"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "Electronics store POS hardware: Windows PC, barcode scanner for serial numbers, receipt printer, owner phone and small Type-C printer",
+   "ur": "الیکٹرونکس اسٹور POS ہارڈویئر: ونڈوز کمپیوٹر، سیریل نمبر کے لیے بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a11",
+   "attr": "alt",
+   "en": "How electronics shop software works: receive stock with serials, sell fast, cash or qist, warranty check and see profit",
+   "ur": "الیکٹرونکس شاپ سافٹ ویئر کیسے کام کرتا ہے: سیریل کے ساتھ مال وصول کریں، تیزی سے بیچیں، نقد یا قسط، وارنٹی چیک اور منافع دیکھیں"
+  },
+  {
+   "id": "a12",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
