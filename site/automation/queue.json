@@ -13,7 +13,7 @@
    "furniture-shop-pos-software"
   ],
   "status": "published",
-  "published": "2026-10-29"
+  "published": "2026-12-08"
  },
  {
   "order": 2,
@@ -432,7 +432,8 @@
   "mode": "update",
   "specials": "UPDATE of a page that is already live (Abdul, 2 Dec 2026). Open its builder (pages.json 'builder'), keep every section, word, image and FAQ that is there, and ONLY add: (1) 'Price lists and offers with dates' (dealer and retail prices) and 'Discount limits for each cashier (% and Rs)' in the features list (every plan); (2) 'Sales orders: book a bulk order now, deliver later' with plan('Enterprise'); (3) 'Your signature and your team's signatures on quotations'; (4) a link to https://uptrendpos.com/pos-software-features/ with the text 'see all features'. Plan tags from FACTS 'Plan tags' (staff commission has NO tag now). Rebuild with daily.py build, the same gates apply, publish over the same URL. No new images needed unless a gate asks.",
   "related": [],
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-08"
  },
  {
   "order": 29,
