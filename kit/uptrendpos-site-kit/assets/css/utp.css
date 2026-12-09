@@ -1515,7 +1515,7 @@ html[lang=ur-PK] .utp-ig h2{font-weight:400;font-size:38px}
 @media (max-width:420px){.utp-ig .ig-phone{width:100%;height:600px;border-radius:36px;padding:10px}.utp-ig .ig-frame{border-radius:26px}}
 
 /* ===================== 1.8.7 Instagram: compact moving strip ===================== */
-.utp-igm{--ig-g:linear-gradient(45deg,#f58529 0%,#feda77 22%,#dd2a7b 55%,#8134af 80%,#515bd4 100%);position:relative;width:100vw;left:50%;margin-left:-50vw;padding:38px 0 42px;overflow:hidden;font:400 15px/1.5 'Poppins','Segoe UI',system-ui,sans-serif;color:#0f1d45;
+.utp-igm{--ig-g:linear-gradient(45deg,#f58529 0%,#feda77 22%,#dd2a7b 55%,#8134af 80%,#515bd4 100%);position:relative;width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);direction:ltr;padding:38px 0 42px;overflow:hidden;font:400 15px/1.5 'Poppins','Segoe UI',system-ui,sans-serif;color:#0f1d45;
   background:radial-gradient(520px 220px at 6% 0%,rgba(221,42,123,.09),transparent 70%),radial-gradient(560px 240px at 96% 100%,rgba(81,91,212,.10),transparent 70%),linear-gradient(180deg,#f7f9ff,#eef2fa)}
 .utp-igm *{box-sizing:border-box}
 .utp-igm .igm-wrap{max-width:1240px;margin:0 auto;padding:0 24px}

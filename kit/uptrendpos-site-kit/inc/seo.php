@@ -190,3 +190,27 @@ add_action( 'init', function () {
 	add_filter( 'xmlrpc_enabled', '__return_false' );
 } );
 add_filter( 'the_generator', '__return_empty_string' );
+
+/**
+ * 1.9.4: share image by language. A page without its own image (no featured image, no Rank Math
+ * image) gets the default for its language: English pages the English banner, Urdu pages the Urdu
+ * banner. Set in option utpk_og_default = array( 'en' => attachment id, 'ur' => attachment id ).
+ */
+function utpk_og_default_id() {
+	$d    = get_option( 'utpk_og_default', array() );
+	$lang = function_exists( 'utpk_is_ur' ) && utpk_is_ur() ? 'ur' : 'en';
+	$id   = is_array( $d ) ? absint( $d[ $lang ] ?? 0 ) : 0;
+	return $id && wp_attachment_is_image( $id ) ? $id : 0;
+}
+
+foreach ( array( 'facebook', 'twitter' ) as $utpk_net ) {
+	add_action( 'rank_math/opengraph/' . $utpk_net . '/add_additional_images', function ( $img ) {
+		if ( is_object( $img ) && method_exists( $img, 'has_images' ) && ! $img->has_images() ) {
+			$id = utpk_og_default_id();
+			if ( $id ) {
+				$img->add_image_by_id( $id );
+			}
+		}
+	} );
+}
+unset( $utpk_net );

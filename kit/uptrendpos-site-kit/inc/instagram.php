@@ -237,12 +237,29 @@ add_action( 'init', function () {
 	}
 } );
 
+/** 1.9.4: language of the page being shown ('en' / 'ur'); null in admin and REST (show every post). */
+function utpk_ig_lang() {
+	if ( is_admin() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+		return null;
+	}
+	return function_exists( 'utpk_is_ur' ) && utpk_is_ur() ? 'ur' : 'en';
+}
+
+function utpk_ig_clean_lang( $v ) {
+	return in_array( $v, array( 'en', 'ur' ), true ) ? $v : 'all';
+}
+
 /** Posts to show (API or manual), newest first. */
 function utpk_ig_items() {
 	$o = utpk_ig_opt();
 	if ( 'manual' === $o['mode'] ) {
-		$out = array();
+		$out  = array();
+		$lang = utpk_ig_lang();
 		foreach ( (array) $o['manual'] as $m ) {
+			$ml = in_array( $m['lang'] ?? 'all', array( 'en', 'ur' ), true ) ? $m['lang'] : 'all';
+			if ( null !== $lang && 'all' !== $ml && $ml !== $lang ) {
+				continue; // 1.9.4: English images on English pages, Urdu images on Urdu pages
+			}
 			$img = ! empty( $m['att'] ) ? wp_get_attachment_image_url( (int) $m['att'], 'medium_large' ) : '';
 			if ( $img && ! empty( $m['link'] ) ) {
 				$out[] = array( 'link' => $m['link'], 'cap' => (string) ( $m['cap'] ?? '' ), 'type' => ! empty( $m['reel'] ) ? 'VIDEO' : 'IMAGE', 'ts' => 0, 'img' => $img );
@@ -276,6 +293,10 @@ function utpk_ig_html() {
 	$ig   = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>';
 	$reel = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
 	$cards = '';
+	$base  = $items;
+	while ( count( $items ) < 8 ) { // 1.9.4: a short list (e.g. 3 Urdu posts) still fills a wide screen without gaps
+		$items = array_merge( $items, $base );
+	}
 	foreach ( $items as $i => $p ) {
 		$cap    = trim( preg_replace( '/\s+/', ' ', (string) $p['cap'] ) );
 		$alt    = '' !== $cap ? wp_trim_words( $cap, 12, '…' ) : 'UpTrendPos post on Instagram';
@@ -328,7 +349,7 @@ add_action( 'rest_api_init', function () {
 	register_rest_route( 'utpk/v1', '/instagram', array(
 		array( 'methods' => 'GET', 'permission_callback' => 'utpk_api_can', 'callback' => function () {
 			$o = utpk_ig_opt();
-			return array( 'on' => (int) $o['on'], 'mode' => $o['mode'], 'handle' => $o['handle'], 'has_token' => '' !== $o['token'], 'token_age_days' => $o['tok_at'] ? floor( ( time() - $o['tok_at'] ) / DAY_IN_SECONDS ) : null, 'synced' => $o['synced'], 'error' => $o['error'], 'posts' => count( utpk_ig_items() ) );
+			return array( 'on' => (int) $o['on'], 'mode' => $o['mode'], 'handle' => $o['handle'], 'has_token' => '' !== $o['token'], 'token_age_days' => $o['tok_at'] ? floor( ( time() - $o['tok_at'] ) / DAY_IN_SECONDS ) : null, 'synced' => $o['synced'], 'error' => $o['error'], 'posts' => count( utpk_ig_items() ), 'manual' => $o['manual'] );
 		} ),
 		array( 'methods' => 'POST', 'permission_callback' => 'utpk_api_can', 'callback' => function ( WP_REST_Request $r ) {
 			$o = utpk_ig_opt();
@@ -349,7 +370,7 @@ add_action( 'rest_api_init', function () {
 					$a = absint( $m['att'] ?? 0 );
 					$l = esc_url_raw( (string) ( $m['link'] ?? '' ) );
 					if ( $a && $l && preg_match( '#^https://(www\.)?instagram\.com/#', $l ) ) {
-						$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $l, 'cap' => sanitize_text_field( (string) ( $m['cap'] ?? '' ) ), 'reel' => ! empty( $m['reel'] ) );
+						$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $l, 'cap' => sanitize_text_field( (string) ( $m['cap'] ?? '' ) ), 'reel' => ! empty( $m['reel'] ), 'lang' => utpk_ig_clean_lang( $m['lang'] ?? '' ) );
 					}
 				}
 				$o['manual'] = $man;
@@ -408,7 +429,7 @@ add_action( 'admin_post_utpk_ig_save', function () {
 		$a    = absint( $a );
 		$link = esc_url_raw( wp_unslash( $_POST['ig_m_link'][ $i ] ?? '' ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 		if ( $a && $link && preg_match( '#^https://(www\.)?instagram\.com/#', $link ) ) {
-			$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $link, 'cap' => sanitize_text_field( wp_unslash( $_POST['ig_m_cap'][ $i ] ?? '' ) ), 'reel' => ! empty( $_POST['ig_m_reel'][ $i ] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+			$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $link, 'cap' => sanitize_text_field( wp_unslash( $_POST['ig_m_cap'][ $i ] ?? '' ) ), 'reel' => ! empty( $_POST['ig_m_reel'][ $i ] ), 'lang' => utpk_ig_clean_lang( sanitize_key( wp_unslash( $_POST['ig_m_lang'][ $i ] ?? '' ) ) ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 		}
 	}
 	$o['manual'] = $man;
@@ -445,7 +466,7 @@ function utpk_ig_screen() {
 	.ui-sw{position:relative;width:46px;height:26px;display:inline-block}.ui-sw input{opacity:0;width:0;height:0}.ui-sw span{position:absolute;inset:0;background:#cfd8ea;border-radius:20px;transition:.2s;cursor:pointer}.ui-sw span:before{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}.ui-sw input:checked+span{background:#1ba548}.ui-sw input:checked+span:before{transform:translateX(20px)}
 	.ui-tabs{display:flex;gap:8px}.ui-tabs label{border:1px solid #cfd8ea;border-radius:20px;padding:7px 16px;cursor:pointer;font-weight:600;min-width:0}.ui-tabs input{display:none}.ui-tabs input:checked+span{color:#1f63e0}
 	.ui-steps{margin:8px 0 0 18px;line-height:1.75;color:#33405f}
-	.ui-man{display:grid;gap:10px}.ui-mr{display:grid;grid-template-columns:84px 1fr 1fr auto auto;gap:10px;align-items:center;background:#f6f8fd;border:1px solid #e2e8f4;border-radius:12px;padding:8px}
+	.ui-man{display:grid;gap:10px}.ui-mr{display:grid;grid-template-columns:84px 1fr 1fr auto auto auto;gap:10px;align-items:center;background:#f6f8fd;border:1px solid #e2e8f4;border-radius:12px;padding:8px}
 	.ui-mr img{width:84px;height:84px;object-fit:cover;border-radius:10px;background:#e2e8f4;display:block}
 	.ui-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}.ui-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
 	.ui-save{position:sticky;bottom:0;background:rgba(240,240,241,.95);padding:14px 0;display:flex;gap:12px;align-items:center}
@@ -480,14 +501,14 @@ function utpk_ig_screen() {
 				<div class="ui-row"><label></label><label style="min-width:0;font-weight:400"><input type="checkbox" name="ig_sync" value="1"> Sync now on save</label><?php if ( '' !== $o['token'] ) : ?><label style="min-width:0;font-weight:400;color:#9a3d0c"><input type="checkbox" name="ig_forget" value="1"> Disconnect (remove token and posts)</label><?php endif; ?></div>
 				<?php if ( $o['tok_at'] ) : ?><p style="color:#5a6280;margin:6px 0 0">Token saved <?php echo esc_html( human_time_diff( (int) $o['tok_at'] ) ); ?> ago · renews itself every 7 days.</p><?php endif; ?>
 			</div>
-			<div class="ui-card"><h2>Manual posts</h2><p>Use this until the API is connected: pick the post image from the Media Library and paste its Instagram link.</p>
+			<div class="ui-card"><h2>Manual posts</h2><p>Use this until the API is connected: pick the post image from the Media Library and paste its Instagram link. "Show on" keeps English images on English pages and Urdu images on Urdu pages.</p>
 				<div class="ui-man" id="ui-man">
 				<?php
 				$rows = $o['manual'] ? $o['manual'] : array( array( 'att' => 0, 'link' => '', 'cap' => '', 'reel' => false ) );
 				foreach ( $rows as $r ) :
 					$src = $r['att'] ? wp_get_attachment_image_url( (int) $r['att'], 'thumbnail' ) : '';
 					?>
-					<div class="ui-mr"><img src="<?php echo esc_url( $src ); ?>" alt=""><input type="hidden" name="ig_m_att[]" value="<?php echo (int) $r['att']; ?>"><input type="url" name="ig_m_link[]" value="<?php echo esc_attr( $r['link'] ); ?>" placeholder="https://www.instagram.com/p/…"><input type="text" name="ig_m_cap[]" value="<?php echo esc_attr( $r['cap'] ); ?>" placeholder="Short caption (optional)"><label style="min-width:0;font-weight:400"><input type="checkbox" name="ig_m_reel[]" value="1" <?php checked( ! empty( $r['reel'] ) ); ?>> Reel</label><span><button type="button" class="button ui-pick">Image</button> <button type="button" class="button-link ui-del">Remove</button></span></div>
+					<div class="ui-mr"><img src="<?php echo esc_url( $src ); ?>" alt=""><input type="hidden" name="ig_m_att[]" value="<?php echo (int) $r['att']; ?>"><input type="url" name="ig_m_link[]" value="<?php echo esc_attr( $r['link'] ); ?>" placeholder="https://www.instagram.com/p/…"><input type="text" name="ig_m_cap[]" value="<?php echo esc_attr( $r['cap'] ); ?>" placeholder="Short caption (optional)"><select name="ig_m_lang[]" title="Show on"><?php $rl = utpk_ig_clean_lang( $r['lang'] ?? '' ); foreach ( array( 'all' => 'All pages', 'en' => 'English pages', 'ur' => 'Urdu pages' ) as $lk => $ln ) : ?><option value="<?php echo esc_attr( $lk ); ?>" <?php selected( $rl, $lk ); ?>><?php echo esc_html( $ln ); ?></option><?php endforeach; ?></select><label style="min-width:0;font-weight:400"><input type="checkbox" name="ig_m_reel[]" value="1" <?php checked( ! empty( $r['reel'] ) ); ?>> Reel</label><span><button type="button" class="button ui-pick">Image</button> <button type="button" class="button-link ui-del">Remove</button></span></div>
 				<?php endforeach; ?>
 				</div>
 				<p><button type="button" class="button" id="ui-add">+ Add post</button></p>
@@ -505,7 +526,7 @@ function utpk_ig_screen() {
 		box.on('click','.ui-del',function(){if(box.children().length>1){$(this).closest('.ui-mr').remove();}else{var r=$(this).closest('.ui-mr');r.find('input').val('');r.find('img').attr('src','');}});
 		box.on('click','.ui-pick',function(){var row=$(this).closest('.ui-mr'),f=wp.media({title:'Instagram post image',multiple:false,library:{type:'image'}});f.on('select',function(){var a=f.state().get('selection').first().toJSON();row.find('input[type=hidden]').val(a.id);row.find('img').attr('src',(a.sizes&&a.sizes.thumbnail?a.sizes.thumbnail.url:a.url));});f.open();});
 		// Reel checkboxes: keep index aligned with rows
-		$('form').on('submit',function(){box.children().each(function(i){$(this).find('input[type=checkbox]').attr('name','ig_m_reel['+i+']');$(this).find('input[type=hidden]').attr('name','ig_m_att['+i+']');$(this).find('input[type=url]').attr('name','ig_m_link['+i+']');$(this).find('input[type=text]').attr('name','ig_m_cap['+i+']');});});
+		$('form').on('submit',function(){box.children().each(function(i){$(this).find('input[type=checkbox]').attr('name','ig_m_reel['+i+']');$(this).find('input[type=hidden]').attr('name','ig_m_att['+i+']');$(this).find('input[type=url]').attr('name','ig_m_link['+i+']');$(this).find('input[type=text]').attr('name','ig_m_cap['+i+']');$(this).find('select').attr('name','ig_m_lang['+i+']');});});
 	})(jQuery);
 	</script>
 	<?php

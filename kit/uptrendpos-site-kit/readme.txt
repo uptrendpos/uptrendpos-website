@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.3
+Version: 1.9.4
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.4 (9 Dec 2026) =
+* Instagram strip: Urdu pages no longer half off-screen (RTL fix, same layout as English); each manual post can be set to English pages, Urdu pages or all; short lists repeat to fill the strip.
+* Share image by language: pages without their own image use the English or Urdu default banner.
+
 = 1.9.3 (8 Dec 2026) =
 * Schema: add Organization, WebSite and WebPage nodes when Rank Math sends none, so every page now gets WebPage (language, reviewer, about, image) and BreadcrumbList, and hubs their CollectionPage. JSON-LD only; no visible change.
 
