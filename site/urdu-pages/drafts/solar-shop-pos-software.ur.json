@@ -1,0 +1,2082 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Solar Shop[[/s1]]",
+   "ur": "[[s1]]سولر شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Solar shop & solar business",
+   "ur": "سولر شاپ اور سولر کاروبار"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Solar shop POS software for [[s1]]solar businesses.[[/s1]]",
+   "ur": "سولر شاپ POS سافٹ ویئر، [[s1]]سولر کاروبار کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is solar shop POS software for solar businesses in Pakistan. Start with 1,100+ products already loaded, keep the serial number of every panel, inverter and battery, sell full systems on cash or qist, and check any unit's warranty in seconds.",
+   "ur": "UpTrendPos پاکستان میں سولر کاروبار کے لیے سولر شاپ POS سافٹ ویئر ہے۔ 1,100+ پروڈکٹس پہلے سے تیار ملتی ہیں، ہر پینل، انورٹر اور بیٹری کا سیریل نمبر محفوظ رہتا ہے، پورے سسٹم نقد یا قسطوں پر بیچیں، اور کسی بھی یونٹ کی وارنٹی چند سیکنڈ میں چیک کریں۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free solar shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] سولر شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Product catalog ready on day one · Demo in Urdu or English",
+   "ur": "پہلے دن سے پروڈکٹ کیٹلاگ تیار · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "1,100+ products loaded",
+   "ur": "1,100+ پروڈکٹس تیار"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Serial from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Solar on qist",
+   "ur": "سولر قسطوں پر"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]1,100+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]1,100+ پروڈکٹس تیار"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Serial on every inverter",
+   "ur": "[[s1]][[s2]][[/s1]]ہر انورٹر پر سیریل"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Warranty lookup",
+   "ur": "[[s1]][[s2]][[/s1]]وارنٹی چیک"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Solar on qist",
+   "ur": "[[s1]][[s2]][[/s1]]سولر قسطوں پر"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Wire by the meter",
+   "ur": "[[s1]][[s2]][[/s1]]تار میٹر کے حساب سے"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotations",
+   "ur": "[[s1]][[s2]][[/s1]]A4 کوٹیشن"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Catalog and serials[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ اور سیریل[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]What you sell[[/a1]]",
+   "ur": "[[a1]]آپ کیا بیچتے ہیں[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems solar shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر سولر شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A solar shop sells costly units with long warranties, often on qist. One lost serial number or forgotten payment costs real money. Good solar shop POS software fixes these problems first.",
+   "ur": "سولر شاپ لمبی وارنٹی والے مہنگے یونٹ بیچتی ہے، اکثر قسطوں پر۔ ایک گم شدہ سیریل نمبر یا بھولی ہوئی قسط کا مطلب ہے اصل پیسوں کا نقصان۔ اچھا سولر شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Which inverter did we sell him?",
+   "ur": "اسے کون سا انورٹر بیچا تھا؟"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A customer comes back after a year with a fault, and nobody can find the serial number or the bill.",
+   "ur": "گاہک ایک سال بعد خرابی لے کر واپس آتا ہے، اور کسی کو سیریل نمبر یا بل نہیں ملتا۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "The serial number of every inverter, battery and panel is saved from purchase to sale.",
+   "ur": "ہر انورٹر، بیٹری اور پینل کا سیریل نمبر خریداری سے فروخت تک محفوظ رہتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Warranty claims without proof",
+   "ur": "ثبوت کے بغیر وارنٹی کلیم"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Customers claim warranty on units you are not sure you sold, or sold long ago.",
+   "ur": "گاہک ایسے یونٹ پر وارنٹی مانگتے ہیں جس کا آپ کو یقین نہیں کہ آپ نے بیچا تھا، یا بہت پہلے بیچا تھا۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Warranty lookup by serial shows the sale, the bill, the customer and the warranty date.",
+   "ur": "سیریل سے وارنٹی چیک کریں: فروخت، بل، گاہک اور وارنٹی کی تاریخ سامنے آ جاتی ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Quotes on paper, lost later",
+   "ur": "کوٹیشن کاغذ پر، بعد میں غائب"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "You quote a 6kW system on a page, the customer comes back a week later, and the quote is gone.",
+   "ur": "آپ 6kW سسٹم کی قیمت ایک کاغذ پر لکھ کر دیتے ہیں، گاہک ایک ہفتے بعد آتا ہے، اور کوٹیشن غائب ہوتی ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Make an A4 quotation, send it on WhatsApp and convert it to a sale in one tap.",
+   "ur": "A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں اور ایک ٹیپ میں سیل میں بدلیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Qist written in a diary",
+   "ur": "قسطیں ڈائری میں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Home systems sell on monthly plans, but dues are kept in a diary and late payers are found too late.",
+   "ur": "گھریلو سسٹم ماہانہ پلان پر بکتے ہیں، مگر قسطیں ڈائری میں لکھی جاتی ہیں اور دیر سے ادائیگی کرنے والوں کا بہت دیر سے پتا چلتا ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Qist plans with advance, markup and every monthly due date.",
+   "ur": "ایڈوانس، مارک اپ اور ہر ماہانہ قسط کی تاریخ کے ساتھ قسط پلان۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Wire and small parts go missing",
+   "ur": "تار اور چھوٹے پرزے غائب"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Cable sold by the meter and small parts are never counted, so stock never matches.",
+   "ur": "میٹر کے حساب سے بکنے والی کیبل اور چھوٹے پرزے کبھی گنے نہیں جاتے، اس لیے اسٹاک کبھی نہیں ملتا۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Sell wire by the meter and parts by the piece. Stock moves with every sale.",
+   "ur": "تار میٹر کے حساب سے اور پرزے پیس کے حساب سے بیچیں۔ ہر سیل کے ساتھ اسٹاک خود بدلتا ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Hours lost typing products",
+   "ur": "پروڈکٹس لکھنے میں گھنٹوں کا ضیاع"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "A new solar shop spends days entering panels, inverters, batteries and parts by hand.",
+   "ur": "نئی سولر شاپ کئی دن پینل، انورٹر، بیٹریاں اور پرزے ہاتھ سے درج کرنے میں لگا دیتی ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Pick from 1,100+ products already loaded. Search, tick and add.",
+   "ur": "پہلے سے تیار 1,100+ پروڈکٹس میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for solar shops",
+   "ur": "سولر دکانوں کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Catalog, serials and qist in one solar shop POS software",
+   "ur": "ایک ہی سولر شاپ POS سافٹ ویئر میں کیٹلاگ، سیریل اور قسطیں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "A solar sale is not a packet of biscuits. Each unit has a serial number, a long warranty and often a qist plan. UpTrendPos keeps all three on every sale.",
+   "ur": "سولر کی سیل بسکٹ کا پیکٹ نہیں ہے۔ ہر یونٹ کا سیریل نمبر ہوتا ہے، لمبی وارنٹی ہوتی ہے اور اکثر قسط پلان بھی۔ UpTrendPos ہر سیل پر تینوں محفوظ رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "1,100+ products, ready to pick",
+   "ur": "1,100+ پروڈکٹس، چننے کے لیے تیار"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a product like a panel, an inverter or a battery, tick the ones you sell and add them to your shop in one go. Not in the list? Add your own product in a minute.",
+   "ur": "پینل، انورٹر یا بیٹری جیسی پروڈکٹ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور ایک ساتھ اپنی دکان میں شامل کریں۔ لسٹ میں نہیں؟ ایک منٹ میں اپنی پروڈکٹ خود شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "1,100+ solar, electronics and CCTV products loaded",
+   "ur": "1,100+ سولر، الیکٹرونکس اور CCTV پروڈکٹس تیار"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Panels, inverters, batteries, wire and structures",
+   "ur": "پینل، انورٹر، بیٹریاں، تار اور اسٹرکچر"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "You set your own price and stock when stock comes in",
+   "ur": "اسٹاک آنے پر اپنی قیمت اور اسٹاک آپ خود سیٹ کرتے ہیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Add your own products any time",
+   "ur": "اپنے پروڈکٹس کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Serial, warranty and qist on every unit",
+   "ur": "ہر یونٹ پر سیریل، وارنٹی اور قسط"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Scan the serial number when stock comes in and again when you sell. Later, type the serial to see the sale, the bill, the customer and the warranty. Sell full systems on qist with an advance and a monthly plan.",
+   "ur": "مال آنے پر سیریل نمبر اسکین کریں اور بیچتے وقت دوبارہ۔ بعد میں سیریل لکھیں تو فروخت، بل، گاہک اور وارنٹی سامنے آ جاتے ہیں۔ پورے سسٹم ایڈوانس اور ماہانہ پلان کے ساتھ قسطوں پر بیچیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Serial number saved from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل نمبر محفوظ"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Warranty lookup for any sold unit",
+   "ur": "ہر بیچے گئے یونٹ کی وارنٹی چیک"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Qist plans with advance, markup and monthly due [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور ماہانہ قسط کے ساتھ قسطوں کے پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Bill on WhatsApp, thermal receipt or A4",
+   "ur": "بل واٹس ایپ پر، تھرمل رسید یا A4 پر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "What you sell",
+   "ur": "آپ کیا بیچتے ہیں"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "Every solar item, sold the way you sell it",
+   "ur": "ہر سولر آئٹم، اسی طرح بکے جیسے آپ بیچتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "A solar shop sells big units with serial numbers and small items by the meter or the piece. Our solar shop POS software handles both on one bill.",
+   "ur": "سولر شاپ سیریل نمبر والے بڑے یونٹ اور میٹر یا پیس کے حساب سے چھوٹی چیزیں بیچتی ہے۔ ہمارا سولر شاپ POS سافٹ ویئر دونوں ایک ہی بل پر سنبھالتا ہے۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Solar panels",
+   "ur": "سولر پینل"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Sell by piece, with the serial of each panel",
+   "ur": "پیس کے حساب سے بیچیں، ہر پینل کے سیریل کے ساتھ"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Watt and type in the item name",
+   "ur": "آئٹم کے نام میں واٹ اور قسم"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Panels in stock, sold and on order",
+   "ur": "اسٹاک میں، بکے ہوئے اور آرڈر پر پینل"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Inverters",
+   "ur": "انورٹر"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Serial number from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل نمبر"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Hybrid, on-grid and off-grid models",
+   "ur": "ہائبرڈ، آن گرڈ اور آف گرڈ ماڈل"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Warranty lookup for every sold unit",
+   "ur": "ہر بیچے گئے یونٹ کی وارنٹی چیک"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Batteries",
+   "ur": "بیٹریاں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Lithium and tubular batteries",
+   "ur": "لیتھیم اور ٹیوبلر بیٹریاں"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Serial number on each unit",
+   "ur": "ہر یونٹ پر سیریل نمبر"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Warranty check when a customer comes back",
+   "ur": "گاہک واپس آئے تو وارنٹی چیک"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Wire, breakers and parts",
+   "ur": "تار، بریکر اور پرزے"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "DC and AC wire sold by the meter",
+   "ur": "ڈی سی اور اے سی تار میٹر کے حساب سے"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Breakers, DC boxes and connectors",
+   "ur": "بریکر، ڈی سی باکس اور کنیکٹر"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Mounting structures by the set",
+   "ur": "ماؤنٹنگ اسٹرکچر سیٹ کے حساب سے"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Complete systems on qist",
+   "ur": "پورے سسٹم قسطوں پر"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Advance and a monthly plan [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس اور ماہانہ پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Every due date on the plan",
+   "ur": "پلان پر ہر قسط کی تاریخ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Markup kept apart until earned",
+   "ur": "مارک اپ کمائی ہونے تک الگ رہتا ہے"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Quotations",
+   "ur": "کوٹیشن"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "A4 quotation for a full system",
+   "ur": "پورے سسٹم کی A4 کوٹیشن"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Convert the quote to a sale",
+   "ur": "کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Send the quote on WhatsApp",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Quote to sale",
+   "ur": "کوٹیشن سے سیل تک"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Quote a full solar system, then sell it in one tap",
+   "ur": "پورے سولر سسٹم کی کوٹیشن دیں، پھر ایک ٹیپ میں بیچیں"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Most solar customers ask for a price before they buy. Make the quotation in our solar shop POS software, print it on A4 or send it on WhatsApp, and turn it into a sale when the customer says yes.",
+   "ur": "زیادہ تر سولر گاہک خریدنے سے پہلے قیمت پوچھتے ہیں۔ ہمارے سولر شاپ POS سافٹ ویئر میں کوٹیشن بنائیں، A4 پر پرنٹ کریں یا واٹس ایپ پر بھیجیں، اور گاہک ہاں کہے تو اسے سیل میں بدل دیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "From quotation to warranty, all in one place",
+   "ur": "کوٹیشن سے وارنٹی تک، سب ایک جگہ"
+  },
+  {
+   "id": "u101",
+   "tag": "p",
+   "en": "The quote, the sale, the serial numbers, the qist and the warranty all stay linked. When the customer calls after a year, you find everything with one serial number.",
+   "ur": "کوٹیشن، سیل، سیریل نمبر، قسطیں اور وارنٹی سب آپس میں جڑے رہتے ہیں۔ گاہک ایک سال بعد فون کرے تو ایک سیریل نمبر سے سب کچھ مل جاتا ہے۔"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Quotation on A4 with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Convert the quotation to a sale",
+   "ur": "کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Serials picked at the time of sale",
+   "ur": "سیل کے وقت سیریل منتخب"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Warranty lookup by serial number",
+   "ur": "سیریل نمبر سے وارنٹی چیک"
+  },
+  {
+   "id": "u106",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u107",
+   "tag": "h2",
+   "en": "What you can do with our solar shop POS software",
+   "ur": "ہمارے سولر شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u108",
+   "tag": "p",
+   "en": "UpTrendPos is complete solar shop POS software for Pakistani solar businesses. Catalog, serials, quotations, qist and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی سولر کاروبار کے لیے مکمل سولر شاپ POS سافٹ ویئر ہے۔ کیٹلاگ، سیریل، کوٹیشن، قسطیں اور حسابات سب ساتھ کام کرتے ہیں۔"
+  },
+  {
+   "id": "u109",
+   "tag": "h3",
+   "en": "Start fast",
+   "ur": "جلدی شروع کریں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Pick from 1,100+ products",
+   "ur": "1,100+ پروڈکٹس میں سے چنیں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "No long data entry",
+   "ur": "لمبی ڈیٹا انٹری نہیں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Add your own items",
+   "ur": "اپنے آئٹمز شامل کریں"
+  },
+  {
+   "id": "u113",
+   "tag": "h3",
+   "en": "Track every unit",
+   "ur": "ہر یونٹ کا ریکارڈ"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Serial on purchase",
+   "ur": "خریداری پر سیریل"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Same serial on the sale",
+   "ur": "سیل پر وہی سیریل"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Find any unit later",
+   "ur": "بعد میں کوئی بھی یونٹ تلاش کریں"
+  },
+  {
+   "id": "u117",
+   "tag": "h3",
+   "en": "Check warranty",
+   "ur": "وارنٹی چیک کریں"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Warranty lookup module",
+   "ur": "وارنٹی چیک ماڈیول"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "See the bill and customer",
+   "ur": "بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Settle claims with proof",
+   "ur": "ثبوت کے ساتھ کلیم نمٹائیں"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Quote systems",
+   "ur": "سسٹم کی کوٹیشن"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "A4 quotation",
+   "ur": "A4 کوٹیشن"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Convert to a sale",
+   "ur": "سیل میں بدلیں"
+  },
+  {
+   "id": "u125",
+   "tag": "h3",
+   "en": "Sell on qist",
+   "ur": "قسطوں پر بیچیں"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Advance and monthly plan",
+   "ur": "ایڈوانس اور ماہانہ پلان"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Markup income kept apart",
+   "ur": "مارک اپ کی آمدنی الگ"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Qist age report",
+   "ur": "قسطوں کی مدت کی رپورٹ"
+  },
+  {
+   "id": "u129",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u133",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u134",
+   "tag": "h2",
+   "en": "Solar shop POS software features, in full detail",
+   "ur": "سولر شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u135",
+   "tag": "p",
+   "en": "Here is everything a solar shop or solar business gets in UpTrendPos. Choose Electronics, Solar, Home Appliances and CCTV when you sign up and these tools open ready for you.",
+   "ur": "سولر شاپ یا سولر کاروبار کو UpTrendPos میں جو کچھ ملتا ہے وہ سب یہ ہے۔ سائن اپ کرتے وقت «الیکٹرونکس، سولر، ہوم اپلائنسز اور CCTV» چنیں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u136",
+   "tag": "h3",
+   "en": "Catalog and products",
+   "ur": "کیٹلاگ اور پروڈکٹس"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "1,100+ solar, electronics and CCTV products loaded",
+   "ur": "1,100+ سولر، الیکٹرونکس اور CCTV پروڈکٹس تیار"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Panels, inverters, batteries, wire and structures",
+   "ur": "پینل، انورٹر، بیٹریاں، تار اور اسٹرکچر"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Add your own products and models",
+   "ur": "اپنے پروڈکٹس اور ماڈل شامل کریں"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Units like piece, set and meter",
+   "ur": "پیس، سیٹ اور میٹر جیسے یونٹس"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Barcode labels for small parts [[e1]]Pro+[[/e1]]",
+   "ur": "چھوٹے پرزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u143",
+   "tag": "h3",
+   "en": "Serial numbers and warranty",
+   "ur": "سیریل نمبر اور وارنٹی"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Serial number saved on purchase (GRN)",
+   "ur": "خریداری (جی آر این) پر سیریل نمبر محفوظ"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "The same serial is picked on the sale",
+   "ur": "سیل پر وہی سیریل منتخب ہوتا ہے"
+  },
+  {
+   "id": "u146",
+   "tag": "li",
+   "en": "Warranty lookup by serial number",
+   "ur": "سیریل نمبر سے وارنٹی چیک"
+  },
+  {
+   "id": "u147",
+   "tag": "li",
+   "en": "See the supplier, the bill and the customer of each unit",
+   "ur": "ہر یونٹ کا سپلائر، بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u148",
+   "tag": "li",
+   "en": "Serial history kept from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل کی ہسٹری محفوظ"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Quotes and billing",
+   "ur": "کوٹیشن اور بلنگ"
+  },
+  {
+   "id": "u150",
+   "tag": "li",
+   "en": "A4 quotation for a full system",
+   "ur": "پورے سسٹم کی A4 کوٹیشن"
+  },
+  {
+   "id": "u151",
+   "tag": "li",
+   "en": "Convert a quotation to a sale",
+   "ur": "کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "Scan or search items and serials",
+   "ur": "چیزیں اور سیریل اسکین یا تلاش کریں"
+  },
+  {
+   "id": "u153",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "li",
+   "en": "Cash, bank, udhaar or qist",
+   "ur": "نقد، بینک، ادھار یا قسط"
+  },
+  {
+   "id": "u155",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u156",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Qist and udhaar",
+   "ur": "قسطیں اور ادھار"
+  },
+  {
+   "id": "u158",
+   "tag": "li",
+   "en": "Qist plan with advance, markup and months [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور مہینوں کے ساتھ قسطوں کا پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "li",
+   "en": "Monthly due dates and part payments",
+   "ur": "ماہانہ تاریخیں اور جزوی ادائیگیاں"
+  },
+  {
+   "id": "u160",
+   "tag": "li",
+   "en": "Markup income: earned and not yet earned",
+   "ur": "مارک اپ کی آمدنی: کمائی ہوئی اور ابھی باقی"
+  },
+  {
+   "id": "u161",
+   "tag": "li",
+   "en": "Qist age report [[e1]]Pro+[[/e1]]",
+   "ur": "قسطوں کی مدت کی رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u162",
+   "tag": "li",
+   "en": "Udhaar khata for installers and regular buyers",
+   "ur": "انسٹالرز اور مستقل خریداروں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u163",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u164",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Print purchase orders and GRN on A4",
+   "ur": "پرچیز آرڈر اور جی آر این A4 پر پرنٹ کریں"
+  },
+  {
+   "id": "u171",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Staff logins with their own access",
+   "ur": "عملے کے اپنے اختیارات کے ساتھ لاگ اِن"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "More branches with their own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u178",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. Everything else is in every plan of our solar shop POS software. [[a2]]See what each plan includes[[/a2]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ باقی سب کچھ ہمارے سولر شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a2]]دیکھیں ہر پلان میں کیا شامل ہے[[/a2]]"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "Solar shop POS hardware you need",
+   "ur": "سولر شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "You do not need costly machines. Our solar shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا سولر شاپ POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u183",
+   "tag": "p",
+   "en": "For the main counter, quotations and A4 invoices.",
+   "ur": "مین کاؤنٹر، کوٹیشن اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u184",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u185",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and qist from site.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ سائٹ سے سیل اور قسطیں دیکھ سکے۔"
+  },
+  {
+   "id": "u186",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u187",
+   "tag": "p",
+   "en": "Scans the serial barcode on inverter and battery boxes, so there are no typing mistakes.",
+   "ur": "انورٹر اور بیٹری کے ڈبوں پر سیریل بارکوڈ اسکین کرتا ہے، اس لیے لکھنے کی غلطی نہیں ہوتی۔"
+  },
+  {
+   "id": "u188",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "A thermal printer by USB for counter receipts. No ink needed.",
+   "ur": "کاؤنٹر رسیدوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "h3",
+   "en": "A4 printer",
+   "ur": "A4 پرنٹر"
+  },
+  {
+   "id": "u191",
+   "tag": "p",
+   "en": "Any normal printer for quotations, A4 invoices and statements.",
+   "ur": "کوٹیشن، A4 انوائس اور اسٹیٹمنٹ کے لیے کوئی بھی عام پرنٹر۔"
+  },
+  {
+   "id": "u192",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Print stickers for parts that have no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "جن پرزوں پر بارکوڈ نہیں ان کے لیے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u194",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u195",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u196",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u197",
+   "tag": "p",
+   "en": "Our solar shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا سولر شاپ POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u198",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u199",
+   "tag": "p",
+   "en": "For a small solar dealer on the move",
+   "ur": "چلتے پھرتے چھوٹے سولر ڈیلر کے لیے"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp as PDF",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر PDF میں"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "Stock, sales and day report",
+   "ur": "اسٹاک، فروخت اور دن کی رپورٹ"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u204",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "For a small shop that needs receipts",
+   "ur": "چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u209",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "For solar shops with staff and big stock",
+   "ur": "عملے اور بڑے اسٹاک والی سولر دکانوں کے لیے"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "USB scanner for serials and A4 printer",
+   "ur": "سیریل کے لیے USB اسکینر اور A4 پرنٹر"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Owner checks sales and qist on the phone",
+   "ur": "مالک فون پر فروخت اور قسطیں دیکھتا ہے"
+  },
+  {
+   "id": "u214",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u215",
+   "tag": "h2",
+   "en": "How solar shop POS software works, from quote to profit",
+   "ur": "سولر شاپ POS سافٹ ویئر کیسے کام کرتا ہے، کوٹیشن سے منافع تک"
+  },
+  {
+   "id": "u216",
+   "tag": "p",
+   "en": "This is the full cycle of a solar sale in UpTrendPos solar shop POS software. Each step feeds the next, so serials, stock, qist and accounts always match.",
+   "ur": "UpTrendPos سولر شاپ POS سافٹ ویئر میں سولر سیل کا پورا چکر یہ ہے۔ ہر قدم اگلے قدم سے جڑا ہے، اس لیے سیریل، اسٹاک، قسطیں اور حسابات ہمیشہ ملتے ہیں۔"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "[[s1]]Make a quote[[/s1]][[s2]]Add panels, inverter, battery, wire and structure. Print the quotation or send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن بنائیں[[/s1]][[s2]]پینل، انورٹر، بیٹری، تار اور اسٹرکچر شامل کریں۔ کوٹیشن پرنٹ کریں یا واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier and scan the serial number of every unit.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے جی آر این محفوظ کریں اور ہر یونٹ کا سیریل نمبر اسکین کریں۔[[/s2]]"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "[[s1]]Sell the system[[/s1]][[s2]]Convert the quote to a sale, pick the serials, and choose cash, bank, udhaar or qist.[[/s2]]",
+   "ur": "[[s1]]سسٹم بیچیں[[/s1]][[s2]]کوٹیشن کو سیل میں بدلیں، سیریل منتخب کریں، اور نقد، بینک، ادھار یا قسط چنیں۔[[/s2]]"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "[[s1]]Check warranty[[/s1]][[s2]]When a customer comes back, type the serial to see the sale, bill and warranty.[[/s2]]",
+   "ur": "[[s1]]وارنٹی چیک کریں[[/s1]][[s2]]گاہک واپس آئے تو سیریل لکھیں، فروخت، بل اور وارنٹی سامنے آ جائے گی۔[[/s2]]"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost, qist and expenses go into your accounts on their own. Check the month at a glance.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]سیل، لاگت، قسطیں اور خرچے خود آپ کے حسابات میں چلے جاتے ہیں۔ پورا مہینہ ایک نظر میں دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u222",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u223",
+   "tag": "h2",
+   "en": "Keep your solar shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی سولر شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u224",
+   "tag": "p",
+   "en": "Light and internet can go at any time. Our solar shop POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "بجلی اور انٹرنیٹ کسی بھی وقت جا سکتے ہیں۔ ہمارا سولر شاپ POS سافٹ ویئر آف لائن فرسٹ بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u225",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u226",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u227",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and qist from site[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]سائٹ سے سیل اور قسطیں دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u228",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar and qist need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے، تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u229",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u230",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your solar shop",
+   "ur": "آپ کی سولر شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u231",
+   "tag": "p",
+   "en": "Costly stock and long warranties need tight control. This is what solar business owners get from solar shop POS software made for the way they work.",
+   "ur": "مہنگے اسٹاک اور لمبی وارنٹی کو سخت کنٹرول چاہیے۔ سولر کاروبار کے مالکان کو ان کے کام کے طریقے کے مطابق بنے سولر شاپ POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "[[s1]]Every unit traced[[/s1]][[s2]]Each serial is linked to its supplier, its bill and its customer.[[/s2]]",
+   "ur": "[[s1]]ہر یونٹ کا سراغ[[/s1]][[s2]]ہر سیریل اپنے سپلائر، اپنے بل اور اپنے گاہک سے جڑا ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "[[s1]]Fewer warranty fights[[/s1]][[s2]]Warranty lookup gives you proof in seconds, years after the sale.[[/s2]]",
+   "ur": "[[s1]]وارنٹی کے کم جھگڑے[[/s1]][[s2]]وارنٹی چیک سیل کے سالوں بعد بھی سیکنڈوں میں ثبوت دیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "[[s1]]More systems on qist[[/s1]][[s2]]Offer monthly plans with confidence, and see every due date.[[/s2]]",
+   "ur": "[[s1]]قسطوں پر زیادہ سسٹم[[/s1]][[s2]]اعتماد سے ماہانہ پلان دیں، اور ہر قسط کی تاریخ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "[[s1]]Faster quotes[[/s1]][[s2]]Quote a full system in minutes and turn it into a sale in one tap.[[/s2]]",
+   "ur": "[[s1]]تیز کوٹیشن[[/s1]][[s2]]پورے سسٹم کی کوٹیشن منٹوں میں دیں اور ایک ٹیپ میں سیل میں بدلیں۔[[/s2]]"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "[[s1]]Wire that adds up[[/s1]][[s2]]Cable by the meter and small parts are counted on every bill.[[/s2]]",
+   "ur": "[[s1]]تار کا پورا حساب[[/s1]][[s2]]میٹر کے حساب سے کیبل اور چھوٹے پرزے ہر بل پر گنے جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u237",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, markup and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، مارک اپ اور اخراجات ایک جگہ آتے ہیں، اس لیے آپ جانتے ہیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u238",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u239",
+   "tag": "h2",
+   "en": "Reports a solar shop owner checks every day",
+   "ur": "رپورٹس جو سولر شاپ مالک ہر روز دیکھتا ہے"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Our solar shop POS software keeps these reports ready. Check them from the counter or from site, and send any report on WhatsApp.",
+   "ur": "ہمارا سولر شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ کاؤنٹر سے یا سائٹ سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u241",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit[[/s1]][[s2]]Systems and parts sold, profit and cash in the drawer, for today, this week and this month.[[/s2]]",
+   "ur": "[[s1]]سیل اور منافع[[/s1]][[s2]]بیچے گئے سسٹم اور پرزے، منافع اور دراز میں کیش، آج، اس ہفتے اور اس مہینے کے لیے۔[[/s2]]"
+  },
+  {
+   "id": "u242",
+   "tag": "li",
+   "en": "[[s1]]Qist to collect[[/s1]][[s2]]Every qist customer, what is due this month and how old each due is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی قسطیں[[/s1]][[s2]]قسطوں والا ہر گاہک، اس مہینے کیا واجب ہے اور ہر قسط کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u243",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Panels, inverters and batteries in stock, what is low and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں پینل، انورٹر اور بیٹریاں، کیا کم ہے اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u244",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u246",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u247",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u248",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u249",
+   "tag": "li",
+   "en": "Markup income",
+   "ur": "مارک اپ کی آمدنی"
+  },
+  {
+   "id": "u250",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u251",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u252",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u253",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u254",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u255",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u256",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u257",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Costly stock and customer data must stay safe. Big solar dealers and chains may also need FBR invoices. Our solar shop POS software handles both.",
+   "ur": "مہنگا اسٹاک اور گاہکوں کا ڈیٹا محفوظ رہنا چاہیے۔ بڑے سولر ڈیلرز اور چینز کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا سولر شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u260",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u261",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u262",
+   "tag": "li",
+   "en": "Serial history kept from purchase to sale",
+   "ur": "خریداری سے فروخت تک سیریل کی ہسٹری محفوظ"
+  },
+  {
+   "id": "u263",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u264",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u265",
+   "tag": "h3",
+   "en": "FBR-ready bills for big solar dealers",
+   "ur": "بڑے سولر ڈیلرز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u266",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u267",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u268",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u269",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u270",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u272",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u273",
+   "tag": "h2",
+   "en": "Solar shop POS software for every kind of solar business",
+   "ur": "ہر طرح کے سولر کاروبار کے لیے سولر شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "From a small solar counter in the bazaar to a dealer with branches, UpTrendPos solar shop POS software fits the way you work.",
+   "ur": "بازار کے چھوٹے سولر کاؤنٹر سے برانچوں والے ڈیلر تک، UpTrendPos سولر شاپ POS سافٹ ویئر آپ کے کام کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u275",
+   "tag": "h3",
+   "en": "Solar shop",
+   "ur": "سولر شاپ"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Panels, inverters, batteries and parts on one counter, with serials and qist.",
+   "ur": "ایک ہی کاؤنٹر پر پینل، انورٹر، بیٹریاں اور پرزے، سیریل اور قسطوں کے ساتھ۔"
+  },
+  {
+   "id": "u277",
+   "tag": "h3",
+   "en": "Solar system dealer",
+   "ur": "سولر سسٹم ڈیلر"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Quote full home and shop systems, then sell them on cash or qist.",
+   "ur": "گھروں اور دکانوں کے پورے سسٹم کی کوٹیشن دیں، پھر نقد یا قسطوں پر بیچیں۔"
+  },
+  {
+   "id": "u279",
+   "tag": "h3",
+   "en": "Solar wholesaler",
+   "ur": "سولر ہول سیلر"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Big purchases with serials, supplier ledgers and sales to installers on udhaar.",
+   "ur": "سیریل کے ساتھ بڑی خریداری، سپلائر کھاتے اور انسٹالرز کو ادھار پر سیل۔"
+  },
+  {
+   "id": "u281",
+   "tag": "h3",
+   "en": "Inverter and battery shop",
+   "ur": "انورٹر اور بیٹری شاپ"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Serial and warranty lookup on every inverter and battery you sell.",
+   "ur": "آپ کے بیچے ہر انورٹر اور بیٹری پر سیریل اور وارنٹی چیک۔"
+  },
+  {
+   "id": "u283",
+   "tag": "h3",
+   "en": "Solar plus electronics",
+   "ur": "سولر کے ساتھ الیکٹرونکس"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Sell solar with fans, lights and appliances from the same 1,100+ catalog.",
+   "ur": "اسی 1,100+ کیٹلاگ سے سولر کے ساتھ پنکھے، لائٹس اور اپلائنسز بیچیں۔"
+  },
+  {
+   "id": "u285",
+   "tag": "h3",
+   "en": "Solar business with branches",
+   "ur": "برانچوں والا سولر کاروبار"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "Each branch with its own stock and serials, and one owner view.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور سیریل، اور مالک کے لیے ایک ہی ویو۔"
+  },
+  {
+   "id": "u287",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u288",
+   "tag": "h2",
+   "en": "Which plan fits your solar shop?",
+   "ur": "آپ کی سولر شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "Every plan includes the 1,100+ product catalog, serial tracking, warranty lookup and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں 1,100+ پروڈکٹس کا کیٹلاگ، سیریل ٹریکنگ، وارنٹی چیک اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u291",
+   "tag": "h3",
+   "en": "One solar shop",
+   "ur": "ایک سولر شاپ"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, serials, warranty lookup, quotations, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، سیریل، وارنٹی چیک، کوٹیشن، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u294",
+   "tag": "h3",
+   "en": "A busy solar dealer",
+   "ur": "مصروف سولر ڈیلر"
+  },
+  {
+   "id": "u295",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds qist plans, FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ اس میں قسطوں کے پلان، FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل شامل ہوتے ہیں۔"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u297",
+   "tag": "h3",
+   "en": "A solar business with branches",
+   "ur": "برانچوں والا سولر کاروبار"
+  },
+  {
+   "id": "u298",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u299",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u300",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u301",
+   "tag": "h2",
+   "en": "Solar shop POS software questions",
+   "ur": "سولر شاپ POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u302",
+   "tag": "summary",
+   "en": "Which is the best solar shop POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا سولر شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u303",
+   "tag": "p",
+   "en": "The best solar shop POS software is the one built for costly units with serials and long warranties. Check five things: ready product list, serial tracking, warranty lookup, qist plans and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا سولر شاپ POS سافٹ ویئر وہ ہے جو سیریل اور لمبی وارنٹی والے مہنگے یونٹس کے لیے بنا ہو۔ پانچ چیزیں دیکھیں: تیار پروڈکٹ لسٹ، سیریل ٹریکنگ، وارنٹی چیک، قسط پلان اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u304",
+   "tag": "summary",
+   "en": "Do I need to type all solar products myself?",
+   "ur": "کیا مجھے ساری سولر پروڈکٹس خود لکھنی ہوں گی؟"
+  },
+  {
+   "id": "u305",
+   "tag": "p",
+   "en": "No. UpTrendPos comes with 1,100+ solar, electronics and CCTV products. Search, tick the ones you sell and add them to your shop. If a model is missing, add it yourself in a minute. You set your own prices and stock.",
+   "ur": "نہیں۔ UpTrendPos کے ساتھ 1,100+ سولر، الیکٹرونکس اور CCTV پروڈکٹس آتی ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور اپنی دکان میں شامل کریں۔ اگر کوئی ماڈل نہ ہو تو ایک منٹ میں خود شامل کریں۔ قیمت اور اسٹاک آپ خود طے کرتے ہیں۔"
+  },
+  {
+   "id": "u306",
+   "tag": "summary",
+   "en": "Does it save the serial number of every inverter and battery?",
+   "ur": "کیا یہ ہر انورٹر اور بیٹری کا سیریل نمبر محفوظ کرتا ہے؟"
+  },
+  {
+   "id": "u307",
+   "tag": "p",
+   "en": "Yes. Save the serial number when the unit comes in on the GRN, and the same serial is picked when you sell it. Panels, inverters and batteries can be traced from the supplier to the customer at any time.",
+   "ur": "جی ہاں۔ یونٹ جی آر این پر آتے وقت سیریل نمبر محفوظ کریں، اور بیچتے وقت وہی سیریل منتخب ہوتا ہے۔ پینل، انورٹر اور بیٹریوں کا کسی بھی وقت سپلائر سے گاہک تک سراغ لگایا جا سکتا ہے۔"
+  },
+  {
+   "id": "u308",
+   "tag": "summary",
+   "en": "How does warranty lookup work?",
+   "ur": "وارنٹی چیک کیسے کام کرتا ہے؟"
+  },
+  {
+   "id": "u309",
+   "tag": "p",
+   "en": "Type or scan the serial number of a sold unit. You see when it was sold, the bill number, the customer and the warranty. This helps you handle claims years after the sale.",
+   "ur": "بیچے گئے یونٹ کا سیریل نمبر لکھیں یا اسکین کریں۔ آپ دیکھتے ہیں کہ وہ کب بکا، بل نمبر، گاہک اور وارنٹی۔ اس سے آپ سیل کے سالوں بعد بھی کلیم نمٹا سکتے ہیں۔"
+  },
+  {
+   "id": "u310",
+   "tag": "summary",
+   "en": "Can I sell solar systems on qist?",
+   "ur": "کیا میں سولر سسٹم قسطوں پر بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u311",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. Set the advance, the markup and the number of months. The plan shows every monthly due, and markup income is kept apart until it is earned.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ ایڈوانس، مارک اپ اور مہینوں کی تعداد سیٹ کریں۔ پلان ہر ماہانہ قسط دکھاتا ہے، اور مارک اپ کی آمدنی کمائی ہونے تک الگ رکھی جاتی ہے۔"
+  },
+  {
+   "id": "u312",
+   "tag": "summary",
+   "en": "Can I make a quotation for a full solar system?",
+   "ur": "کیا میں پورے سولر سسٹم کی کوٹیشن بنا سکتا ہوں؟"
+  },
+  {
+   "id": "u313",
+   "tag": "p",
+   "en": "Yes. Add the panels, inverter, battery, wire and structure to a quotation, print it on A4 or send it on WhatsApp. When the customer agrees, convert the quotation to a sale in one tap.",
+   "ur": "جی ہاں۔ پینل، انورٹر، بیٹری، تار اور اسٹرکچر کوٹیشن میں شامل کریں، A4 پر پرنٹ کریں یا واٹس ایپ پر بھیجیں۔ گاہک مان جائے تو کوٹیشن کو ایک ٹیپ میں سیل میں بدل دیں۔"
+  },
+  {
+   "id": "u314",
+   "tag": "summary",
+   "en": "Can I sell wire by the meter?",
+   "ur": "کیا میں تار میٹر کے حساب سے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u315",
+   "tag": "p",
+   "en": "Yes. Set the unit as meter for DC and AC wire, and sell any length on the bill. Structures can be sold by the set and small parts by the piece, all on the same bill.",
+   "ur": "جی ہاں۔ ڈی سی اور اے سی تار کا یونٹ میٹر رکھیں، اور بل پر کوئی بھی لمبائی بیچیں۔ اسٹرکچر سیٹ کے حساب سے اور چھوٹے پرزے پیس کے حساب سے بیچے جا سکتے ہیں، سب ایک ہی بل پر۔"
+  },
+  {
+   "id": "u316",
+   "tag": "summary",
+   "en": "Does this solar shop software work during load-shedding?",
+   "ur": "کیا یہ سولر شاپ سافٹ ویئر لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u317",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u318",
+   "tag": "summary",
+   "en": "Can I sell to installers on udhaar?",
+   "ur": "کیا میں انسٹالرز کو ادھار پر بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u319",
+   "tag": "p",
+   "en": "Yes. Open a khata for each installer or regular buyer. Sales on udhaar and part payments go into his khata, and you can send the statement as a PDF or on WhatsApp at any time.",
+   "ur": "جی ہاں۔ ہر انسٹالر یا مستقل خریدار کا کھاتہ کھولیں۔ ادھار کی سیل اور جزوی ادائیگیاں اس کے کھاتے میں جاتی ہیں، اور آپ کسی بھی وقت اسٹیٹمنٹ PDF میں یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u320",
+   "tag": "summary",
+   "en": "How much does solar shop POS software cost?",
+   "ur": "سولر شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u321",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one solar shop, Pro suits a busy dealer with qist, and Enterprise suits a business with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک سولر شاپ کے لیے، Pro قسطوں والے مصروف ڈیلر کے لیے، اور Enterprise دو برانچوں والے کاروبار کے لیے ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u322",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u323",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock and serials. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشن کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ اپنا اسٹاک اور سیریل الگ رکھتی ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حدیں آپ کے پلان پر منحصر ہیں۔"
+  },
+  {
+   "id": "u324",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u325",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u326",
+   "tag": "div",
+   "en": "[[a1]]Electronics, Appliances & CCTV[[/a1]] [[a2]]Battery Shop[[/a2]] [[a3]]Electrical & LED Lighting[[/a3]] [[a4]]Hardware & Sanitary[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]الیکٹرونکس، ہوم اپلائنسز اور CCTV[[/a1]] [[a2]]بیٹری شاپ[[/a2]] [[a3]]الیکٹریکل اور LED لائٹس[[/a3]] [[a4]]ہارڈویئر اور سینیٹری[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u327",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u328",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u329",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u330",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u331",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your solar shop for 7 days",
+   "ur": "UpTrendPos کو اپنی سولر شاپ میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u332",
+   "tag": "p",
+   "en": "Pick your panels, inverters and batteries from the catalog today and make your first quote, or message us and we will set it up with you. Simple solar shop POS software, made for Pakistani solar businesses.",
+   "ur": "آج ہی کیٹلاگ سے اپنے پینل، انورٹر اور بیٹریاں چنیں اور پہلی کوٹیشن بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان سولر شاپ POS سافٹ ویئر، پاکستانی سولر کاروبار کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u333",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u334",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Solar Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "سولر شاپ POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Solar shop POS software for solar businesses in Pakistan: 1,100+ products ready, serial of every panel and inverter, warranty lookup, quotes and qist.",
+   "ur": "سولر شاپ POS سافٹ ویئر: پاکستان کے سولر کاروبار کے لیے 1,100+ پروڈکٹس تیار، ہر پینل اور انورٹر کا سیریل، وارنٹی چیک، کوٹیشن اور قسطیں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "solar shop POS software, solar shop software, solar business software, inverter serial tracking",
+   "ur": "سولر شاپ POS سافٹ ویئر, سولر شاپ سافٹ ویئر, سولر کاروبار سافٹ ویئر, انورٹر سیریل ٹریکنگ"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 1,100+ products ready, Serial on every unit, A4 quotations, Warranty lookup, Solar on qist, Wire by the meter.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد اس کے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 1,100+ پروڈکٹس تیار، ہر یونٹ پر سیریل، A4 کوٹیشن، وارنٹی چیک، سولر قسطوں پر، تار میٹر کے حساب سے۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Solar shop highlights",
+   "ur": "سولر شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Solar shop POS software: Solar shop software product catalog with 1,100+ products: search solar and tick panels, inverters, batteries, wire and structures to add them to the shop",
+   "ur": "سولر شاپ POS سافٹ ویئر: 1,100+ پروڈکٹس والا سولر شاپ سافٹ ویئر کیٹلاگ، جہاں سولر تلاش کر کے پینل، انورٹر، بیٹریاں، تار اور اسٹرکچر ٹک کریں اور دکان میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Warranty lookup by inverter serial number showing sale, invoice and supplier, and a 12-month solar qist plan with paid and due months",
+   "ur": "انورٹر کے سیریل نمبر سے وارنٹی چیک جس میں فروخت، انوائس اور سپلائر نظر آ رہے ہیں، اور 12 ماہ کا سولر قسط پلان ادا شدہ اور باقی مہینوں کے ساتھ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Solar shop software A4 quotation for a 6kW solar system with panels, inverter, battery and wire, and warranty lookup by inverter serial",
+   "ur": "سولر شاپ سافٹ ویئر میں 6kW سولر سسٹم کی A4 کوٹیشن، پینل، انورٹر، بیٹری اور تار کے ساتھ، اور انورٹر سیریل سے وارنٹی چیک"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "Solar shop POS hardware: Windows PC, barcode scanner for serial numbers, receipt printer, owner phone and small Type-C printer",
+   "ur": "سولر شاپ POS ہارڈویئر: ونڈوز کمپیوٹر، سیریل نمبر کے لیے بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a11",
+   "attr": "alt",
+   "en": "How solar shop software works: make a quote, receive stock with serials, cash or qist, warranty check and see profit",
+   "ur": "سولر شاپ سافٹ ویئر کیسے کام کرتا ہے: کوٹیشن بنائیں، سیریل کے ساتھ مال وصول کریں، نقد یا قسط، وارنٹی چیک اور منافع دیکھیں"
+  },
+  {
+   "id": "a12",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
