@@ -58,9 +58,11 @@ c = dict(
     features=('Furniture shop POS software features, in full detail',
               'Here is everything a furniture shop or showroom gets in UpTrendPos. Choose Furniture Shop when you sign up and these tools open ready for you.',
               [('doc', 'g', 'Quotes and bills', ['A4 quotation with your logo', 'Send the quote on WhatsApp', 'Convert a quote to a sale in one tap',
-                                                 'A4 invoice or thermal receipt', 'Bill on WhatsApp as a picture or PDF', 'Returns and bill edits keep the same invoice number']),
+                                                 'A4 invoice or thermal receipt', 'Bill on WhatsApp as a picture or PDF', 'Returns and bill edits keep the same invoice number',
+                                                 'Sales orders: take the order today, deliver the sofa later' + plan('Enterprise')]),
                ('cash', 'b', 'Customers, advances and qist', ['Customer list with phone number', 'Advance payments on the customer ledger', 'Udhaar and payments on the ledger',
-                                                              'Statements as PDF, print or WhatsApp', 'Qist plans with guarantor' + plan('Pro+')]),
+                                                              'Statements as PDF, print or WhatsApp', 'Qist plans with guarantor' + plan('Pro+'),
+                                                              'WhatsApp reminders for installments and udhaar']),
                ('layers', 'y', 'Models and stock', ['Variant generator: model x finish or colour', 'Units for piece, box and carton', 'Categories and brands',
                                                     'Low stock alerts and demand list', 'Damage, sample and stock audit entries', 'Stock value at cost and at sale price']),
                ('bill', 't', 'Billing at the counter', ['Search by model name or code', 'Scan the barcode on boxed items', 'Discount on the bill',
@@ -68,10 +70,11 @@ c = dict(
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Carpenter job orders' + soon()]),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
-                                                          'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
+                                                          'Staff commission rules and report', 'Salesman on each sale' + plan('Enterprise'), 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for showroom pieces' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our furniture shop POS software. '
-              '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="fn_feat_pricing">See what each plan includes</a>'),
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our furniture shop POS software. '
+              '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="fn_feat_pricing">See what each plan includes</a> or '
+              '<a class="utp-link" href="https://uptrendpos.com/pos-software-features/" data-track="fn_feat_all">see all features</a>.'),
     hardware=('Furniture shop POS hardware you need',
               'You do not need costly machines. Our furniture shop POS software works with common devices you can buy in any computer market in Pakistan.',
               ('uptrendpos-furniture-shop-pos-hardware.webp', 'Furniture shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer'),
