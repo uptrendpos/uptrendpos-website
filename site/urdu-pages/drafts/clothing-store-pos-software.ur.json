@@ -1,0 +1,1860 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Clothing & Garments[[/s1]]",
+   "ur": "[[s1]]کپڑے اور گارمنٹس[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Clothing & garment shop",
+   "ur": "کپڑوں اور گارمنٹس کی دکان"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Clothing store POS software for [[s1]]every size and colour.[[/s1]]",
+   "ur": "کپڑوں کی دکان کا POS سافٹ ویئر، [[s1]]ہر سائز اور ہر رنگ کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is clothing store POS software for garment shops in Pakistan. Make every size and colour of an article in one go, print barcode tags, bill fast in the Eid rush and exchange a size on the same bill. 950+ clothing products are already loaded, so you search, tick and add, then set your own price. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں گارمنٹس شاپس کے لیے کپڑوں کی دکان کا POS سافٹ ویئر ہے۔ ایک آرٹیکل کے سارے سائز اور رنگ ایک ساتھ بنائیں، بارکوڈ ٹیگ پرنٹ کریں، عید کے رش میں تیز بل بنائیں اور اسی بل پر سائز بدلیں۔ 950+ کپڑوں کی پروڈکٹس پہلے سے موجود ہیں، بس تلاش کریں، ٹک کریں اور شامل کریں، پھر اپنی قیمت لگائیں۔ انٹرنیٹ چلا جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free clothing shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] کپڑوں کی دکان کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Sizes and colours ready in minutes · Demo in Urdu or English",
+   "ur": "سائز اور رنگ منٹوں میں تیار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "950+ products loaded",
+   "ur": "950+ پروڈکٹس موجود"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Stock for every size and colour",
+   "ur": "ہر سائز اور رنگ کا اسٹاک"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Exchange on the same bill",
+   "ur": "اسی بل پر تبدیلی"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]950+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]950+ پروڈکٹس موجود"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Every size and colour",
+   "ur": "[[s1]][[s2]][[/s1]]ہر سائز اور ہر رنگ"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Variant generator",
+   "ur": "[[s1]][[s2]][[/s1]]ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode tags",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ ٹیگ"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Exchange on the same bill",
+   "ur": "[[s1]][[s2]][[/s1]]اسی بل پر تبدیلی"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Fast Eid billing",
+   "ur": "[[s1]][[s2]][[/s1]]عید پر تیز بلنگ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Sizes and tags[[/a1]]",
+   "ur": "[[a1]]سائز اور ٹیگ[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u27",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "h2",
+   "en": "Common problems clothing shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر کپڑوں کی دکان کے مالکان کے عام مسائل"
+  },
+  {
+   "id": "u29",
+   "tag": "p",
+   "en": "A garment shop sells one design in many sizes and colours, and most of the year's sales come in a few busy weeks. A register cannot keep up. Good clothing store POS software fixes these problems first.",
+   "ur": "گارمنٹس شاپ ایک ہی ڈیزائن کئی سائز اور رنگوں میں بیچتی ہے، اور سال کی زیادہ تر سیل چند مصروف ہفتوں میں ہوتی ہے۔ رجسٹر اس کا ساتھ نہیں دے سکتا۔ اچھا کپڑوں کی دکان کا POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u30",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u31",
+   "tag": "h3",
+   "en": "Which sizes are left?",
+   "ur": "کون سے سائز باقی ہیں؟"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Stock is counted by design, not by size. A customer asks for a medium and nobody knows if one is left.",
+   "ur": "اسٹاک ڈیزائن کے حساب سے گنا جاتا ہے، سائز کے حساب سے نہیں۔ گاہک میڈیم مانگتا ہے اور کسی کو پتا نہیں کہ کوئی بچا ہے یا نہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "p",
+   "en": "Every size and colour is its own item with its own stock, so you see the medium in seconds.",
+   "ur": "ہر سائز اور رنگ ایک الگ آئٹم ہے جس کا اپنا اسٹاک ہے، اس لیے آپ سیکنڈوں میں میڈیم دیکھ لیتے ہیں۔"
+  },
+  {
+   "id": "u34",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u35",
+   "tag": "h3",
+   "en": "Typing the same design 12 times",
+   "ur": "ایک ہی ڈیزائن 12 بار لکھنا"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "One lawn design in 3 colours and 4 sizes means 12 entries. New stock takes days to enter.",
+   "ur": "لان کا ایک ڈیزائن 3 رنگوں اور 4 سائز میں ہو تو 12 اندراج بنتے ہیں۔ نیا مال درج کرنے میں کئی دن لگ جاتے ہیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "The variant generator makes all 12 items in one go, each with its own code and stock.",
+   "ur": "ویریئنٹ جنریٹر سارے 12 آئٹم ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا کوڈ اور اسٹاک۔"
+  },
+  {
+   "id": "u38",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u39",
+   "tag": "h3",
+   "en": "Price written by hand",
+   "ur": "قیمت ہاتھ سے لکھی ہوئی"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Prices are written on paper tags, and staff can change them at the counter.",
+   "ur": "قیمتیں کاغذ کے ٹیگ پر لکھی جاتی ہیں، اور عملہ کاؤنٹر پر انہیں بدل سکتا ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "Print barcode tags with the size and price. The counter scans the tag, so the price is always right. [[e1]]Pro+[[/e1]]",
+   "ur": "سائز اور قیمت کے ساتھ بارکوڈ ٹیگ پرنٹ کریں۔ کاؤنٹر پر ٹیگ اسکین ہوتا ہے، اس لیے قیمت ہمیشہ درست رہتی ہے۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u42",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u43",
+   "tag": "h3",
+   "en": "Exchanges spoil the stock count",
+   "ur": "تبدیلی سے اسٹاک کی گنتی خراب"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "A customer swaps a medium for a large, a new bill is made by hand, and the stock goes wrong.",
+   "ur": "گاہک میڈیم کے بدلے لارج لیتا ہے، ہاتھ سے نیا بل بنتا ہے، اور اسٹاک غلط ہو جاتا ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "p",
+   "en": "Edit the bill or take the item back. The bill number stays the same and the stock of both sizes is fixed.",
+   "ur": "بل ایڈٹ کریں یا آئٹم واپس لیں۔ بل نمبر وہی رہتا ہے اور دونوں سائز کا اسٹاک ٹھیک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u46",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u47",
+   "tag": "h3",
+   "en": "Long queues in the Eid rush",
+   "ur": "عید کے رش میں لمبی قطاریں"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Before Eid and the wedding season, customers wait while the cashier writes every bill.",
+   "ur": "عید اور شادیوں کے سیزن سے پہلے گاہک انتظار کرتے ہیں جبکہ کیشیئر ہر بل ہاتھ سے لکھتا ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Scan and bill in seconds, hold a bill for a customer who is still choosing, and add more counters.",
+   "ur": "سیکنڈوں میں اسکین کر کے بل بنائیں، جو گاہک ابھی پسند کر رہا ہے اس کا بل ہولڈ کریں، اور مزید کاؤنٹر لگائیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u51",
+   "tag": "h3",
+   "en": "Cash short after a busy day",
+   "ur": "مصروف دن کے بعد کیش کم"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Many salesmen, one drawer. At night the cash does not match and nobody knows why.",
+   "ur": "کئی سیلزمین، ایک دراز۔ رات کو کیش پورا نہیں ہوتا اور کسی کو وجہ معلوم نہیں ہوتی۔"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "Staff logins and cash sessions per shift show who sold what and who took cash.",
+   "ur": "عملے کے الگ لاگ اِن اور ہر شفٹ کا کیش سیشن دکھاتا ہے کہ کس نے کیا بیچا اور کس نے کیش لیا۔"
+  },
+  {
+   "id": "u54",
+   "tag": "span",
+   "en": "Made for garment shops",
+   "ur": "گارمنٹس شاپس کے لیے بنایا گیا"
+  },
+  {
+   "id": "u55",
+   "tag": "h2",
+   "en": "Sizes, colours and tags in one clothing store POS software",
+   "ur": "سائز، رنگ اور ٹیگ ایک ہی کپڑوں کی دکان کے POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u56",
+   "tag": "p",
+   "en": "Most billing apps treat a lawn suit like a packet of biscuits. A garment has a design, sizes, colours and a tag. UpTrendPos keeps all of them on every sale.",
+   "ur": "زیادہ تر بلنگ ایپس لان کے سوٹ کو بسکٹ کے پیکٹ کی طرح سمجھتی ہیں۔ کپڑے کا ڈیزائن، سائز، رنگ اور ٹیگ ہوتا ہے۔ UpTrendPos ہر سیل پر یہ سب محفوظ رکھتا ہے۔"
+  },
+  {
+   "id": "u58",
+   "tag": "h3",
+   "en": "Every size and colour, made in one go",
+   "ur": "ہر سائز اور رنگ، ایک ساتھ تیار"
+  },
+  {
+   "id": "u59",
+   "tag": "p",
+   "en": "Type the article once, pick its colours and sizes, and the variant generator makes every item for you. Each size and colour gets its own code, stock and price. 950+ clothing products are already loaded: search, tick, add and set your own price. New designs every season? Add your own in seconds.",
+   "ur": "آرٹیکل ایک بار لکھیں، اس کے رنگ اور سائز چنیں، اور ویریئنٹ جنریٹر ہر آئٹم خود بنا دیتا ہے۔ ہر سائز اور رنگ کو اپنا کوڈ، اسٹاک اور قیمت ملتی ہے۔ 950+ کپڑوں کی پروڈکٹس پہلے سے موجود ہیں: تلاش کریں، ٹک کریں، شامل کریں اور اپنی قیمت لگائیں۔ ہر سیزن نئے ڈیزائن؟ اپنے ڈیزائن سیکنڈوں میں شامل کریں۔"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Colour x size items made in one go",
+   "ur": "رنگ اور سائز والے آئٹم ایک ساتھ تیار"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Own stock and price for each size and colour",
+   "ur": "ہر سائز اور رنگ کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Article or design number as the product code",
+   "ur": "آرٹیکل یا ڈیزائن نمبر بطور پروڈکٹ کوڈ"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Categories and brands for ladies, gents and kids",
+   "ur": "لیڈیز، جینٹس اور بچوں کے لیے کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "Barcode tags and easy exchanges",
+   "ur": "بارکوڈ ٹیگ اور آسان تبدیلی"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Print a tag for every piece with its barcode, size, colour and price. At the counter, scan the tag and the right size goes on the bill. When a customer wants another size, edit the bill: the old size goes back to stock, the new size goes out, and the bill number stays the same.",
+   "ur": "ہر پیس کا ٹیگ پرنٹ کریں جس پر بارکوڈ، سائز، رنگ اور قیمت ہو۔ کاؤنٹر پر ٹیگ اسکین کریں اور صحیح سائز بل پر آ جاتا ہے۔ جب گاہک دوسرا سائز چاہے تو بل ایڈٹ کریں: پرانا سائز اسٹاک میں واپس جاتا ہے، نیا سائز نکلتا ہے، اور بل نمبر وہی رہتا ہے۔"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Barcode tags with size and price [[e1]]Pro+[[/e1]]",
+   "ur": "سائز اور قیمت والے بارکوڈ ٹیگ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Scan the tag with a scanner or the phone camera",
+   "ur": "ٹیگ اسکینر یا فون کیمرے سے اسکین کریں"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Exchange or return on the same bill number",
+   "ur": "اسی بل نمبر پر تبدیلی یا واپسی"
+  },
+  {
+   "id": "u70",
+   "tag": "li",
+   "en": "Bill on WhatsApp or thermal receipt",
+   "ur": "واٹس ایپ پر بل یا تھرمل رسید"
+  },
+  {
+   "id": "u71",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u72",
+   "tag": "h2",
+   "en": "What you can do with our clothing store POS software",
+   "ur": "ہمارے کپڑوں کی دکان کے POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u73",
+   "tag": "p",
+   "en": "UpTrendPos is complete clothing store POS software for Pakistani garment shops. Sizes, tags, billing, exchanges and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی گارمنٹس شاپس کے لیے کپڑوں کی دکان کا مکمل POS سافٹ ویئر ہے۔ سائز، ٹیگ، بلنگ، تبدیلی اور حسابات سب ایک ساتھ کام کرتے ہیں۔"
+  },
+  {
+   "id": "u74",
+   "tag": "h3",
+   "en": "Add stock fast",
+   "ur": "اسٹاک تیزی سے شامل کریں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Colour x size in one go",
+   "ur": "رنگ اور سائز ایک ساتھ"
+  },
+  {
+   "id": "u77",
+   "tag": "li",
+   "en": "No typing the same design",
+   "ur": "ایک ہی ڈیزائن بار بار لکھنے کی ضرورت نہیں"
+  },
+  {
+   "id": "u78",
+   "tag": "h3",
+   "en": "Know every size",
+   "ur": "ہر سائز کی خبر رکھیں"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Stock per size and colour",
+   "ur": "ہر سائز اور رنگ کا اسٹاک"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u81",
+   "tag": "li",
+   "en": "Demand list to reorder",
+   "ur": "دوبارہ منگوانے کے لیے ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u82",
+   "tag": "h3",
+   "en": "Tag every piece",
+   "ur": "ہر پیس پر ٹیگ"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Barcode tags [[e1]]Pro+[[/e1]]",
+   "ur": "بارکوڈ ٹیگ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Size and price on the tag",
+   "ur": "ٹیگ پر سائز اور قیمت"
+  },
+  {
+   "id": "u85",
+   "tag": "li",
+   "en": "Scan at the counter",
+   "ur": "کاؤنٹر پر اسکین کریں"
+  },
+  {
+   "id": "u86",
+   "tag": "h3",
+   "en": "Exchange without mess",
+   "ur": "بغیر الجھن کے تبدیلی"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Edit the bill",
+   "ur": "بل ایڈٹ کریں"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Same bill number",
+   "ur": "وہی بل نمبر"
+  },
+  {
+   "id": "u89",
+   "tag": "li",
+   "en": "Stock fixed on its own",
+   "ur": "اسٹاک خود ٹھیک ہو جاتا ہے"
+  },
+  {
+   "id": "u90",
+   "tag": "h3",
+   "en": "Control your staff",
+   "ur": "اپنے عملے پر کنٹرول"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Own login for each salesman",
+   "ur": "ہر سیلزمین کا اپنا لاگ اِن"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Cash session per shift",
+   "ur": "ہر شفٹ کا کیش سیشن"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Staff commission [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کا کمیشن [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u94",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u97",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u98",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u99",
+   "tag": "h2",
+   "en": "Clothing store POS software features, in full detail",
+   "ur": "کپڑوں کی دکان کے POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u100",
+   "tag": "p",
+   "en": "Here is everything a clothing or garment shop gets in UpTrendPos. Choose Clothing and Garments when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو کپڑوں یا گارمنٹس کی دکان کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت کپڑے اور گارمنٹس چنیں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u101",
+   "tag": "h3",
+   "en": "Designs, sizes and colours",
+   "ur": "ڈیزائن، سائز اور رنگ"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Variant generator: colour x size items in one go",
+   "ur": "ویریئنٹ جنریٹر: رنگ اور سائز والے آئٹم ایک ساتھ"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Own stock and price for each size and colour",
+   "ur": "ہر سائز اور رنگ کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Article or design number as the product code",
+   "ur": "آرٹیکل یا ڈیزائن نمبر بطور پروڈکٹ کوڈ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Unstitched cloth sold by the meter",
+   "ur": "ان سلا کپڑا میٹر کے حساب سے"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u108",
+   "tag": "h3",
+   "en": "Tags and barcodes",
+   "ur": "ٹیگ اور بارکوڈ"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Barcode tags with size, colour and price [[e1]]Pro+[[/e1]]",
+   "ur": "سائز، رنگ اور قیمت والے بارکوڈ ٹیگ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Scan tags with a USB scanner",
+   "ur": "USB اسکینر سے ٹیگ اسکین کریں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Or scan with the phone camera",
+   "ur": "یا فون کیمرے سے اسکین کریں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Use the barcode already on branded stock",
+   "ur": "برانڈڈ مال پر پہلے سے لگا بارکوڈ استعمال کریں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Reprint tags when prices change [[e1]]Pro+[[/e1]]",
+   "ur": "قیمت بدلنے پر ٹیگ دوبارہ پرنٹ کریں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Scan or search by article, colour or size",
+   "ur": "آرٹیکل، رنگ یا سائز سے اسکین یا تلاش کریں"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u122",
+   "tag": "h3",
+   "en": "Returns and exchanges",
+   "ur": "واپسی اور تبدیلی"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Edit a bill to swap a size or colour",
+   "ur": "سائز یا رنگ بدلنے کے لیے بل ایڈٹ کریں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Return an item to stock",
+   "ur": "آئٹم اسٹاک میں واپس کریں"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "The bill number stays the same",
+   "ur": "بل نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Return history with every change",
+   "ur": "ہر تبدیلی کے ساتھ واپسی کی ہسٹری"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Season sale offers: % off, buy 2 get 1 [[e1]]Coming soon[[/e1]]",
+   "ur": "سیزن سیل آفرز: % رعایت، 2 خریدیں 1 مفت [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Udhaar khata for regular buyers",
+   "ur": "مستقل گاہکوں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Purchase history of each customer",
+   "ur": "ہر گاہک کی خریداری کی ہسٹری"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Loyalty points for regular buyers [[e1]]Coming soon[[/e1]]",
+   "ur": "مستقل گاہکوں کے لیے لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u134",
+   "tag": "h3",
+   "en": "Staff, cash and branches",
+   "ur": "عملہ، کیش اور برانچیں"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Own login and access for each salesman",
+   "ur": "ہر سیلزمین کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "More branches, each with its own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Stock transfer between branches [[e1]]Coming soon[[/e1]]",
+   "ur": "برانچوں کے درمیان اسٹاک ٹرانسفر [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u142",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our clothing store POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے آئٹم ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے کپڑوں کی دکان کے POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u143",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u144",
+   "tag": "h2",
+   "en": "Clothing store POS hardware you need",
+   "ur": "کپڑوں کی دکان کے POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "You do not need costly machines. Our clothing store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا کپڑوں کی دکان کا POS سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "For the main counter in a busy garment shop with many bills.",
+   "ur": "زیادہ بلوں والی مصروف گارمنٹس شاپ کے مین کاؤنٹر کے لیے۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل دیکھ سکے۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "Scans the tag on every piece, so the right size and price go on the bill.",
+   "ur": "ہر پیس کا ٹیگ اسکین کرتا ہے، تاکہ صحیح سائز اور قیمت بل پر آئے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Prints tags with the barcode, size and price. [[e1]]Pro+[[/e1]]",
+   "ur": "بارکوڈ، سائز اور قیمت والے ٹیگ پرنٹ کرتا ہے۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u159",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u160",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Our clothing store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا کپڑوں کی دکان کا POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u162",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "For a small shop or a stall",
+   "ur": "چھوٹی دکان یا اسٹال کے لیے"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Scan tags with the phone camera",
+   "ur": "فون کیمرے سے ٹیگ اسکین کریں"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Bills on WhatsApp as a picture or PDF",
+   "ur": "بل واٹس ایپ پر تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u167",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u168",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u169",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u173",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "p",
+   "en": "For garment shops with staff and the Eid rush",
+   "ur": "عملے والی گارمنٹس شاپس اور عید کے رش کے لیے"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and tag printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور ٹیگ پرنٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u178",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "h2",
+   "en": "How clothing store POS software works, from new stock to profit",
+   "ur": "کپڑوں کی دکان کا POS سافٹ ویئر کیسے کام کرتا ہے، نئے مال سے منافع تک"
+  },
+  {
+   "id": "u180",
+   "tag": "p",
+   "en": "This is the full cycle of a garment shop in UpTrendPos clothing store POS software. Each step feeds the next: when you sell or swap a size, the stock of that exact size and your accounts change on their own.",
+   "ur": "یہ UpTrendPos کے کپڑوں کی دکان کے POS سافٹ ویئر میں گارمنٹس شاپ کا پورا چکر ہے۔ ہر قدم اگلے سے جڑا ہے: جب آپ کوئی سائز بیچتے یا بدلتے ہیں تو اسی سائز کا اسٹاک اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Make the items[[/s1]][[s2]]Type the article once, pick its colours and sizes, and create every item in one go.[[/s2]]",
+   "ur": "[[s1]]آئٹم بنائیں[[/s1]][[s2]]آرٹیکل ایک بار لکھیں، اس کے رنگ اور سائز چنیں، اور ہر آئٹم ایک ساتھ بنائیں۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier with the quantity of each size and colour.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے آنے والے مال کا جی آر این ہر سائز اور رنگ کی تعداد کے ساتھ محفوظ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Print tags[[/s1]][[s2]]Print a barcode tag with the size and price for every piece.[[/s2]]",
+   "ur": "[[s1]]ٹیگ پرنٹ کریں[[/s1]][[s2]]ہر پیس کے لیے سائز اور قیمت والا بارکوڈ ٹیگ پرنٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Sell and exchange[[/s1]][[s2]]Scan the tag to bill. If the size is wrong, edit the bill and keep the same bill number.[[/s2]]",
+   "ur": "[[s1]]بیچیں اور بدلیں[[/s1]][[s2]]بل کے لیے ٹیگ اسکین کریں۔ سائز غلط ہو تو بل ایڈٹ کریں اور بل نمبر وہی رکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u187",
+   "tag": "h2",
+   "en": "Keep your clothing shop billing in the Eid rush and load-shedding",
+   "ur": "عید کے رش اور لوڈشیڈنگ میں بھی اپنی کپڑوں کی دکان کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u188",
+   "tag": "p",
+   "en": "The busiest night of the year is often the night the light goes. Our clothing store POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "سال کی سب سے مصروف رات اکثر وہی ہوتی ہے جب بجلی چلی جاتی ہے۔ ہمارا کپڑوں کی دکان کا POS سافٹ ویئر آف لائن کو پہلے رکھ کر بنایا گیا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u193",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u194",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your clothing shop",
+   "ur": "آپ کی کپڑوں کی دکان کے لیے UpTrendPos کے اہم فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Garment stock is many small pieces of many sizes. This is what shop owners get from clothing store POS software made for the way they sell.",
+   "ur": "گارمنٹس کا اسٹاک بہت سے سائز کے بہت سے چھوٹے پیس ہوتا ہے۔ یہ وہ فائدے ہیں جو دکان مالکان کو اس کپڑوں کی دکان کے POS سافٹ ویئر سے ملتے ہیں جو ان کے بیچنے کے طریقے کے مطابق بنا ہے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]No lost sales on sizes[[/s1]][[s2]]You see in seconds if a size or colour is in stock, here or in another branch.[[/s2]]",
+   "ur": "[[s1]]سائز کی وجہ سے کوئی سیل ضائع نہیں[[/s1]][[s2]]سیکنڈوں میں دیکھیں کہ کوئی سائز یا رنگ اسٹاک میں ہے یا نہیں، یہاں یا کسی دوسری برانچ میں۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]New stock in minutes[[/s1]][[s2]]The variant generator makes every size and colour of a design at once.[[/s2]]",
+   "ur": "[[s1]]نیا مال منٹوں میں[[/s1]][[s2]]ویریئنٹ جنریٹر ایک ڈیزائن کے سارے سائز اور رنگ ایک ساتھ بنا دیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Right price every time[[/s1]][[s2]]The tag carries the price, so the counter cannot get it wrong.[[/s2]]",
+   "ur": "[[s1]]ہر بار درست قیمت[[/s1]][[s2]]قیمت ٹیگ پر ہوتی ہے، اس لیے کاؤنٹر پر غلطی نہیں ہو سکتی۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Clean exchanges[[/s1]][[s2]]Swaps stay on the same bill, so stock and cash stay right.[[/s2]]",
+   "ur": "[[s1]]صاف ستھری تبدیلی[[/s1]][[s2]]تبدیلی اسی بل پر رہتی ہے، اس لیے اسٹاک اور کیش درست رہتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Faster Eid queues[[/s1]][[s2]]Scan, hold and bill fast, and add counters when it gets busy.[[/s2]]",
+   "ur": "[[s1]]عید پر تیز قطاریں[[/s1]][[s2]]اسکین کریں، ہولڈ کریں اور تیزی سے بل بنائیں، اور رش ہو تو کاؤنٹر بڑھائیں۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u203",
+   "tag": "h2",
+   "en": "Reports a clothing shop owner checks every day",
+   "ur": "وہ رپورٹس جو کپڑوں کی دکان کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u204",
+   "tag": "p",
+   "en": "Our clothing store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا کپڑوں کی دکان کا POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Pieces sold, discounts, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]بکے ہوئے پیس، ڈسکاؤنٹ، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Stock by size and colour[[/s1]][[s2]]What is in stock for each size and colour, and what is running low.[[/s2]]",
+   "ur": "[[s1]]سائز اور رنگ کے حساب سے اسٹاک[[/s1]][[s2]]ہر سائز اور رنگ کا کتنا اسٹاک ہے، اور کیا کم ہو رہا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Demand list[[/s1]][[s2]]The sizes and designs to reorder before the season starts.[[/s2]]",
+   "ur": "[[s1]]ڈیمانڈ لسٹ[[/s1]][[s2]]وہ سائز اور ڈیزائن جو سیزن شروع ہونے سے پہلے دوبارہ منگوانے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Return history",
+   "ur": "واپسی کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Cashier records",
+   "ur": "کیشیئر کا ریکارڈ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u220",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u221",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "Many staff handle cash and stock in a garment shop. Big shops in malls and chains may also need FBR invoices. Our clothing store POS software handles both.",
+   "ur": "گارمنٹس شاپ میں بہت سا عملہ کیش اور اسٹاک سنبھالتا ہے۔ مالز اور چینز کی بڑی دکانوں کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا کپڑوں کی دکان کا POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u223",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Every return and exchange is recorded",
+   "ur": "ہر واپسی اور تبدیلی ریکارڈ ہوتی ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u229",
+   "tag": "h3",
+   "en": "FBR-ready bills for mall shops and chains",
+   "ur": "مال کی دکانوں اور چینز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u235",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u236",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u237",
+   "tag": "h2",
+   "en": "Clothing store POS software for every kind of garment business",
+   "ur": "ہر طرح کے گارمنٹس کاروبار کے لیے کپڑوں کی دکان کا POS سافٹ ویئر"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "From a small kids wear shop to a chain of outlets, UpTrendPos clothing store POS software fits the way you sell.",
+   "ur": "بچوں کے کپڑوں کی چھوٹی دکان سے لے کر آؤٹ لیٹس کی چین تک، UpTrendPos کا کپڑوں کی دکان کا POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u239",
+   "tag": "h3",
+   "en": "Ladies suits and lawn shop",
+   "ur": "لیڈیز سوٹ اور لان شاپ"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Lawn, khaddar and party wear in every colour, with stitched and unstitched stock.",
+   "ur": "ہر رنگ میں لان، کھدر اور پارٹی وئیر، سلے اور ان سلے اسٹاک کے ساتھ۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Men's wear and kurta shop",
+   "ur": "مردانہ کپڑے اور کرتا شاپ"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Kurtas, shalwar kameez, waistcoats and shirts in every size.",
+   "ur": "ہر سائز میں کرتے، شلوار قمیض، واسکٹ اور شرٹس۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Kids wear shop",
+   "ur": "بچوں کے کپڑوں کی دکان"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Frocks, suits and school wear by age size, with fast tags.",
+   "ur": "عمر کے سائز کے حساب سے فراک، سوٹ اور اسکول یونیفارم، تیز ٹیگ کے ساتھ۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Boutique with ready stock",
+   "ur": "ریڈی اسٹاک والا بوتیک"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Ready-made designs with tags and udhaar for regular buyers.",
+   "ur": "ٹیگ کے ساتھ ریڈی میڈ ڈیزائن اور مستقل گاہکوں کے لیے ادھار۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Mall outlet",
+   "ur": "مال آؤٹ لیٹ"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Many counters, cash sessions per shift and FBR bills where needed.",
+   "ur": "کئی کاؤنٹر، ہر شفٹ کا کیش سیشن اور جہاں ضرورت ہو FBR بل۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Garments chain",
+   "ur": "گارمنٹس چین"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u251",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u252",
+   "tag": "h2",
+   "en": "Which plan fits your clothing shop?",
+   "ur": "آپ کی کپڑوں کی دکان کے لیے کون سا پلان مناسب ہے؟"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Every plan includes the variant generator, stock for every size and colour, and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ویریئنٹ جنریٹر، ہر سائز اور رنگ کا اسٹاک، اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u255",
+   "tag": "h3",
+   "en": "One clothing shop",
+   "ur": "کپڑوں کی ایک دکان"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Sizes and colours, billing, exchanges, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ سائز اور رنگ، بلنگ، تبدیلی، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "A busy garment shop",
+   "ur": "مصروف گارمنٹس شاپ"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds barcode tags, FBR invoices, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ اس میں بارکوڈ ٹیگ، FBR انوائس، منافع کی رپورٹس اور آڈٹ ٹریل شامل ہیں۔"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u261",
+   "tag": "h3",
+   "en": "A garments chain",
+   "ur": "گارمنٹس چین"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u264",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u265",
+   "tag": "h2",
+   "en": "Clothing store POS software questions",
+   "ur": "کپڑوں کی دکان کے POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u266",
+   "tag": "summary",
+   "en": "Which is the best clothing store POS software in Pakistan?",
+   "ur": "پاکستان میں کپڑوں کی دکان کا بہترین POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "The best clothing store POS software is the one built for sizes and colours, not groceries. Check five things: stock per size and colour, quick item setup, barcode tags, easy exchanges and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "کپڑوں کی دکان کا بہترین POS سافٹ ویئر وہ ہے جو سائز اور رنگ کے لیے بنا ہو، کریانے کے لیے نہیں۔ پانچ چیزیں دیکھیں: ہر سائز اور رنگ کا اسٹاک، آئٹم جلدی بنانا، بارکوڈ ٹیگ، آسان تبدیلی اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Can I keep stock for every size and colour?",
+   "ur": "کیا میں ہر سائز اور رنگ کا اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Yes. Each size and colour of a design is its own item with its own stock and price. When you sell a medium in teal, only that item goes down, so you always know which sizes are left.",
+   "ur": "جی ہاں۔ ایک ڈیزائن کا ہر سائز اور رنگ الگ آئٹم ہے جس کا اپنا اسٹاک اور قیمت ہے۔ جب آپ فیروزی رنگ میں میڈیم بیچتے ہیں تو صرف وہی آئٹم کم ہوتا ہے، اس لیے آپ کو ہمیشہ پتا رہتا ہے کہ کون سے سائز باقی ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Do I have to type every size of a design myself?",
+   "ur": "کیا مجھے ایک ڈیزائن کا ہر سائز خود لکھنا پڑے گا؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "No. Type the article once, pick its colours and sizes, and the variant generator makes every item in one go. A design in 3 colours and 4 sizes becomes 12 items in a minute.",
+   "ur": "نہیں۔ آرٹیکل ایک بار لکھیں، اس کے رنگ اور سائز چنیں، اور ویریئنٹ جنریٹر ہر آئٹم ایک ساتھ بنا دیتا ہے۔ 3 رنگوں اور 4 سائز والا ڈیزائن ایک منٹ میں 12 آئٹم بن جاتا ہے۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Does it come with a ready product list?",
+   "ur": "کیا اس کے ساتھ تیار پروڈکٹ لسٹ ملتی ہے؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. 950+ clothing products are already loaded. Search, tick the ones you sell, add them and set your own stock and price. Clothing changes every season, so add your own new designs too; the variant generator makes every size and colour in one go. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "جی ہاں۔ 950+ کپڑوں کی پروڈکٹس پہلے سے موجود ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں، شامل کریں اور اپنا اسٹاک اور قیمت لگائیں۔ کپڑے ہر سیزن بدلتے ہیں، اس لیے اپنے نئے ڈیزائن بھی شامل کریں؛ ویریئنٹ جنریٹر ہر سائز اور رنگ ایک ساتھ بنا دیتا ہے۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے پورے کیٹلاگ سے بھی کوئی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Can I print barcode tags with the size and price?",
+   "ur": "کیا میں سائز اور قیمت والے بارکوڈ ٹیگ پرنٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. Print a tag for each piece with its barcode, size, colour and price. On every plan you can scan barcodes that are already on branded stock.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان پر۔ ہر پیس کا ٹیگ پرنٹ کریں جس پر بارکوڈ، سائز، رنگ اور قیمت ہو۔ ہر پلان پر آپ برانڈڈ مال پر پہلے سے لگے بارکوڈ اسکین کر سکتے ہیں۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "How do exchanges work in this garments shop software?",
+   "ur": "اس گارمنٹس شاپ سافٹ ویئر میں تبدیلی کیسے ہوتی ہے؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Open the bill and swap the item for another size or colour, or take it back. The old piece goes back to stock, the new one goes out, and the bill number stays the same, so your records stay clean.",
+   "ur": "بل کھولیں اور آئٹم کو دوسرے سائز یا رنگ سے بدلیں، یا واپس لے لیں۔ پرانا پیس اسٹاک میں واپس جاتا ہے، نیا نکلتا ہے، اور بل نمبر وہی رہتا ہے، اس لیے آپ کا ریکارڈ صاف رہتا ہے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can it handle the Eid rush?",
+   "ur": "کیا یہ عید کا رش سنبھال سکتا ہے؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. Scan tags to bill in seconds, hold a bill while a customer keeps choosing, and run more than one counter with its own staff login. Billing keeps running even if the internet goes off.",
+   "ur": "جی ہاں۔ ٹیگ اسکین کر کے سیکنڈوں میں بل بنائیں، گاہک پسند کر رہا ہو تو بل ہولڈ کریں، اور ایک سے زیادہ کاؤنٹر چلائیں، ہر ایک کا اپنا اسٹاف لاگ اِن۔ انٹرنیٹ چلا جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Can I give a discount or run a sale?",
+   "ur": "کیا میں ڈسکاؤنٹ دے سکتا ہوں یا سیل لگا سکتا ہوں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes, you can give a discount on any bill today. Season sale offers, such as a percent off or buy 2 get 1 on chosen dates, are coming soon.",
+   "ur": "جی ہاں، آج آپ کسی بھی بل پر ڈسکاؤنٹ دے سکتے ہیں۔ سیزن سیل آفرز، جیسے چنی ہوئی تاریخوں پر فیصد رعایت یا 2 خریدیں 1 مفت، جلد آ رہی ہیں۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Can salesmen get commission?",
+   "ur": "کیا سیلزمین کو کمیشن مل سکتا ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Yes, in every plan. Set commission rules for each salesman and see the commission report. Each salesman also gets their own login, so every bill shows who sold it.",
+   "ur": "جی ہاں، ہر پلان میں۔ ہر سیلزمین کے لیے کمیشن کے اصول بنائیں اور کمیشن رپورٹ دیکھیں۔ ہر سیلزمین کا اپنا لاگ اِن بھی ہوتا ہے، اس لیے ہر بل پر نظر آتا ہے کہ کس نے بیچا۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "I also stitch clothes. Is this the right software?",
+   "ur": "میں کپڑے سلائی بھی کرتا ہوں۔ کیا یہ صحیح سافٹ ویئر ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "This page is for shops that sell ready-made and unstitched clothes. If most of your work is stitching orders with customer sizes, see our [[a1]]tailor shop POS software[[/a1]].",
+   "ur": "یہ صفحہ ان دکانوں کے لیے ہے جو ریڈی میڈ اور ان سلے کپڑے بیچتی ہیں۔ اگر آپ کا زیادہ کام گاہکوں کے ناپ پر سلائی کے آرڈر ہیں تو ہمارا [[a1]]ٹیلر شاپ POS سافٹ ویئر[[/a1]] دیکھیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "How much does clothing store POS software cost?",
+   "ur": "کپڑوں کی دکان کا POS سافٹ ویئر کتنے کا ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one clothing shop, Pro suits a busy shop that needs barcode tags, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic کپڑوں کی ایک دکان کے لیے مناسب ہے، Pro اس مصروف دکان کے لیے جسے بارکوڈ ٹیگ چاہییں، اور Enterprise دو برانچوں والی دکان کے لیے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u288",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u289",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u290",
+   "tag": "div",
+   "en": "[[a1]]Tailoring & Boutique[[/a1]] [[a2]]Shoes & Footwear[[/a2]] [[a3]]Undergarments & Hosiery[[/a3]] [[a4]]Cosmetics & Beauty Store[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]ٹیلر شاپ اور بوتیک[[/a1]] [[a2]]جوتوں کی دکان[[/a2]] [[a3]]انڈر گارمنٹس اور ہوزری[[/a3]] [[a4]]کاسمیٹکس اور بیوٹی اسٹور[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u295",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your clothing shop for 7 days",
+   "ur": "UpTrendPos کو اپنی کپڑوں کی دکان میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Make your first design in every size today and print your first bill, or message us and we will set it up with you. Simple clothing store POS software, made for Pakistani garment shops.",
+   "ur": "آج ہی اپنا پہلا ڈیزائن ہر سائز میں بنائیں اور پہلا بل پرنٹ کریں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان کپڑوں کی دکان کا POS سافٹ ویئر، پاکستانی گارمنٹس شاپس کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u297",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Clothing Store POS Software in Pakistan | UpTrendPos",
+   "ur": "کپڑوں کی دکان کا POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Clothing store POS software for garment shops in Pakistan: 950+ products ready, stock for every size and colour, barcode tags and easy exchanges.",
+   "ur": "پاکستان میں گارمنٹس شاپس کے لیے کپڑوں کی دکان کا POS سافٹ ویئر: 950+ پروڈکٹس تیار، ہر سائز اور رنگ کا اسٹاک، بارکوڈ ٹیگ، آسان تبدیلی، آف لائن بلنگ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "clothing store POS software, garments shop software, garment shop POS, boutique POS software",
+   "ur": "کپڑوں کی دکان کا POS سافٹ ویئر, گارمنٹس شاپ سافٹ ویئر, بوتیک POS سافٹ ویئر, کلاتھ شاپ بلنگ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 950+ products ready, Stock per size and colour, Variant generator, Barcode tags, Exchange on the same bill, Scan and bill fast.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 950+ پروڈکٹس تیار، ہر سائز اور رنگ کا اسٹاک، ویریئنٹ جنریٹر، بارکوڈ ٹیگ، اسی بل پر تبدیلی، اسکین کر کے تیز بلنگ۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Clothing shop highlights",
+   "ur": "کپڑوں کی دکان کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Variant generator in garments shop software: one lawn article in 3 colours and 4 sizes makes 12 items, each with its own stock and barcode",
+   "ur": "گارمنٹس شاپ سافٹ ویئر میں ویریئنٹ جنریٹر: لان کا ایک آرٹیکل 3 رنگوں اور 4 سائز میں 12 آئٹم بناتا ہے، ہر ایک کا اپنا اسٹاک اور بارکوڈ"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Barcode tags with article, colour, size and price, and a size exchange on the same bill number in clothing store POS software",
+   "ur": "کپڑوں کی دکان کے POS سافٹ ویئر میں آرٹیکل، رنگ، سائز اور قیمت والے بارکوڈ ٹیگ، اور اسی بل نمبر پر سائز کی تبدیلی"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Clothing shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "کپڑوں کی دکان کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How garments shop software works: make items, receive stock, print tags, exchange a size and see profit",
+   "ur": "گارمنٹس شاپ سافٹ ویئر کیسے کام کرتا ہے: آئٹم بنائیں، مال وصول کریں، ٹیگ پرنٹ کریں، سائز بدلیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
