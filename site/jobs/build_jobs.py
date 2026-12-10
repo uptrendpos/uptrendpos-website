@@ -144,7 +144,21 @@ page = '''<div class="utp utp-jobs" id="utp-jobs" data-seo-title="Field Marketin
     </div>
   </section>
 
-  <section class="utp-sec utp-alt" aria-labelledby="utp-faq-title">
+  <section class="utp-sec utp-alt" aria-labelledby="utp-dl-title">
+    <div class="utp-wrap">
+      <div class="utp-head">
+        <span class="utp-eyebrow">Job banners</span>
+        <h2 id="utp-dl-title">Download and share the job banners</h2>
+        <p>Save the banners to read them later, share them on WhatsApp or print them. The front shows the job and the commission. The back shows the rules.</p>
+      </div>
+      <div class="utp-fgrid c2">
+        <article class="utp-fcard"><a href="%(dl)s/uptrendpos-field-marketing-job-front-en.jpg" target="_blank" rel="noopener" data-track="jobs_banner_front_view"><img src="https://uptrendpos.com/wp-content/uploads/uptrendpos-field-marketing-job-front-en.webp" width="1131" height="1600" alt="UpTrendPos field marketing job banner: what you do, commission on every new customer and monthly bonus" loading="lazy" decoding="async"></a><h3>Front: the job and your commission</h3><p>What you do, the commission for every plan, the monthly bonus and how to apply.</p><div class="utp-cta"><a class="utp-btn utp-btn-primary" href="%(dl)s/uptrendpos-field-marketing-job-front-en.jpg" download data-track="jobs_banner_front_download">Download front banner</a></div></article>
+        <article class="utp-fcard"><a href="%(dl)s/uptrendpos-field-marketing-job-rules-en.jpg" target="_blank" rel="noopener" data-track="jobs_banner_rules_view"><img src="https://uptrendpos.com/wp-content/uploads/uptrendpos-field-marketing-job-rules-en.webp" width="1131" height="1600" alt="UpTrendPos field marketing partner rules banner: how you start and 10 simple rules" loading="lazy" decoding="async"></a><h3>Back: the partner rules</h3><p>How you start in four steps and the 10 rules every partner follows.</p><div class="utp-cta"><a class="utp-btn utp-btn-primary" href="%(dl)s/uptrendpos-field-marketing-job-rules-en.jpg" download data-track="jobs_banner_rules_download">Download rules banner</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="utp-sec" aria-labelledby="utp-faq-title">
     <div class="utp-wrap">
       <div class="utp-head">
         <span class="utp-eyebrow">Questions</span>
@@ -170,6 +184,7 @@ page = '''<div class="utp utp-jobs" id="utp-jobs" data-seo-title="Field Marketin
 </div>
 ''' % {
  'wa': WA,
+ 'dl': 'https://uptrendpos.com/wp-content/uploads/utpk/jobs',
  'c1': card('shop', 'b', 'Visit shops', 'Go to grocery stores, pharmacies, clothing, mobile, hardware and other shops in your area.'),
  'c2': card('phone', 'g', 'Show UpTrendPos', 'Show the owner our demo on your phone and explain how it helps with billing, stock and udhaar.'),
  'c3': card('send', 'y', 'Send them to us', 'Send interested owners to our office or our WhatsApp. Our team gives the full demo and closes the deal.'),

@@ -173,8 +173,8 @@ def perk(icon, col, bg, txt):
 
 
 def front():
-    return (f'<div class="top">{logo()}<div class="kick">{sv(STAR, "#13296b", 2.2)}{t("WE ARE HIRING", "ہمیں لوگ چاہییں")}</div>'
-            f'<h1>{t("Field Marketing <b>Partners</b> Wanted", "فیلڈ مارکیٹنگ <b>پارٹنرز</b> چاہییں")}</h1>'
+    return (f'<div class="top">{logo()}<div class="kick">{sv(STAR, "#13296b", 2.2)}{t("WE ARE HIRING", "ہمیں لوگ چاہئیں")}</div>'
+            f'<h1>{t("Field Marketing <b>Partners</b> Wanted", "فیلڈ مارکیٹنگ <b>پارٹنرز</b> چاہئیں")}</h1>'
             f'<div class="sub">{t("Earn a commission on <b>every shop you bring</b> · Free training in Sahiwal", "<b>ہر دکان</b> جو آپ لائیں، اس پر کمیشن کمائیں · ساہیوال میں مفت ٹریننگ")}</div></div>'
             '<div class="main">'
             f'<div class="h2">{t("What you will do", "آپ کیا کریں گے")}</div>'

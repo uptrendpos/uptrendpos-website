@@ -1,0 +1,630 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]Field Marketing Jobs[[/s1]]",
+   "ur": "[[s1]]فیلڈ مارکیٹنگ جابز[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "We are hiring",
+   "ur": "ہمیں لوگ چاہئیں"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "Field Marketing Jobs: [[s1]]Earn on Every Shop[[/s1]] You Bring",
+   "ur": "فیلڈ مارکیٹنگ جابز: [[s1]]ہر دکان پر کمائیں[[/s1]] جو آپ لائیں"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "Visit shops in your city, show them UpTrendPos and send interested owners to us. We train you for free, our team closes the deal, and you earn a commission on every new customer.",
+   "ur": "اپنے شہر کی دکانوں پر جائیں، انہیں UpTrendPos دکھائیں اور دلچسپی رکھنے والے مالکان کو ہمارے پاس بھیجیں۔ ہم آپ کو مفت ٹریننگ دیتے ہیں، ڈیل ہماری ٹیم کرتی ہے، اور ہر نئے گاہک پر آپ کو کمیشن ملتا ہے۔"
+  },
+  {
+   "id": "u5",
+   "tag": "div",
+   "en": "[[a1]]Apply on WhatsApp[[/a1]] [[a2]]Call 0319 2223292[[/a2]]",
+   "ur": "[[a1]]واٹس ایپ پر اپلائی کریں[[/a1]] [[a2]]کال کریں 0319 2223292[[/a2]]"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Job type: [[s1]]Commission, part time or full time[[/s1]]",
+   "ur": "کام کی قسم: [[s1]]کمیشن، پارٹ ٹائم یا فل ٹائم[[/s1]]"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Training: [[s1]]Free, 2 days in Sahiwal[[/s1]]",
+   "ur": "ٹریننگ: [[s1]]مفت، ساہیوال میں 2 دن[[/s1]]"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Work area: [[s1]]Your own city[[/s1]]",
+   "ur": "کام کی جگہ: [[s1]]آپ کا اپنا شہر[[/s1]]"
+  },
+  {
+   "id": "u9",
+   "tag": "span",
+   "en": "The job",
+   "ur": "کام"
+  },
+  {
+   "id": "u10",
+   "tag": "h2",
+   "en": "What you will do",
+   "ur": "آپ کیا کریں گے"
+  },
+  {
+   "id": "u11",
+   "tag": "p",
+   "en": "You do not need to be a computer expert. You need to talk to shop owners. We do the rest.",
+   "ur": "کمپیوٹر کا ماہر ہونا ضروری نہیں۔ بس دکانداروں سے بات کرنی ہے، باقی کام ہم کرتے ہیں۔"
+  },
+  {
+   "id": "u12",
+   "tag": "h3",
+   "en": "Visit shops",
+   "ur": "دکانوں پر جائیں"
+  },
+  {
+   "id": "u13",
+   "tag": "p",
+   "en": "Go to grocery stores, pharmacies, clothing, mobile, hardware and other shops in your area.",
+   "ur": "اپنے علاقے میں کریانہ، فارمیسی، کپڑوں، موبائل، ہارڈویئر اور دوسری دکانوں پر جائیں۔"
+  },
+  {
+   "id": "u14",
+   "tag": "h3",
+   "en": "Show UpTrendPos",
+   "ur": "UpTrendPos دکھائیں"
+  },
+  {
+   "id": "u15",
+   "tag": "p",
+   "en": "Show the owner our demo on your phone and explain how it helps with billing, stock and udhaar.",
+   "ur": "مالک کو اپنے فون پر ہمارا ڈیمو دکھائیں اور بتائیں کہ یہ بلنگ، اسٹاک اور ادھار میں کیسے مدد کرتا ہے۔"
+  },
+  {
+   "id": "u16",
+   "tag": "h3",
+   "en": "Send them to us",
+   "ur": "انہیں ہمارے پاس بھیجیں"
+  },
+  {
+   "id": "u17",
+   "tag": "p",
+   "en": "Send interested owners to our office or our WhatsApp. Our team gives the full demo and closes the deal.",
+   "ur": "دلچسپی رکھنے والے مالکان کو ہمارے دفتر یا واٹس ایپ پر بھیجیں۔ ہماری ٹیم پورا ڈیمو دیتی ہے اور ڈیل کرتی ہے۔"
+  },
+  {
+   "id": "u18",
+   "tag": "span",
+   "en": "Your earning",
+   "ur": "آپ کی کمائی"
+  },
+  {
+   "id": "u19",
+   "tag": "h2",
+   "en": "What you earn on every new customer",
+   "ur": "ہر نئے گاہک پر آپ کی کمائی"
+  },
+  {
+   "id": "u20",
+   "tag": "p",
+   "en": "You get a commission once for every new shop that buys UpTrendPos through you. There is no limit: the more shops you bring, the more you earn.",
+   "ur": "جو بھی نئی دکان آپ کے ذریعے UpTrendPos خریدے، اس پر آپ کو ایک بار کمیشن ملتا ہے۔ کوئی حد نہیں: جتنی زیادہ دکانیں، اتنی زیادہ کمائی۔"
+  },
+  {
+   "id": "u21",
+   "tag": "th",
+   "en": "The customer buys",
+   "ur": "گاہک کیا خریدتا ہے"
+  },
+  {
+   "id": "u22",
+   "tag": "th",
+   "en": "Your commission",
+   "ur": "آپ کا کمیشن"
+  },
+  {
+   "id": "u23",
+   "tag": "th",
+   "en": "Basic plan",
+   "ur": "Basic پلان"
+  },
+  {
+   "id": "u24",
+   "tag": "td",
+   "en": "[[s1]]Rs 2,500[[/s1]]",
+   "ur": "[[s1]]Rs 2,500[[/s1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "th",
+   "en": "Pro plan",
+   "ur": "Pro پلان"
+  },
+  {
+   "id": "u26",
+   "tag": "td",
+   "en": "[[s1]]Rs 4,000[[/s1]]",
+   "ur": "[[s1]]Rs 4,000[[/s1]]"
+  },
+  {
+   "id": "u27",
+   "tag": "th",
+   "en": "Enterprise plan",
+   "ur": "Enterprise پلان"
+  },
+  {
+   "id": "u28",
+   "tag": "td",
+   "en": "[[s1]]Rs 9,500[[/s1]]",
+   "ur": "[[s1]]Rs 9,500[[/s1]]"
+  },
+  {
+   "id": "u29",
+   "tag": "th",
+   "en": "One-time license, Basic",
+   "ur": "ون ٹائم لائسنس، Basic"
+  },
+  {
+   "id": "u30",
+   "tag": "td",
+   "en": "[[s1]]Rs 7,000[[/s1]]",
+   "ur": "[[s1]]Rs 7,000[[/s1]]"
+  },
+  {
+   "id": "u31",
+   "tag": "th",
+   "en": "One-time license, Pro",
+   "ur": "ون ٹائم لائسنس، Pro"
+  },
+  {
+   "id": "u32",
+   "tag": "td",
+   "en": "[[s1]]Rs 10,000[[/s1]]",
+   "ur": "[[s1]]Rs 10,000[[/s1]]"
+  },
+  {
+   "id": "u33",
+   "tag": "th",
+   "en": "One-time license, Enterprise",
+   "ur": "ون ٹائم لائسنس، Enterprise"
+  },
+  {
+   "id": "u34",
+   "tag": "td",
+   "en": "[[s1]]Rs 14,000[[/s1]]",
+   "ur": "[[s1]]Rs 14,000[[/s1]]"
+  },
+  {
+   "id": "u35",
+   "tag": "h3",
+   "en": "Monthly bonus",
+   "ur": "ماہانہ بونس"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Make 5 sales in a month and get Rs 5,000 extra. Make 10 sales and get Rs 12,000 extra.",
+   "ur": "ایک مہینے میں 5 سیلز کریں تو Rs 5,000 اضافی، اور 10 سیلز کریں تو Rs 12,000 اضافی۔"
+  },
+  {
+   "id": "u37",
+   "tag": "h3",
+   "en": "Paid every Saturday",
+   "ur": "ہر ہفتہ کو ادائیگی"
+  },
+  {
+   "id": "u38",
+   "tag": "p",
+   "en": "Your commission comes every Saturday for the customers whose payment reached us that week.",
+   "ur": "جن گاہکوں کی ادائیگی اس ہفتے ہمیں مل گئی، ان کا کمیشن ہر ہفتہ کو ملتا ہے۔"
+  },
+  {
+   "id": "u39",
+   "tag": "h3",
+   "en": "No limit",
+   "ur": "کوئی حد نہیں"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "No target and no cap. Every new shop you bring adds to your earning.",
+   "ur": "نہ کوئی ٹارگٹ، نہ کوئی حد۔ ہر نئی دکان آپ کی کمائی بڑھاتی ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "Free training",
+   "ur": "مفت ٹریننگ"
+  },
+  {
+   "id": "u42",
+   "tag": "h2",
+   "en": "How you start",
+   "ur": "کام کیسے شروع کریں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Four simple steps from your first message to your first commission.",
+   "ur": "پہلے میسج سے پہلے کمیشن تک چار آسان قدم۔"
+  },
+  {
+   "id": "u44",
+   "tag": "h3",
+   "en": "Message us",
+   "ur": "ہمیں میسج کریں"
+  },
+  {
+   "id": "u45",
+   "tag": "p",
+   "en": "Send your name and city on WhatsApp. We call you and tell you the next training date.",
+   "ur": "واٹس ایپ پر اپنا نام اور شہر بھیجیں۔ ہم آپ کو کال کر کے اگلی ٹریننگ کی تاریخ بتائیں گے۔"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "2-day training",
+   "ur": "2 دن کی ٹریننگ"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Free training at our office in Sahiwal. You learn the software and what to say to each type of shop.",
+   "ur": "ساہیوال میں ہمارے دفتر میں مفت ٹریننگ۔ آپ سافٹ ویئر سیکھیں گے اور یہ کہ ہر قسم کی دکان پر کیا بات کرنی ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "h3",
+   "en": "Sign and start",
+   "ur": "دستخط کریں اور شروع کریں"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Give a copy of your CNIC, sign the partner agreement and get your demo account.",
+   "ur": "اپنے شناختی کارڈ کی کاپی دیں، پارٹنر معاہدے پر دستخط کریں اور اپنا ڈیمو اکاؤنٹ لیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Visit and earn",
+   "ur": "دکانوں پر جائیں اور کمائیں"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Visit shops, register your leads on WhatsApp and earn on every shop that buys.",
+   "ur": "دکانوں پر جائیں، اپنی لیڈز واٹس ایپ پر درج کروائیں اور ہر خریدنے والی دکان پر کمائیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "span",
+   "en": "Who can apply",
+   "ur": "کون اپلائی کر سکتا ہے"
+  },
+  {
+   "id": "u53",
+   "tag": "h2",
+   "en": "This job is a good fit for you if",
+   "ur": "یہ کام آپ کے لیے اچھا ہے اگر"
+  },
+  {
+   "id": "u54",
+   "tag": "li",
+   "en": "You already visit shops, for example as a sales rep for medicines, grocery or mobile goods.",
+   "ur": "آپ پہلے ہی دکانوں پر جاتے ہیں، مثلاً ادویات، کریانہ یا موبائل کے سامان کے سیلز ریپ کے طور پر۔"
+  },
+  {
+   "id": "u55",
+   "tag": "li",
+   "en": "You know shop owners in your area, or you like talking to new people.",
+   "ur": "آپ اپنے علاقے کے دکانداروں کو جانتے ہیں، یا نئے لوگوں سے بات کرنا پسند کرتے ہیں۔"
+  },
+  {
+   "id": "u56",
+   "tag": "li",
+   "en": "You have a smartphone with WhatsApp.",
+   "ur": "آپ کے پاس واٹس ایپ والا اسمارٹ فون ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "li",
+   "en": "You are a student, a shopkeeper or anyone who wants extra income in free time.",
+   "ur": "آپ طالب علم، دکاندار یا کوئی بھی ہیں جو فارغ وقت میں اضافی آمدنی چاہتا ہے۔"
+  },
+  {
+   "id": "u58",
+   "tag": "li",
+   "en": "You can come to Sahiwal for the 2-day training.",
+   "ur": "آپ 2 دن کی ٹریننگ کے لیے ساہیوال آ سکتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "span",
+   "en": "Simple rules",
+   "ur": "آسان اصول"
+  },
+  {
+   "id": "u60",
+   "tag": "h2",
+   "en": "Rules for field marketing partners",
+   "ur": "فیلڈ مارکیٹنگ پارٹنرز کے اصول"
+  },
+  {
+   "id": "u61",
+   "tag": "p",
+   "en": "Clear rules keep the work fair for every partner.",
+   "ur": "صاف اصول ہر پارٹنر کے لیے کام کو منصفانہ رکھتے ہیں۔"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Register every lead on WhatsApp before you visit: shop name, owner name, phone number and city. The partner who registers a shop first keeps it for 60 days.",
+   "ur": "دکان پر جانے سے پہلے ہر لیڈ واٹس ایپ پر درج کروائیں: دکان کا نام، مالک کا نام، فون نمبر اور شہر۔ جو پارٹنر کوئی دکان پہلے درج کروائے، وہ دکان 60 دن تک اسی کی رہتی ہے۔"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Commission is paid once for every new customer, after the customer's payment reaches us. There is no commission on later monthly or yearly fees.",
+   "ur": "ہر نئے گاہک پر کمیشن ایک بار ملتا ہے، جب گاہک کی ادائیگی ہمیں مل جائے۔ بعد کی ماہانہ یا سالانہ فیس پر کمیشن نہیں ہوتا۔"
+  },
+  {
+   "id": "u64",
+   "tag": "li",
+   "en": "If a customer pays in installments, your commission is paid in the same parts.",
+   "ur": "اگر گاہک قسطوں میں ادائیگی کرے تو آپ کا کمیشن بھی انہی حصوں میں ملتا ہے۔"
+  },
+  {
+   "id": "u65",
+   "tag": "li",
+   "en": "Commission for a one-time license is paid 30 days after the sale.",
+   "ur": "ون ٹائم لائسنس کا کمیشن سیل کے 30 دن بعد ملتا ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Commission is paid every Saturday to your bank account or mobile wallet.",
+   "ur": "کمیشن ہر ہفتہ کو آپ کے بینک اکاؤنٹ یا موبائل والٹ میں ملتا ہے۔"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "There is no salary, no travel allowance and no target.",
+   "ur": "کوئی تنخواہ، سفری الاؤنس یا ٹارگٹ نہیں۔"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Never take money from a customer. Every payment goes directly to UpTrendPos.",
+   "ur": "گاہک سے کبھی پیسے نہ لیں۔ ہر ادائیگی سیدھی UpTrendPos کو جاتی ہے۔"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Share only our official prices, features and material. Do not promise discounts or features we do not offer.",
+   "ur": "صرف ہماری سرکاری قیمتیں، فیچرز اور مواد شیئر کریں۔ ایسی رعایت یا فیچر کا وعدہ نہ کریں جو ہم نہیں دیتے۔"
+  },
+  {
+   "id": "u70",
+   "tag": "li",
+   "en": "A copy of your CNIC and a signed partner agreement are needed before you start.",
+   "ur": "کام شروع کرنے سے پہلے شناختی کارڈ کی کاپی اور دستخط شدہ پارٹنر معاہدہ ضروری ہے۔"
+  },
+  {
+   "id": "u71",
+   "tag": "li",
+   "en": "UpTrendPos can end the partnership for wrong promises or misconduct. Commission already earned on paid customers is still paid.",
+   "ur": "غلط وعدوں یا بدتمیزی پر UpTrendPos پارٹنرشپ ختم کر سکتا ہے۔ ادائیگی کرنے والے گاہکوں پر کمایا گیا کمیشن پھر بھی ملے گا۔"
+  },
+  {
+   "id": "u72",
+   "tag": "span",
+   "en": "Job banners",
+   "ur": "جاب بینرز"
+  },
+  {
+   "id": "u73",
+   "tag": "h2",
+   "en": "Download and share the job banners",
+   "ur": "جاب بینرز ڈاؤن لوڈ کریں اور شیئر کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "p",
+   "en": "Save the banners to read them later, share them on WhatsApp or print them. The front shows the job and the commission. The back shows the rules.",
+   "ur": "بینرز محفوظ کر لیں تاکہ بعد میں پڑھ سکیں، واٹس ایپ پر شیئر کریں یا پرنٹ کر لیں۔ سامنے والے بینر پر جاب اور کمیشن ہے، پچھلے بینر پر اصول ہیں۔"
+  },
+  {
+   "id": "u75",
+   "tag": "h3",
+   "en": "Front: the job and your commission",
+   "ur": "سامنے والا: جاب اور آپ کا کمیشن"
+  },
+  {
+   "id": "u76",
+   "tag": "p",
+   "en": "What you do, the commission for every plan, the monthly bonus and how to apply.",
+   "ur": "آپ کا کام، ہر پلان کا کمیشن، ماہانہ بونس اور اپلائی کرنے کا طریقہ۔"
+  },
+  {
+   "id": "u77",
+   "tag": "div",
+   "en": "[[a1]]Download front banner[[/a1]]",
+   "ur": "[[a1]]سامنے والا بینر ڈاؤن لوڈ کریں[[/a1]]"
+  },
+  {
+   "id": "u78",
+   "tag": "h3",
+   "en": "Back: the partner rules",
+   "ur": "پچھلا: پارٹنر کے اصول"
+  },
+  {
+   "id": "u79",
+   "tag": "p",
+   "en": "How you start in four steps and the 10 rules every partner follows.",
+   "ur": "چار قدموں میں کام کا آغاز اور 10 اصول جو ہر پارٹنر مانتا ہے۔"
+  },
+  {
+   "id": "u80",
+   "tag": "div",
+   "en": "[[a1]]Download rules banner[[/a1]]",
+   "ur": "[[a1]]اصولوں والا بینر ڈاؤن لوڈ کریں[[/a1]]"
+  },
+  {
+   "id": "u81",
+   "tag": "span",
+   "en": "Questions",
+   "ur": "سوالات"
+  },
+  {
+   "id": "u82",
+   "tag": "h2",
+   "en": "Field marketing job questions",
+   "ur": "فیلڈ مارکیٹنگ جاب کے سوالات"
+  },
+  {
+   "id": "u83",
+   "tag": "summary",
+   "en": "Is this a salary job?",
+   "ur": "کیا یہ تنخواہ والی جاب ہے؟"
+  },
+  {
+   "id": "u84",
+   "tag": "p",
+   "en": "No. This is a commission job with no salary and no fixed hours. You earn a commission once for every new shop that buys UpTrendPos through you, plus a bonus when you make 5 or 10 sales in a month. There are no targets and no penalties.",
+   "ur": "نہیں۔ یہ کمیشن والی جاب ہے، نہ تنخواہ ہے نہ مقررہ اوقات۔ جو بھی نئی دکان آپ کے ذریعے UpTrendPos خریدے، اس پر آپ کو ایک بار کمیشن ملتا ہے، اور مہینے میں 5 یا 10 سیلز پر بونس بھی۔ نہ کوئی ٹارگٹ ہے نہ کوئی جرمانہ۔"
+  },
+  {
+   "id": "u85",
+   "tag": "summary",
+   "en": "Do I have to sell the software myself?",
+   "ur": "کیا سافٹ ویئر مجھے خود بیچنا ہوگا؟"
+  },
+  {
+   "id": "u86",
+   "tag": "p",
+   "en": "No. You visit shops, show the software and tell the owner what it can do for his shop. When a shop owner is interested, you send him to our office or to our team on WhatsApp. Our team gives the demo, closes the deal and sets up the software.",
+   "ur": "نہیں۔ آپ دکانوں پر جاتے ہیں، سافٹ ویئر دکھاتے ہیں اور مالک کو بتاتے ہیں کہ یہ اس کی دکان کے لیے کیا کر سکتا ہے۔ جب مالک دلچسپی لے تو اسے ہمارے دفتر یا واٹس ایپ پر ہماری ٹیم کے پاس بھیجیں۔ ڈیمو، ڈیل اور سافٹ ویئر کا سیٹ اپ ہماری ٹیم کرتی ہے۔"
+  },
+  {
+   "id": "u87",
+   "tag": "summary",
+   "en": "Where is the training and how long is it?",
+   "ur": "ٹریننگ کہاں ہوگی اور کتنے دن کی ہے؟"
+  },
+  {
+   "id": "u88",
+   "tag": "p",
+   "en": "The training is free and takes 2 days at our office in Sahiwal: House No 193/A, Umer Block, Shadab Town, Sahiwal. You learn the software, what to say to each type of shop and how to answer common questions. You also get a demo account to show shops.",
+   "ur": "ٹریننگ مفت ہے اور ساہیوال میں ہمارے دفتر میں 2 دن کی ہوتی ہے: House No 193/A, Umer Block, Shadab Town, Sahiwal۔ آپ سافٹ ویئر، ہر قسم کی دکان پر کیا بات کرنی ہے اور عام سوالوں کے جواب دینا سیکھیں گے۔ دکانوں کو دکھانے کے لیے آپ کو ڈیمو اکاؤنٹ بھی ملتا ہے۔"
+  },
+  {
+   "id": "u89",
+   "tag": "summary",
+   "en": "Can I work from my own city?",
+   "ur": "کیا میں اپنے شہر سے کام کر سکتا ہوں؟"
+  },
+  {
+   "id": "u90",
+   "tag": "p",
+   "en": "Yes. After the training you can work in your own city or area anywhere in Pakistan. You register your leads on WhatsApp and our team talks to the shop owner by phone or online.",
+   "ur": "جی ہاں۔ ٹریننگ کے بعد آپ پاکستان میں کہیں بھی اپنے شہر یا علاقے میں کام کر سکتے ہیں۔ آپ اپنی لیڈز واٹس ایپ پر درج کرواتے ہیں اور ہماری ٹیم دکاندار سے فون یا آن لائن بات کرتی ہے۔"
+  },
+  {
+   "id": "u91",
+   "tag": "summary",
+   "en": "When and how is the commission paid?",
+   "ur": "کمیشن کب اور کیسے ملتا ہے؟"
+  },
+  {
+   "id": "u92",
+   "tag": "p",
+   "en": "Commission is paid every Saturday for the customers whose payment has reached us that week. If a customer pays in installments, your commission is paid in the same parts. Commission for a one-time license is paid 30 days after the sale.",
+   "ur": "جن گاہکوں کی ادائیگی اس ہفتے ہمیں مل گئی، ان کا کمیشن ہر ہفتہ کو ملتا ہے۔ اگر گاہک قسطوں میں ادائیگی کرے تو آپ کا کمیشن بھی انہی حصوں میں ملتا ہے۔ ون ٹائم لائسنس کا کمیشن سیل کے 30 دن بعد ملتا ہے۔"
+  },
+  {
+   "id": "u93",
+   "tag": "summary",
+   "en": "How do I apply?",
+   "ur": "اپلائی کیسے کریں؟"
+  },
+  {
+   "id": "u94",
+   "tag": "p",
+   "en": "Send us a message on WhatsApp at 0319 2223292 with your name and city. We will call you, tell you the next training date and answer your questions. There is no form to fill.",
+   "ur": "اپنا نام اور شہر واٹس ایپ پر 0319 2223292 پر بھیجیں۔ ہم آپ کو کال کریں گے، اگلی ٹریننگ کی تاریخ بتائیں گے اور آپ کے سوالوں کے جواب دیں گے۔ کوئی فارم نہیں بھرنا۔"
+  },
+  {
+   "id": "u95",
+   "tag": "h2",
+   "en": "Ready to start earning?",
+   "ur": "کمائی شروع کرنے کے لیے تیار ہیں؟"
+  },
+  {
+   "id": "u96",
+   "tag": "p",
+   "en": "Send your name and city on WhatsApp. We will call you back with the next training date.",
+   "ur": "واٹس ایپ پر اپنا نام اور شہر بھیجیں۔ ہم آپ کو کال کر کے اگلی ٹریننگ کی تاریخ بتائیں گے۔"
+  },
+  {
+   "id": "u97",
+   "tag": "div",
+   "en": "[[a1]]Apply on WhatsApp[[/a1]] [[a2]]Call 0315 1777384[[/a2]]",
+   "ur": "[[a1]]واٹس ایپ پر اپلائی کریں[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Field Marketing Jobs in Pakistan: Earn Commission | UpTrendPos",
+   "ur": "فیلڈ مارکیٹنگ جابز پاکستان: کمیشن کمائیں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Join UpTrendPos as a field marketing partner. Free 2-day training in Sahiwal, then visit shops in your city and earn a commission on every new customer.",
+   "ur": "فیلڈ مارکیٹنگ جابز: UpTrendPos کے فیلڈ مارکیٹنگ پارٹنر بنیں۔ ساہیوال میں 2 دن کی مفت ٹریننگ، پھر اپنے شہر کی دکانوں پر جائیں اور ہر نئے گاہک پر کمیشن کمائیں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "field marketing jobs, marketing jobs in Pakistan, commission based jobs, sales jobs Sahiwal, UpTrendPos jobs",
+   "ur": "فیلڈ مارکیٹنگ جابز, پاکستان میں مارکیٹنگ جابز, کمیشن والی جاب, ساہیوال سیلز جاب, UpTrendPos جابز"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "alt",
+   "en": "UpTrendPos field marketing job banner: what you do, commission on every new customer and monthly bonus",
+   "ur": "UpTrendPos فیلڈ مارکیٹنگ جاب بینر: آپ کا کام، ہر نئے گاہک پر کمیشن اور ماہانہ بونس"
+  },
+  {
+   "id": "a5",
+   "attr": "alt",
+   "en": "UpTrendPos field marketing partner rules banner: how you start and 10 simple rules",
+   "ur": "UpTrendPos فیلڈ مارکیٹنگ پارٹنر کے اصولوں کا بینر: کام کا آغاز اور 10 آسان اصول"
+  }
+ ]
+}
