@@ -194,7 +194,7 @@ def front():
             f'<div class="bs">{t("5 sales in a month = <b>Rs 5,000</b> extra · 10 sales = <b>Rs 12,000</b> extra", "ایک مہینے میں 5 سیلز = Rs 5,000 اضافی · 10 سیلز = Rs 12,000 اضافی")}</div></div></div>'
             '<div class="perks">'
             + perk(CAP, '#1f63e0', '#eaf1ff', ('Free 2-day training', '2 دن کی مفت ٹریننگ'))
-            + perk(CAL, '#1ba548', '#e5f6ea', ('Paid every Saturday', 'ہر سنیچر کو ادائیگی'))
+            + perk(CAL, '#1ba548', '#e5f6ea', ('Paid every Saturday', 'ہر ہفتہ کو ادائیگی'))
             + perk(NOT, '#d99a00', '#fff3cf', ('No target, no limit', 'نہ ٹارگٹ، نہ کوئی حد'))
             + perk(PIN, '#1f63e0', '#eaf1ff', ('Work in your own city', 'اپنے شہر میں کام'))
             + '</div></div>' + cta())
@@ -210,7 +210,7 @@ RULES = [
     ('Commission for a one-time license is paid <b>30 days</b> after the sale.',
      'ون ٹائم لائسنس کا کمیشن سیل کے <b>30 دن</b> بعد ملتا ہے۔'),
     ('Commission is paid <b>every Saturday</b> to your bank account or mobile wallet.',
-     'کمیشن <b>ہر سنیچر</b> کو آپ کے بینک اکاؤنٹ یا موبائل والٹ میں ملتا ہے۔'),
+     'کمیشن <b>ہر ہفتہ</b> کو آپ کے بینک اکاؤنٹ یا موبائل والٹ میں ملتا ہے۔'),
     ('No salary, no travel allowance and no target.',
      'کوئی تنخواہ، سفری الاؤنس یا ٹارگٹ نہیں۔'),
     ('<b>Never take money from a customer.</b> Every payment goes directly to UpTrendPos.',
