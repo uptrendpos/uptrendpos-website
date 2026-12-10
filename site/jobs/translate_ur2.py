@@ -6,6 +6,11 @@ u = json.load(open(units)); o = json.load(open(old))
 M = {x['en']: x['ur'] for x in o['units']}
 A = {x['en']: x['ur'] for x in o['attrs']}
 M.update({
+ 'Make 5 to 9 sales in a month and get Rs 5,000 extra. Make 10 or more and get Rs 12,000 extra in total. You get one of the two, not both.':
+   'ایک مہینے میں 5 سے 9 سیلز کریں تو Rs 5,000 اضافی، اور 10 یا زیادہ سیلز کریں تو کل Rs 12,000 اضافی۔ ان دونوں میں سے ایک بونس ملتا ہے، دونوں اکٹھے نہیں۔',
+ 'If I make 10 sales in a month, do I get both bonuses?': 'اگر میں ایک مہینے میں 10 سیلز کروں تو کیا دونوں بونس ملیں گے؟',
+ 'No. The bonus is one slab. 5 to 9 paid customers in a month gives Rs 5,000. 10 or more gives Rs 12,000 in total, not Rs 5,000 plus Rs 12,000. A customer counts in the month his first payment reaches us, and the count starts again from zero every month. Your commission on every sale is paid as well.':
+   'نہیں۔ بونس ایک ہی سلیب ہے۔ ایک مہینے میں 5 سے 9 گاہک ادائیگی کریں تو Rs 5,000 ملتے ہیں۔ 10 یا زیادہ ہوں تو کل Rs 12,000 ملتے ہیں، Rs 5,000 اور Rs 12,000 الگ الگ نہیں۔ گاہک اسی مہینے میں گنا جاتا ہے جس میں اس کی پہلی ادائیگی ہمیں ملے، اور ہر مہینے گنتی صفر سے شروع ہوتی ہے۔ ہر سیل کا کمیشن اس کے علاوہ ملتا ہے۔',
  'Job banners': 'جاب بینرز',
  'Download and share the job banners': 'جاب بینرز ڈاؤن لوڈ کریں اور شیئر کریں',
  'Save the banners to read them later, share them on WhatsApp or print them. The front shows the job and the commission. The back shows the rules.':

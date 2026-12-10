@@ -1,7 +1,7 @@
 # Builds /field-marketing-jobs/ (Abdul, 10 Dec 2026): field marketing partners, free training in Sahiwal,
 # one-time commission per new customer, apply on WhatsApp only (no form).
 # Facts: commission Basic 2,500 / Pro 4,000 / Enterprise 9,500; one-time license 7,000 / 10,000 / 14,000;
-# bonus 5 sales a month +5,000, 10 sales +12,000; paid every Saturday after the customer's payment reaches us.
+# bonus slab (option A, 10 Dec): 5-9 sales a month = Rs 5,000, 10+ = Rs 12,000 in total, never both; paid every Saturday after the customer's payment reaches us.
 # Never on the page: setup fee or license amounts, percentages that reveal them.
 import html as H
 WA = 'https://wa.me/923192223292?text=' + 'Assalam%20o%20Alaikum%2C%20I%20want%20to%20apply%20for%20the%20UpTrendPos%20field%20marketing%20job.%20Name%3A%20%20City%3A%20'
@@ -23,6 +23,7 @@ FAQ = [
  ('Do I have to sell the software myself?', 'No. You visit shops, show the software and tell the owner what it can do for his shop. When a shop owner is interested, you send him to our office or to our team on WhatsApp. Our team gives the demo, closes the deal and sets up the software.'),
  ('Where is the training and how long is it?', 'The training is free and takes 2 days at our office in Sahiwal: House No 193/A, Umer Block, Shadab Town, Sahiwal. You learn the software, what to say to each type of shop and how to answer common questions. You also get a demo account to show shops.'),
  ('Can I work from my own city?', 'Yes. After the training you can work in your own city or area anywhere in Pakistan. You register your leads on WhatsApp and our team talks to the shop owner by phone or online.'),
+ ('If I make 10 sales in a month, do I get both bonuses?', 'No. The bonus is one slab. 5 to 9 paid customers in a month gives Rs 5,000. 10 or more gives Rs 12,000 in total, not Rs 5,000 plus Rs 12,000. A customer counts in the month his first payment reaches us, and the count starts again from zero every month. Your commission on every sale is paid as well.'),
  ('When and how is the commission paid?', 'Commission is paid every Saturday for the customers whose payment has reached us that week. If a customer pays in installments, your commission is paid in the same parts. Commission for a one-time license is paid 30 days after the sale.'),
  ('How do I apply?', 'Send us a message on WhatsApp at 0319 2223292 with your name and city. We will call you, tell you the next training date and answer your questions. There is no form to fill.'),
 ]
@@ -188,7 +189,7 @@ page = '''<div class="utp utp-jobs" id="utp-jobs" data-seo-title="Field Marketin
  'c1': card('shop', 'b', 'Visit shops', 'Go to grocery stores, pharmacies, clothing, mobile, hardware and other shops in your area.'),
  'c2': card('phone', 'g', 'Show UpTrendPos', 'Show the owner our demo on your phone and explain how it helps with billing, stock and udhaar.'),
  'c3': card('send', 'y', 'Send them to us', 'Send interested owners to our office or our WhatsApp. Our team gives the full demo and closes the deal.'),
- 'c4': card('star', 'y', 'Monthly bonus', 'Make 5 sales in a month and get Rs 5,000 extra. Make 10 sales and get Rs 12,000 extra.'),
+ 'c4': card('star', 'y', 'Monthly bonus', 'Make 5 to 9 sales in a month and get Rs 5,000 extra. Make 10 or more and get Rs 12,000 extra in total. You get one of the two, not both.'),
  'c5': card('cal', 'b', 'Paid every Saturday', 'Your commission comes every Saturday for the customers whose payment reached us that week.'),
  'c6': card('cash', 'g', 'No limit', 'No target and no cap. Every new shop you bring adds to your earning.'),
  'faq': ''.join('\n        <details>\n          <summary>%s</summary>\n          <p>%s</p>\n        </details>' % (q, a) for q, a in FAQ),

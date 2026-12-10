@@ -191,7 +191,7 @@ def front():
             + row(('Basic license', 'Basic لائسنس'), '7,000') + row(('Pro license', 'Pro لائسنس'), '10,000') + row(('Enterprise license', 'Enterprise لائسنس'), '14,000') + '</div>'
             '</div>'
             f'<div class="bonus"><span class="bi">{sv(STAR, "#FFD21F", 2.2)}</span><div><div class="bt">{t("Monthly bonus on top", "اس کے علاوہ ماہانہ بونس")}</div>'
-            f'<div class="bs">{t("5 sales in a month = <b>Rs 5,000</b> extra · 10 sales = <b>Rs 12,000</b> extra", "ایک مہینے میں 5 سیلز = Rs 5,000 اضافی · 10 سیلز = Rs 12,000 اضافی")}</div></div></div>'
+            f'<div class="bs">{t("5 to 9 sales in a month = <b>Rs 5,000</b> · 10 or more = <b>Rs 12,000</b> in total", "ایک مہینے میں 5 سے 9 سیلز = Rs 5,000 \u200f·\u200f 10 یا زیادہ = کل Rs 12,000")}</div></div></div>'
             '<div class="perks">'
             + perk(CAP, '#1f63e0', '#eaf1ff', ('Free 2-day training', '2 دن کی مفت ٹریننگ'))
             + perk(CAL, '#1ba548', '#e5f6ea', ('Paid every Saturday', 'ہر ہفتہ کو ادائیگی'))

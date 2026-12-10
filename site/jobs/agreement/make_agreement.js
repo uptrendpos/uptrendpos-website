@@ -1,5 +1,6 @@
 // UpTrendPos Field Marketing Partner Agreement (10 Dec 2026). A4 Word file; PDF made with LibreOffice.
 // Terms as approved by Abdul on 10 Dec 2026 (commission once per new customer, bonus, Saturday payment, rules).
+// Bonus = slab (option A, approved 10 Dec 2026 23:06): 5-9 = Rs 5,000, 10+ = Rs 12,000 in total, never added together.
 const fs = require('fs');
 const { Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, ShadingType, AlignmentType,
   BorderStyle, LevelFormat, Footer, PageNumber, HeadingLevel, VerticalAlign } = require('docx');
@@ -49,8 +50,9 @@ const comm = table(cc, [
 ]);
 const bonus = table(cc, [
   [cell('New customers in one calendar month', cc[0], { fill: GREEN, bold: true, color: 'FFFFFF' }), cell('Monthly bonus', cc[1], { fill: GREEN, bold: true, color: 'FFFFFF' })],
+  [cell('0 to 4 paid customers', cc[0], { fill: TINT }), cell('No bonus (commission only)', cc[1], { fill: TINT })],
   [cell('5 to 9 paid customers', cc[0]), cell('Rs 5,000', cc[1], { bold: true })],
-  [cell('10 or more paid customers', cc[0]), cell('Rs 12,000 (in place of the Rs 5,000)', cc[1], { bold: true })],
+  [cell('10 or more paid customers', cc[0], { fill: TINT }), cell('Rs 12,000 in total', cc[1], { bold: true, fill: TINT })],
 ]);
 
 // Signatures
@@ -116,6 +118,11 @@ const doc = new Document({
       p([B('Monthly bonus.'), r(' On top of the commission, the Partner gets a bonus for paid new customers in one calendar month:')], { before: 120, after: 120, keepNext: true }),
       bonus,
       p('', { after: 80 }),
+      b('The bonus is one slab, not added together. A Partner with 10 or more paid customers gets ', B('Rs 12,000 only'), ', not Rs 5,000 plus Rs 12,000. Example: 7 paid customers = Rs 5,000; 12 paid customers = Rs 12,000.'),
+      b('A customer counts in the month in which the customer\'s first payment (or first installment) reaches UpTrendPos. Demo or trial accounts do not count.'),
+      b('The count starts again from zero on the 1st of every month. Customers are not carried forward to the next month.'),
+      b('A sale that is refunded, or found to be fake, is removed from the count. If this changes a bonus already paid, the difference is cut from the Partner\'s next payment.'),
+      b('UpTrendPos counts the paid customers from its lead register and payment records and shares the monthly count with the Partner on WhatsApp before paying the bonus.'),
 
       h('6. Payment of commission'),
       b('Commission is paid ', B('every Saturday'), ' for the customers whose payment reached UpTrendPos in that week. The monthly bonus is paid on the first Saturday of the next month.'),
