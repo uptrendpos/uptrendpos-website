@@ -324,7 +324,7 @@ function utpk_ig_html() {
 		}
 	}
 	foreach ( array_values( $items ) as $i => $p ) {
-		$r = $has2 ? ( 2 === (int) ( $p['row'] ?? 1 ) ? 2 : 1 ) : ( count( $items ) > 9 ? 1 + $i % 2 : 1 );
+		$r = $has2 ? ( 2 === (int) ( $p['row'] ?? 1 ) ? 2 : 1 ) : ( 'manual' !== $o['mode'] && count( $items ) > 9 ? 1 + $i % 2 : 1 ); // 1.9.6 manual posts: one row unless a post is set to row 2
 		$rows[ $r ][] = $p;
 	}
 	$rows = array_values( array_filter( $rows ) );
