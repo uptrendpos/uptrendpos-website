@@ -88,6 +88,7 @@ function utpk_llms_txt() {
 		array( '/about-uptrendpos/', 'About', 'Who builds UpTrendPos' ),
 		array( '/contact-us/', 'Contact', 'Free demo on WhatsApp, phone, email, office' ),
 		array( '/support/', 'Support', 'Help channels, hours and reply targets' ),
+		array( '/field-marketing-jobs/', 'Field marketing jobs', 'Commission job: free 2-day training in Sahiwal, visit shops in your city, apply on WhatsApp' ), // 1.9.7
 	);
 	foreach ( $core as $c ) {
 		$slug = trim( $c[0], '/' );

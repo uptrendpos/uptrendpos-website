@@ -112,6 +112,7 @@ function utpk_core_page_list() {
 		'pos-software-features'  => 'POS Software Features', // 1.7.8
 		'delete-account'         => 'Delete Account', // 1.8.1
 		'pos-software-guide'     => 'POS Software User Guide', // 1.8.9
+		'field-marketing-jobs'   => 'Field Marketing Jobs', // 1.9.7
 	);
 }
 

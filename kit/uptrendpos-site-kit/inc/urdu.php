@@ -295,6 +295,7 @@ function utpk_ur_map() {
 		'>License Terms<'                                      => '>لائسنس کی شرائط<',
 		'>Delete Account<'                                     => '>اکاؤنٹ ڈیلیٹ کریں<',
 		'>Help center<'                                        => '>مدد کا مرکز<', // 1.9.1 (was User guide)
+		'>Field marketing jobs<'                               => '>فیلڈ مارکیٹنگ جابز<', // 1.9.7
 		'>Follow us<'                                          => '>ہمیں فالو کریں<',
 		'>See UpTrendPos on Instagram<'                        => '>انسٹاگرام پر UpTrendPos دیکھیں<',
 		'>New features, shop setups and tips from our team.<'  => '>ہماری ٹیم کی طرف سے نئے فیچرز، دکانوں کے سیٹ اپ اور مفید باتیں۔<',

@@ -406,6 +406,9 @@ function utpk_footer_html() {
 	if ( utpk_is_live( 'pos-software-guide' ) ) {
 		$company[] = array( '/pos-software-guide/', 'Help center' ); // 1.8.9, renamed 1.9.1
 	}
+	if ( utpk_is_live( 'field-marketing-jobs' ) ) {
+		$company[] = array( '/field-marketing-jobs/', 'Field marketing jobs' ); // 1.9.7
+	}
 	$company[] = array( '/contact-us/', 'Contact us' );
 	foreach ( $company as $c ) {
 		$f .= '<li><a href="' . utpk_u( $c[0] ) . '">' . esc_html( $c[1] ) . '</a></li>';

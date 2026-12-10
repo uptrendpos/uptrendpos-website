@@ -188,6 +188,7 @@ function utpk_short_name( $post_id ) {
 		'pos-software-features'  => 'Features',
 		'delete-account'         => 'Delete Account',
 		'pos-software-guide'     => 'Help Center',
+		'field-marketing-jobs'   => 'Field Marketing Jobs',
 		'support'               => 'Support',
 		'fbr-pos-integration'   => 'FBR POS Integration',
 		'pos-software-pricing'  => 'Pricing',
@@ -354,6 +355,7 @@ function utpk_schema_apply( $data ) {
 		}
 
 		$data = utpk_schema_guide( $data, $pid, $url, $webpage_key ); // 1.9.1
+		$data = utpk_schema_job( $data, $pid, $url ); // 1.9.7
 
 		$faq = utpk_schema_faq_items( $pid );
 		if ( $url && $faq ) {
@@ -446,3 +448,27 @@ add_action( 'wp_head', function () {
 	$graph = utpk_schema_apply( $graph );
 	echo '<script type="application/ld+json">' . wp_json_encode( array( '@context' => 'https://schema.org', '@graph' => array_values( $graph ) ), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . '</script>' . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput
 }, 20 );
+
+/* 1.9.7 JobPosting on /field-marketing-jobs/ (English page only; the Urdu twin is the same job). Commission job, no salary. */
+function utpk_schema_job( $data, $pid, $url ) {
+	if ( 'field-marketing-jobs' !== (string) get_post_field( 'post_name', $pid ) || ( function_exists( 'utpk_is_ur' ) && utpk_is_ur() ) || ! $url ) {
+		return $data;
+	}
+	$b     = utpk_brand();
+	$start = get_post_time( 'Y-m-d', true, $pid );
+	$data['UtpJob'] = array(
+		'@type'              => 'JobPosting',
+		'@id'                => $url . '#job',
+		'title'              => 'Field Marketing Partner',
+		'description'        => '<p>Visit shops in your city, show them UpTrendPos POS software and send interested shop owners to our team. Free 2-day training at our office in Sahiwal. Commission once for every new customer, a monthly bonus at 5 and 10 sales, paid every Saturday. No salary and no target.</p>',
+		'datePosted'         => $start,
+		'validThrough'       => gmdate( 'Y-m-d', strtotime( '+90 days' ) ),
+		'employmentType'     => array( 'PART_TIME', 'FULL_TIME', 'CONTRACTOR' ),
+		'hiringOrganization' => array( '@type' => 'Organization', 'name' => 'UpTrendPos', 'sameAs' => home_url( '/' ), 'logo' => get_site_icon_url( 512 ) ),
+		'jobLocation'        => array( '@type' => 'Place', 'address' => array( '@type' => 'PostalAddress', 'streetAddress' => $b['street'] ?? '', 'addressLocality' => $b['city'] ?? 'Sahiwal', 'postalCode' => $b['postcode'] ?? '', 'addressRegion' => 'Punjab', 'addressCountry' => 'PK' ) ),
+		'directApply'        => false,
+		'industry'           => 'Software',
+		'occupationalCategory' => 'Field sales and marketing',
+	);
+	return $data;
+}
