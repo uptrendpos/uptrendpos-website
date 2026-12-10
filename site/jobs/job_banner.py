@@ -1,5 +1,9 @@
 """UpTrendPos field marketing job banners (10 Dec 2026): front (job + commission) and back (rules), English + Urdu.
-A4 portrait 1131x1600 CSS px, rendered at 3x = 3393x4800. Urdu keeps the English layout exactly (no mirroring).
+A4 portrait 1131x1600 CSS px, rendered at 3x = 3393x4800. Urdu keeps the English layout, except the logo sits right.
+SOCIAL SAFE ZONE (Abdul, 10 Dec 2026): Facebook/Instagram crop a portrait post to 4:5 (1131x1414), cutting ~93 px
+from the top and bottom. Everything that matters (logo, text, CTA, QR, phones) stays inside y 108..1492 (SAFE = 108);
+the bands outside hold background only. Logo sits in the header row: left on English, right on Urdu. shot_job.js fails
+the render if anything important leaves the safe zone.
 python3 job_banner.py <en|ur> <front|back>  -> /home/claude/banner/job_<kind>_<lang>.html
 Commission figures as approved by Abdul. No setup fee or license price on the banner."""
 import sys, re
@@ -50,21 +54,23 @@ CSS = '''
 :root{--navy:#13296b;--ink:#121a3d;--blue:#1f63e0;--yel:#FFD21F;--grn:#1ba548;--mut:#4a5170}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1131px;height:1600px;overflow:hidden}
-body{font-family:P,sans-serif;color:var(--ink);background:#eef2fa;position:relative;display:flex;flex-direction:column}
+body{font-family:P,sans-serif;color:var(--ink);background:#eef2fa;position:relative;display:flex;flex-direction:column;padding-bottom:108px}
 svg{flex:none}
-.top{position:relative;padding:44px 48px 40px;text-align:center;color:#fff;background:linear-gradient(115deg,#13286a 0%,#183585 45%,#1d4296 46%,#1c3f92 70%,#14306f 100%);overflow:hidden}
+.top{flex:none;position:relative;padding:108px 48px 34px;text-align:center;color:#fff;background:linear-gradient(115deg,#13286a 0%,#183585 45%,#1d4296 46%,#1c3f92 70%,#14306f 100%);overflow:hidden}
 .top:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 52%,rgba(255,255,255,.04) 52%,rgba(255,255,255,.04) 74%,transparent 74%)}
-.logo{position:relative;z-index:1;margin:0 auto;width:299px;height:80px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.hrow{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.ur .hrow{flex-direction:row-reverse}
+.logo{position:relative;z-index:1;width:299px;height:80px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .logo .g{background:#1ba548;color:#fff;font:700 34px/1 P;padding:9px 13px 11px;border-radius:9px;letter-spacing:-.3px}
 .logo .p{position:relative;color:#1f5fd6;font:700 38px/1 P;padding-bottom:6px}
 .logo .p i{position:absolute;bottom:-6px;height:5px;width:22px;border-radius:3px}
-.kick{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--yel);color:var(--navy);border-radius:30px;padding:9px 24px;font:800 20px/1 P;letter-spacing:2px}
+.kick{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;background:var(--yel);color:var(--navy);border-radius:30px;padding:9px 24px;font:800 20px/1 P;letter-spacing:2px}
 .kick svg{width:22px;height:22px}
 h1{position:relative;z-index:1;margin-top:18px;font:800 64px/1.12 P;letter-spacing:-1.5px}
 h1 b{color:var(--yel)}
 .sub{position:relative;z-index:1;margin-top:12px;color:#d6defa;font:500 22px/1.4 P}
 .sub b{color:#fff}
-.main{flex:1;padding:30px 48px 0;display:flex;flex-direction:column;gap:22px}
+.main{flex:1;min-height:0;padding:30px 48px 0;display:flex;flex-direction:column;gap:22px}
 .h2{display:flex;align-items:center;gap:14px;font:800 27px/1.2 P;color:var(--navy)}
 .h2:before{content:"";width:8px;height:30px;border-radius:4px;background:var(--grn)}
 .steps{display:flex;gap:16px}
@@ -91,11 +97,11 @@ h1 b{color:var(--yel)}
 .perks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .perk{background:#fff;border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;box-shadow:0 8px 20px rgba(20,40,100,.07);font:700 16.5px/1.3 P;color:var(--ink)}
 .perk .ic{width:46px;height:46px;border-radius:12px}.perk .ic svg{width:24px;height:24px}
-.cta{margin:auto 48px 34px;background:linear-gradient(110deg,#122a6e,#173482);border-radius:22px;padding:22px 26px;display:flex;align-items:center;gap:22px;color:#fff}
-.qr{background:#fff;border-radius:14px;padding:8px 8px 6px;text-align:center;color:var(--navy);font:700 13px/1.2 P;flex:none;width:136px}
-.qr img{width:120px;height:120px;display:block}
+.cta{flex:none;margin:auto 48px 0;background:linear-gradient(110deg,#122a6e,#173482);border-radius:22px;padding:18px 24px;display:flex;align-items:center;gap:22px;color:#fff}
+.qr{background:#fff;border-radius:14px;padding:8px 8px 6px;text-align:center;color:var(--navy);font:700 13px/1.2 P;flex:none;width:128px}
+.qr img{width:112px;height:112px;display:block}
 .qr span{display:block;margin-top:4px}
-.ctc{flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.ctc{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
 .ready{font:800 32px/1.2 P}.ready b{color:var(--yel)}
 .howto{font:500 17px/1.35 P;color:#d6defa}
 .phs{display:flex;align-items:center;gap:14px;font:700 26px/1 P}
@@ -106,8 +112,8 @@ h1 b{color:var(--yel)}
 .url{font:500 16px P;color:#dfe6fa}
 .bar{position:absolute;left:0;right:0;bottom:0;height:12px;display:flex}.bar i{flex:1}
 /* back */
-.rules{display:flex;flex-direction:column;gap:10px}
-.rule{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:12px 20px;box-shadow:0 8px 20px rgba(20,40,100,.07)}
+.rules{display:flex;flex-direction:column;gap:8px}
+.rule{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:8px 20px;box-shadow:0 8px 20px rgba(20,40,100,.07)}
 .rule .n{width:42px;height:42px;border-radius:12px;background:var(--blue);color:#fff;font:800 20px/42px P;text-align:center;flex:none}
 .rule:nth-child(even) .n{background:var(--grn)}
 .rule .rt{font:500 18px/1.42 P;color:var(--ink)}
@@ -117,9 +123,9 @@ h1 b{color:var(--yel)}
 .sp .sn{font:800 26px/1 P;color:#c8d3ee}
 .sp b{display:block;margin-top:6px;font:700 18px/1.25 P}
 .sp span{display:block;margin-top:4px;font:400 14.5px/1.4 P;color:var(--mut)}
-.back .top{padding:40px 48px 34px}
-.back h1{font-size:56px}
-.back .main{gap:18px;padding-top:26px}
+.back .top{padding:108px 48px 24px}
+.back h1{font-size:50px;margin-top:14px}
+.back .main{gap:14px;padding-top:22px}
 /* Urdu */
 .ur .u{font-family:J;direction:rtl;unicode-bidi:isolate;display:inline-block;word-spacing:.14em;font-weight:400}
 .ur .l{font-family:P;direction:ltr;unicode-bidi:isolate;display:inline-block;line-height:1;margin:0 .22em;word-spacing:0}
@@ -136,10 +142,10 @@ h1 b{color:var(--yel)}
 .ur .ready .u{font-size:44px;line-height:1.35}.ur .ready b{font-weight:400}
 .ur .howto .u{font-size:24px;line-height:1.4}
 .ur .qr span .u{font-size:19px;line-height:1.2}
-.ur .rule{padding:8px 20px}.ur .rule .rt .u{font-size:23.5px;line-height:1.6}.ur .rule .rt .l{font-size:17px;font-weight:600}.ur .rule .rt b{font-weight:400}
+.ur .rule{padding:6px 20px}.ur .rule .rt .u{font-size:23.5px;line-height:1.5}.ur .rule .rt .l{font-size:17px;font-weight:600}.ur .rule .rt b{font-weight:400}
 .ur .sp b .u{font-size:25px;line-height:1.3}.ur .sp span .u{font-size:19px;line-height:1.5}.ur .sp span .l{font-size:14px}
-.ur.back h1{font-size:64px}
-.en.front .main{gap:34px;padding-top:36px}.en.front .step{padding:24px 20px 22px}.en.front .perk{padding:18px 12px}
+.ur.back h1{font-size:58px;margin-top:4px}
+.en.front .main{gap:33px;padding-top:32px}.en.front .step{padding:24px 20px 22px}.en.front .perk{padding:18px 12px}
 '''
 
 
@@ -173,7 +179,7 @@ def perk(icon, col, bg, txt):
 
 
 def front():
-    return (f'<div class="top">{logo()}<div class="kick">{sv(STAR, "#13296b", 2.2)}{t("WE ARE HIRING", "ہمیں لوگ چاہئیں")}</div>'
+    return (f'<div class="top"><div class="hrow">{logo()}<div class="kick">{sv(STAR, "#13296b", 2.2)}{t("WE ARE HIRING", "ہمیں لوگ چاہئیں")}</div></div>'
             f'<h1>{t("Field Marketing <b>Partners</b> Wanted", "فیلڈ مارکیٹنگ <b>پارٹنرز</b> چاہئیں")}</h1>'
             f'<div class="sub">{t("Earn a commission on <b>every shop you bring</b> · Free training in Sahiwal", "<b>ہر دکان</b> جو آپ لائیں، اس پر کمیشن کمائیں · ساہیوال میں مفت ٹریننگ")}</div></div>'
             '<div class="main">'
@@ -233,8 +239,8 @@ START = [
 def back():
     rules = ''.join(f'<div class="rule"><span class="n">{i + 1}</span><span class="rt">{t(*r)}</span></div>' for i, r in enumerate(RULES))
     st = ''.join(f'<div class="sp"><span class="sn">0{i + 1}</span><b>{t(*a)}</b><span>{t(*b)}</span></div>' for i, (a, b) in enumerate(START))
-    return (f'<div class="top">{logo()}<h1>{t("Partner <b>Rules</b>", "پارٹنر کے <b>اصول</b>")}</h1>'
-            f'<div class="sub">{t("UpTrendPos field marketing partners · Simple rules that keep the work fair", "UpTrendPos فیلڈ مارکیٹنگ پارٹنرز · آسان اصول جو کام کو منصفانہ رکھتے ہیں")}</div></div>'
+    return (f'<div class="top"><div class="hrow">{logo()}<div class="kick">{sv(STAR, "#13296b", 2.2)}{t("FIELD MARKETING PARTNERS", "فیلڈ مارکیٹنگ پارٹنرز")}</div></div><h1>{t("Partner <b>Rules</b>", "پارٹنر کے <b>اصول</b>")}</h1>'
+            f'<div class="sub">{t("Simple rules that keep the work fair for every partner", "آسان اصول جو ہر پارٹنر کے لیے کام کو منصفانہ رکھتے ہیں")}</div></div>'
             f'<div class="main"><div class="h2">{t("How you start", "کام کیسے شروع کریں")}</div><div class="start">{st}</div>'
             f'<div class="h2">{t("Rules for every partner", "ہر پارٹنر کے لیے اصول")}</div><div class="rules">{rules}</div></div>' + cta())
 
