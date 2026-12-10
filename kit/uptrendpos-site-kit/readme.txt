@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.4
+Version: 1.9.5
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.5 (10 Dec 2026) =
+* Instagram section redesigned: header with profile, title and Follow button; two rows moving in opposite directions (row 1 posts and ads, row 2 one post for every business); cards keep their own shape (4:5 or square); tap opens a large view with Instagram and WhatsApp buttons, arrows, swipe and Esc.
+* New image size utpk_ig (440 px) for the cards; manual posts take a row (1 or 2); up to 90 posts.
+
 = 1.9.4 (9 Dec 2026) =
 * Instagram strip: Urdu pages no longer half off-screen (RTL fix, same layout as English); each manual post can be set to English pages, Urdu pages or all; short lists repeat to fill the strip.
 * Share image by language: pages without their own image use the English or Urdu default banner.

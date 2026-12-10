@@ -1,0 +1,892 @@
+[
+[
+"uptrendpos-ig-quick-bill",
+[
+1080,
+1080
+],
+"en",
+1,
+"Bill in seconds: quick bill, loose or pack sale and a built-in calculator"
+],
+[
+"uptrendpos-ig-works-offline",
+[
+1080,
+1350
+],
+"en",
+1,
+"Internet gone? Keep billing. Bills save on your device and sync when you are back online"
+],
+[
+"uptrendpos-ig-solar-electronics",
+[
+1080,
+1350
+],
+"en",
+1,
+"Solar, electronics and CCTV shops: serial, warranty and qist in one place"
+],
+[
+"uptrendpos-ig-udhaar-khata",
+[
+1080,
+1350
+],
+"en",
+1,
+"Digital udhaar khata with partial payments and WhatsApp receipts"
+],
+[
+"uptrendpos-ig-tailoring",
+[
+1080,
+1350
+],
+"en",
+1,
+"Tailors and boutiques: measurements, orders and payments"
+],
+[
+"uptrendpos-ig-qist-installments",
+[
+1080,
+1350
+],
+"en",
+1,
+"Sell more on easy qist: installment plans, guarantor and reminders"
+],
+[
+"uptrendpos-ig-cosmetics",
+[
+1080,
+1350
+],
+"en",
+1,
+"Cosmetics and beauty stores: every shade and every batch, 5,000+ beauty products pre-loaded"
+],
+[
+"uptrendpos-ig-stock-value",
+[
+1080,
+1350
+],
+"en",
+1,
+"Know your stock value: cost value, retail value and profit any time"
+],
+[
+"uptrendpos-ig-agri-inputs",
+[
+1080,
+1350
+],
+"en",
+1,
+"Seed, fertilizer and pesticide dealers: crop-season udhaar with clear accounts"
+],
+[
+"uptrendpos-ig-staff-payroll",
+[
+1080,
+1350
+],
+"en",
+1,
+"Every staff member gets an own login: attendance, salaries and commission"
+],
+[
+"uptrendpos-ig-fbr-invoice",
+[
+1080,
+1350
+],
+"en",
+1,
+"FBR invoice and QR code on every bill"
+],
+[
+"uptrendpos-ig-contact",
+[
+1080,
+1080
+],
+"en",
+1,
+"Book your free demo: call or WhatsApp +92 319 2223292"
+],
+[
+"uptrendpos-ig-ur-cover",
+[
+1080,
+1080
+],
+"ur",
+1,
+"ہر دکان کا اپنا POS سافٹ ویئر، بلنگ سے منافع تک مکمل حساب"
+],
+[
+"uptrendpos-ig-ur-grocery",
+[
+1080,
+1350
+],
+"ur",
+1,
+"کریانہ اسٹور اور مارٹ: سیکنڈوں میں بل، ہر ادھار کا پکا حساب"
+],
+[
+"uptrendpos-ig-ur-pharmacy-beauty",
+[
+1080,
+1080
+],
+"ur",
+1,
+"فارمیسی اور بیوٹی اسٹورز کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-fbr",
+[
+1080,
+1350
+],
+"ur",
+1,
+"FBR کے مطابق POS: ہر بل پر انوائس نمبر اور QR کوڈ"
+],
+[
+"uptrendpos-ig-ur-grocery-daily",
+[
+1080,
+1080
+],
+"ur",
+1,
+"کریانہ اسٹور اور مارٹ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-every-device",
+[
+1080,
+1350
+],
+"ur",
+1,
+"آپ کی دکان، ہر ڈیوائس پر: اپنا POS خود بنائیں"
+],
+[
+"uptrendpos-ig-ur-solar-electronics",
+[
+1080,
+1080
+],
+"ur",
+1,
+"سولر اور الیکٹرونکس شاپس کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-solar-qist",
+[
+1080,
+1350
+],
+"ur",
+1,
+"سیریل، وارنٹی اور قسطیں ایک جگہ"
+],
+[
+"uptrendpos-ig-ur-vehicle",
+[
+1080,
+1080
+],
+"ur",
+1,
+"بائیک، کار اور EV شوروم کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-tailoring",
+[
+1080,
+1350
+],
+"ur",
+1,
+"ٹیلرز اور بوتیک: ناپ، آرڈر اور ادائیگی"
+],
+[
+"uptrendpos-ig-ur-clothing-shoes",
+[
+1080,
+1080
+],
+"ur",
+1,
+"کپڑوں اور جوتوں کی دکانوں کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-clothing",
+[
+1080,
+1350
+],
+"ur",
+1,
+"ہر سائز، ہر رنگ: ورائٹی اور بارکوڈ ٹیگ"
+],
+[
+"uptrendpos-ig-ur-jewellery",
+[
+1080,
+1080
+],
+"ur",
+1,
+"جیولری، گھڑیوں اور بیگز کی دکانوں کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-cosmetics",
+[
+1080,
+1350
+],
+"ur",
+1,
+"ہر شیڈ کا ریکارڈ، ہر ایکسپائری پر نظر"
+],
+[
+"uptrendpos-ig-ur-hardware-building",
+[
+1080,
+1080
+],
+"ur",
+1,
+"ہارڈویئر اور تعمیراتی سامان کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-hardware",
+[
+1080,
+1350
+],
+"ur",
+1,
+"بوری، فٹ یا پیس میں بیچیں"
+],
+[
+"uptrendpos-ig-ur-gifts-sports-agri",
+[
+1080,
+1080
+],
+"ur",
+1,
+"گفٹ، اسپورٹس اور زرعی دکانوں کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-ur-agri",
+[
+1080,
+1350
+],
+"ur",
+1,
+"فصل کا ادھار، صاف حساب"
+],
+[
+"uptrendpos-ig-ur-contact",
+[
+1080,
+1080
+],
+"ur",
+1,
+"آج ہی رابطہ کریں، فری لائیو ڈیمو حاصل کریں"
+],
+[
+"uptrendpos-ig-biz-meat",
+[
+1080,
+1350
+],
+"en",
+2,
+"Poultry, meat and seafood shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-meat",
+[
+1080,
+1350
+],
+"ur",
+2,
+"پولٹری، گوشت اور سی فوڈ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-crockery",
+[
+1080,
+1350
+],
+"en",
+2,
+"Crockery and household shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-crockery",
+[
+1080,
+1350
+],
+"ur",
+2,
+"کراکری اور گھریلو سامان کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-pharmacy",
+[
+1080,
+1350
+],
+"en",
+2,
+"Pharmacy and medical stores - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-pharmacy",
+[
+1080,
+1350
+],
+"ur",
+2,
+"فارمیسی اور میڈیکل اسٹور کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-cosmetics",
+[
+1080,
+1350
+],
+"en",
+2,
+"Cosmetics and beauty stores - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-cosmetics",
+[
+1080,
+1350
+],
+"ur",
+2,
+"کاسمیٹکس اور بیوٹی اسٹور کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-baby",
+[
+1080,
+1350
+],
+"en",
+2,
+"Baby and diaper stores - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-baby",
+[
+1080,
+1350
+],
+"ur",
+2,
+"بے بی اور ڈائپر اسٹور کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-perfume",
+[
+1080,
+1350
+],
+"en",
+2,
+"Perfume and attar shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-perfume",
+[
+1080,
+1350
+],
+"ur",
+2,
+"پرفیوم اور عطر شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-clothing",
+[
+1080,
+1350
+],
+"en",
+2,
+"Clothing and garments - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-clothing",
+[
+1080,
+1350
+],
+"ur",
+2,
+"کلاتھنگ اور گارمنٹس کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-shoes",
+[
+1080,
+1350
+],
+"en",
+2,
+"Shoes and footwear - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-shoes",
+[
+1080,
+1350
+],
+"ur",
+2,
+"جوتے اور فٹ ویئر کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-tailoring",
+[
+1080,
+1350
+],
+"en",
+2,
+"Tailoring and boutique - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-tailoring",
+[
+1080,
+1350
+],
+"ur",
+2,
+"ٹیلرنگ اور بوتیک کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-undergarments",
+[
+1080,
+1350
+],
+"en",
+2,
+"Undergarments and hosiery - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-undergarments",
+[
+1080,
+1350
+],
+"ur",
+2,
+"انڈر گارمنٹس اور ہوزری کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-bags",
+[
+1080,
+1350
+],
+"en",
+2,
+"Bags and luggage - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-bags",
+[
+1080,
+1350
+],
+"ur",
+2,
+"بیگز اور لگیج کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-watch",
+[
+1080,
+1350
+],
+"en",
+2,
+"Watch shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-watch",
+[
+1080,
+1350
+],
+"ur",
+2,
+"واچ شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-jewellery",
+[
+1080,
+1350
+],
+"en",
+2,
+"Jewellery and gold shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-jewellery",
+[
+1080,
+1350
+],
+"ur",
+2,
+"جیولری اور گولڈ شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-artificial-jewellery",
+[
+1080,
+1350
+],
+"en",
+2,
+"Artificial jewellery shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-artificial-jewellery",
+[
+1080,
+1350
+],
+"ur",
+2,
+"آرٹیفیشل جیولری شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-electrical",
+[
+1080,
+1350
+],
+"en",
+2,
+"Electrical and LED lighting - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-electrical",
+[
+1080,
+1350
+],
+"ur",
+2,
+"الیکٹریکل اور LED لائٹنگ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-mobile",
+[
+1080,
+1350
+],
+"en",
+2,
+"Mobile and computer shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-mobile",
+[
+1080,
+1350
+],
+"ur",
+2,
+"موبائل اور کمپیوٹر شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-battery",
+[
+1080,
+1350
+],
+"en",
+2,
+"Battery shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-battery",
+[
+1080,
+1350
+],
+"ur",
+2,
+"بیٹری شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-hardware",
+[
+1080,
+1350
+],
+"en",
+2,
+"Hardware, sanitary and building material - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-hardware",
+[
+1080,
+1350
+],
+"ur",
+2,
+"ہارڈویئر، سینیٹری اور بلڈنگ میٹریل کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-paint",
+[
+1080,
+1350
+],
+"en",
+2,
+"Paint stores - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-paint",
+[
+1080,
+1350
+],
+"ur",
+2,
+"پینٹ اسٹور کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-glass",
+[
+1080,
+1350
+],
+"en",
+2,
+"Glass and aluminium shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-glass",
+[
+1080,
+1350
+],
+"ur",
+2,
+"گلاس اور ایلومینیم شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-furniture",
+[
+1080,
+1350
+],
+"en",
+2,
+"Furniture shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-furniture",
+[
+1080,
+1350
+],
+"ur",
+2,
+"فرنیچر شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-auto-parts",
+[
+1080,
+1350
+],
+"en",
+2,
+"Auto spare parts - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-auto-parts",
+[
+1080,
+1350
+],
+"ur",
+2,
+"آٹو اسپیئر پارٹس کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-tyre",
+[
+1080,
+1350
+],
+"en",
+2,
+"Tyre shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-tyre",
+[
+1080,
+1350
+],
+"ur",
+2,
+"ٹائر شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-vehicle",
+[
+1080,
+1350
+],
+"en",
+2,
+"Vehicle showrooms: bikes, cars and EVs - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-vehicle",
+[
+1080,
+1350
+],
+"ur",
+2,
+"گاڑیوں اور موٹر سائیکل کے شوروم کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-toys",
+[
+1080,
+1350
+],
+"en",
+2,
+"Toys and gift shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-toys",
+[
+1080,
+1350
+],
+"ur",
+2,
+"کھلونے اور گفٹ شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-sports",
+[
+1080,
+1350
+],
+"en",
+2,
+"Sports goods - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-sports",
+[
+1080,
+1350
+],
+"ur",
+2,
+"اسپورٹس گڈز کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-stationery",
+[
+1080,
+1350
+],
+"en",
+2,
+"Stationery and book shops - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-stationery",
+[
+1080,
+1350
+],
+"ur",
+2,
+"اسٹیشنری اور بک شاپ کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-agri",
+[
+1080,
+1350
+],
+"en",
+2,
+"Seed, fertilizer and pesticides - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-agri",
+[
+1080,
+1350
+],
+"ur",
+2,
+"بیج، کھاد اور زرعی ادویات کے لیے POS سافٹ ویئر"
+],
+[
+"uptrendpos-ig-biz-veterinary",
+[
+1080,
+1350
+],
+"en",
+2,
+"Veterinary stores - UpTrendPos POS software"
+],
+[
+"uptrendpos-ig-ur-biz-veterinary",
+[
+1080,
+1350
+],
+"ur",
+2,
+"ویٹرنری اسٹور کے لیے POS سافٹ ویئر"
+]
+]

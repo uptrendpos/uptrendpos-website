@@ -15,6 +15,9 @@ python3 - "$ASSETS" "$KIT" "$W/text.txt" <<'PY'
 import sys, glob, html
 a, k, out = sys.argv[1:4]
 files = [a + '/pages/ur.html'] + sorted(glob.glob(a + '/pages/ur/**/*.html', recursive=True)) + [k + '/inc/urdu.php']
+import os
+x = os.path.join(k, '../../site/instagram/ig_list.py')  # 1.9.5 Urdu captions of the Instagram section (lightbox)
+if os.path.exists(x): files.append(x)
 open(out, 'w', encoding='utf-8').write(html.unescape('\n'.join(open(f, encoding='utf-8').read() for f in files)))
 print('text from', len(files), 'files')
 PY

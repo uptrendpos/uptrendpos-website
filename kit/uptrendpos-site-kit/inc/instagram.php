@@ -18,6 +18,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 const UTPK_IG_API = 'https://graph.instagram.com/v21.0/';
 
+add_action( 'after_setup_theme', function () {
+	add_image_size( 'utpk_ig', 440, 550, false ); // 1.9.5 Instagram strip card (keeps 4:5 or 1:1 shape)
+} );
+
 function utpk_ig_opt() {
 	$o = get_option( 'utpk_ig', array() );
 	return wp_parse_args( is_array( $o ) ? $o : array(), array(
@@ -260,12 +264,24 @@ function utpk_ig_items() {
 			if ( null !== $lang && 'all' !== $ml && $ml !== $lang ) {
 				continue; // 1.9.4: English images on English pages, Urdu images on Urdu pages
 			}
-			$img = ! empty( $m['att'] ) ? wp_get_attachment_image_url( (int) $m['att'], 'medium_large' ) : '';
+			$att = (int) ( $m['att'] ?? 0 );
+			$img = $att ? wp_get_attachment_image_url( $att, 'utpk_ig' ) : ''; // 1.9.5 card size (440 px)
 			if ( $img && ! empty( $m['link'] ) ) {
-				$out[] = array( 'link' => $m['link'], 'cap' => (string) ( $m['cap'] ?? '' ), 'type' => ! empty( $m['reel'] ) ? 'VIDEO' : 'IMAGE', 'ts' => 0, 'img' => $img );
+				$md    = wp_get_attachment_metadata( $att );
+				$out[] = array(
+					'link' => $m['link'],
+					'cap'  => (string) ( $m['cap'] ?? '' ),
+					'type' => ! empty( $m['reel'] ) ? 'VIDEO' : 'IMAGE',
+					'ts'   => 0,
+					'img'  => $img,
+					'full' => (string) wp_get_attachment_url( $att ),
+					'w'    => (int) ( $md['width'] ?? 600 ),
+					'h'    => (int) ( $md['height'] ?? 750 ),
+					'row'  => 2 === (int) ( $m['row'] ?? 1 ) ? 2 : 1,
+				);
 			}
 		}
-		return array_slice( $out, 0, 20 );
+		return array_slice( $out, 0, 90 );
 	}
 	return array_slice( (array) $o['posts'], 0, max( 4, min( 20, (int) $o['count'] ) ) ); // api + behold
 }
@@ -283,7 +299,7 @@ function utpk_ig_html() {
 	$items  = 'profile' === $o['mode'] ? array() : utpk_ig_items();
 	$handle = $o['handle'] ?: 'uptrendpos';
 	if ( ! $items ) {
-		return ''; // 1.8.7: the Instagram profile embed no longer shows posts; show nothing rather than an empty box
+		return ''; // 1.8.7: show nothing rather than an empty box
 	}
 	$prof = 'https://www.instagram.com/' . rawurlencode( $handle ) . '/';
 	$pic  = $o['account']['pic'] ?? '';
@@ -292,27 +308,67 @@ function utpk_ig_html() {
 	}
 	$ig   = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>';
 	$reel = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
-	$cards = '';
-	$base  = $items;
-	while ( count( $items ) < 8 ) { // 1.9.4: a short list (e.g. 3 Urdu posts) still fills a wide screen without gaps
-		$items = array_merge( $items, $base );
+	$zoom = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 16 4.5 4.5M8.5 11h5M11 8.5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+	$arw  = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+	/*
+	 * 1.9.5: two rows moving in opposite directions. Row 1 = posts and ads, row 2 = "one post for every business".
+	 * API / feed posts have no row, so they are split evenly. Every card keeps its own shape (4:5 or 1:1).
+	 * A tap opens the picture large (lightbox in utp.js); without JavaScript the card opens Instagram.
+	 */
+	$rows = array( 1 => array(), 2 => array() );
+	$has2 = false;
+	foreach ( $items as $p ) {
+		if ( 2 === (int) ( $p['row'] ?? 1 ) ) {
+			$has2 = true;
+		}
 	}
-	foreach ( $items as $i => $p ) {
-		$cap    = trim( preg_replace( '/\s+/', ' ', (string) $p['cap'] ) );
-		$alt    = '' !== $cap ? wp_trim_words( $cap, 12, '…' ) : 'UpTrendPos post on Instagram';
-		$cards .= '<a class="igm-card" href="' . esc_url( $p['link'] ) . '" target="_blank" rel="noopener" data-track="instagram_post">'
-			. '<img src="' . esc_url( $p['img'] ) . '" width="600" height="750" alt="' . esc_attr( $alt ) . '" loading="lazy" decoding="async">'
-			. ( 'VIDEO' === $p['type'] ? '<span class="igm-badge">' . $reel . '</span>' : '' )
-			. '<span class="igm-ov">' . $ig . '</span></a>';
+	foreach ( array_values( $items ) as $i => $p ) {
+		$r = $has2 ? ( 2 === (int) ( $p['row'] ?? 1 ) ? 2 : 1 ) : ( count( $items ) > 9 ? 1 + $i % 2 : 1 );
+		$rows[ $r ][] = $p;
 	}
-	$n   = count( $items );
-	$dur = max( 24, $n * 5 ); // seconds for one full loop
-	$h   = '<section class="utp-igm" aria-label="UpTrendPos on Instagram"><div class="igm-wrap">';
-	$h  .= '<div class="igm-head"><a class="igm-prof" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_profile"><span class="igm-ring">'
-		. ( $pic ? '<img src="' . esc_url( $pic ) . '" width="44" height="44" alt="UpTrendPos" loading="lazy" decoding="async">' : '<span class="igm-mono">U</span>' )
-		. '</span><span class="igm-who"><strong>@' . esc_html( $handle ) . '</strong><small>Follow us on Instagram</small></span></a>'
-		. '<a class="igm-follow" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_follow">' . $ig . '<span>Follow</span></a></div>';
-	$h  .= '</div><div class="igm-strip" style="--igm-dur:' . (int) $dur . 's"><div class="igm-track">' . $cards . '<span class="igm-dup" aria-hidden="true">' . str_replace( array( 'data-track="instagram_post"', '<a ' ), array( 'tabindex="-1"', '<a ' ), $cards ) . '</span></div></div></section>';
+	$rows = array_values( array_filter( $rows ) );
+	$idx  = 0;
+	$card = function ( $p, $n, $first ) use ( $ig, $reel, $zoom ) {
+		$cap = trim( preg_replace( '/\s+/', ' ', (string) $p['cap'] ) );
+		$alt = '' !== $cap ? $cap : 'UpTrendPos post on Instagram';
+		$w   = max( 1, (int) ( $p['w'] ?? 600 ) );
+		$h   = max( 1, (int) ( $p['h'] ?? 750 ) );
+		return '<a class="igm-card" style="--ar:' . esc_attr( round( $w / $h, 3 ) ) . '" href="' . esc_url( $p['link'] ) . '" target="_blank" rel="noopener" data-n="' . (int) $n . '" data-full="' . esc_url( $p['full'] ?? $p['img'] ) . '"' . ( $first ? ' data-track="instagram_post"' : ' tabindex="-1"' ) . '>'
+			. '<img src="' . esc_url( $p['img'] ) . '" width="' . $w . '" height="' . $h . '" alt="' . esc_attr( $alt ) . '" loading="lazy" decoding="async">'
+			. ( 'VIDEO' === ( $p['type'] ?? '' ) ? '<span class="igm-badge">' . $reel . '</span>' : '' )
+			. '<span class="igm-ov"><span class="igm-ov-i">' . $zoom . '</span></span></a>';
+	};
+	$strips = '';
+	foreach ( $rows as $r => $list ) {
+		$base = array();
+		foreach ( $list as $p ) {
+			$base[] = array( $p, $idx++ );
+		}
+		$fill = $base;
+		while ( count( $fill ) < 8 ) { // short lists still fill a wide screen without gaps
+			$fill = array_merge( $fill, $base );
+		}
+		$one = '';
+		$dup = '';
+		foreach ( $fill as $k => $pn ) {
+			$one .= $card( $pn[0], $pn[1], $k < count( $base ) );
+			$dup .= $card( $pn[0], $pn[1], false );
+		}
+		$dur     = max( 40, (int) round( count( $fill ) * ( $r ? 6.5 : 5.5 ) ) ); // seconds per loop; row 2 a little slower
+		$strips .= '<div class="igm-strip' . ( $r ? ' is-rev' : '' ) . '" style="--igm-dur:' . $dur . 's"><div class="igm-track">' . $one . '<span class="igm-dup" aria-hidden="true">' . $dup . '</span></div></div>';
+	}
+
+	$h  = '<section class="utp-igm is-v2" id="utp-igm" aria-label="UpTrendPos on Instagram" data-l-open="Open on Instagram" data-l-follow="Follow on Instagram" data-l-wa="Ask on WhatsApp" data-l-close="Close" data-l-prev="Previous" data-l-next="Next" data-wa="https://wa.me/923192223292">';
+	$h .= '<span class="igm-glow g1" aria-hidden="true"></span><span class="igm-glow g2" aria-hidden="true"></span><div class="igm-wrap"><div class="igm-head">';
+	$h .= '<a class="igm-prof" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_profile" aria-label="@' . esc_attr( $handle ) . ' on Instagram"><span class="igm-ring">'
+		. ( $pic ? '<img src="' . esc_url( $pic ) . '" width="64" height="64" alt="UpTrendPos" loading="lazy" decoding="async">' : '<span class="igm-mono">U</span>' )
+		. '</span></a>';
+	$h .= '<div class="igm-copy"><p class="igm-kick"><span class="igm-kick-i">' . $ig . '</span>@' . esc_html( $handle ) . '</p>'
+		. '<p class="igm-title">See UpTrendPos in action</p>'
+		. '<p class="igm-sub">New features, shop setups and a post for every business. Tap any post to see it big.</p></div>';
+	$h .= '<a class="igm-follow" href="' . esc_url( $prof ) . '" target="_blank" rel="noopener" data-track="instagram_follow">' . $ig . '<span>Follow on Instagram</span>' . $arw . '</a></div></div>';
+	$h .= '<div class="igm-rows">' . $strips . '</div></section>';
 	if ( function_exists( 'utpk_is_ur' ) && utpk_is_ur() && function_exists( 'utpk_ur_tr' ) ) {
 		$h = utpk_ur_tr( $h );
 	}
@@ -370,7 +426,7 @@ add_action( 'rest_api_init', function () {
 					$a = absint( $m['att'] ?? 0 );
 					$l = esc_url_raw( (string) ( $m['link'] ?? '' ) );
 					if ( $a && $l && preg_match( '#^https://(www\.)?instagram\.com/#', $l ) ) {
-						$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $l, 'cap' => sanitize_text_field( (string) ( $m['cap'] ?? '' ) ), 'reel' => ! empty( $m['reel'] ), 'lang' => utpk_ig_clean_lang( $m['lang'] ?? '' ) );
+						$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $l, 'cap' => sanitize_text_field( (string) ( $m['cap'] ?? '' ) ), 'reel' => ! empty( $m['reel'] ), 'lang' => utpk_ig_clean_lang( $m['lang'] ?? '' ), 'row' => 2 === (int) ( $m['row'] ?? 1 ) ? 2 : 1 );
 					}
 				}
 				$o['manual'] = $man;
@@ -403,7 +459,7 @@ add_action( 'admin_post_utpk_ig_save', function () {
 	$o          = utpk_ig_opt();
 	$o['on']    = empty( $_POST['ig_on'] ) ? 0 : 1;
 	$o['mode']  = isset( $_POST['ig_mode'] ) && in_array( $_POST['ig_mode'], array( 'manual', 'api', 'profile', 'behold' ), true ) ? sanitize_key( $_POST['ig_mode'] ) : 'profile';
-	$o['count'] = isset( $_POST['ig_count'] ) ? max( 4, min( 20, absint( $_POST['ig_count'] ) ) ) : 12;
+	$o['count'] = isset( $_POST['ig_count'] ) ? max( 4, min( 20, absint( $_POST['ig_count'] ) ) ) : 12; // API / feed only
 	$h          = isset( $_POST['ig_handle'] ) ? sanitize_user( wp_unslash( $_POST['ig_handle'] ), true ) : '';
 	if ( '' !== $h ) {
 		$o['handle'] = ltrim( $h, '@' );
@@ -429,7 +485,7 @@ add_action( 'admin_post_utpk_ig_save', function () {
 		$a    = absint( $a );
 		$link = esc_url_raw( wp_unslash( $_POST['ig_m_link'][ $i ] ?? '' ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 		if ( $a && $link && preg_match( '#^https://(www\.)?instagram\.com/#', $link ) ) {
-			$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $link, 'cap' => sanitize_text_field( wp_unslash( $_POST['ig_m_cap'][ $i ] ?? '' ) ), 'reel' => ! empty( $_POST['ig_m_reel'][ $i ] ), 'lang' => utpk_ig_clean_lang( sanitize_key( wp_unslash( $_POST['ig_m_lang'][ $i ] ?? '' ) ) ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+			$man[] = array( 'att' => $a, 'file' => basename( (string) get_attached_file( $a ) ), 'link' => $link, 'cap' => sanitize_text_field( wp_unslash( $_POST['ig_m_cap'][ $i ] ?? '' ) ), 'reel' => ! empty( $_POST['ig_m_reel'][ $i ] ), 'lang' => utpk_ig_clean_lang( sanitize_key( wp_unslash( $_POST['ig_m_lang'][ $i ] ?? '' ) ) ), 'row' => 2 === absint( $_POST['ig_m_row'][ $i ] ?? 1 ) ? 2 : 1 ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 		}
 	}
 	$o['manual'] = $man;
@@ -466,7 +522,7 @@ function utpk_ig_screen() {
 	.ui-sw{position:relative;width:46px;height:26px;display:inline-block}.ui-sw input{opacity:0;width:0;height:0}.ui-sw span{position:absolute;inset:0;background:#cfd8ea;border-radius:20px;transition:.2s;cursor:pointer}.ui-sw span:before{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}.ui-sw input:checked+span{background:#1ba548}.ui-sw input:checked+span:before{transform:translateX(20px)}
 	.ui-tabs{display:flex;gap:8px}.ui-tabs label{border:1px solid #cfd8ea;border-radius:20px;padding:7px 16px;cursor:pointer;font-weight:600;min-width:0}.ui-tabs input{display:none}.ui-tabs input:checked+span{color:#1f63e0}
 	.ui-steps{margin:8px 0 0 18px;line-height:1.75;color:#33405f}
-	.ui-man{display:grid;gap:10px}.ui-mr{display:grid;grid-template-columns:84px 1fr 1fr auto auto auto;gap:10px;align-items:center;background:#f6f8fd;border:1px solid #e2e8f4;border-radius:12px;padding:8px}
+	.ui-man{display:grid;gap:10px}.ui-mr{display:grid;grid-template-columns:84px 1fr 1fr auto auto auto auto;gap:10px;align-items:center;background:#f6f8fd;border:1px solid #e2e8f4;border-radius:12px;padding:8px}
 	.ui-mr img{width:84px;height:84px;object-fit:cover;border-radius:10px;background:#e2e8f4;display:block}
 	.ui-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}.ui-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
 	.ui-save{position:sticky;bottom:0;background:rgba(240,240,241,.95);padding:14px 0;display:flex;gap:12px;align-items:center}
@@ -508,7 +564,7 @@ function utpk_ig_screen() {
 				foreach ( $rows as $r ) :
 					$src = $r['att'] ? wp_get_attachment_image_url( (int) $r['att'], 'thumbnail' ) : '';
 					?>
-					<div class="ui-mr"><img src="<?php echo esc_url( $src ); ?>" alt=""><input type="hidden" name="ig_m_att[]" value="<?php echo (int) $r['att']; ?>"><input type="url" name="ig_m_link[]" value="<?php echo esc_attr( $r['link'] ); ?>" placeholder="https://www.instagram.com/p/…"><input type="text" name="ig_m_cap[]" value="<?php echo esc_attr( $r['cap'] ); ?>" placeholder="Short caption (optional)"><select name="ig_m_lang[]" title="Show on"><?php $rl = utpk_ig_clean_lang( $r['lang'] ?? '' ); foreach ( array( 'all' => 'All pages', 'en' => 'English pages', 'ur' => 'Urdu pages' ) as $lk => $ln ) : ?><option value="<?php echo esc_attr( $lk ); ?>" <?php selected( $rl, $lk ); ?>><?php echo esc_html( $ln ); ?></option><?php endforeach; ?></select><label style="min-width:0;font-weight:400"><input type="checkbox" name="ig_m_reel[]" value="1" <?php checked( ! empty( $r['reel'] ) ); ?>> Reel</label><span><button type="button" class="button ui-pick">Image</button> <button type="button" class="button-link ui-del">Remove</button></span></div>
+					<div class="ui-mr"><img src="<?php echo esc_url( $src ); ?>" alt=""><input type="hidden" name="ig_m_att[]" value="<?php echo (int) $r['att']; ?>"><input type="url" name="ig_m_link[]" value="<?php echo esc_attr( $r['link'] ); ?>" placeholder="https://www.instagram.com/p/…"><input type="text" name="ig_m_cap[]" value="<?php echo esc_attr( $r['cap'] ); ?>" placeholder="Short caption (optional)"><select name="ig_m_lang[]" title="Show on"><?php $rl = utpk_ig_clean_lang( $r['lang'] ?? '' ); foreach ( array( 'all' => 'All pages', 'en' => 'English pages', 'ur' => 'Urdu pages' ) as $lk => $ln ) : ?><option value="<?php echo esc_attr( $lk ); ?>" <?php selected( $rl, $lk ); ?>><?php echo esc_html( $ln ); ?></option><?php endforeach; ?></select><select name="ig_m_row[]" title="Row"><option value="1" <?php selected( (int) ( $r['row'] ?? 1 ), 1 ); ?>>Row 1: posts</option><option value="2" <?php selected( (int) ( $r['row'] ?? 1 ), 2 ); ?>>Row 2: every business</option></select><label style="min-width:0;font-weight:400"><input type="checkbox" name="ig_m_reel[]" value="1" <?php checked( ! empty( $r['reel'] ) ); ?>> Reel</label><span><button type="button" class="button ui-pick">Image</button> <button type="button" class="button-link ui-del">Remove</button></span></div>
 				<?php endforeach; ?>
 				</div>
 				<p><button type="button" class="button" id="ui-add">+ Add post</button></p>
@@ -526,7 +582,7 @@ function utpk_ig_screen() {
 		box.on('click','.ui-del',function(){if(box.children().length>1){$(this).closest('.ui-mr').remove();}else{var r=$(this).closest('.ui-mr');r.find('input').val('');r.find('img').attr('src','');}});
 		box.on('click','.ui-pick',function(){var row=$(this).closest('.ui-mr'),f=wp.media({title:'Instagram post image',multiple:false,library:{type:'image'}});f.on('select',function(){var a=f.state().get('selection').first().toJSON();row.find('input[type=hidden]').val(a.id);row.find('img').attr('src',(a.sizes&&a.sizes.thumbnail?a.sizes.thumbnail.url:a.url));});f.open();});
 		// Reel checkboxes: keep index aligned with rows
-		$('form').on('submit',function(){box.children().each(function(i){$(this).find('input[type=checkbox]').attr('name','ig_m_reel['+i+']');$(this).find('input[type=hidden]').attr('name','ig_m_att['+i+']');$(this).find('input[type=url]').attr('name','ig_m_link['+i+']');$(this).find('input[type=text]').attr('name','ig_m_cap['+i+']');$(this).find('select').attr('name','ig_m_lang['+i+']');});});
+		$('form').on('submit',function(){box.children().each(function(i){$(this).find('input[type=checkbox]').attr('name','ig_m_reel['+i+']');$(this).find('input[type=hidden]').attr('name','ig_m_att['+i+']');$(this).find('input[type=url]').attr('name','ig_m_link['+i+']');$(this).find('input[type=text]').attr('name','ig_m_cap['+i+']');$(this).find('select[title="Show on"]').attr('name','ig_m_lang['+i+']');$(this).find('select[title="Row"]').attr('name','ig_m_row['+i+']');});});
 	})(jQuery);
 	</script>
 	<?php

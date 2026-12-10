@@ -643,3 +643,35 @@ h.querySelectorAll('[data-hc-zoom]').forEach(function(a){a.addEventListener('cli
 var close=function(){lb.hidden=true;im.removeAttribute('src');document.documentElement.style.overflow='';};
 lb.addEventListener('click',close);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close();});}
 })();
+
+/* 1.9.5 Instagram section: tap a post to see it large (lightbox). Without JavaScript the card opens Instagram. */
+(function(){var s=document.getElementById('utp-igm');if(!s)return;
+var d=s.dataset,items=[],seen={};
+Array.prototype.forEach.call(s.querySelectorAll('.igm-card'),function(a){var n=+a.getAttribute('data-n');if(seen[n])return;seen[n]=1;var im=a.querySelector('img');items[n]={full:a.getAttribute('data-full')||(im&&im.src),thumb:im&&im.currentSrc||(im&&im.src)||'',link:a.href,cap:im?im.alt:''};});
+items=items.filter(Boolean);if(!items.length)return;
+var ig='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>',
+wa='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>',
+ch=function(p){return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+p+'" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';};
+var lb=document.createElement('div');lb.className='igm-lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','UpTrendPos on Instagram');
+lb.innerHTML='<span class="igm-lb-n"></span><button type="button" class="igm-lb-x" aria-label="'+(d.lClose||'Close')+'">'+ch('M6 6l12 12M18 6 6 18')+'</button>'
++'<button type="button" class="igm-lb-nav is-prev" aria-label="'+(d.lPrev||'Previous')+'">'+ch('M15 5l-7 7 7 7')+'</button><button type="button" class="igm-lb-nav is-next" aria-label="'+(d.lNext||'Next')+'">'+ch('M9 5l7 7-7 7')+'</button>'
++'<div class="igm-lb-box"><img class="igm-lb-img" alt=""><p class="igm-lb-cap"></p><div class="igm-lb-act"><a class="igm-lb-btn is-ig" target="_blank" rel="noopener" data-track="instagram_post">'+ig+'<span></span></a><a class="igm-lb-btn is-wa" target="_blank" rel="noopener" data-track="instagram_whatsapp">'+wa+'<span>'+(d.lWa||'Ask on WhatsApp')+'</span></a></div></div>';
+document.body.appendChild(lb);
+var img=lb.querySelector('.igm-lb-img'),cap=lb.querySelector('.igm-lb-cap'),bIg=lb.querySelector('.is-ig'),bWa=lb.querySelector('.is-wa'),num=lb.querySelector('.igm-lb-n'),cur=0,last=null,
+waText='Assalam o Alaikum, mujhe UpTrendPos ka free demo chahiye';
+bWa.href=(d.wa||'https://wa.me/923192223292')+'?text='+encodeURIComponent(waText);
+img.addEventListener('load',function(){lb.classList.remove('is-load');});
+function show(n){cur=(n+items.length)%items.length;var it=items[cur];lb.classList.add('is-load');img.src=it.thumb;img.alt=it.cap;var full=new Image();full.onload=function(){if(items[cur]===it){img.src=it.full;}};full.src=it.full;
+cap.textContent=it.cap;cap.hidden=!it.cap;num.textContent=(cur+1)+' / '+items.length;bIg.href=it.link;
+bIg.querySelector('span').textContent=/instagram\.com\/[^\/]+\/?$/.test(it.link)?(d.lFollow||'Follow on Instagram'):(d.lOpen||'Open on Instagram');}
+function open(n){last=document.activeElement;show(n);lb.hidden=false;document.documentElement.classList.add('igm-lock');s.classList.add('is-paused');requestAnimationFrame(function(){lb.classList.add('is-on');});lb.querySelector('.igm-lb-x').focus();}
+function close(){lb.classList.remove('is-on');document.documentElement.classList.remove('igm-lock');s.classList.remove('is-paused');setTimeout(function(){lb.hidden=true;img.removeAttribute('src');},200);if(last&&last.focus)last.focus();}
+s.addEventListener('click',function(e){var a=e.target.closest('.igm-card');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();open(+a.getAttribute('data-n')||0);});
+lb.querySelector('.igm-lb-x').addEventListener('click',close);
+lb.querySelector('.is-prev').addEventListener('click',function(){show(cur-1);});
+lb.querySelector('.is-next').addEventListener('click',function(){show(cur+1);});
+lb.addEventListener('click',function(e){if(e.target===lb)close();});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='ArrowRight')show(cur+1);});
+var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));},{passive:true});
+})();
