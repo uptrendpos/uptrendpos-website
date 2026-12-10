@@ -1,6 +1,23 @@
-"""Builds pages/website_autoparts_v1.html - /industries/auto-parts-pos-software/ (template v3 + content playbook). Catalog 0. Daily automation 29 Oct 2026.
+"""Builds pages/website_autoparts_v1.html - /industries/auto-parts-pos-software/ (template v3 + content playbook). Catalog 1,100+ (update 10 Dec 2026). Daily automation 29 Oct 2026.
 No vehicle-fitment search or part cross-reference claims (queue specials)."""
-from industry import render, plan, soon, wa
+from industry import render, plan, soon, wa, groups_section
+
+ORDER = ['problems', 'usp', 'catalog', 'urdu', 'caps', 'feats', 'hwsec', 'setups', 'proc', 'offline', 'bens', 'reps', 'duo', 'segs', 'plans', 'faq', 'rel']
+catalog = groups_section('utp-catalog', 'utp-catalog-title', 'Ready auto parts catalog', '1,100+ auto parts ready to add in our auto parts POS software',
+                         'You do not have to type every part from zero. Open Add from Catalog and you see 1,100+ auto spare parts products ready to add. '
+                         'Pick the parts you sell, add them to your shop, then set your own price and stock.',
+                         [('search', 'g', 'Add from Catalog', ['Search by part name or company', 'Tick the parts you sell', 'Tap "Add to My Products"',
+                                                               'Or pick categories and tap "Add all"', 'Categories such as Adhesives &amp; Chemicals and Fuel &amp; Air System']),
+                          ('truck', 'b', 'Then set price and stock', ['The catalog has no prices and no stock', 'Set your price and stock in Update Stock',
+                                                                       'Or receive stock from your supplier with a GRN', 'Add any missing part yourself in a minute'])],
+                         'Your prices and stock are always your own. The catalog only saves you the typing.')
+urdu = groups_section('utp-urdu', 'utp-urdu-title', 'Use it in Urdu', 'Use auto parts POS software in Urdu or English',
+                      'Your staff can work in the language they read best. The whole app works in Urdu or English, from the dashboard to the sale. '
+                      'Change it in the side menu: Language, then App Language.',
+                      [('mode', 'g', 'App in Urdu', ['Dashboard, sale screen and reports in Urdu', 'Side menu &gt; Language &gt; App Language',
+                                                      'Same screen layout, only the words change', 'Switch back to English any time']),
+                       ('printer', 'y', 'Urdu bills and receipts', ['Bills and receipts can print in Urdu', 'Clean Urdu letters on the print',
+                                                                     'Part names stay as you type them'])])
 
 K = 'auto parts POS software'
 c = dict(
@@ -9,7 +26,7 @@ c = dict(
     crumb='Auto Spare Parts', kicker='Auto spare parts shop',
     h1='Auto parts POS software that finds <span class="utp-hl">every part by name or code.</span>',
     lead=('UpTrendPos is auto parts POS software for car and bike spare parts shops in Pakistan. Find any part fast by name, part code or barcode, '
-          'keep supplier bills and balances in one place, give udhaar to mechanics in a khata and see what to reorder before a fast part runs out. '
+          'start with 1,100+ auto parts ready to add from the catalog, keep supplier bills and balances in one place, give udhaar to mechanics in a khata and see what to reorder before a fast part runs out. '
           'It keeps billing when the internet goes off.'),
     wa_demo='Hi, I want a free demo of UpTrendPos for my auto parts shop', demo_btn='Free auto parts shop demo',
     smart_note='Search by name, code or barcode · Demo in Urdu or English',
@@ -18,7 +35,7 @@ c = dict(
     ticker_label='Auto parts shop highlights',
     ticker=['Search by name or part code', 'Scan the barcode', 'Box to piece', 'Loose oil by the litre', 'Udhaar for mechanics', 'Supplier ledger', 'Demand list',
             'Works without internet'],
-    jump=[('utp-problems', 'Problems'), ('utp-units', 'Search and ledgers'), ('utp-features', 'Features'), ('utp-hardware', 'Hardware'), ('utp-process', 'How it works'),
+    jump=[('utp-problems', 'Problems'), ('utp-units', 'Search and ledgers'), ('utp-catalog', 'Catalog'), ('utp-features', 'Features'), ('utp-hardware', 'Hardware'), ('utp-process', 'How it works'),
           ('utp-reports', 'Reports'), ('utp-faq', 'FAQ')],
     problems=('Common problems auto parts shop owners face without POS software',
               'An auto spare parts shop has thousands of small parts with codes, many suppliers and a lot of credit to mechanics. A register and memory cannot keep up. Good auto parts POS software fixes these problems first.',
@@ -40,7 +57,7 @@ c = dict(
                     'Auto parts shop software: spare parts with part codes, bought by the box or drum and sold by the piece, can or litre',
                     'Every part by name, code or barcode',
                     'Save each part with its own code, then find it by typing the name or code, or by scanning the barcode on the box. Set units once: a box of 10 plugs, a carton of oil cans, a drum of loose oil. '
-                    'Sell one plug or 3 litres of oil, and the stock drops in the same unit. Your shop starts with an empty list, so you add only the parts you sell.',
+                    'Sell one plug or 3 litres of oil, and the stock drops in the same unit. 1,100+ auto parts are ready in the catalog, so you add only the parts you sell.',
                     ['Search by name or part code', 'Scan the barcode with a scanner or phone camera', 'Box to piece and drum to litre', 'Price and stock on screen while you bill']),
                    ('uptrendpos-auto-parts-store-supplier-mechanic-udhaar.webp',
                     'Supplier ledger with purchase invoices and mechanic udhaar khata in auto parts POS software',
@@ -58,7 +75,7 @@ c = dict(
            ('chart', 'g', 'Know your profit', ['Sales and profit every day', 'Stock value at cost', 'Reports on your phone'])]),
     features=('Auto parts POS software features, in full detail',
               'Here is everything a car or bike spare parts shop gets in UpTrendPos. Choose Auto Spare Parts when you sign up and these tools open ready for you.',
-              [('search', 'g', 'Parts and units', ['Each part with its own name and part code', 'Search by name or code, or scan the barcode', 'Units for box, carton, piece, can and litre',
+              [('search', 'g', 'Parts and units', ['Each part with its own name and part code', '1,100+ auto parts ready to add from the catalog', 'Search by name or code, or scan the barcode', 'Units for box, carton, piece, can and litre',
                                                    'Variant generator: grade x pack size', 'Categories and brands', 'Stock value at cost and at sale price']),
                ('bill', 'b', 'Billing at the counter', ['Quick bill and calculator', 'Hold a bill and serve the next customer', 'Discount on the bill',
                                                         'Cash, bank or udhaar', 'Thermal receipt or A4 invoice', 'Bill on WhatsApp as a picture or PDF']),
@@ -142,13 +159,16 @@ c = dict(
         ('Can I keep supplier bills and balances?', 'Yes. Make a purchase order, receive goods with a GRN and save the purchase invoice. Each supplier has a ledger with the balance due, and the average cost updates on its own.'),
         ('How do I know which parts to reorder?', 'Low stock alerts show parts running low, and the demand list shows what to reorder. Make a purchase order from it and print it in A4 for your supplier.'),
         ('Can I sell loose oil by the litre and plugs one by one?', 'Yes. Set the drum or box size once. Sell by the litre or piece, and the stock always shows the right amount.'),
-        ('Do you have a ready list of auto parts?', 'No. Your shop starts with an empty list and you add the parts you sell, with their codes. The variant generator makes every grade and pack size of an oil in one go.'),
+        ('Do I have to type all my parts?', 'No. Our auto parts POS software has 1,100+ auto parts ready. Open Add from Catalog, search by name or company, tick the parts you sell and tap "Add to My Products", or pick categories and tap "Add all". The catalog has no prices or stock, so set your own in Update Stock or with a GRN. Add any missing part yourself, with its code. The variant generator makes every grade and pack size of an oil in one go.'),
         ('Does it work during load-shedding?', 'Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.'),
         ('How much does auto parts POS software cost?', 'It depends on your plan. Basic suits one auto parts shop, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>. If you sell bikes or cars, see our <a href="https://uptrendpos.com/industries/vehicle-showroom-software/">vehicle showroom software</a>.'),
+        ('Can my staff use it in Urdu?', 'Yes. The whole app works in Urdu or English, from the dashboard to the sale. Each person chooses it in the side menu: Language, then App Language. The screen layout stays the same, only the words change. Bills and receipts can also print in Urdu, with clean Urdu letters.'),
         ('Can I run more than one counter or branch?', 'Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.')]),
     related=[('tyre-shop-pos-software', 'Tyre Shop'), ('battery-shop-pos-software', 'Battery Shop'),
              ('vehicle-showroom-software', 'Vehicle Showroom'), ('hardware-store-pos-software', 'Hardware &amp; Sanitary')],
     final=('Try UpTrendPos in your auto parts shop for 7 days',
            'Add your first parts today and make your first bill, or message us and we will set it up with you. Simple auto parts POS software, made for Pakistani spare parts shops.'),
 )
+c['order'] = ORDER
+c['custom'] = dict(catalog=catalog, urdu=urdu)
 render(c)
