@@ -1,0 +1,1854 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Cosmetics & Beauty Store[[/s1]]",
+   "ur": "[[s1]]کاسمیٹکس اور بیوٹی اسٹور[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Cosmetics & beauty store",
+   "ur": "کاسمیٹکس اور بیوٹی اسٹور"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Cosmetics store POS software with [[s1]]5,500+ beauty products ready.[[/s1]]",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر، [[s1]]5,500+ بیوٹی پروڈکٹس پہلے سے تیار۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is cosmetics store POS software for beauty shops in Pakistan. Start with 5,500+ makeup, skin care and hair care products already loaded, keep stock for every shade, get batch and expiry alerts, and bill fast with a barcode scanner. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں بیوٹی شاپس کے لیے کاسمیٹکس اسٹور POS سافٹ ویئر ہے۔ میک اپ، اسکن کیئر اور ہیئر کیئر کی 5,500+ پروڈکٹس پہلے سے موجود ہیں۔ ہر شیڈ کا اسٹاک رکھیں، بیچ اور ایکسپائری الرٹس پائیں، اور بارکوڈ اسکینر سے تیز بل بنائیں۔ انٹرنیٹ چلا جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free beauty store demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] بیوٹی اسٹور کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Product catalog ready on day one · Demo in Urdu or English",
+   "ur": "پہلے دن سے پروڈکٹ کیٹلاگ تیار · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "5,500+ products loaded",
+   "ur": "5,500+ پروڈکٹس موجود"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Stock for every shade",
+   "ur": "ہر شیڈ کا اسٹاک"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Batch and expiry alerts",
+   "ur": "بیچ اور ایکسپائری الرٹس"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]5,500+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]5,500+ پروڈکٹس موجود"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Stock for every shade",
+   "ur": "[[s1]][[s2]][[/s1]]ہر شیڈ کا اسٹاک"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Batch and expiry alerts",
+   "ur": "[[s1]][[s2]][[/s1]]بیچ اور ایکسپائری الرٹس"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Testers and damage recorded",
+   "ur": "[[s1]][[s2]][[/s1]]ٹیسٹر اور خراب مال کا ریکارڈ"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode billing",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ بلنگ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Catalog and expiry[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ اور ایکسپائری[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems beauty store owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر بیوٹی اسٹور مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A cosmetics shop sells thousands of small items, many shades of each, and creams that expire. Paper and simple billing apps lose track fast. Good cosmetics store POS software fixes these problems first.",
+   "ur": "کاسمیٹکس کی دکان ہزاروں چھوٹی چیزیں بیچتی ہے، ہر چیز کے کئی شیڈ ہوتے ہیں اور کریمیں ایکسپائر ہو جاتی ہیں۔ کاغذ اور سادہ بلنگ ایپس جلد حساب کھو دیتی ہیں۔ اچھا کاسمیٹکس اسٹور POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Weeks of typing products",
+   "ur": "پروڈکٹس لکھنے میں ہفتے لگ جاتے ہیں"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Lipsticks, creams, shampoos and nail colours run into thousands. Typing them all takes weeks.",
+   "ur": "لپ اسٹک، کریمیں، شیمپو اور نیل کلر ہزاروں میں ہوتے ہیں۔ سب کو ٹائپ کرنے میں ہفتے لگ جاتے ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Pick from 5,500+ beauty products already loaded. Search, tick and add.",
+   "ur": "پہلے سے موجود 5,500+ بیوٹی پروڈکٹس میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Expired creams on the shelf",
+   "ur": "شیلف پر ایکسپائر کریمیں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Sunblock and face creams expire at the back of the shelf, and you find them too late.",
+   "ur": "سن بلاک اور فیس کریمیں شیلف کے پیچھے پڑی ایکسپائر ہو جاتی ہیں، اور آپ کو بہت دیر سے پتا چلتا ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Batch and expiry alerts show what expires soon, so you sell it first or return it.",
+   "ur": "بیچ اور ایکسپائری الرٹس بتاتے ہیں کہ کیا جلد ایکسپائر ہونے والا ہے، تاکہ آپ اسے پہلے بیچیں یا واپس کر دیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Which shade is left?",
+   "ur": "کون سا شیڈ بچا ہے؟"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "A customer asks for shade 07 and you search every box. The last piece sold yesterday.",
+   "ur": "گاہک شیڈ 07 مانگتا ہے اور آپ ہر ڈبہ تلاش کرتے ہیں۔ آخری پیس کل بک گیا تھا۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Every shade has its own stock, with low stock alerts and a demand list.",
+   "ur": "ہر شیڈ کا اپنا اسٹاک ہوتا ہے، ساتھ میں کم اسٹاک الرٹس اور ڈیمانڈ لسٹ۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Testers vanish from stock",
+   "ur": "ٹیسٹر اسٹاک سے غائب"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Testers, gifts and broken bottles leave the shelf, but the stock count still shows them.",
+   "ur": "ٹیسٹر، تحفے اور ٹوٹی بوتلیں شیلف سے چلی جاتی ہیں، مگر اسٹاک میں پھر بھی نظر آتی ہیں۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Record them as sample or damage. Stock and cost stay right.",
+   "ur": "انہیں سیمپل یا ڈیمیج کے طور پر درج کریں۔ اسٹاک اور لاگت درست رہتے ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Wrong price at the counter",
+   "ur": "کاؤنٹر پر غلط قیمت"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Prices are told from memory, and each staff member says a different price.",
+   "ur": "قیمتیں زبانی یاد سے بتائی جاتی ہیں، اور ہر ملازم الگ قیمت بتاتا ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Scan the barcode and the fixed price comes on the bill.",
+   "ur": "بارکوڈ اسکین کریں اور مقررہ قیمت بل پر آ جاتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Regular buyers on credit",
+   "ur": "مستقل گاہک ادھار پر"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Regular customers buy on credit, and the amounts sit in a diary.",
+   "ur": "مستقل گاہک ادھار پر خریدتے ہیں، اور رقمیں ڈائری میں پڑی رہتی ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Udhaar khata for every customer, with a statement on WhatsApp.",
+   "ur": "ہر گاہک کا ادھار کھاتہ، اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for beauty stores",
+   "ur": "بیوٹی اسٹورز کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Catalog, shades and expiry in one cosmetics store POS software",
+   "ur": "ایک ہی کاسمیٹکس اسٹور POS سافٹ ویئر میں کیٹلاگ، شیڈز اور ایکسپائری"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps treat a lipstick like a packet of rice. A beauty product has shades, a batch and an expiry date. UpTrendPos keeps all of them on every sale.",
+   "ur": "زیادہ تر بلنگ ایپس لپ اسٹک کو چاول کے پیکٹ کی طرح سمجھتی ہیں۔ بیوٹی پروڈکٹ کے شیڈ ہوتے ہیں، بیچ ہوتا ہے اور ایکسپائری کی تاریخ ہوتی ہے۔ UpTrendPos ہر سیل پر یہ سب ساتھ رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "5,500+ beauty products, ready to pick",
+   "ur": "5,500+ بیوٹی پروڈکٹس، چننے کے لیے تیار"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a product like lipstick or face wash, tick the ones you sell and add them to your shop in one go. Makeup, skin care, hair care and nail products are already in the list. Not there? Add your own product in a minute.",
+   "ur": "لپ اسٹک یا فیس واش جیسی پروڈکٹ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور ایک ساتھ اپنی دکان میں شامل کریں۔ میک اپ، اسکن کیئر، ہیئر کیئر اور نیل پروڈکٹس پہلے سے لسٹ میں ہیں۔ کوئی پروڈکٹ نہیں ملی؟ ایک منٹ میں اپنی پروڈکٹ خود شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "5,500+ makeup, skin care and hair care products loaded",
+   "ur": "میک اپ، اسکن کیئر اور ہیئر کیئر کی 5,500+ پروڈکٹس موجود"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Search, tick and add in one go",
+   "ur": "تلاش کریں، ٹک کریں اور ایک ساتھ شامل کریں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "You set your own price and stock when stock comes in",
+   "ur": "اسٹاک آنے پر اپنی قیمت اور اسٹاک آپ خود سیٹ کرتے ہیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Add your own products any time",
+   "ur": "اپنے پروڈکٹس کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Every shade counted, every expiry seen",
+   "ur": "ہر شیڈ کی گنتی، ہر ایکسپائری سامنے"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Each shade is its own item with its own stock, so you see which shades are running out. Enter the batch and expiry date when stock comes in. The dashboard shows expiring and expired items, and the batch-wise report lists every batch with its date.",
+   "ur": "ہر شیڈ ایک الگ آئٹم ہے جس کا اپنا اسٹاک ہے، اس لیے آپ دیکھتے ہیں کہ کون سے شیڈ ختم ہو رہے ہیں۔ مال آئے تو بیچ اور ایکسپائری کی تاریخ درج کریں۔ ڈیش بورڈ ایکسپائر ہونے والی اور ایکسپائر ہو چکی چیزیں دکھاتا ہے، اور بیچ وار رپورٹ ہر بیچ کو اس کی تاریخ کے ساتھ دکھاتی ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Own stock for every shade and size",
+   "ur": "ہر شیڈ اور سائز کا اپنا اسٹاک"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Batch number and expiry date on every purchase",
+   "ur": "ہر خریداری پر بیچ نمبر اور ایکسپائری تاریخ"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Expiring and expired item alerts",
+   "ur": "ایکسپائر ہونے والی اور ایکسپائر شدہ چیزوں کے الرٹس"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our cosmetics store POS software",
+   "ur": "ہمارے کاسمیٹکس اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete cosmetics store POS software for Pakistani beauty shops. Catalog, shades, expiry, billing and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی بیوٹی شاپس کے لیے مکمل کاسمیٹکس اسٹور POS سافٹ ویئر ہے۔ کیٹلاگ، شیڈز، ایکسپائری، بلنگ اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Start fast",
+   "ur": "جلدی شروع کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Pick from 5,500+ products",
+   "ur": "5,500+ پروڈکٹس میں سے چنیں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "No long data entry",
+   "ur": "لمبی ڈیٹا انٹری نہیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Add your own items",
+   "ur": "اپنے آئٹمز شامل کریں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Track every shade",
+   "ur": "ہر شیڈ پر نظر رکھیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Own stock for each shade",
+   "ur": "ہر شیڈ کا اپنا اسٹاک"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Demand list to reorder",
+   "ur": "دوبارہ منگوانے کے لیے ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Stop expiry loss",
+   "ur": "ایکسپائری کا نقصان روکیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Batch and expiry on purchase",
+   "ur": "خریداری پر بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Expiry alerts",
+   "ur": "ایکسپائری الرٹس"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Return before the date",
+   "ur": "تاریخ سے پہلے واپس کریں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Count testers",
+   "ur": "ٹیسٹرز کی گنتی"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Sample entries",
+   "ur": "سیمپل انٹریز"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Damage entries",
+   "ur": "ڈیمیج انٹریز"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Stock audit",
+   "ur": "اسٹاک آڈٹ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Bill fast",
+   "ur": "تیز بلنگ"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Barcode scanner or camera",
+   "ur": "بارکوڈ اسکینر یا کیمرہ"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Bill on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Cosmetics store POS software features, in full detail",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a cosmetics or beauty store gets in UpTrendPos. Choose Cosmetics and Beauty Retail when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو کاسمیٹکس یا بیوٹی اسٹور کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت کاسمیٹکس اور بیوٹی ریٹیل چنیں اور یہ ٹولز آپ کے لیے تیار کھل جائیں گے۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Catalog and products",
+   "ur": "کیٹلاگ اور پروڈکٹس"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "5,500+ beauty products loaded",
+   "ur": "5,500+ بیوٹی پروڈکٹس موجود"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Makeup, skin care, hair care and nail products",
+   "ur": "میک اپ، اسکن کیئر، ہیئر کیئر اور نیل پروڈکٹس"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Add your own products",
+   "ur": "اپنی پروڈکٹس شامل کریں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Sell by piece, pack or box",
+   "ur": "پیس، پیک یا ڈبے میں بیچیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Shades and sizes",
+   "ur": "شیڈز اور سائز"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Variant generator: shade x size items in one go",
+   "ur": "ویریئنٹ جنریٹر: شیڈ x سائز کے آئٹم ایک ساتھ"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Own stock and price for each shade",
+   "ur": "ہر شیڈ کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Low stock alerts for each shade",
+   "ur": "ہر شیڈ کے لیے کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Barcode labels for items without a barcode [[e1]]Pro+[[/e1]]",
+   "ur": "جن چیزوں پر بارکوڈ نہیں، ان کے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u113",
+   "tag": "h3",
+   "en": "Batch and expiry",
+   "ur": "بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Batch number and expiry date on every purchase",
+   "ur": "ہر خریداری پر بیچ نمبر اور ایکسپائری تاریخ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Expiring and expired item alerts",
+   "ur": "ایکسپائر ہونے والی اور ایکسپائر شدہ چیزوں کے الرٹس"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Batch-wise stock and expiry report",
+   "ur": "بیچ وار اسٹاک اور ایکسپائری رپورٹ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Return expired stock to the supplier",
+   "ur": "ایکسپائر مال سپلائر کو واپس کریں"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Sample, damage and stock audit entries",
+   "ur": "سیمپل، ڈیمیج اور اسٹاک آڈٹ انٹریز"
+  },
+  {
+   "id": "u119",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Scan with a USB scanner or the phone camera",
+   "ur": "USB اسکینر یا فون کیمرے سے اسکین کریں"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Search by product, shade or brand",
+   "ur": "پروڈکٹ، شیڈ یا برانڈ سے تلاش کریں"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u127",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Udhaar khata for regular buyers",
+   "ur": "مستقل گاہکوں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Loyalty points and deals [[e1]]Coming soon[[/e1]]",
+   "ur": "لائلٹی پوائنٹس اور ڈیلز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u133",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "More branches with their own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u141",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our cosmetics store POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے کاسمیٹکس اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u142",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u143",
+   "tag": "h2",
+   "en": "Cosmetics store POS hardware you need",
+   "ur": "کاسمیٹکس اسٹور کے لیے ضروری POS ہارڈویئر"
+  },
+  {
+   "id": "u144",
+   "tag": "p",
+   "en": "You do not need costly machines. Our cosmetics store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا کاسمیٹکس اسٹور POS سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u145",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "For the main counter in a busy beauty store.",
+   "ur": "مصروف بیوٹی اسٹور کے مین کاؤنٹر کے لیے۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and expiry from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ایکسپائری دیکھ سکے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "Most beauty products have a barcode. Scan it and the item and price come on the bill.",
+   "ur": "زیادہ تر بیوٹی پروڈکٹس پر بارکوڈ ہوتا ہے۔ اسکین کریں اور آئٹم اور قیمت بل پر آ جاتی ہے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Print stickers for loose or imported items with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی یا امپورٹڈ چیزوں کے لیے اسٹیکر پرنٹ کریں جن پر بارکوڈ نہیں ہوتا۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u158",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u159",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Our cosmetics store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا کاسمیٹکس اسٹور POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u161",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "For a small beauty counter",
+   "ur": "چھوٹے بیوٹی کاؤنٹر کے لیے"
+  },
+  {
+   "id": "u163",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Scan barcodes with the phone camera",
+   "ur": "فون کیمرے سے بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Bills on WhatsApp as a picture or PDF",
+   "ur": "بل واٹس ایپ پر تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u166",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u167",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u168",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u172",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "p",
+   "en": "For beauty stores with staff and many shades",
+   "ur": "عملے اور بہت سے شیڈز والے بیوٹی اسٹورز کے لیے"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "USB scanner and 80mm printer",
+   "ur": "USB اسکینر اور 80mm پرنٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Owner checks sales and expiry on the phone",
+   "ur": "مالک فون پر فروخت اور ایکسپائری دیکھتا ہے"
+  },
+  {
+   "id": "u177",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u178",
+   "tag": "h2",
+   "en": "How cosmetics store POS software works, from catalog to profit",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، کیٹلاگ سے منافع تک"
+  },
+  {
+   "id": "u179",
+   "tag": "p",
+   "en": "This is the full cycle of a beauty store in UpTrendPos cosmetics store POS software. Each step feeds the next: when you sell, the stock of that exact shade drops and your accounts change on their own.",
+   "ur": "یہ UpTrendPos کاسمیٹکس اسٹور POS سافٹ ویئر میں بیوٹی اسٹور کا پورا چکر ہے۔ ہر قدم اگلے قدم کو چلاتا ہے: جب آپ بیچتے ہیں تو اسی شیڈ کا اسٹاک کم ہو جاتا ہے اور آپ کے حسابات خود بخود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "[[s1]]Pick your products[[/s1]][[s2]]Search the 5,500+ product catalog, tick what you sell and add it to your shop.[[/s2]]",
+   "ur": "[[s1]]اپنی پروڈکٹس چنیں[[/s1]][[s2]]5,500+ پروڈکٹس کا کیٹلاگ تلاش کریں، جو آپ بیچتے ہیں ٹک کریں اور اپنی دکان میں شامل کریں۔[[/s2]]"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier with the cost, price, batch and expiry date.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے آیا مال لاگت، قیمت، بیچ اور ایکسپائری کی تاریخ کے ساتھ مال وصولی رسید میں محفوظ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Scan and sell[[/s1]][[s2]]Scan the barcode, pick the shade and bill on cash, bank or udhaar.[[/s2]]",
+   "ur": "[[s1]]اسکین کریں اور بیچیں[[/s1]][[s2]]بارکوڈ اسکین کریں، شیڈ چنیں اور نقد، بینک یا ادھار پر بل بنائیں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Check expiry[[/s1]][[s2]]See what expires soon and sell it first or return it. Record testers and damage.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری دیکھیں[[/s1]][[s2]]دیکھیں کیا جلد ایکسپائر ہو رہا ہے اور اسے پہلے بیچیں یا واپس کریں۔ ٹیسٹر اور خراب مال درج کریں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u186",
+   "tag": "h2",
+   "en": "Keep your beauty store billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنے بیوٹی اسٹور کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u187",
+   "tag": "p",
+   "en": "Light and internet can go at any time, even on a busy Saturday. Our cosmetics store POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "بجلی اور انٹرنیٹ کبھی بھی جا سکتے ہیں، مصروف ہفتے کے دن بھی۔ ہمارا کاسمیٹکس اسٹور POS سافٹ ویئر آف لائن فرسٹ بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u188",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and expiry from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے فروخت اور ایکسپائری دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u192",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u193",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your cosmetics shop",
+   "ur": "آپ کی کاسمیٹکس شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u194",
+   "tag": "p",
+   "en": "Beauty stock is small, costly and has dates. This is what shop owners get from cosmetics store POS software made for the way they sell.",
+   "ur": "بیوٹی کا مال چھوٹا، مہنگا اور تاریخوں والا ہوتا ہے۔ یہ وہ فائدے ہیں جو دکان مالکان کو ان کے بیچنے کے طریقے کے مطابق بنے کاسمیٹکس اسٹور POS سافٹ ویئر سے ملتے ہیں۔"
+  },
+  {
+   "id": "u195",
+   "tag": "li",
+   "en": "[[s1]]Fast first week[[/s1]][[s2]]5,500+ products are already loaded, so you start selling on day one.[[/s2]]",
+   "ur": "[[s1]]پہلا ہفتہ تیز[[/s1]][[s2]]5,500+ پروڈکٹس پہلے سے موجود ہیں، اس لیے آپ پہلے دن سے بیچنا شروع کرتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]Less expiry loss[[/s1]][[s2]]You see expiring batches in time to sell them first or return them.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری سے کم نقصان[[/s1]][[s2]]ایکسپائر ہونے والے بیچ وقت پر نظر آتے ہیں، تاکہ آپ انہیں پہلے بیچیں یا واپس کریں۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]No lost shade sales[[/s1]][[s2]]You know which shades are low before a customer asks.[[/s2]]",
+   "ur": "[[s1]]کسی شیڈ کی سیل نہیں چھوٹتی[[/s1]][[s2]]گاہک کے پوچھنے سے پہلے آپ کو پتا ہوتا ہے کہ کون سے شیڈ کم ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]True stock count[[/s1]][[s2]]Testers and damaged items are recorded, so stock stays right.[[/s2]]",
+   "ur": "[[s1]]درست اسٹاک گنتی[[/s1]][[s2]]ٹیسٹر اور خراب چیزیں درج ہوتی ہیں، اس لیے اسٹاک درست رہتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]One price for all[[/s1]][[s2]]The barcode brings the fixed price, so every staff member charges the same.[[/s2]]",
+   "ur": "[[s1]]سب کے لیے ایک قیمت[[/s1]][[s2]]بارکوڈ مقررہ قیمت لاتا ہے، اس لیے ہر ملازم ایک جیسی قیمت لیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u202",
+   "tag": "h2",
+   "en": "Reports a beauty store owner checks every day",
+   "ur": "وہ رپورٹس جو بیوٹی اسٹور کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u203",
+   "tag": "p",
+   "en": "Our cosmetics store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا کاسمیٹکس اسٹور POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Items sold, discounts, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والی چیزیں، ڈسکاؤنٹ، منافع اور دراز میں نقد، ساتھ اس ہفتے اور اس مہینے کا حساب۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Expiry by batch[[/s1]][[s2]]Every batch that expires soon, and what has already expired.[[/s2]]",
+   "ur": "[[s1]]بیچ کے حساب سے ایکسپائری[[/s1]][[s2]]ہر وہ بیچ جو جلد ایکسپائر ہو رہا ہے، اور جو پہلے ہی ایکسپائر ہو چکا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Shades and products in stock, what is low and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں موجود شیڈز اور پروڈکٹس، کیا کم ہے اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Batch report",
+   "ur": "بیچ رپورٹ"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u219",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u220",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u221",
+   "tag": "p",
+   "en": "Small costly items need tight control. Beauty stores in malls and chains may also need FBR invoices. Our cosmetics store POS software handles both.",
+   "ur": "چھوٹی مہنگی چیزوں پر سخت کنٹرول چاہیے۔ مالز اور چینز کے بیوٹی اسٹورز کو FBR انوائس کی ضرورت بھی ہو سکتی ہے۔ ہمارا کاسمیٹکس اسٹور POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u222",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Testers, damage and stock audits recorded",
+   "ur": "ٹیسٹر، ڈیمیج اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u228",
+   "tag": "h3",
+   "en": "FBR-ready bills for mall beauty stores",
+   "ur": "مال کے بیوٹی اسٹورز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u234",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u235",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u236",
+   "tag": "h2",
+   "en": "Cosmetics store POS software for every kind of beauty business",
+   "ur": "ہر قسم کے بیوٹی کاروبار کے لیے کاسمیٹکس اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "From a small beauty counter in a bazaar to a chain of stores, UpTrendPos cosmetics store POS software fits the way you sell.",
+   "ur": "بازار کے چھوٹے بیوٹی کاؤنٹر سے اسٹورز کی چین تک، UpTrendPos کاسمیٹکس اسٹور POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u238",
+   "tag": "h3",
+   "en": "Cosmetics shop",
+   "ur": "کاسمیٹکس شاپ"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "Makeup, nail colours and accessories with many shades, billed by barcode.",
+   "ur": "میک اپ، نیل کلر اور ایکسیسریز جن کے بہت سے شیڈ ہوتے ہیں، بارکوڈ سے بلنگ۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Skin and hair care store",
+   "ur": "اسکن اور ہیئر کیئر اسٹور"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Creams, serums, shampoos and oils with batch and expiry alerts.",
+   "ur": "کریمیں، سیرم، شیمپو اور تیل، بیچ اور ایکسپائری الرٹس کے ساتھ۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Bridal and makeup store",
+   "ur": "برائیڈل اور میک اپ اسٹور"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Costly kits and sets, udhaar for regular buyers and WhatsApp bills.",
+   "ur": "مہنگی کٹس اور سیٹ، مستقل گاہکوں کے لیے ادھار اور واٹس ایپ بل۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Salon with a retail shelf",
+   "ur": "ریٹیل شیلف والا سیلون"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Sell beauty products from the salon counter with full stock control.",
+   "ur": "سیلون کاؤنٹر سے بیوٹی پروڈکٹس بیچیں، اسٹاک پر پورے کنٹرول کے ساتھ۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Mall beauty outlet",
+   "ur": "مال کا بیوٹی آؤٹ لیٹ"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Many counters, cash sessions per shift and FBR bills where needed.",
+   "ur": "کئی کاؤنٹر، ہر شفٹ کا کیش سیشن اور جہاں ضرورت ہو FBR بل۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Beauty store chain",
+   "ur": "بیوٹی اسٹورز کی چین"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Each branch with its own stock and batches, and one owner view.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور بیچ، اور مالک کے لیے ایک ہی جگہ پورا منظر۔"
+  },
+  {
+   "id": "u250",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u251",
+   "tag": "h2",
+   "en": "Which plan fits your beauty store?",
+   "ur": "آپ کے بیوٹی اسٹور کے لیے کون سا پلان مناسب ہے؟"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Every plan includes the 5,500+ product catalog, shade stock, batch and expiry alerts, and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں 5,500+ پروڈکٹس کا کیٹلاگ، شیڈ اسٹاک، بیچ اور ایکسپائری الرٹس، اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u254",
+   "tag": "h3",
+   "en": "One cosmetics shop",
+   "ur": "ایک کاسمیٹکس شاپ"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, shades, expiry, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، شیڈز، ایکسپائری، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u257",
+   "tag": "h3",
+   "en": "A busy beauty store",
+   "ur": "ایک مصروف بیوٹی اسٹور"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds barcode labels, FBR invoices, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں بارکوڈ لیبل، FBR انوائس، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "A beauty store chain",
+   "ur": "بیوٹی اسٹورز کی چین"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u263",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u264",
+   "tag": "h2",
+   "en": "Cosmetics store POS software questions",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u265",
+   "tag": "summary",
+   "en": "Which is the best cosmetics store POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین کاسمیٹکس اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "The best cosmetics store POS software is the one built for beauty stock, not groceries. Check five things: ready product list, stock for every shade, batch and expiry alerts, barcode billing and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین کاسمیٹکس اسٹور POS سافٹ ویئر وہ ہے جو بیوٹی کے مال کے لیے بنا ہو، کریانے کے لیے نہیں۔ پانچ چیزیں دیکھیں: تیار پروڈکٹ لسٹ، ہر شیڈ کا اسٹاک، بیچ اور ایکسپائری الرٹس، بارکوڈ بلنگ اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Do I need to type all beauty products myself?",
+   "ur": "کیا مجھے ساری بیوٹی پروڈکٹس خود ٹائپ کرنی ہوں گی؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "No. UpTrendPos comes with 5,500+ makeup, skin care and hair care products. Search, tick the ones you sell and add them to your shop. If a product is missing, add it yourself in a minute. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "نہیں۔ UpTrendPos میں میک اپ، اسکن کیئر اور ہیئر کیئر کی 5,500+ پروڈکٹس پہلے سے موجود ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور اپنی دکان میں شامل کریں۔ اگر کوئی پروڈکٹ نہیں ہے تو ایک منٹ میں خود شامل کریں۔ آپ UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی کوئی بھی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Does the catalog come with prices and stock?",
+   "ur": "کیا کیٹلاگ کے ساتھ قیمتیں اور اسٹاک بھی آتے ہیں؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "No. The catalog gives you the product names and details. You set your own cost, sale price and stock when stock comes in through a GRN, so your prices are always your own.",
+   "ur": "نہیں۔ کیٹلاگ آپ کو پروڈکٹس کے نام اور تفصیل دیتا ہے۔ مال آنے پر مال وصولی رسید کے ذریعے آپ اپنی لاگت، فروخت کی قیمت اور اسٹاک خود لگاتے ہیں، اس لیے قیمتیں ہمیشہ آپ کی اپنی ہوتی ہیں۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Can I keep stock for every shade?",
+   "ur": "کیا میں ہر شیڈ کا اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes. Each shade or size is its own item with its own stock and price. The variant generator makes all shades of a product in one go, and low stock alerts show which shades to reorder.",
+   "ur": "جی ہاں۔ ہر شیڈ یا سائز ایک الگ آئٹم ہے جس کا اپنا اسٹاک اور قیمت ہے۔ ویریئنٹ جنریٹر کسی پروڈکٹ کے سارے شیڈ ایک ساتھ بنا دیتا ہے، اور کم اسٹاک الرٹس بتاتے ہیں کہ کون سے شیڈ دوبارہ منگوانے ہیں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "How does this cosmetics shop software track expiry?",
+   "ur": "یہ کاسمیٹکس شاپ سافٹ ویئر ایکسپائری کیسے دیکھتا ہے؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Enter the batch and expiry date when stock comes in. The dashboard shows expiring and expired items, and the batch-wise report lists every batch with its date. Sell the oldest stock first, or return it to the supplier before it becomes a loss.",
+   "ur": "مال آنے پر بیچ اور ایکسپائری کی تاریخ درج کریں۔ ڈیش بورڈ ایکسپائر ہونے والی اور ایکسپائر ہو چکی چیزیں دکھاتا ہے، اور بیچ وار رپورٹ ہر بیچ کو اس کی تاریخ کے ساتھ دکھاتی ہے۔ سب سے پرانا مال پہلے بیچیں، یا نقصان بننے سے پہلے سپلائر کو واپس کر دیں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "How do I handle testers and damaged items?",
+   "ur": "ٹیسٹر اور خراب چیزوں کا کیا کروں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Record testers as a sample and broken or spoiled items as damage. The stock goes down and the cost is recorded, so your stock count and profit stay right.",
+   "ur": "ٹیسٹر کو سیمپل اور ٹوٹی یا خراب چیزوں کو ڈیمیج کے طور پر درج کریں۔ اسٹاک کم ہو جاتا ہے اور لاگت درج ہو جاتی ہے، اس لیے آپ کی اسٹاک گنتی اور منافع درست رہتے ہیں۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Some imported items have no barcode. What do I do?",
+   "ur": "کچھ امپورٹڈ چیزوں پر بارکوڈ نہیں ہوتا۔ میں کیا کروں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Search the item by name or shade and add it to the bill. On the Pro and Enterprise plans you can also print your own barcode stickers for these items.",
+   "ur": "چیز کو نام یا شیڈ سے تلاش کریں اور بل میں شامل کریں۔ Pro اور Enterprise پلان پر آپ ان چیزوں کے لیے اپنے بارکوڈ اسٹیکر بھی پرنٹ کر سکتے ہیں۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Can a salon use it?",
+   "ur": "کیا سیلون اسے استعمال کر سکتا ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes, to sell beauty products from the salon counter with full stock and accounts. Booking and service tickets for salons are coming soon.",
+   "ur": "جی ہاں، سیلون کاؤنٹر سے بیوٹی پروڈکٹس بیچنے کے لیے، پورے اسٹاک اور حسابات کے ساتھ۔ سیلون کے لیے بکنگ اور سروس ٹکٹ جلد آ رہے ہیں۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "How much does cosmetics store POS software cost?",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر کتنے کا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one cosmetics shop, Pro suits a busy beauty store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک کاسمیٹکس شاپ کے لیے مناسب ہے، Pro مصروف بیوٹی اسٹور کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock and batches. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ اسٹاف لاگ اِن اور کیش سیشن کے ساتھ کاؤنٹر بڑھائیں، اور ہر برانچ اپنا اسٹاک اور بیچ الگ رکھتی ہے۔ مالک ایک ہی اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u287",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u288",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u289",
+   "tag": "div",
+   "en": "[[a1]]Pharmacy & Medical Store[[/a1]] [[a2]]Baby & Diaper Store[[/a2]] [[a3]]Perfume & Attar Shop[[/a3]] [[a4]]Clothing & Garments[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]فارمیسی اور میڈیکل اسٹور[[/a1]] [[a2]]بے بی شاپ اور ڈائپر اسٹور[[/a2]] [[a3]]پرفیوم اور عطر شاپ[[/a3]] [[a4]]کپڑے اور گارمنٹس[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u291",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u294",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your beauty store for 7 days",
+   "ur": "UpTrendPos کو اپنے بیوٹی اسٹور میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u295",
+   "tag": "p",
+   "en": "Pick your products from the 5,500+ catalog today and make your first bill, or message us and we will set it up with you. Simple cosmetics store POS software, made for Pakistani beauty shops.",
+   "ur": "آج ہی 5,500+ پروڈکٹس کے کیٹلاگ سے اپنی پروڈکٹس چنیں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان کاسمیٹکس اسٹور POS سافٹ ویئر، پاکستانی بیوٹی شاپس کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u296",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u297",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Cosmetics Store POS Software in Pakistan | UpTrendPos",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Cosmetics store POS software for beauty shops in Pakistan: 5,500+ products loaded, stock for every shade, batch and expiry alerts, barcode billing.",
+   "ur": "پاکستان میں بیوٹی شاپس کے لیے کاسمیٹکس اسٹور POS سافٹ ویئر: 5,500+ پروڈکٹس تیار، ہر شیڈ کا اسٹاک، بیچ اور ایکسپائری الرٹس، بارکوڈ بلنگ، آف لائن بلنگ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "cosmetics store POS software, cosmetics shop software, beauty store POS, makeup shop software",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر, کاسمیٹکس شاپ سافٹ ویئر, بیوٹی اسٹور POS, میک اپ شاپ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 5,500+ products ready, Batch and expiry alerts, Stock for every shade, Sample and damage entries, Barcode billing, Udhaar khata.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 5,500+ پروڈکٹس تیار، بیچ اور ایکسپائری الرٹس، ہر شیڈ کا اسٹاک، سیمپل اور ڈیمیج انٹریز، بارکوڈ بلنگ، ادھار کھاتہ۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Cosmetics shop highlights",
+   "ur": "کاسمیٹکس شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Cosmetics shop software catalog with 5,500+ beauty products: search lipstick, tick shades and add them to the shop",
+   "ur": "کاسمیٹکس شاپ سافٹ ویئر کا کیٹلاگ 5,500+ بیوٹی پروڈکٹس کے ساتھ: لپ اسٹک تلاش کریں، شیڈز ٹک کریں اور دکان میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Stock for every lipstick shade and batch expiry alerts for creams and sunblock in cosmetics store POS software",
+   "ur": "کاسمیٹکس اسٹور POS سافٹ ویئر میں لپ اسٹک کے ہر شیڈ کا اسٹاک، اور کریم اور سن بلاک کے بیچ پر ایکسپائری الرٹس"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Beauty store POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "بیوٹی اسٹور کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How cosmetics shop software works: pick products, receive stock with batch and expiry, scan and sell, check expiry and see profit",
+   "ur": "کاسمیٹکس شاپ سافٹ ویئر کیسے کام کرتا ہے: پروڈکٹس چنیں، بیچ اور ایکسپائری کے ساتھ مال وصول کریں، اسکین کر کے بیچیں، ایکسپائری دیکھیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
