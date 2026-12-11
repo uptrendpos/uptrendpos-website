@@ -13,19 +13,19 @@ const {chromium} = require('playwright');
       // grid must not spill into a 4th column
       document.querySelectorAll('.col').forEach((c, i) => { const q = c.getBoundingClientRect(); if (q.bottom > gr.bottom + 1) bad.push('col' + i + ' over ' + Math.round(q.bottom - gr.bottom)); });
       // card content must stay inside its card
-      document.querySelectorAll('.cat,.chip,.pill,.stat,.up,.ft,.num,.qr').forEach(c => {
+      document.querySelectorAll('.cat,.meta,.badge,.up,.ft,.num,.qr').forEach(c => {
         const cr = c.getBoundingClientRect();
         c.querySelectorAll('*').forEach(e => { const q = e.getBoundingClientRect();
           if (q.width && (q.right > cr.right + 1 || q.left < cr.left - 1 || q.bottom > cr.bottom + 1)) bad.push(c.className + '>' + (e.className || e.tagName) + ' ' + e.textContent.slice(0, 24)); });
       });
       // safe inset: everything important 40px from top/bottom, 48px from sides
-      document.querySelectorAll('.logo,.pill,h1,.chips,.stat,.cat,.up,.ft').forEach(e => { const q = e.getBoundingClientRect();
+      document.querySelectorAll('.logo,.badge,h1,.meta,.cat,.up,.ft').forEach(e => { const q = e.getBoundingClientRect();
         if (q.left < 48 || q.right > 1032 || q.top < 36 || q.bottom > 1314) bad.push('safe ' + (e.className || e.tagName)); });
       // wrapped items (2 lines) are allowed but reported
       let wraps = 0; document.querySelectorAll('li').forEach(li => { const lh = parseFloat(getComputedStyle(li).lineHeight); if (li.querySelector('span:not(.k)') && li.getBoundingClientRect().height > lh * 1.6 + 12) wraps++; });
       const cats = [...document.querySelectorAll('.cat')].map(c => c.getBoundingClientRect());
       const colBottoms = {}; cats.forEach(c => { const k = Math.round(c.left); colBottoms[k] = Math.max(colBottoms[k] || 0, Math.round(c.bottom)); });
-      return {fit: document.body.dataset.fit, slack: [...document.querySelectorAll('.col')].map(c => Math.round(gr.bottom - c.getBoundingClientRect().bottom)), bad: [...new Set(bad)].slice(0, 10), wraps, gridBottom: Math.round(gr.bottom), cols: colBottoms, h1w: Math.round(document.querySelector('h1').scrollWidth), tlw: Math.round(document.querySelector('.tl').clientWidth)};
+      return {fit: document.body.dataset.fit, slack: [...document.querySelectorAll('.col')].map(c => Math.round(gr.bottom - c.getBoundingClientRect().bottom)), bad: [...new Set(bad)].slice(0, 10), wraps, gridBottom: Math.round(gr.bottom), cols: colBottoms, h1w: Math.round(document.querySelector('h1').scrollWidth), tlw: Math.round(document.querySelector('.ti').clientWidth)};
     });
     console.log(f, JSON.stringify(r));
     await p.screenshot({path: '/home/claude/banner/' + f + '.png'});
