@@ -1898,3 +1898,11 @@ html.igm-lock,html.igm-lock body{overflow:hidden}
 .utp.utp-hc.utp-urdu .ga-note li{font-size:19px!important;line-height:2}
 @media (max-width:760px){.utp.utp-hc.utp-urdu .ga-intro,.utp.utp-hc.utp-urdu .ga-step p{font-size:19px!important}}
 @media (max-width:760px){.utp.utp-hc .ga-zi{display:none}.utp.utp-hc .hc-lb{display:block;padding:60px 0 20px}.utp.utp-hc .hc-lb img{max-width:none;width:auto;margin:0;border-radius:0}.utp.utp-hc .hc-lb[hidden]{display:none}}
+
+/* 1.9.8 Plan feature list download */
+.utp-plan .utp-plan-dl{margin-top:auto;padding-top:22px}
+.utp-plan .utp-plan-dl a{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:12px 16px;border-radius:14px;border:1.5px dashed #c5d2e6;background:#f5f8fd;color:#024691;font-weight:600;font-size:14.5px;line-height:1.25;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.utp-plan .utp-plan-dl a::before{content:"";width:18px;height:18px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23024691' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12'/%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3Cpath d='M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2'/%3E%3C/svg%3E") center/contain no-repeat}
+.utp-plan .utp-plan-dl a:hover,.utp-plan .utp-plan-dl a:focus-visible{background:#eaf1fc;border-color:#024691;border-style:solid;transform:translateY(-1px)}
+.utp-plan .utp-plan-dl-tag{font-family:'Poppins',sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:#024691;border-radius:6px;padding:3px 6px;line-height:1}
+.utp.utp-urdu .utp-plan .utp-plan-dl a{font-size:18px;font-weight:400;padding:10px 16px}

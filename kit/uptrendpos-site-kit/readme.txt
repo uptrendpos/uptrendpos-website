@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.7
+Version: 1.9.8
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.8 (11 Dec 2026) =
+* Pricing plans: "Download feature list (PDF)" link at the bottom of each plan card (styles for .utp-plan-dl, English and Urdu).
+
 = 1.9.7 (10 Dec 2026) =
 * New core page field-marketing-jobs (EN + Urdu twin): JobPosting schema on the English page, footer link "Field marketing jobs" (Urdu label), llms.txt line.
 
