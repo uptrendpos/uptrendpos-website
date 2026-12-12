@@ -127,6 +127,8 @@ h1 b{color:var(--yel)}
 .back h1{font-size:50px;margin-top:14px}
 .back .main{gap:14px;padding-top:22px}
 /* Urdu */
+/* Urdu text starts from the right (Abdul, 12 Dec 2026): the content area runs right-to-left, so headings, cards, rows, bonus and rules start on the right with their icons and bars on the right. */
+.ur .main{direction:rtl;text-align:right}
 .ur .u{font-family:J;direction:rtl;unicode-bidi:isolate;display:inline-block;word-spacing:.14em;font-weight:400}
 .ur .l{font-family:P;direction:ltr;unicode-bidi:isolate;display:inline-block;line-height:1;margin:0 .22em;word-spacing:0}
 .ur .kick{letter-spacing:0;padding:6px 24px 8px}.ur .kick .u{font-size:30px;line-height:1.2}

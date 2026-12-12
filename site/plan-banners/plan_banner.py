@@ -260,6 +260,8 @@ li.add .k{background:var(--yel)}
 .web{font:500 13px/1 P;color:rgba(255,255,255,.78);margin-top:9px;display:flex;justify-content:center;gap:8px}
 .web i{font-style:normal;opacity:.5}
 /* Urdu */
+/* Urdu text starts from the right (Abdul, 12 Dec 2026): cards, lists and ticks run right-to-left. */
+.ur .grid{direction:rtl}.ur .cat{text-align:right}
 .ur .u{font-family:J;direction:rtl;unicode-bidi:isolate;display:inline-block;word-spacing:.12em;font-weight:400;-webkit-text-stroke:.025em currentColor}
 .ur .l{font-family:P;direction:ltr;unicode-bidi:isolate;display:inline-block;line-height:1;margin:0 .2em;word-spacing:0;-webkit-text-stroke:0}
 .ur .kick{letter-spacing:0}.ur .kick .u{font-size:21px;line-height:1.3}.ur .kick .l{font-size:14px;font-weight:700}
