@@ -1,6 +1,7 @@
 """UpTrendPos print banners (2 Dec 2026): monthly + one-time pricing and one-time terms, English + Urdu.
-Urdu keeps the English layout exactly (no mirroring); only the words change.
-python3 gen.py <en|ur> <monthly|onetime|terms>  -> out_<kind>_<lang>.html"""
+English and Urdu share one layout; Urdu text runs right-to-left inside each block.
+python3 gen.py <en|ur> <monthly|onetime|terms|setupqist|licqist>  -> out_<kind>_<lang>.html
+Urdu (12 Dec 2026): same positions as English, but all Urdu text starts from the RIGHT (rtl inside every card/box)."""
 import sys, re
 from bs4 import BeautifulSoup, NavigableString
 
@@ -30,6 +31,7 @@ PEN = P("M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z")
 CHECK = P("M20 6 9 17l-5-5")
 LOCK = '<rect x="3" y="11" width="18" height="11" rx="2"/>' + P("M7 11V7a5 5 0 0 1 9.9-1")
 CAL_X = '<rect x="3" y="4" width="18" height="18" rx="2"/>' + P("M16 2v4", "M8 2v4", "M3 10h18", "m14 14-4 4", "m10 14 4 4")
+CAL = '<rect x="3" y="4" width="18" height="18" rx="2"/>' + P("M16 2v4", "M8 2v4", "M3 10h18", "m9 16 2 2 4-4")
 PCT = '<circle cx="12" cy="12" r="10"/>' + P("m15 9-6 6") + '<circle cx="9" cy="9" r=".7"/><circle cx="15" cy="15" r=".7"/>'
 SHIELD = P("M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z", "m9 12 2 2 4-4")
 CASH = '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/>' + P("M6 12h.01", "M18 12h.01")
@@ -69,11 +71,11 @@ LISTS = {
 }
 PLANS = [
     dict(k='basic', cls='c1', col='#1f63e0', icon=STORE, ic='#fff', name=('Basic', 'بیسک'), sub=('For a single shop', 'ایک دکان کے لیے'),
-         m='1,000', y='12,000', fy='10,800', setup='15,000', ot='70,000', sup='2,000', br=('1 Branch', '1', 'برانچ'), us=('3 Users', '3', 'یوزرز')),
+         m='1,000', y='12,000', fy='10,800', setup='15,000', ot='70,000', sup='2,000', sq='7,500', oq='17,500', br=('1 Branch', '1', 'برانچ'), us=('3 Users', '3', 'یوزرز')),
     dict(k='pro', cls='c2', col='#FFD21F', icon=CROWN, ic='#13296b', name=('Pro', 'پرو'), sub=('Most shops choose this', 'زیادہ تر دکانیں یہی لیتی ہیں'),
-         m='2,000', y='24,000', fy='21,600', setup='25,000', ot='1,00,000', sup='4,000', br=('1 Branch', '1', 'برانچ'), us=('6 Users', '6', 'یوزرز')),
+         m='2,000', y='24,000', fy='21,600', setup='25,000', ot='1,00,000', sup='4,000', sq='12,500', oq='25,000', br=('1 Branch', '1', 'برانچ'), us=('6 Users', '6', 'یوزرز')),
     dict(k='ent', cls='c3', col='#1ba548', icon=BUILD, ic='#fff', name=('Enterprise', 'انٹرپرائز'), sub=('For growing businesses', 'بڑھتے کاروبار کے لیے'),
-         m='5,000', y='60,000', fy='54,000', setup='60,000', ot='1,40,000', sup='6,000', br=('2 Branches', '2', 'برانچز'), us=('9 Users', '9', 'یوزرز')),
+         m='5,000', y='60,000', fy='54,000', setup='60,000', ot='1,40,000', sup='6,000', sq='30,000', oq='35,000', br=('2 Branches', '2', 'برانچز'), us=('9 Users', '9', 'یوزرز')),
 ]
 
 
@@ -90,6 +92,22 @@ def card(p):
         h += f'<div class="tab">{t("RECOMMENDED", "تجویز کردہ")}</div>'
     h += (f'<div class="hd"><div class="ico" style="background:{p["col"]}">{sv(p["icon"], p["ic"], 2.2)}</div>'
           f'<div class="hdt"><div class="nm">{t(*p["name"])}</div><div class="sub">{t(*p["sub"])}</div></div></div>')
+    QK = KIND in ('setupqist', 'licqist')
+    if QK:
+        n = 2 if KIND == 'setupqist' else 4
+        amt = p['sq'] if KIND == 'setupqist' else p['oq']
+        ords = [('1st installment', 'پہلی قسط'), ('2nd installment', 'دوسری قسط'), ('3rd installment', 'تیسری قسط'), ('4th installment', 'چوتھی قسط')]
+        h += (f'<div class="otl">{t("One-time setup fee", "ایک بار سیٹ اپ فیس") if KIND == "setupqist" else t("One-time installation", "ایک بار انسٹالیشن")}</div>'
+              f'<div class="price ot"><span class="rs">Rs</span><span class="big">{p["setup"] if KIND == "setupqist" else p["ot"]}</span></div>'
+              f'<div class="qb"><span class="qbi">{sv(CAL, "currentColor", 2.2)}{t(f"In <b>{n} equal installments</b>", f"<b>{n}</b> برابر اقساط میں")}</span></div>'
+              f'<div class="qrows">' + ''.join(f'<div class="qrow"><span class="qn">{i + 1}</span><span class="qt"><span class="qlab">{t(*ords[i])}</span>'
+                                               f'<b class="qa">Rs {amt}</b></span></div>' for i in range(n)) + '</div>')
+        if KIND == 'setupqist':
+            h += f'<div class="qthen">{t("Then <b>Rs " + p["m"] + "</b> / month", "پھر <b>Rs " + p["m"] + "</b> ماہانہ")}</div>'
+        else:
+            h += f'<div class="qthen">{t("Yearly support <b>Rs " + p["sup"] + "</b> from year 2", "سالانہ سپورٹ <b>Rs " + p["sup"] + "</b> دوسرے سال سے")}</div>'
+        h += f'<div class="chips">{chip(STORE, p["br"][0], p["br"][1], p["br"][2], white)}{chip(USERS, p["us"][0], p["us"][1], p["us"][2], white)}</div></div>'
+        return h
     if KIND == 'monthly':
         h += (f'<div class="price"><span class="rs">Rs</span><span class="big">{p["m"]}</span><span class="per">{t("/month", "ماہانہ")}</span></div>'
               f'<div class="yr">{t("or <b>Rs " + p["y"] + "</b> per year", "یا <b>Rs " + p["y"] + "</b> سالانہ")}</div>'
@@ -127,6 +145,19 @@ def logo():
             '<i style="left:28px;background:#FFD21F"></i><i style="left:54px;background:#1ba548"></i></span></div>')
 
 
+def steps():
+    st = [(('Pick your plan', 'اپنا پلان چنیں'), STORE), (('Sign the installment agreement', 'قسطوں کا معاہدہ کریں'), PEN), (('Pay in equal installments', 'برابر قسطوں میں ادائیگی'), CASH)]
+    arrow = '<i class="sa2"></i>'
+    return '<div class="steps">' + arrow.join(f'<div class="stp"><span class="sn">{i + 1}</span>{sv(ic, "#1f63e0", 2.2)}{t(*lb)}</div>' for i, (lb, ic) in enumerate(st)) + '</div>'
+
+
+def support_strip():
+    dot = '<i class="sd"></i>'
+    return (f'<div class="strip">{sv(SHIELD, "#1f63e0", 2.2)}<span class="stt">{t("Included in yearly support:", "سالانہ سپورٹ میں شامل:")}</span>'
+            + dot.join(t(*x) for x in [('Daily cloud backup', 'روزانہ کلاؤڈ بیک اپ'), ('Updates &amp; FBR changes', 'اپ ڈیٹس اور FBR تبدیلیاں'),
+                                       ('Online sync', 'آن لائن سنک'), ('WhatsApp support', 'واٹس ایپ سپورٹ')]) + '</div>')
+
+
 def pricing():
     if KIND == 'monthly':
         h1 = t('Simple Plans. <b>Clear Prices.</b>', 'آسان پلانز۔ <b>واضح قیمتیں۔</b>')
@@ -134,16 +165,27 @@ def pricing():
         note = t('Prices in PKR. Setup fee is paid once; then pay monthly or yearly. Yearly plans get 10% off the first year. <b>Need more branches? Contact us for a custom plan.</b>',
                  'قیمتیں پاکستانی روپے میں۔ سیٹ اپ فیس صرف ایک بار، پھر ماہانہ یا سالانہ ادائیگی۔ سالانہ پلان پر پہلے سال 10% رعایت۔ <b>مزید برانچز؟ کسٹم پلان کے لیے ہم سے رابطہ کریں۔</b>')
         strip = ''
+    elif KIND == 'setupqist':
+        h1 = t('Monthly Plans. <b>Easy Installments.</b>', 'ماہانہ پلانز۔ <b>آسان اقساط۔</b>')
+        pill = sv(CAL, '#FFD21F') + t('<span>Pay the one-time setup fee in <b>2 equal installments</b></span>',
+                                      'ایک بار سیٹ اپ فیس <b>2 برابر اقساط میں</b> ادا کریں')
+        note = t('Prices in PKR. The one-time setup fee is paid in 2 equal installments. The monthly or yearly plan fee is paid separately. <b>Need more branches? Contact us for a custom plan.</b>',
+                 'قیمتیں پاکستانی روپے میں۔ ایک بار سیٹ اپ فیس 2 برابر اقساط میں۔ ماہانہ یا سالانہ پلان فیس الگ سے ادا ہوگی۔ <b>مزید برانچز؟ کسٹم پلان کے لیے ہم سے رابطہ کریں۔</b>')
+        strip = ''
+    elif KIND == 'licqist':
+        h1 = t('One-Time License. <b>Easy Installments.</b>', 'ون ٹائم لائسنس۔ <b>آسان اقساط۔</b>')
+        pill = sv(CAL, '#FFD21F') + t('<span>One-time installation in <b>4 equal installments</b>, no monthly fee</span>',
+                                      'ون ٹائم انسٹالیشن <b>4 برابر اقساط میں</b>، کوئی ماہانہ فیس نہیں')
+        note = t('Prices in PKR. Installation is paid in 4 equal installments (by written agreement). First year of support included. The software is never locked. <b>Terms apply.</b>',
+                 'قیمتیں پاکستانی روپے میں۔ انسٹالیشن 4 برابر اقساط میں (تحریری معاہدے پر)۔ پہلے سال کی سپورٹ شامل ہے۔ سافٹ ویئر کبھی لاک نہیں ہوگا۔ <b>شرائط و ضوابط لاگو ہیں۔</b>')
+        strip = support_strip()
     else:
         h1 = t('Pay Once. <b>Your POS Forever.</b>', 'ایک بار ادائیگی۔ <b>POS ہمیشہ آپ کا۔</b>')
         pill = sv(CAL_X, '#FFD21F') + t('<span>One-time payment: <b>no monthly fee</b>, only a small yearly support charge</span>',
                                         'ایک بار ادائیگی: <b>کوئی ماہانہ فیس نہیں</b>، صرف معمولی سالانہ سپورٹ چارج')
         note = t('Prices in PKR. First year of support included. If you do not renew, the software keeps working; only backup, updates and support stop. <b>Terms apply.</b>',
                  'قیمتیں پاکستانی روپے میں۔ پہلے سال کی سپورٹ شامل ہے۔ تجدید نہ کرائیں تو سافٹ ویئر چلتا رہے گا؛ صرف بیک اپ، اپ ڈیٹس اور سپورٹ رک جائیں گے۔ <b>شرائط و ضوابط لاگو ہیں۔</b>')
-        dot = '<i class="sd"></i>'
-        strip = (f'<div class="strip">{sv(SHIELD, "#1f63e0", 2.2)}<span class="stt">{t("Included in yearly support:", "سالانہ سپورٹ میں شامل:")}</span>'
-                 + dot.join(t(*x) for x in [('Daily cloud backup', 'روزانہ کلاؤڈ بیک اپ'), ('Updates &amp; FBR changes', 'اپ ڈیٹس اور FBR تبدیلیاں'),
-                                            ('Online sync', 'آن لائن سنک'), ('WhatsApp support', 'واٹس ایپ سپورٹ')]) + '</div>')
+        strip = support_strip()
     grid = ''.join(f'<div class="gi"><span class="s" style="background:{bg}">{sv(ic, c)}</span>{t(*GRID_TEXT[i])}</div>'
                    for i, (ic, c, bg) in enumerate(GRID_ICONS))
     return (f'<div class="top"></div>{logo()}<h1>{h1}</h1><div class="pill">{pill}</div>'
@@ -161,7 +203,7 @@ def bl(items):
 
 def tcard(n, col, icon, title, body, badge=None):
     b = f'<span class="tbadge">{t(*badge)}</span>' if badge else ''
-    return (f'<div class="tc" style="border-left-color:{col}"><div class="th"><span class="num">{n}</span><span class="tt">{t(*title)}</span>{b}'
+    return (f'<div class="tc" style="border-color:{col}"><div class="th"><span class="num">{n}</span><span class="tt">{t(*title)}</span>{b}'
             f'<span class="tic">{sv(icon, "#1f63e0", 2)}</span></div>{body}</div>')
 
 
@@ -183,7 +225,7 @@ def terms():
         ('WhatsApp, phone and AnyDesk support', 'واٹس ایپ، فون اور AnyDesk سپورٹ'),
         ('Reminder 15 days before the date; 30 days to pay', 'تاریخ سے 15 دن پہلے یاد دہانی؛ ادائیگی کے لیے 30 دن')]), badge=('from year 2', 'دوسرے سال سے'))
     keep = ''.join(f'<div>{t(*x)}</div>' for x in [('Billing, returns &amp; udhaar', 'بلنگ، ریٹرن اور اُدھار'), ('Stock, purchase &amp; reports', 'اسٹاک، خریداری اور رپورٹس'),
-                                                  ('Data on your device', 'آپ کے ڈیوائس پر ڈیٹا'), ('Export to Excel', 'ایکسل میں ایکسپورٹ')])
+                                                  ('Data on your device', 'آپ کی ڈیوائس پر ڈیٹا'), ('Export to Excel', 'ایکسل میں ایکسپورٹ')])
     stop = ''.join(f'<div>{t(*x)}</div>' for x in [('Cloud backup', 'کلاؤڈ بیک اپ'), ('Updates &amp; FBR changes', 'اپ ڈیٹس اور FBR تبدیلیاں'),
                                                   ('Online sync', 'آن لائن سنک'), ('Free support', 'مفت سپورٹ')])
     c4 = tcard(4, '#1ba548', LOCK, ('If the yearly charge is not renewed', 'اگر سالانہ چارج کی تجدید نہ ہو'),
@@ -200,7 +242,7 @@ def terms():
         ('Extra branches or users on quotation', 'اضافی برانچز یا یوزرز کوٹیشن پر'),
         ('Upgrade by paying the installation difference', 'انسٹالیشن کا فرق ادا کر کے اپ گریڈ کریں'),
         ('License cannot be sold or copied to another business', 'لائسنس کسی دوسرے کاروبار کو فروخت یا کاپی نہیں ہو سکتا'),
-        ('Free move to a new device while support is active', 'سپورٹ فعال ہو تو نئے ڈیوائس پر مفت منتقلی'),
+        ('Free move to a new device while support is active', 'سپورٹ فعال ہو تو نئی ڈیوائس پر مفت منتقلی'),
         ('Custom features or reports are priced separately', 'کسٹم فیچرز یا رپورٹس کی قیمت الگ ہوگی')]))
     tbl = (f'<table class="vt"><tr><th>{t("Service", "سروس")}</th><th>{t("With support", "سپورٹ کے ساتھ")}</th><th>{t("Without support", "سپورٹ کے بغیر")}</th></tr>'
            f'<tr><td>{t("Remote support", "ریموٹ سپورٹ")}<small>{t("WhatsApp / AnyDesk", "واٹس ایپ / AnyDesk")}</small></td><td class="fr">{t("Free", "مفت")}</td>'

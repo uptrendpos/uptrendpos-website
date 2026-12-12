@@ -192,3 +192,54 @@ h1 b{color:var(--yel)}
 .ur.terms .tb li{margin-bottom:2px}.ur.terms .tc{padding-bottom:6px}
 .ur.terms .note{top:1348px}
 .ur.onetime .otl{margin-top:6px}.ur.onetime .price.ot{margin-top:0}.ur.onetime .c2 .lh{margin-top:-4px}
+
+/* ---------- installment flyers (setupqist = monthly plans, licqist = one-time license) ---------- */
+.setupqist .c1,.setupqist .c3,.licqist .c1,.licqist .c3{height:auto;padding-bottom:24px}
+.setupqist .c2,.licqist .c2{height:auto;padding-bottom:26px}
+.qb{margin-top:12px;display:flex}
+.qbi{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:20px;font:600 15px P;background:#eaf1ff;color:#1f63e0}
+.qbi svg{width:18px;height:18px}.qbi b{font-weight:700}
+.c2 .qbi{background:var(--yel);color:var(--navy)}.c3 .qbi{background:#e3f6e8;color:#14883b}
+.qrows{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.qrow{display:flex;align-items:center;gap:14px;height:72px;padding:0 16px;border-radius:12px;background:#f2f6ff;border:1.5px solid #d3e0f7}
+.c2 .qrow{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22)}.c3 .qrow{background:#f1faf4;border-color:#cdebd7}
+.qn{width:36px;height:36px;border-radius:50%;background:#1f63e0;color:#fff;font:700 17px/36px P;text-align:center;flex:none}
+.c2 .qn{background:var(--yel);color:var(--navy)}.c3 .qn{background:var(--grn)}
+.qt{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
+.qlab{font-size:14px;color:var(--mut)}.c2 .qlab{color:#c9d4f2}
+.qa{font:700 24px/1.2 P}
+.qthen{margin-top:14px;height:54px;border-radius:12px;background:#fff6cc;display:flex;align-items:center;justify-content:center;font:500 17px P;color:var(--ink);white-space:nowrap}
+.qthen b{font-weight:700}.c2 .qthen{background:var(--yel);color:var(--navy)}
+.licqist .qrow{height:62px}.licqist .qrows{gap:8px}
+.setupqist .inc,.licqist .inc{top:1150px}
+.licqist .inc{height:150px;padding-top:18px}.licqist .grid{margin-top:14px;row-gap:10px}
+.licqist .strip{display:flex;position:absolute;left:48px;top:1308px;width:1035px;height:44px;border:1.5px solid #f0cf4a;background:#fff8d9;border-radius:12px;align-items:center;justify-content:center;gap:12px;font-size:14.5px;white-space:nowrap}
+.licqist .note{top:1358px}.licqist .cta{top:1388px;height:192px}
+.ur .qbi .u{font-size:22px;line-height:1}.ur .qbi .l{font-size:17px;font-weight:700}
+.ur .qlab .u{font-size:21px;line-height:1.2}
+.ur .qthen .u{font-size:24px}.ur .qthen .l{font-size:19px;font-weight:700}
+.ur.licqist .inc .t .u{font-size:30px}.ur.licqist .grid{margin-top:2px;row-gap:0}.ur.licqist .inc{padding-top:12px}
+.ur.licqist .note{top:1353px}.ur.licqist .note .u{font-size:18px}
+.ur.setupqist .note{top:1338px}
+
+/* ---------- Urdu RTL (12 Dec 2026): every block keeps its English position, Urdu text starts from the RIGHT ---------- */
+.ur .card,.ur .inc,.ur .strip,.ur .pill,.ur .note,.ur .ctc,.ur .tc,.ur .promise,.ur .tsub{direction:rtl}
+.ur .card,.ur .inc,.ur .tc{text-align:right}
+.ur .price .big{order:1}.ur .price .rs{order:2}.ur .price .per{order:3;margin-left:0}
+.ur .tc{border-left-width:0;border-right-width:6px;border-right-style:solid}
+.ur .tic{margin-left:0;margin-right:auto}
+.ur .vt th{text-align:right}
+.ur .fy{padding:0 11px 0 9px}
+.setupqist .otl{margin-top:26px}.setupqist .price.ot{margin-top:8px}
+.setupqist .qb{margin-top:18px}.setupqist .qbi{height:44px;padding:0 20px}
+.setupqist .qrows{margin-top:18px;gap:14px}.setupqist .qrow{height:100px;gap:16px;padding:0 18px}
+.setupqist .qn{width:44px;height:44px;font-size:20px;line-height:44px}.setupqist .qa{font-size:30px}
+.setupqist .qthen{margin-top:18px;height:66px;font-size:19px}.setupqist .chips{margin-top:20px}
+.setupqist .c1,.setupqist .c3{padding-bottom:30px}.setupqist .c2{padding-bottom:32px}
+.ur.setupqist .qlab .u{font-size:24px}.ur.setupqist .qthen .u{font-size:27px}.ur.setupqist .qthen .l{font-size:21px}
+.ur.licqist .qthen .u{font-size:21px}.ur.licqist .qthen .l{font-size:17px}
+/* Urdu reading order: first plan / first term on the right */
+.ur .c1{left:749px;width:334px}.ur .c3{left:48px;width:327px}
+.ur .cols{flex-direction:row-reverse}
+.ur .phs>span:not(.wa):not(.sep){direction:ltr;unicode-bidi:isolate}
+.ur .qr.ql{left:auto;right:27px}.ur .qr.qrr{right:auto;left:27px}
