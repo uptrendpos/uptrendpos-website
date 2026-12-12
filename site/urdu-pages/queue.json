@@ -115,6 +115,13 @@
   "url": "https://uptrendpos.com/ur/industries/cosmetics-store-pos-software/"
  },
  {
+  "order": 38,
+  "slug": "fertilizer-shop-pos-software",
+  "kind": "type",
+  "status": "queued",
+  "note": "Moved to the front on 12 Dec 2026 (Abdul: new crop buying / aarhat khata feature). Reuse the proofread Urdu in drafts/fertilizer-shop-pos-software.aarhat.ur.json exactly for those units."
+ },
+ {
   "order": 15,
   "slug": "shoe-store-pos-software",
   "kind": "type",
@@ -249,12 +256,6 @@
  {
   "order": 37,
   "slug": "stationery-shop-pos-software",
-  "kind": "type",
-  "status": "queued"
- },
- {
-  "order": 38,
-  "slug": "fertilizer-shop-pos-software",
   "kind": "type",
   "status": "queued"
  },

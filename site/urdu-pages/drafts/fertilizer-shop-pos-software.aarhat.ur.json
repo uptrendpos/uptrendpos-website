@@ -1,0 +1,396 @@
+{
+ "units": [
+  {
+   "id": "u83",
+   "tag": "span",
+   "en": "New: crop buying with aarhat khata",
+   "ur": "نیا: آڑھت کھاتے کے ساتھ فصل کی خریداری"
+  },
+  {
+   "id": "u84",
+   "tag": "h2",
+   "en": "Crop buying with an aarhat khata: every farmer's account in one book",
+   "ur": "آڑھت کھاتے کے ساتھ فصل کی خریداری: ہر کسان کا حساب ایک ہی کتاب میں"
+  },
+  {
+   "id": "u85",
+   "tag": "p",
+   "en": "Do you buy wheat, rice or corn from the farmers you give udhaar to? Now you can do it inside UpTrendPos. Each farmer gets a khata number. The crop is weighed, the cuts and your commission come off, the rest goes into his khata, his old udhaar is cleared from it, and his full account reads like your paper khata copy.",
+   "ur": "کیا آپ ان کسانوں سے گندم، چاول یا مکئی خریدتے ہیں جنہیں آپ ادھار دیتے ہیں؟ اب یہ کام UpTrendPos کے اندر ہو سکتا ہے۔ ہر کسان کو ایک کھاتہ نمبر ملتا ہے۔ فصل کا وزن ہوتا ہے، کٹوتیاں اور آپ کا کمیشن کٹ جاتا ہے، باقی رقم اس کے کھاتے میں جاتی ہے، اسی سے اس کا پرانا ادھار صاف ہو جاتا ہے، اور اس کا پورا حساب آپ کے کاغذی کھاتے کی نقل جیسا نظر آتا ہے۔"
+  },
+  {
+   "id": "u86",
+   "tag": "h3",
+   "en": "Give the farmer a khata number",
+   "ur": "کسان کو کھاتہ نمبر دیں"
+  },
+  {
+   "id": "u87",
+   "tag": "p",
+   "en": "Add the farmer as a customer once and give him a khata number. Find his account later by khata number or by name.",
+   "ur": "کسان کو ایک بار گاہک کے طور پر شامل کریں اور اسے کھاتہ نمبر دیں۔ بعد میں اس کا حساب کھاتہ نمبر یا نام سے تلاش کریں۔"
+  },
+  {
+   "id": "u88",
+   "tag": "h3",
+   "en": "Register the crop",
+   "ur": "فصل درج کریں"
+  },
+  {
+   "id": "u89",
+   "tag": "p",
+   "en": "Open Crop Buying, pick the crop, the farmer's khata number and his marka, and note the moisture of the crop.",
+   "ur": "فصل کی خریداری کھولیں، فصل، کسان کا کھاتہ نمبر اور اس کا مارکہ چنیں، اور فصل کی نمی درج کریں۔"
+  },
+  {
+   "id": "u90",
+   "tag": "h3",
+   "en": "Weigh it with the kanda slip",
+   "ur": "کنڈے کی پرچی کے ساتھ وزن کریں"
+  },
+  {
+   "id": "u91",
+   "tag": "p",
+   "en": "Enter the kanda weight and add photos of the kanda slip before and after. Tora katt and chungi or mazdoori come off, and the net weight shows in kg, maund and bags.",
+   "ur": "کنڈے کا وزن درج کریں اور کنڈے کی پرچی کی پہلے اور بعد کی تصویریں لگائیں۔ توڑا کاٹ اور چونگی یا مزدوری کٹ جاتی ہے، اور خالص وزن کلو، من اور بوریوں میں نظر آتا ہے۔"
+  },
+  {
+   "id": "u92",
+   "tag": "h3",
+   "en": "Rate and commission",
+   "ur": "ریٹ اور کمیشن"
+  },
+  {
+   "id": "u93",
+   "tag": "p",
+   "en": "Set the rate per maund. Your commission is worked out as a percentage or a fixed amount, and it goes into the shop's income in the Commission Book.",
+   "ur": "فی من ریٹ لگائیں۔ آپ کا کمیشن فیصد یا مقررہ رقم کے حساب سے بنتا ہے، اور کمیشن بک میں دکان کی آمدنی میں چلا جاتا ہے۔"
+  },
+  {
+   "id": "u94",
+   "tag": "h3",
+   "en": "The rest goes into his khata",
+   "ur": "باقی رقم اس کے کھاتے میں"
+  },
+  {
+   "id": "u95",
+   "tag": "p",
+   "en": "The crop value after commission is credited to the farmer's khata. One tap on Adjust udhaar clears his old udhaar from this crop money.",
+   "ur": "کمیشن کے بعد فصل کی رقم کسان کے کھاتے میں جمع ہو جاتی ہے۔ ادھار ایڈجسٹ کرنے کے ایک ٹیپ سے اس کا پرانا ادھار اسی فصل کی رقم سے صاف ہو جاتا ہے۔"
+  },
+  {
+   "id": "u96",
+   "tag": "h3",
+   "en": "Pay him and keep the khata running",
+   "ur": "ادائیگی کریں اور کھاتہ چلتا رکھیں"
+  },
+  {
+   "id": "u97",
+   "tag": "p",
+   "en": "Pay the farmer in parts or all at once with Pay out. Every payment shows in his khata until the balance reads zero.",
+   "ur": "ادائیگی کے بٹن سے کسان کو تھوڑی تھوڑی کر کے یا ایک ساتھ رقم دیں۔ ہر ادائیگی اس کے کھاتے میں نظر آتی ہے، یہاں تک کہ بقایا صفر ہو جائے۔"
+  },
+  {
+   "id": "u98",
+   "tag": "span",
+   "en": "Aarhat khata",
+   "ur": "آڑھت کھاتہ"
+  },
+  {
+   "id": "u99",
+   "tag": "h2",
+   "en": "The aarhat khata (ledger book) of a farmer, with an example",
+   "ur": "کسان کا آڑھت کھاتہ (لیجر بک)، ایک مثال کے ساتھ"
+  },
+  {
+   "id": "u100",
+   "tag": "p",
+   "en": "Open a crop and you see the farmer's account like a khata copy: what the crop was worth, what was cut or paid, and what is still due to him. Read it from top to bottom. The balance column shows what you still owe the farmer after each line.",
+   "ur": "کوئی فصل کھولیں تو کسان کا حساب کھاتے کی نقل کی طرح نظر آتا ہے: فصل کتنے کی تھی، کتنا کٹا یا ادا ہوا، اور اس کا کتنا باقی ہے۔ اسے اوپر سے نیچے پڑھیں۔ بقایا کا کالم بتاتا ہے کہ ہر سطر کے بعد کسان کے کتنے پیسے آپ کے ذمے باقی ہیں۔"
+  },
+  {
+   "id": "u101",
+   "tag": "th",
+   "en": "Detail",
+   "ur": "تفصیل"
+  },
+  {
+   "id": "u102",
+   "tag": "th",
+   "en": "Paid / cut (Rs)",
+   "ur": "ادا / کٹوتی (Rs)"
+  },
+  {
+   "id": "u103",
+   "tag": "th",
+   "en": "Credit (Rs)",
+   "ur": "جمع (Rs)"
+  },
+  {
+   "id": "u104",
+   "tag": "th",
+   "en": "Balance (Rs)",
+   "ur": "بقایا (Rs)"
+  },
+  {
+   "id": "u105",
+   "tag": "th",
+   "en": "Wheat, 49 maund at Rs 3,500 per maund",
+   "ur": "گندم، 49 من، Rs 3,500 فی من"
+  },
+  {
+   "id": "u108",
+   "tag": "th",
+   "en": "Commission 2% (kept by the shop)",
+   "ur": "کمیشن 2% (دکان نے رکھا)"
+  },
+  {
+   "id": "u111",
+   "tag": "th",
+   "en": "Old udhaar adjusted",
+   "ur": "پرانا ادھار ایڈجسٹ کیا"
+  },
+  {
+   "id": "u114",
+   "tag": "th",
+   "en": "Paid in cash",
+   "ur": "نقد ادائیگی"
+  },
+  {
+   "id": "u117",
+   "tag": "th",
+   "en": "Paid in cash",
+   "ur": "نقد ادائیگی"
+  },
+  {
+   "id": "u120",
+   "tag": "th",
+   "en": "Paid in cash, crop fully paid",
+   "ur": "نقد ادائیگی، فصل کی پوری رقم ادا"
+  },
+  {
+   "id": "u123",
+   "tag": "h3",
+   "en": "Weight from the kanda slip",
+   "ur": "کنڈے کی پرچی سے وزن"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Kanda weight: 2,000 kg",
+   "ur": "کنڈے کا وزن: 2,000 کلو"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Tora katt: 25 kg off",
+   "ur": "توڑا کاٹ: 25 کلو کم"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Chungi and mazdoori: 15 kg off",
+   "ur": "چونگی اور مزدوری: 15 کلو کم"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Net weight: 1,960 kg = 49 maund (19 bags + 60 kg)",
+   "ur": "خالص وزن: 1,960 کلو = 49 من (19 بوریاں + 60 کلو)"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Rate and commission",
+   "ur": "ریٹ اور کمیشن"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Rate: Rs 3,500 per maund",
+   "ur": "ریٹ: Rs 3,500 فی من"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Crop value: Rs 171,500",
+   "ur": "فصل کی رقم: Rs 171,500"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Commission 2%: Rs 3,430 to shop income",
+   "ur": "کمیشن 2%: Rs 3,430 دکان کی آمدنی میں"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Goes to his khata: Rs 168,070",
+   "ur": "اس کے کھاتے میں: Rs 168,070"
+  },
+  {
+   "id": "u133",
+   "tag": "h3",
+   "en": "Udhaar and payments",
+   "ur": "ادھار اور ادائیگیاں"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Old udhaar adjusted: Rs 9,100",
+   "ur": "پرانا ادھار ایڈجسٹ: Rs 9,100"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Paid in three parts: Rs 158,970",
+   "ur": "تین حصوں میں ادائیگی: Rs 158,970"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Balance: 0, crop fully paid",
+   "ur": "بقایا: 0، فصل کی پوری رقم ادا"
+  },
+  {
+   "id": "u137",
+   "tag": "p",
+   "en": "The numbers above are an example. Your rate, cuts and commission are your own.",
+   "ur": "اوپر دیے گئے نمبر صرف مثال ہیں۔ ریٹ، کٹوتیاں اور کمیشن آپ خود طے کرتے ہیں۔"
+  },
+  {
+   "id": "u138",
+   "tag": "span",
+   "en": "Commission and settings",
+   "ur": "کمیشن اور سیٹنگز"
+  },
+  {
+   "id": "u139",
+   "tag": "h2",
+   "en": "Commission Book and one-time settings for crop buying",
+   "ur": "فصل کی خریداری کے لیے کمیشن بک اور ایک بار کی سیٹنگز"
+  },
+  {
+   "id": "u140",
+   "tag": "p",
+   "en": "All your commission adds up in one place, and the crop settings are set once, so every new crop entry is quick.",
+   "ur": "آپ کا سارا کمیشن ایک جگہ جمع ہوتا ہے، اور فصل کی سیٹنگز ایک ہی بار کرنی ہوتی ہیں، اس لیے ہر نئی فصل کا اندراج جلدی ہو جاتا ہے۔"
+  },
+  {
+   "id": "u141",
+   "tag": "h3",
+   "en": "Commission Book",
+   "ur": "کمیشن بک"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Net commission as shop income",
+   "ur": "خالص کمیشن، دکان کی آمدنی کے طور پر"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Earned and given commission",
+   "ur": "کمایا ہوا اور دیا ہوا کمیشن"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Today, this month or all time",
+   "ur": "آج، اس مہینے یا شروع سے اب تک"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "Crop, customer and vendor commission",
+   "ur": "فصل، گاہک اور سپلائر کا کمیشن"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Safe and clear for the farmer",
+   "ur": "کسان کے لیے محفوظ اور واضح"
+  },
+  {
+   "id": "u147",
+   "tag": "li",
+   "en": "Weight and amount lock once the crop is received",
+   "ur": "فصل وصول ہوتے ہی وزن اور رقم لاک ہو جاتی ہے"
+  },
+  {
+   "id": "u148",
+   "tag": "li",
+   "en": "Kanda slip photos stay with the crop",
+   "ur": "کنڈے کی پرچی کی تصویریں فصل کے ساتھ محفوظ رہتی ہیں"
+  },
+  {
+   "id": "u149",
+   "tag": "li",
+   "en": "The received crop goes into your stock in kg, with your sale price",
+   "ur": "وصول شدہ فصل کلو میں آپ کے اسٹاک میں جاتی ہے، آپ کی فروخت کی قیمت کے ساتھ"
+  },
+  {
+   "id": "u150",
+   "tag": "li",
+   "en": "All crops of a farmer on one screen, and share his account",
+   "ur": "ایک کسان کی ساری فصلیں ایک اسکرین پر، اور اس کا حساب شیئر کریں"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "Set once in Product Settings",
+   "ur": "پروڈکٹ سیٹنگز میں ایک بار سیٹ کریں"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "Maund size: 40 kg is already set, change it once if you use another",
+   "ur": "من کا وزن: 40 کلو پہلے سے سیٹ ہے، کوئی اور استعمال کرتے ہیں تو ایک بار بدل لیں"
+  },
+  {
+   "id": "u153",
+   "tag": "li",
+   "en": "Bag (tora) weight: 100 kg is already set and filled on every crop entry; change it on an entry when needed",
+   "ur": "بوری (توڑا) کا وزن: 100 کلو پہلے سے سیٹ ہے اور ہر فصل کے اندراج میں خود بھر جاتا ہے؛ ضرورت ہو تو اندراج پر بدل لیں"
+  },
+  {
+   "id": "u154",
+   "tag": "li",
+   "en": "Commission in Rs or % for customers and for vendors",
+   "ur": "گاہکوں اور سپلائرز کے لیے کمیشن روپے یا فیصد میں"
+  },
+  {
+   "id": "u155",
+   "tag": "li",
+   "en": "Customer commission and vendor commission can be turned on or off",
+   "ur": "گاہک کا کمیشن اور سپلائر کا کمیشن آن یا آف کیا جا سکتا ہے"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Crop Buying (aarhat khata) is part of the Agri Inputs business type in our fertilizer shop POS software.",
+   "ur": "فصل کی خریداری (آڑھت کھاتہ) ہمارے کھاد کی دکان کے POS سافٹ ویئر میں بیج، کھاد اور زرعی ادویات والے کاروبار کا حصہ ہے۔"
+  },
+  {
+   "id": "u357",
+   "tag": "summary",
+   "en": "Can I buy crops from farmers on an aarhat khata?",
+   "ur": "کیا میں کسانوں سے آڑھت کھاتے پر فصل خرید سکتا ہوں؟"
+  },
+  {
+   "id": "u358",
+   "tag": "p",
+   "en": "Yes. Give each farmer a khata number, register his crop with the kanda weight and slip photos, and set the rate per maund. Tora katt and chungi come off the weight, your commission (a percentage or a fixed amount) goes to shop income, and the rest is credited to his khata. Clear his old udhaar from it with one tap and pay him in parts until the khata reads zero.",
+   "ur": "جی ہاں۔ ہر کسان کو کھاتہ نمبر دیں، اس کی فصل کنڈے کے وزن اور پرچی کی تصویروں کے ساتھ درج کریں، اور فی من ریٹ لگائیں۔ وزن سے توڑا کاٹ اور چونگی کٹ جاتی ہے، آپ کا کمیشن (فیصد یا مقررہ رقم) دکان کی آمدنی میں جاتا ہے، اور باقی رقم اس کے کھاتے میں جمع ہو جاتی ہے۔ ایک ٹیپ سے اس کا پرانا ادھار اسی رقم سے صاف کریں، اور تھوڑی تھوڑی ادائیگی کرتے رہیں یہاں تک کہ کھاتہ صفر ہو جائے۔"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a1",
+   "en": "Fertilizer shop POS software for Pakistani agri dealers: bag and kg units, expiry alerts, farmer udhaar, and crop buying with an aarhat khata.",
+   "ur": "کھاد کی دکان کا POS سافٹ ویئر پاکستانی زرعی ڈیلرز کے لیے: بوری اور کلو کی اکائیاں، ایکسپائری الرٹس، کسانوں کا ادھار، اور آڑھت کھاتے کے ساتھ فصل کی خریداری۔"
+  }
+ ],
+ "note": "Hand-written and proofread by Claude on 12 Dec 2026 for the new crop buying / aarhat khata sections of fertilizer-shop-pos-software. Reuse exactly when building the Urdu twin."
+}
