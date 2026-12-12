@@ -6,6 +6,7 @@ import re, sys
 
 D = sys.argv[1].rstrip('/') + '/'
 BASE = 'https://uptrendpos.com/wp-content/uploads/utpk/plans/'
+VER = '20261212'  # bump when the PDFs are replaced (same file names) so browsers and the CDN fetch the new file
 TXT = {'en': ('Download feature list', 'PDF', 'Download the full {n}-feature list of the {P} plan as a PDF'),
        'ur': ('فیچرز کی مکمل فہرست ڈاؤن لوڈ کریں', 'PDF', '{P} پلان کے {n} فیچرز کی مکمل فہرست PDF میں ڈاؤن لوڈ کریں')}
 PLANS = [('basic', 'Basic', 57), ('pro', 'Pro', 66), ('enterprise', 'Enterprise', 78)]
@@ -13,7 +14,7 @@ PLANS = [('basic', 'Basic', 57), ('pro', 'Pro', 66), ('enterprise', 'Enterprise'
 
 def block(lang, slug, P, n, nl):
     t, tag, aria = TXT[lang]
-    return (f'{nl}<div class="utp-plan-dl"><a href="{BASE}uptrendpos-{slug}-plan-features-{lang}.pdf" '
+    return (f'{nl}<div class="utp-plan-dl"><a href="{BASE}uptrendpos-{slug}-plan-features-{lang}.pdf?v={VER}" '
             f'download="UpTrendPos-{P}-Plan-Features{"-Urdu" if lang == "ur" else ""}.pdf" '
             f'data-track="pricing_{slug}_features_pdf" aria-label="{aria.format(n=n, P=P)}">'
             f'<span class="utp-plan-dl-t">{t}</span> <span class="utp-plan-dl-tag">{tag}</span></a></div>')
