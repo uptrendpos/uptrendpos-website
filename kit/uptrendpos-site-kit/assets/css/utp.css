@@ -1917,3 +1917,9 @@ body.utp-ur-mode .utp-foot{direction:rtl}
 body.utp-ur-mode .utp-foot :is(p,li,a,span,.uf-h){text-align:right}
 html[lang=ur-PK] .utp-igm .igm-head{direction:rtl}
 html[lang=ur-PK] .utp-igm .igm-copy p{text-align:right}
+
+/* ===================== 1.9.10 Urdu numbered steps (.utp-rep) ===================== */
+/* The number badge moves to the right on Urdu pages (rule above), so the text padding must move with it;
+   before this the badge sat on top of the first words of each step title (8 Urdu industry pages, 14 Dec 2026). */
+.utp.utp-urdu .utp-rep li{padding:18px 66px 18px 20px}
+@media (max-width:600px){.utp.utp-urdu .utp-rep li{padding:16px 60px 16px 16px}}

@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.9
+Version: 1.9.10
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.10 (14 Dec 2026) =
+* Urdu numbered steps (.utp-rep): text padding moves to the right with the number badge, so the badge no longer sits on the first words of each step (8 Urdu industry pages).
+
 = 1.9.9 (12 Dec 2026) =
 * Urdu pages start from the right everywhere: header (logo right, menu from the right), footer (columns and text from the right) and the Instagram section header run right-to-left. Replaces the 1.8.2 / 1.8.3 English-layout rule.
 
