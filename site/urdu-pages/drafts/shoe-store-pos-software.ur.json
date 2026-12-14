@@ -1,0 +1,1854 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Shoes & Footwear[[/s1]]",
+   "ur": "[[s1]]جوتوں کی دکان[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Shoe & footwear shop",
+   "ur": "جوتوں اور فٹ ویئر کی دکان"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Shoe store POS software that knows [[s1]]every size and pair.[[/s1]]",
+   "ur": "جوتوں کی دکان کا POS سافٹ ویئر، جسے [[s1]]ہر سائز اور ہر جوڑے کی خبر ہے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is shoe store POS software for footwear shops in Pakistan. Make every size and colour of a design in one go, see how many pairs are left in each size, label every box and swap a size on the same bill. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں فٹ ویئر شاپس کے لیے جوتوں کی دکان کا POS سافٹ ویئر ہے۔ ایک ڈیزائن کے سارے سائز اور رنگ ایک ساتھ بنائیں، دیکھیں ہر سائز کے کتنے جوڑے باقی ہیں، ہر ڈبے پر لیبل لگائیں اور اسی بل پر سائز بدلیں۔ انٹرنیٹ چلا جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free shoe shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] جوتوں کی دکان کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Sizes ready in minutes · Demo in Urdu or English",
+   "ur": "سائز منٹوں میں تیار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Pairs for every size",
+   "ur": "ہر سائز کے جوڑے"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Box labels",
+   "ur": "ڈبوں کے لیبل"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Size swap on the same bill",
+   "ur": "اسی بل پر سائز کی تبدیلی"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Pairs for every size",
+   "ur": "[[s1]][[s2]][[/s1]]ہر سائز کے جوڑے"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Variant generator",
+   "ur": "[[s1]][[s2]][[/s1]]ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Box labels",
+   "ur": "[[s1]][[s2]][[/s1]]ڈبوں کے لیبل"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Size swap on the same bill",
+   "ur": "[[s1]][[s2]][[/s1]]اسی بل پر سائز کی تبدیلی"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]School season rush",
+   "ur": "[[s1]][[s2]][[/s1]]اسکول سیزن کا رش"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Sizes and pairs[[/a1]]",
+   "ur": "[[a1]]سائز اور جوڑے[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems shoe shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر جوتوں کی دکان والوں کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A shoe shop sells one design in six or more sizes, and a customer walks out if their size is not found fast. Boxes pile up and odd sizes get stuck. Good shoe store POS software fixes these problems first.",
+   "ur": "جوتوں کی دکان ایک ڈیزائن چھ یا زیادہ سائز میں بیچتی ہے، اور اگر گاہک کا سائز جلدی نہ ملے تو وہ چلا جاتا ہے۔ ڈبوں کے ڈھیر لگ جاتے ہیں اور بچے ہوئے سائز پھنس جاتے ہیں۔ جوتوں کی دکان کا اچھا POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Ten boxes opened for one size",
+   "ur": "ایک سائز کے لیے دس ڈبے کھلتے ہیں"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A customer asks for size 42. The salesman opens box after box, and the customer gets tired and leaves.",
+   "ur": "گاہک سائز 42 مانگتا ہے۔ سیلز مین ایک کے بعد ایک ڈبہ کھولتا ہے، گاہک تھک کر چلا جاتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Every size and colour has its own pairs in stock, so you know in seconds if a 42 is there.",
+   "ur": "ہر سائز اور رنگ کے اپنے جوڑے اسٹاک میں ہوتے ہیں، اس لیے سیکنڈوں میں پتا چل جاتا ہے کہ 42 موجود ہے یا نہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Each size typed one by one",
+   "ur": "ہر سائز ایک ایک کر کے لکھنا"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "One design in 2 colours and 6 sizes means 12 entries. New stock takes hours to enter.",
+   "ur": "ایک ڈیزائن 2 رنگوں اور 6 سائز میں ہو تو 12 انٹریاں بنتی ہیں۔ نیا اسٹاک درج کرنے میں گھنٹے لگ جاتے ہیں۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "The variant generator makes all 12 items in one go, each with its own code and pairs.",
+   "ur": "ویریئنٹ جنریٹر سارے 12 آئٹم ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا کوڈ اور اپنے جوڑے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Prices written on the box",
+   "ur": "ڈبے پر ہاتھ سے لکھی قیمت"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Prices are written by hand on boxes, and staff quote different prices at the counter.",
+   "ur": "ڈبوں پر قیمتیں ہاتھ سے لکھی جاتی ہیں، اور کاؤنٹر پر عملہ الگ الگ قیمت بتاتا ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Print a box label with the barcode, size and price. Scan it and the price is always right. [[e1]]Pro+[[/e1]]",
+   "ur": "ڈبے کا لیبل پرنٹ کریں جس پر بارکوڈ، سائز اور قیمت ہو۔ اسکین کریں اور قیمت ہمیشہ درست آئے۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Size swaps spoil the count",
+   "ur": "سائز بدلنے سے گنتی خراب ہوتی ہے"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "A customer swaps a 41 for a 42 the next day. A new bill is made by hand and the stock goes wrong.",
+   "ur": "گاہک اگلے دن 41 کو 42 سے بدلتا ہے۔ ہاتھ سے نیا بل بنتا ہے اور اسٹاک غلط ہو جاتا ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Edit the bill. The 41 goes back to stock, the 42 goes out, and the bill number stays the same.",
+   "ur": "بل میں تبدیلی کریں۔ 41 واپس اسٹاک میں جاتا ہے، 42 باہر جاتا ہے، اور بل نمبر وہی رہتا ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Odd sizes stuck for months",
+   "ur": "بچے ہوئے سائز مہینوں پڑے رہتے ہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Big and small sizes sit in the store while the middle sizes run out.",
+   "ur": "بڑے اور چھوٹے سائز اسٹور میں پڑے رہتے ہیں جبکہ درمیانے سائز ختم ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Stock by size shows what is stuck and what to reorder, with a demand list for the fast sizes.",
+   "ur": "سائز کے حساب سے اسٹاک بتاتا ہے کہ کیا پھنسا ہوا ہے اور کیا دوبارہ منگوانا ہے، تیز بکنے والے سائز کی ڈیمانڈ لسٹ کے ساتھ۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Rush at Eid and school opening",
+   "ur": "عید اور اسکول کھلنے پر رش"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Before Eid and when schools open, the shop is full and the cashier cannot keep up.",
+   "ur": "عید سے پہلے اور اسکول کھلنے پر دکان بھری ہوتی ہے اور کیشیئر سنبھال نہیں پاتا۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Scan and bill fast, hold a bill while a child tries another size, and add more counters.",
+   "ur": "اسکین کریں اور تیز بل بنائیں، جب بچہ دوسرا سائز پہن کر دیکھے تو بل ہولڈ کریں، اور مزید کاؤنٹر شامل کریں۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for footwear shops",
+   "ur": "فٹ ویئر شاپس کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Sizes, pairs and labels in one shoe store POS software",
+   "ur": "سائز، جوڑے اور لیبل، جوتوں کی دکان کے ایک POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps treat a pair of shoes like a single packet. A shoe has a design, a colour and a size run. UpTrendPos keeps every size on every sale.",
+   "ur": "زیادہ تر بلنگ ایپس جوتوں کے جوڑے کو ایک پیکٹ کی طرح سمجھتی ہیں۔ جوتے کا ایک ڈیزائن ہوتا ہے، ایک رنگ ہوتا ہے اور سائز کی پوری رینج ہوتی ہے۔ UpTrendPos ہر سیل پر ہر سائز کا حساب رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Every size and colour, made in one go",
+   "ur": "ہر سائز اور رنگ، ایک ساتھ تیار"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Type the article once, pick its colours and sizes, and the variant generator makes every item for you. Each size gets its own code, pairs in stock and price. 200+ shoe and footwear products are already loaded: search, tick, add and set your own price. Add your own seasonal designs in seconds.",
+   "ur": "آرٹیکل ایک بار لکھیں، اس کے رنگ اور سائز چنیں، اور ویریئنٹ جنریٹر آپ کے لیے ہر آئٹم بنا دیتا ہے۔ ہر سائز کا اپنا کوڈ، اسٹاک میں اپنے جوڑے اور اپنی قیمت ہوتی ہے۔ 200+ جوتوں اور فٹ ویئر کی پروڈکٹس پہلے سے موجود ہیں: تلاش کریں، ٹک کریں، شامل کریں اور اپنی قیمت لگائیں۔ اپنے سیزن کے ڈیزائن سیکنڈوں میں شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Colour x size items made in one go",
+   "ur": "رنگ اور سائز والے آئٹم ایک ساتھ تیار"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Own pairs and price for each size",
+   "ur": "ہر سائز کے اپنے جوڑے اور اپنی قیمت"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Article number as the product code",
+   "ur": "آرٹیکل نمبر بطور پروڈکٹ کوڈ"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Men, ladies and kids sizes",
+   "ur": "مردانہ، زنانہ اور بچوں کے سائز"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Pairs left in each size, and easy size swaps",
+   "ur": "ہر سائز کے باقی جوڑے، اور آسان سائز تبدیلی"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Open any design and see how many pairs are left in each size, with low stock alerts for the sizes that sell fast. When a customer wants another size, edit the bill: the old pair goes back to stock, the new pair goes out, and the bill number stays the same.",
+   "ur": "کوئی بھی ڈیزائن کھولیں اور دیکھیں ہر سائز کے کتنے جوڑے باقی ہیں، تیز بکنے والے سائز کے لیے کم اسٹاک الرٹس کے ساتھ۔ جب گاہک دوسرا سائز چاہے تو بل میں تبدیلی کریں: پرانا جوڑا واپس اسٹاک میں جاتا ہے، نیا جوڑا باہر جاتا ہے، اور بل نمبر وہی رہتا ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Pairs in stock for every size",
+   "ur": "ہر سائز کے اسٹاک میں جوڑے"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Size swap or return on the same bill number",
+   "ur": "اسی بل نمبر پر سائز کی تبدیلی یا واپسی"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Bill on WhatsApp or thermal receipt",
+   "ur": "واٹس ایپ پر بل یا تھرمل رسید"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our shoe store POS software",
+   "ur": "ہمارے جوتوں کی دکان کے POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete shoe store POS software for Pakistani footwear shops. Sizes, labels, billing, swaps and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی فٹ ویئر شاپس کے لیے جوتوں کی دکان کا مکمل POS سافٹ ویئر ہے۔ سائز، لیبل، بلنگ، تبدیلی اور حسابات سب ایک ساتھ چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Add designs fast",
+   "ur": "ڈیزائن جلدی شامل کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Colour x size in one go",
+   "ur": "رنگ اور سائز ایک ساتھ"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "No typing size by size",
+   "ur": "سائز ایک ایک کر کے لکھنے کی ضرورت نہیں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Know every pair",
+   "ur": "ہر جوڑے کی خبر"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Pairs per size and colour",
+   "ur": "ہر سائز اور رنگ کے جوڑے"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Demand list to reorder",
+   "ur": "دوبارہ منگوانے کے لیے ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Label every box",
+   "ur": "ہر ڈبے پر لیبل"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Box labels [[e1]]Pro+[[/e1]]",
+   "ur": "ڈبوں کے لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Size and price on the label",
+   "ur": "لیبل پر سائز اور قیمت"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Scan at the counter",
+   "ur": "کاؤنٹر پر اسکین کریں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Swap sizes cleanly",
+   "ur": "سائز صاف طریقے سے بدلیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Edit the bill",
+   "ur": "بل ایڈٹ کریں"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Same bill number",
+   "ur": "وہی بل نمبر"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Stock fixed on its own",
+   "ur": "اسٹاک خود ٹھیک ہو جاتا ہے"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Control your staff",
+   "ur": "اپنے عملے پر کنٹرول"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Own login for each salesman",
+   "ur": "ہر سیلزمین کا اپنا لاگ اِن"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Cash session per shift",
+   "ur": "ہر شفٹ کا کیش سیشن"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Staff commission [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کا کمیشن [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Shoe store POS software features, in full detail",
+   "ur": "جوتوں کی دکان کے POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a shoe or footwear shop gets in UpTrendPos. Choose Shoes and Footwear when you sign up and these tools open ready for you.",
+   "ur": "UpTrendPos میں جوتوں یا فٹ ویئر کی دکان کو جو کچھ ملتا ہے وہ یہ ہے۔ سائن اپ کرتے وقت جوتوں کی دکان (فٹ ویئر) چنیں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Designs, sizes and colours",
+   "ur": "ڈیزائن، سائز اور رنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Variant generator: colour x size items in one go",
+   "ur": "ویریئنٹ جنریٹر: رنگ اور سائز والے آئٹم ایک ساتھ"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Own pairs and price for each size and colour",
+   "ur": "ہر سائز اور رنگ کے اپنے جوڑے اور اپنی قیمت"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Article number as the product code",
+   "ur": "آرٹیکل نمبر بطور پروڈکٹ کوڈ"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Categories and brands for men, ladies and kids",
+   "ur": "مردانہ، زنانہ اور بچوں کے لیے کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Socks, polish and insoles as normal items",
+   "ur": "جرابیں، پالش اور انسول عام آئٹم کی طرح"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Labels and barcodes",
+   "ur": "لیبل اور بارکوڈ"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Box labels with barcode, size and price [[e1]]Pro+[[/e1]]",
+   "ur": "ڈبوں کے لیبل، بارکوڈ، سائز اور قیمت کے ساتھ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Scan labels with a USB scanner",
+   "ur": "USB اسکینر سے لیبل اسکین کریں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Or scan with the phone camera",
+   "ur": "یا فون کیمرے سے اسکین کریں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Use the barcode already on branded boxes",
+   "ur": "برانڈڈ ڈبوں پر پہلے سے لگا بارکوڈ استعمال کریں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Reprint labels when prices change [[e1]]Pro+[[/e1]]",
+   "ur": "قیمت بدلنے پر لیبل دوبارہ پرنٹ کریں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u113",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Scan or search by article, colour or size",
+   "ur": "آرٹیکل، رنگ یا سائز سے اسکین یا تلاش کریں"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Returns and size swaps",
+   "ur": "واپسی اور سائز کی تبدیلی"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Edit a bill to swap a size or colour",
+   "ur": "سائز یا رنگ بدلنے کے لیے بل ایڈٹ کریں"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Return a pair to stock",
+   "ur": "جوڑا واپس اسٹاک میں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "The bill number stays the same",
+   "ur": "بل نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Return history with every change",
+   "ur": "ہر تبدیلی کے ساتھ واپسی کی ہسٹری"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Sale offers: % off, buy 1 get 1 [[e1]]Coming soon[[/e1]]",
+   "ur": "سیل آفرز: % کی چھوٹ، ایک خریدیں ایک مفت [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Udhaar khata for regular buyers",
+   "ur": "مستقل گاہکوں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Purchase history of each customer",
+   "ur": "ہر گاہک کی خریداری کی ہسٹری"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Loyalty points for regular buyers [[e1]]Coming soon[[/e1]]",
+   "ur": "مستقل گاہکوں کے لیے لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u133",
+   "tag": "h3",
+   "en": "Staff, cash and branches",
+   "ur": "عملہ، کیش اور برانچیں"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Own login and access for each salesman",
+   "ur": "ہر سیلزمین کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "More branches, each with its own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Stock transfer between branches [[e1]]Coming soon[[/e1]]",
+   "ur": "برانچوں کے درمیان اسٹاک ٹرانسفر [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u141",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our shoe store POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے جوتوں کی دکان کے POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u142",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u143",
+   "tag": "h2",
+   "en": "Shoe store POS hardware you need",
+   "ur": "جوتوں کی دکان کے POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u144",
+   "tag": "p",
+   "en": "You do not need costly machines. Our shoe store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا جوتوں کی دکان کا POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u145",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "For the main counter in a busy shoe shop.",
+   "ur": "مصروف جوتوں کی دکان کے مین کاؤنٹر کے لیے۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل دیکھ سکے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "Scans the box label, so the right size and price go on the bill.",
+   "ur": "ڈبے کا لیبل اسکین کرتا ہے، تاکہ بل پر صحیح سائز اور قیمت آئے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "Prints box labels with the barcode, size and price. [[e1]]Pro+[[/e1]]",
+   "ur": "ڈبوں کے لیبل پرنٹ کرتا ہے جن پر بارکوڈ، سائز اور قیمت ہو۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u158",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u159",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Our shoe store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا جوتوں کی دکان کا POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u161",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "For a small shoe stall",
+   "ur": "جوتوں کے چھوٹے اسٹال کے لیے"
+  },
+  {
+   "id": "u163",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Scan labels with the phone camera",
+   "ur": "فون کے کیمرے سے لیبل اسکین کریں"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Bills on WhatsApp as a picture or PDF",
+   "ur": "بل واٹس ایپ پر تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u166",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u167",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u168",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u172",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "p",
+   "en": "For shoe shops with staff and seasonal rush",
+   "ur": "عملے اور سیزن کے رش والی جوتوں کی دکانوں کے لیے"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and label printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور لیبل پرنٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u177",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u178",
+   "tag": "h2",
+   "en": "How shoe store POS software works, from new stock to profit",
+   "ur": "جوتوں کی دکان کا POS سافٹ ویئر کیسے کام کرتا ہے، نئے اسٹاک سے منافع تک"
+  },
+  {
+   "id": "u179",
+   "tag": "p",
+   "en": "This is the full cycle of a footwear shop in UpTrendPos shoe store POS software. Each step feeds the next: when you sell or swap a size, the pairs of that exact size and your accounts change on their own.",
+   "ur": "یہ UpTrendPos کے جوتوں کی دکان کے POS سافٹ ویئر میں فٹ ویئر شاپ کا پورا چکر ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے: جب آپ کوئی سائز بیچتے یا بدلتے ہیں تو اسی سائز کے جوڑے اور آپ کے حسابات خود بخود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "[[s1]]Make the sizes[[/s1]][[s2]]Type the article once, pick its colours and sizes, and create every item in one go.[[/s2]]",
+   "ur": "[[s1]]سائز بنائیں[[/s1]][[s2]]آرٹیکل ایک بار لکھیں، اس کے رنگ اور سائز چنیں، اور ہر آئٹم ایک ساتھ بنائیں۔[[/s2]]"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Receive pairs[[/s1]][[s2]]Save the GRN from your supplier with the number of pairs in each size.[[/s2]]",
+   "ur": "[[s1]]جوڑے وصول کریں[[/s1]][[s2]]سپلائر سے آنے والے مال کی وصولی کی رسید محفوظ کریں، ہر سائز کے جوڑوں کی تعداد کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Label the boxes[[/s1]][[s2]]Print a label with the barcode, size and price for every box.[[/s2]]",
+   "ur": "[[s1]]ڈبوں پر لیبل لگائیں[[/s1]][[s2]]ہر ڈبے کے لیے بارکوڈ، سائز اور قیمت والا لیبل پرنٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Sell and swap[[/s1]][[s2]]Scan the label to bill. If the size is wrong, edit the bill and keep the same bill number.[[/s2]]",
+   "ur": "[[s1]]بیچیں اور بدلیں[[/s1]][[s2]]بل کے لیے لیبل اسکین کریں۔ سائز غلط ہو تو بل میں تبدیلی کریں اور بل نمبر وہی رکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u186",
+   "tag": "h2",
+   "en": "Keep your shoe shop billing in the season rush and load-shedding",
+   "ur": "سیزن کے رش اور لوڈشیڈنگ میں بھی جوتوں کی دکان کی بلنگ چلتی رہے"
+  },
+  {
+   "id": "u187",
+   "tag": "p",
+   "en": "The busiest days of the year are often the days the light goes. Our shoe store POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "سال کے سب سے مصروف دنوں میں ہی اکثر بجلی چلی جاتی ہے۔ ہمارا جوتوں کی دکان کا POS سافٹ ویئر آف لائن کے لیے بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u188",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u192",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u193",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your shoe shop",
+   "ur": "آپ کی جوتوں کی دکان کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u194",
+   "tag": "p",
+   "en": "Shoe stock is many boxes in many sizes. This is what shop owners get from shoe store POS software made for the way they sell.",
+   "ur": "جوتوں کا اسٹاک بہت سے سائز میں بہت سے ڈبے ہوتا ہے۔ دکان والوں کو اپنے بیچنے کے طریقے کے مطابق بنے جوتوں کی دکان کے POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u195",
+   "tag": "li",
+   "en": "[[s1]]No lost sales on sizes[[/s1]][[s2]]You see in seconds if a size is in stock, here or in another branch.[[/s2]]",
+   "ur": "[[s1]]سائز کی وجہ سے کوئی سیل ضائع نہیں[[/s1]][[s2]]سیکنڈوں میں دیکھیں کہ سائز اسٹاک میں ہے یا نہیں، یہاں یا کسی دوسری برانچ میں۔[[/s2]]"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]New designs in minutes[[/s1]][[s2]]The variant generator makes every size of a design at once.[[/s2]]",
+   "ur": "[[s1]]نئے ڈیزائن منٹوں میں[[/s1]][[s2]]ویریئنٹ جنریٹر ایک ڈیزائن کے سارے سائز ایک ساتھ بنا دیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Right price every time[[/s1]][[s2]]The box label carries the price, so the counter cannot get it wrong.[[/s2]]",
+   "ur": "[[s1]]ہر بار صحیح قیمت[[/s1]][[s2]]قیمت ڈبے کے لیبل پر ہوتی ہے، اس لیے کاؤنٹر پر غلطی نہیں ہو سکتی۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Clean size swaps[[/s1]][[s2]]Swaps stay on the same bill, so stock and cash stay right.[[/s2]]",
+   "ur": "[[s1]]صاف سائز تبدیلی[[/s1]][[s2]]تبدیلی اسی بل پر رہتی ہے، اس لیے اسٹاک اور کیش درست رہتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Less dead stock[[/s1]][[s2]]Stock by size shows which sizes are stuck, so you buy the right size run next time.[[/s2]]",
+   "ur": "[[s1]]کم ڈیڈ اسٹاک[[/s1]][[s2]]سائز کے حساب سے اسٹاک بتاتا ہے کہ کون سے سائز پھنسے ہوئے ہیں، تاکہ اگلی بار صحیح سائز رینج خریدیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u202",
+   "tag": "h2",
+   "en": "Reports a shoe shop owner checks every day",
+   "ur": "رپورٹس جو جوتوں کی دکان کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u203",
+   "tag": "p",
+   "en": "Our shoe store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا جوتوں کی دکان کا POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Pairs sold, discounts, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکے ہوئے جوڑے، ڈسکاؤنٹ، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Pairs by size and colour[[/s1]][[s2]]How many pairs are left in each size and colour, and what is running low.[[/s2]]",
+   "ur": "[[s1]]سائز اور رنگ کے حساب سے جوڑے[[/s1]][[s2]]ہر سائز اور رنگ کے کتنے جوڑے باقی ہیں، اور کیا کم ہو رہا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Demand list[[/s1]][[s2]]The sizes and designs to reorder before the season starts.[[/s2]]",
+   "ur": "[[s1]]ڈیمانڈ لسٹ[[/s1]][[s2]]وہ سائز اور ڈیزائن جو سیزن شروع ہونے سے پہلے دوبارہ منگوانے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Return history",
+   "ur": "واپسی کی ہسٹری"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Cashier records",
+   "ur": "کیشیئر کا ریکارڈ"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u219",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u220",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u221",
+   "tag": "p",
+   "en": "Many staff handle cash and boxes in a shoe shop. Big shops in malls and brand outlets may also need FBR invoices. Our shoe store POS software handles both.",
+   "ur": "جوتوں کی دکان میں بہت سا عملہ کیش اور ڈبے سنبھالتا ہے۔ مالز کی بڑی دکانوں اور برانڈ آؤٹ لیٹس کو FBR انوائس کی ضرورت بھی ہو سکتی ہے۔ ہمارا جوتوں کی دکان کا POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u222",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Every return and size swap is recorded",
+   "ur": "ہر واپسی اور سائز کی تبدیلی ریکارڈ ہوتی ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u228",
+   "tag": "h3",
+   "en": "FBR-ready bills for mall shops and outlets",
+   "ur": "مال کی دکانوں اور آؤٹ لیٹس کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u234",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u235",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u236",
+   "tag": "h2",
+   "en": "Shoe store POS software for every kind of footwear business",
+   "ur": "ہر قسم کے فٹ ویئر کاروبار کے لیے جوتوں کی دکان کا POS سافٹ ویئر"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "From a chappal stall to a chain of shoe outlets, UpTrendPos shoe store POS software fits the way you sell.",
+   "ur": "چپل کے اسٹال سے لے کر جوتوں کے آؤٹ لیٹس کی چین تک، UpTrendPos کا جوتوں کی دکان کا POS سافٹ ویئر آپ کے بیچنے کے طریقے میں فٹ ہوتا ہے۔"
+  },
+  {
+   "id": "u238",
+   "tag": "h3",
+   "en": "Men's shoe shop",
+   "ur": "مردانہ جوتوں کی دکان"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "Formal shoes, Peshawari chappal and sandals in every size.",
+   "ur": "فارمل جوتے، پشاوری چپل اور سینڈل ہر سائز میں۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Ladies footwear and khussa",
+   "ur": "زنانہ فٹ ویئر اور کھسہ"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Heels, flats and khussa in many colours and sizes.",
+   "ur": "ہیلز، فلیٹس اور کھسے بہت سے رنگوں اور سائز میں۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Kids and school shoes",
+   "ur": "بچوں اور اسکول کے جوتے"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "School shoes by size, with fast billing when schools open.",
+   "ur": "سائز کے حساب سے اسکول کے جوتے، اسکول کھلنے پر تیز بلنگ کے ساتھ۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Sports shoes and joggers",
+   "ur": "اسپورٹس شوز اور جاگرز"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Joggers and sneakers by size and colour, with box labels.",
+   "ur": "سائز اور رنگ کے حساب سے جاگرز اور سنیکرز، ڈبوں کے لیبل کے ساتھ۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Mall outlet",
+   "ur": "مال آؤٹ لیٹ"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Many counters, cash sessions per shift and FBR bills where needed.",
+   "ur": "کئی کاؤنٹر، ہر شفٹ کا کیش سیشن اور جہاں ضرورت ہو FBR بل۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Shoe store chain",
+   "ur": "جوتوں کے اسٹورز کی چین"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Each branch with its own pairs, and one owner view of all of them.",
+   "ur": "ہر برانچ کے اپنے جوڑے، اور مالک ایک ہی جگہ سب برانچیں دیکھتا ہے۔"
+  },
+  {
+   "id": "u250",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u251",
+   "tag": "h2",
+   "en": "Which plan fits your shoe shop?",
+   "ur": "آپ کی جوتوں کی دکان کے لیے کون سا پلان؟"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Every plan includes the variant generator, pairs for every size and colour, and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ویریئنٹ جنریٹر، ہر سائز اور رنگ کے جوڑے، اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u254",
+   "tag": "h3",
+   "en": "One shoe shop",
+   "ur": "ایک جوتوں کی دکان"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Sizes and colours, billing, size swaps, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ سائز اور رنگ، بلنگ، سائز کی تبدیلی، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u257",
+   "tag": "h3",
+   "en": "A busy shoe shop",
+   "ur": "ایک مصروف جوتوں کی دکان"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds box labels, FBR invoices, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ اس میں ڈبوں کے لیبل، FBR انوائس، منافع کی رپورٹس اور آڈٹ ٹریل شامل ہیں۔"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "A shoe store chain",
+   "ur": "جوتوں کے اسٹورز کی چین"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u263",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u264",
+   "tag": "h2",
+   "en": "Shoe store POS software questions",
+   "ur": "جوتوں کی دکان کے POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u265",
+   "tag": "summary",
+   "en": "Which is the best shoe store POS software in Pakistan?",
+   "ur": "پاکستان میں جوتوں کی دکان کا بہترین POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "The best shoe store POS software is the one built for size runs, not groceries. Check five things: pairs per size, quick item setup, box labels, easy size swaps and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "جوتوں کی دکان کا بہترین POS سافٹ ویئر وہ ہے جو سائز رینج کے لیے بنا ہو، کریانے کے لیے نہیں۔ پانچ چیزیں دیکھیں: ہر سائز کے جوڑے، آئٹم جلدی بنانا، ڈبوں کے لیبل، آسان سائز تبدیلی اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Can I see how many pairs are left in each size?",
+   "ur": "کیا میں دیکھ سکتا ہوں کہ ہر سائز کے کتنے جوڑے باقی ہیں؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "Yes. Each size and colour of a design is its own item with its own pairs in stock. Open the design and you see every size, and low stock alerts tell you which sizes to reorder.",
+   "ur": "جی ہاں۔ ایک ڈیزائن کا ہر سائز اور رنگ الگ آئٹم ہے جس کے اپنے جوڑے اسٹاک میں ہیں۔ ڈیزائن کھولیں تو ہر سائز نظر آتا ہے، اور کم اسٹاک الرٹس بتاتے ہیں کہ کون سے سائز دوبارہ منگوانے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Do I have to type every size myself?",
+   "ur": "کیا مجھے ہر سائز خود لکھنا پڑے گا؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "No. Type the article once, pick its colours and sizes, and the variant generator makes every item in one go. A design in 2 colours and 6 sizes becomes 12 items in a minute.",
+   "ur": "نہیں۔ آرٹیکل ایک بار لکھیں، اس کے رنگ اور سائز چنیں، اور ویریئنٹ جنریٹر ہر آئٹم ایک ساتھ بنا دیتا ہے۔ 2 رنگوں اور 6 سائز کا ڈیزائن ایک منٹ میں 12 آئٹم بن جاتا ہے۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Does it come with a ready product list?",
+   "ur": "کیا اس کے ساتھ تیار پروڈکٹ لسٹ ملتی ہے؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes. 200+ shoe and footwear products are already loaded. Search, tick the ones you sell, add them and set your own stock and price. Designs change every season, so add your own seasonal designs too; the variant generator makes every size and colour in one go. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "جی ہاں۔ 200+ جوتوں اور فٹ ویئر کی پروڈکٹس پہلے سے موجود ہیں۔ تلاش کریں، جو آپ بیچتے ہیں ان پر ٹک کریں، شامل کریں اور اپنا اسٹاک اور قیمت لگائیں۔ ڈیزائن ہر سیزن بدلتے ہیں، اس لیے اپنے سیزن کے ڈیزائن بھی شامل کریں؛ ویریئنٹ جنریٹر ہر سائز اور رنگ ایک ساتھ بنا دیتا ہے۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے پورے کیٹلاگ سے بھی کوئی بھی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "Can I print labels for shoe boxes?",
+   "ur": "کیا میں جوتوں کے ڈبوں کے لیبل پرنٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. Print a label for each box with its barcode, size, colour and price. On every plan you can scan barcodes that are already on branded boxes.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان پر۔ ہر ڈبے کے لیے بارکوڈ، سائز، رنگ اور قیمت والا لیبل پرنٹ کریں۔ ہر پلان پر آپ برانڈڈ ڈبوں پر پہلے سے لگے بارکوڈ اسکین کر سکتے ہیں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "How do size swaps work in this footwear shop software?",
+   "ur": "اس فٹ ویئر شاپ سافٹ ویئر میں سائز کی تبدیلی کیسے ہوتی ہے؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Open the bill and swap the pair for another size or colour, or take it back. The old pair goes back to stock, the new one goes out, and the bill number stays the same.",
+   "ur": "بل کھولیں اور جوڑے کو دوسرے سائز یا رنگ سے بدلیں، یا واپس لے لیں۔ پرانا جوڑا واپس اسٹاک میں جاتا ہے، نیا باہر جاتا ہے، اور بل نمبر وہی رہتا ہے۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Can I sell socks, polish and other small items?",
+   "ur": "کیا میں جرابیں، پالش اور دوسری چھوٹی چیزیں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Yes. Socks, polish, insoles and laces sell like normal items on the same bill, by barcode or quick search.",
+   "ur": "جی ہاں۔ جرابیں، پالش، انسول اور تسمے اسی بل پر عام آئٹم کی طرح بکتے ہیں، بارکوڈ یا فوری تلاش سے۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Can salesmen get commission?",
+   "ur": "کیا سیلزمین کو کمیشن مل سکتا ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes, in every plan. Set commission rules for each salesman and see the commission report. Each salesman also gets their own login, so every bill shows who sold it.",
+   "ur": "جی ہاں، ہر پلان میں۔ ہر سیلزمین کے لیے کمیشن کے اصول بنائیں اور کمیشن رپورٹ دیکھیں۔ ہر سیلزمین کا اپنا لاگ اِن بھی ہوتا ہے، اس لیے ہر بل پر نظر آتا ہے کہ کس نے بیچا۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "How much does shoe store POS software cost?",
+   "ur": "جوتوں کی دکان کے POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one shoe shop, Pro suits a busy shop that needs box labels, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک جوتوں کی دکان کے لیے، Pro اس مصروف دکان کے لیے جسے ڈبوں کے لیبل چاہئیں، اور Enterprise دو برانچوں والی دکان کے لیے ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own pairs in stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کے اپنے جوڑے اسٹاک میں رہتے ہیں۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حدیں آپ کے پلان پر منحصر ہیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u288",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u289",
+   "tag": "div",
+   "en": "[[a1]]Clothing & Garments[[/a1]] [[a2]]Bags & Luggage[[/a2]] [[a3]]Sports Goods[[/a3]] [[a4]]Undergarments & Hosiery[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کپڑے اور گارمنٹس[[/a1]] [[a2]]بیگز اور سوٹ کیس[[/a2]] [[a3]]اسپورٹس کا سامان[[/a3]] [[a4]]انڈر گارمنٹس اور ہوزری[[/a4]] [[a5]]30+ کاروبار کی تمام اقسام[[/a5]]"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u291",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u294",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your shoe shop for 7 days",
+   "ur": "UpTrendPos کو اپنی جوتوں کی دکان میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u295",
+   "tag": "p",
+   "en": "Make your first design in every size today and print your first bill, or message us and we will set it up with you. Simple shoe store POS software, made for Pakistani footwear shops.",
+   "ur": "آج ہی اپنا پہلا ڈیزائن ہر سائز میں بنائیں اور پہلا بل پرنٹ کریں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کریں گے۔ آسان جوتوں کی دکان کا POS سافٹ ویئر، پاکستانی فٹ ویئر شاپس کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u296",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u297",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Shoe Store POS Software in Pakistan | UpTrendPos",
+   "ur": "جوتوں کی دکان کا POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Shoe store POS software for footwear shops in Pakistan: 200+ products ready, pairs for every size and colour, box labels and size swaps on one bill.",
+   "ur": "پاکستان میں فٹ ویئر شاپس کے لیے جوتوں کی دکان کا POS سافٹ ویئر: 200+ پروڈکٹس تیار، ہر سائز اور رنگ کے جوڑے، ڈبوں کے لیبل اور ایک ہی بل پر سائز کی تبدیلی۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "shoe store POS software, footwear shop software, shoe shop billing software, shoe shop POS",
+   "ur": "جوتوں کی دکان کا POS سافٹ ویئر, فٹ ویئر شاپ سافٹ ویئر, جوتوں کی دکان کا بلنگ سافٹ ویئر, شوز شاپ POS"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 200+ products ready, Pairs for every size, Variant generator, Box labels, Swap on the same bill, Scan and bill fast.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد اس کے ٹولز گھومتے ہیں۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 200+ پروڈکٹس تیار، ہر سائز کے جوڑے، ویریئنٹ جنریٹر، ڈبوں کے لیبل، اسی بل پر تبدیلی، اسکین کر کے تیز بل۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Shoe shop highlights",
+   "ur": "جوتوں کی دکان کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Variant generator in footwear shop software: one design in 2 colours and sizes 39 to 44 makes 12 items, each with its own pairs",
+   "ur": "فٹ ویئر شاپ سافٹ ویئر میں ویریئنٹ جنریٹر: ایک ڈیزائن 2 رنگوں اور 39 سے 44 سائز میں 12 آئٹم بناتا ہے، ہر ایک کے اپنے جوڑے"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Pairs left in each size and a size swap on the same bill number in shoe store POS software",
+   "ur": "جوتوں کی دکان کے POS سافٹ ویئر میں ہر سائز کے باقی جوڑے اور اسی بل نمبر پر سائز کی تبدیلی"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Shoe shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "جوتوں کی دکان کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How footwear shop software works: make sizes, receive pairs, label boxes, swap a size and see profit",
+   "ur": "فٹ ویئر شاپ سافٹ ویئر کیسے کام کرتا ہے: سائز بنائیں، جوڑے وصول کریں، ڈبوں پر لیبل لگائیں، سائز بدلیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
