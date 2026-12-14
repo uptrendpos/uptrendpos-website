@@ -57,6 +57,11 @@ asset repo `/home/claude/assets`. Tool: `T=/home/claude/site/urdu-pages/ur_tool.
    no errors, scrollWidth = viewport (1440 and 390), empty `overflow`, empty `smallUrdu`. Open both screenshots
    (<slug>-desktop.png, <slug>-mobile.png) and look: right-to-left layout, Urdu readable, nothing overlapping.
    If a layout problem needs CSS, do NOT change the plugin: publish only if it is minor and report it for Abdul.
+4. Overlap gate (Abdul, 14 Dec 2026: no broken or overlapping content on Urdu pages): save the page code to
+   `/home/claude/ur/<slug>.check.html` and run `KIT=/home/claude/kit ASSETS=/home/claude/assets node /home/claude/site/urdu-pages/overlap_check.js /home/claude/ur/<slug>.check.html`.
+   It must print `issues: 0` (number badges or icons on text, text on text, sideways scroll, at 1440 and 390).
+   If it is not 0 and the cause is page code, fix it; if the cause is plugin CSS, publish nothing and report the
+   lines for Abdul (a person fixes the CSS in a plugin release).
 
 ## 4. Font + publish
 1. Save the page code to `/home/claude/assets/pages/ur/<slug>.html`.
