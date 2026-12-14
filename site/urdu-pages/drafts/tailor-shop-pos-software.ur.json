@@ -1,0 +1,1872 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Tailoring & Boutique[[/s1]]",
+   "ur": "[[s1]]ٹیلر شاپ اور بوتیک[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Tailor shop & boutique",
+   "ur": "ٹیلر شاپ اور بوتیک"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Tailor shop POS software for [[s1]]tailors and boutiques.[[/s1]]",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر، [[s1]]درزیوں اور بوتیک کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is tailor shop POS software for tailors and boutiques in Pakistan. Save every customer's size by ID, book stitching orders with a delivery date, track cutting and stitching, and collect the balance at delivery. Print a size slip for your workshop or send it on WhatsApp.",
+   "ur": "UpTrendPos پاکستان میں درزیوں اور بوتیک کے لیے ٹیلر شاپ POS سافٹ ویئر ہے۔ ہر گاہک کا ناپ اس کی آئی ڈی پر محفوظ کریں، سلائی کے آرڈر ڈیلیوری کی تاریخ کے ساتھ بک کریں، کٹائی اور سلائی پر نظر رکھیں، اور ڈیلیوری پر بقایا وصول کریں۔ اپنی ورکشاپ کے لیے ناپ کی پرچی پرنٹ کریں یا واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free tailor shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] ٹیلر شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Set up for tailors when you sign up · Demo in Urdu or English",
+   "ur": "سائن اپ پر درزیوں کے لیے تیار سیٹ اپ · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Sizes saved by customer ID",
+   "ur": "گاہک کی آئی ڈی پر ناپ محفوظ"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Delivery date on every order",
+   "ur": "ہر آرڈر پر ڈیلیوری کی تاریخ"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Advance and balance",
+   "ur": "ایڈوانس اور بقایا"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Sizes saved by customer ID",
+   "ur": "[[s1]][[s2]][[/s1]]گاہک کی آئی ڈی پر ناپ محفوظ"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Old register numbers kept",
+   "ur": "[[s1]][[s2]][[/s1]]پرانے رجسٹر نمبر برقرار"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Booked to delivered status",
+   "ur": "[[s1]][[s2]][[/s1]]بکنگ سے ڈیلیوری تک اسٹیٹس"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Cutting and stitching masters",
+   "ur": "[[s1]][[s2]][[/s1]]کٹائی اور سلائی کے ماسٹر"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Size slip for the workshop",
+   "ur": "[[s1]][[s2]][[/s1]]ورکشاپ کے لیے ناپ کی پرچی"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Advance and balance",
+   "ur": "[[s1]][[s2]][[/s1]]ایڈوانس اور بقایا"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Slips on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]واٹس ایپ پر پرچیاں"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Thermal or A4 print",
+   "ur": "[[s1]][[s2]][[/s1]]تھرمل یا A4 پرنٹ"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Sizes and orders[[/a1]]",
+   "ur": "[[a1]]ناپ اور آرڈر[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems tailors face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر درزیوں کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A tailor shop runs on sizes, dates and promises. A paper register cannot keep up when Eid orders pile in. Good tailor shop POS software fixes these problems first.",
+   "ur": "ٹیلر شاپ ناپ، تاریخوں اور وعدوں پر چلتی ہے۔ عید کے آرڈرز کا ڈھیر لگ جائے تو کاغذی رجسٹر ساتھ نہیں دے پاتا۔ اچھا ٹیلر شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "The size register gets lost",
+   "ur": "ناپ کا رجسٹر گم ہو جاتا ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A torn page or a lost register means every regular customer has to be measured again.",
+   "ur": "ایک پھٹا ہوا صفحہ یا گم شدہ رجسٹر، اور ہر پرانے گاہک کا ناپ دوبارہ لینا پڑتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Every size is saved on the customer's ID and phone number, for every next order.",
+   "ur": "ہر ناپ گاہک کی آئی ڈی اور فون نمبر پر محفوظ رہتا ہے، ہر اگلے آرڈر کے لیے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Delivery dates are missed",
+   "ur": "ڈیلیوری کی تاریخیں نکل جاتی ہیں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "In the Eid rush, nobody remembers which suit is due today and which is due next week.",
+   "ur": "عید کے رش میں کسی کو یاد نہیں رہتا کہ کون سا سوٹ آج دینا ہے اور کون سا اگلے ہفتے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Every order has a delivery date and a status, from booked to delivered.",
+   "ur": "ہر آرڈر کی ڈیلیوری کی تاریخ اور اسٹیٹس ہوتا ہے، بکنگ سے ڈیلیوری تک۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Advance fights at the counter",
+   "ur": "کاؤنٹر پر ایڈوانس کے جھگڑے"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "The advance was written on a slip that the customer lost, and now the balance is in doubt.",
+   "ur": "ایڈوانس ایک پرچی پر لکھا تھا جو گاہک سے گم ہو گئی، اب بقایا پر شک ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Advance is saved at booking. The balance shows on the order and the slip.",
+   "ur": "ایڈوانس بکنگ کے وقت محفوظ ہوتا ہے۔ بقایا آرڈر اور پرچی پر نظر آتا ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Who is cutting this suit?",
+   "ur": "یہ سوٹ کون کاٹ رہا ہے؟"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "The cutting master and the stitching master pass orders by word of mouth, and suits get stuck.",
+   "ur": "کٹائی ماسٹر اور سلائی ماسٹر آرڈر زبانی آگے کرتے ہیں، اور سوٹ اٹک جاتے ہیں۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Assign a cutting master and a stitching master from your staff on every order.",
+   "ur": "ہر آرڈر پر اپنے عملے میں سے کٹائی ماسٹر اور سلائی ماسٹر مقرر کریں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Sizes change, records do not",
+   "ur": "ناپ بدل جاتا ہے، ریکارڈ نہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A customer gains weight or wants a looser fit, and the old size is used by mistake.",
+   "ur": "گاہک کا وزن بڑھ جائے یا وہ کھلی فٹنگ چاہے، اور غلطی سے پرانا ناپ استعمال ہو جائے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Update the size on the next order. The new size is saved for every order after it.",
+   "ur": "اگلے آرڈر پر ناپ اپڈیٹ کریں۔ نیا ناپ اس کے بعد ہر آرڈر کے لیے محفوظ رہتا ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Old customers, new system",
+   "ur": "پرانے گاہک، نیا سسٹم"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Moving to software feels risky when every customer knows his old register number.",
+   "ur": "جب ہر گاہک کو اپنا پرانا رجسٹر نمبر یاد ہو تو سافٹ ویئر پر جانا خطرناک لگتا ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Type the old register number as the customer ID, like 1283, and keep going.",
+   "ur": "پرانا رجسٹر نمبر ہی گاہک کی آئی ڈی کے طور پر لکھیں، جیسے 1283, اور کام جاری رکھیں۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for tailors",
+   "ur": "درزیوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Sizes, orders and delivery in one tailor shop POS software",
+   "ur": "ناپ، آرڈر اور ڈیلیوری ایک ٹیلر شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most POS software is made to sell items from a shelf. A tailor sells a promise: the right size, on the right day. UpTrendPos is built around that.",
+   "ur": "زیادہ تر POS سافٹ ویئر شیلف سے سامان بیچنے کے لیے بنے ہیں۔ درزی ایک وعدہ بیچتا ہے: صحیح ناپ، صحیح دن پر۔ UpTrendPos اسی کے گرد بنا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Every customer's size, saved by ID",
+   "ur": "ہر گاہک کا ناپ، آئی ڈی پر محفوظ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a customer by ID, name or phone and his sizes open at once: kameez, shalwar, coat, waistcoat and more. Keep your old register numbers, so a regular customer is still number 1283.",
+   "ur": "گاہک کو آئی ڈی، نام یا فون سے تلاش کریں اور اس کے ناپ فوراً کھل جاتے ہیں: قمیض، شلوار، کوٹ، واسکٹ اور مزید۔ اپنے پرانے رجسٹر نمبر رکھیں، تاکہ پرانا گاہک اب بھی نمبر 1283 ہی رہے۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Unique customer ID and phone number",
+   "ur": "گاہک کی الگ آئی ڈی اور فون نمبر"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Type an old register number as the customer ID",
+   "ur": "پرانا رجسٹر نمبر گاہک کی آئی ڈی کے طور پر لکھیں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Sizes for shalwar kameez, coat, waistcoat and more",
+   "ur": "شلوار قمیض، کوٹ، واسکٹ اور مزید کے ناپ"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Update a size any time, the new size is saved",
+   "ur": "کسی بھی وقت ناپ اپڈیٹ کریں، نیا ناپ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Record which customer referred him",
+   "ur": "ریکارڈ رکھیں کہ گاہک کس کے حوالے سے آیا"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "From booking to delivery, every suit tracked",
+   "ur": "بکنگ سے ڈیلیوری تک، ہر سوٹ پر نظر"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Each order moves from booked to cutting, stitching, ready and delivered. You always know where a suit is, who is working on it and what the customer still owes.",
+   "ur": "ہر آرڈر بکنگ سے کٹائی، سلائی، تیار اور ڈیلیور تک جاتا ہے۔ آپ کو ہمیشہ پتہ رہتا ہے کہ سوٹ کہاں ہے، اس پر کون کام کر رہا ہے اور گاہک کے ذمے کتنا باقی ہے۔"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Delivery date on every stitching order",
+   "ur": "سلائی کے ہر آرڈر پر ڈیلیوری کی تاریخ"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Cutting master and stitching master from your staff",
+   "ur": "اپنے عملے میں سے کٹائی ماسٹر اور سلائی ماسٹر"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Separate size slip for the workshop, like a kitchen print",
+   "ur": "ورکشاپ کے لیے ناپ کی الگ پرچی، کچن پرنٹ کی طرح"
+  },
+  {
+   "id": "u70",
+   "tag": "li",
+   "en": "Advance at booking, balance at delivery",
+   "ur": "بکنگ پر ایڈوانس، ڈیلیوری پر بقایا"
+  },
+  {
+   "id": "u71",
+   "tag": "li",
+   "en": "Order slip on thermal, A4 or WhatsApp",
+   "ur": "آرڈر کی پرچی تھرمل، A4 یا واٹس ایپ پر"
+  },
+  {
+   "id": "u72",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u73",
+   "tag": "h2",
+   "en": "What you can do with our tailor shop POS software",
+   "ur": "ہمارے ٹیلر شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u74",
+   "tag": "p",
+   "en": "UpTrendPos is complete tailor shop POS software for Pakistani tailors and boutiques. Sizes, orders, workshop, payments and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی درزیوں اور بوتیک کے لیے مکمل ٹیلر شاپ POS سافٹ ویئر ہے۔ ناپ، آرڈر، ورکشاپ، ادائیگیاں اور حسابات سب ایک ساتھ چلتے ہیں۔"
+  },
+  {
+   "id": "u75",
+   "tag": "h3",
+   "en": "Save every size",
+   "ur": "ہر ناپ محفوظ کریں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Sizes by customer ID",
+   "ur": "گاہک کی آئی ڈی پر ناپ"
+  },
+  {
+   "id": "u77",
+   "tag": "li",
+   "en": "Kameez, shalwar, coat, waistcoat",
+   "ur": "قمیض، شلوار، کوٹ، واسکٹ"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Update any time",
+   "ur": "کسی بھی وقت اپڈیٹ"
+  },
+  {
+   "id": "u79",
+   "tag": "h3",
+   "en": "Book orders",
+   "ur": "آرڈر بک کریں"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Number of suits and rate",
+   "ur": "سوٹوں کی تعداد اور ریٹ"
+  },
+  {
+   "id": "u81",
+   "tag": "li",
+   "en": "Delivery date on every order",
+   "ur": "ہر آرڈر پر ڈیلیوری کی تاریخ"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Advance at booking",
+   "ur": "بکنگ پر ایڈوانس"
+  },
+  {
+   "id": "u83",
+   "tag": "h3",
+   "en": "Run the workshop",
+   "ur": "ورکشاپ چلائیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Assign cutting master",
+   "ur": "کٹائی ماسٹر مقرر کریں"
+  },
+  {
+   "id": "u85",
+   "tag": "li",
+   "en": "Assign stitching master",
+   "ur": "سلائی ماسٹر مقرر کریں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Size slip for karigars",
+   "ur": "کاریگروں کے لیے ناپ کی پرچی"
+  },
+  {
+   "id": "u87",
+   "tag": "h3",
+   "en": "Collect payments",
+   "ur": "ادائیگیاں وصول کریں"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Balance at delivery",
+   "ur": "ڈیلیوری پر بقایا"
+  },
+  {
+   "id": "u89",
+   "tag": "li",
+   "en": "Udhaar for regular customers",
+   "ur": "پرانے گاہکوں کے لیے ادھار"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Receipt on WhatsApp",
+   "ur": "واٹس ایپ پر رسید"
+  },
+  {
+   "id": "u91",
+   "tag": "h3",
+   "en": "Grow with referrals",
+   "ur": "حوالوں سے کاروبار بڑھائیں"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Record who referred a customer",
+   "ur": "ریکارڈ رکھیں کہ گاہک کس نے بھیجا"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Search by ID, name or phone",
+   "ur": "آئی ڈی، نام یا فون سے تلاش"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Full order history",
+   "ur": "آرڈرز کی پوری تاریخ"
+  },
+  {
+   "id": "u95",
+   "tag": "h3",
+   "en": "Know your month",
+   "ur": "اپنے مہینے کا حساب جانیں"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Orders, income and dues",
+   "ur": "آرڈر، آمدنی اور واجبات"
+  },
+  {
+   "id": "u97",
+   "tag": "li",
+   "en": "Expenses and profit",
+   "ur": "خرچے اور منافع"
+  },
+  {
+   "id": "u98",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u99",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u100",
+   "tag": "h2",
+   "en": "Tailor shop POS software features, in full detail",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u101",
+   "tag": "p",
+   "en": "Here is everything a tailor shop or boutique gets in UpTrendPos. Choose Tailoring and Boutique when you sign up and these tools open ready for you.",
+   "ur": "یہ سب کچھ ہے جو ٹیلر شاپ یا بوتیک کو UpTrendPos میں ملتا ہے۔ سائن اپ پر ٹیلرنگ اور بوتیک چنیں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u102",
+   "tag": "h3",
+   "en": "Customers and sizes",
+   "ur": "گاہک اور ناپ"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Unique customer ID and phone number",
+   "ur": "گاہک کی الگ آئی ڈی اور فون نمبر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Type old register numbers as customer IDs",
+   "ur": "پرانے رجسٹر نمبر گاہک کی آئی ڈی کے طور پر لکھیں"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Sizes for shalwar kameez, coat, waistcoat and more",
+   "ur": "شلوار قمیض، کوٹ، واسکٹ اور مزید کے ناپ"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Update a size on any order, the new size is saved",
+   "ur": "کسی بھی آرڈر پر ناپ اپڈیٹ کریں، نیا ناپ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Search by ID, name or phone",
+   "ur": "آئی ڈی، نام یا فون سے تلاش"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Referral: record who sent the customer",
+   "ur": "حوالہ: ریکارڈ رکھیں کہ گاہک کس نے بھیجا"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Full order history per customer",
+   "ur": "ہر گاہک کے آرڈرز کی پوری تاریخ"
+  },
+  {
+   "id": "u110",
+   "tag": "h3",
+   "en": "Stitching orders",
+   "ur": "سلائی کے آرڈر"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Order with number of suits and stitching rate",
+   "ur": "سوٹوں کی تعداد اور سلائی ریٹ کے ساتھ آرڈر"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Delivery date on every order",
+   "ur": "ہر آرڈر پر ڈیلیوری کی تاریخ"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Status: booked, cutting, stitching, ready, delivered",
+   "ur": "اسٹیٹس: بک، کٹائی، سلائی، تیار، ڈیلیور"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Advance at booking and balance at delivery",
+   "ur": "بکنگ پر ایڈوانس اور ڈیلیوری پر بقایا"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Order slip on thermal paper, A4 or WhatsApp",
+   "ur": "آرڈر کی پرچی تھرمل کاغذ، A4 یا واٹس ایپ پر"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Customer app with a message at every status [[e1]]Coming soon[[/e1]]",
+   "ur": "گاہک کی ایپ، ہر اسٹیٹس پر پیغام کے ساتھ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u117",
+   "tag": "h3",
+   "en": "Workshop and staff",
+   "ur": "ورکشاپ اور عملہ"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Assign a cutting master from your staff",
+   "ur": "اپنے عملے میں سے کٹائی ماسٹر مقرر کریں"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Assign a stitching master from your staff",
+   "ur": "اپنے عملے میں سے سلائی ماسٹر مقرر کریں"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Separate size slip for the workshop, like a kitchen print",
+   "ur": "ورکشاپ کے لیے ناپ کی الگ پرچی، کچن پرنٹ کی طرح"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Karigars and masters kept as staff in HRM",
+   "ur": "کاریگر اور ماسٹر عملے کے حصے (ایچ آر ایم) میں"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Staff attendance and salary [[e1]]Enterprise[[/e1]]",
+   "ur": "عملے کی حاضری اور تنخواہ [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Staff logins with their own access",
+   "ur": "عملے کے اپنے اختیارات کے ساتھ لاگ اِن"
+  },
+  {
+   "id": "u124",
+   "tag": "h3",
+   "en": "Payments and udhaar",
+   "ur": "ادائیگیاں اور ادھار"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Advance, part payment and full payment",
+   "ur": "ایڈوانس، جزوی ادائیگی اور پوری ادائیگی"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Cash or bank payment",
+   "ur": "کیش یا بینک سے ادائیگی"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Udhaar khata for regular customers",
+   "ur": "مستقل گاہکوں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Khata statement as PDF, print or WhatsApp",
+   "ur": "کھاتے کا اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Udhaar age: 0-7, 8-15, 16-30 and 30+ days",
+   "ur": "ادھار کی مدت: 0-7, 8-15, 16-30 اور 30+ دن"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Every payment posted to your accounts on its own",
+   "ur": "ہر ادائیگی خود بخود آپ کے حسابات میں درج"
+  },
+  {
+   "id": "u131",
+   "tag": "h3",
+   "en": "Boutique and shop sales",
+   "ur": "بوتیک اور دکان کی فروخت"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Ready-made suits and fabric on the same counter [[e1]]Coming soon[[/e1]]",
+   "ur": "ریڈی میڈ سوٹ اور کپڑا ایک ہی کاؤنٹر پر [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Quick bill and calculator on the counter",
+   "ur": "کاؤنٹر پر فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Purchases, suppliers and supplier ledger",
+   "ur": "خریداری، سپلائر اور سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Expenses like rent, light bill and thread",
+   "ur": "کرایہ، بجلی کا بل اور دھاگے جیسے خرچے"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Bills and slips on WhatsApp",
+   "ur": "بل اور پرچیاں واٹس ایپ پر"
+  },
+  {
+   "id": "u138",
+   "tag": "h3",
+   "en": "Reports, accounts and safety",
+   "ur": "رپورٹس، حسابات اور حفاظت"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Daily sales and payments report",
+   "ur": "روزانہ فروخت اور ادائیگیوں کی رپورٹ"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Day book, trial balance and balance sheet",
+   "ur": "روزنامچہ، ٹرائل بیلنس اور بیلنس شیٹ"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "More branches with their own orders",
+   "ur": "مزید برانچیں، ہر ایک کے اپنے آرڈر"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Enterprise[[/e2]] means the Enterprise plan. Everything else is in every plan of our tailor shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]Enterprise[[/e2]] کا مطلب ہے Enterprise پلان۔ باقی سب کچھ ہمارے ٹیلر شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u146",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u147",
+   "tag": "h2",
+   "en": "Tailor shop POS hardware you need",
+   "ur": "ٹیلر شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "You do not need costly machines. Our tailor shop POS software works on a phone, a phone with a small printer, or a PC with a slip printer.",
+   "ur": "مہنگی مشینوں کی ضرورت نہیں۔ ہمارا ٹیلر شاپ POS سافٹ ویئر فون پر، فون اور چھوٹے پرنٹر پر، یا کمپیوٹر اور سلپ پرنٹر پر چلتا ہے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a busy shop with many orders at Eid time.",
+   "ur": "عید کے دنوں میں بہت سے آرڈرز والی مصروف دکان کے لیے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "For a small tailor shop, or for the owner to check orders from home.",
+   "ur": "چھوٹی ٹیلر شاپ کے لیے، یا مالک کے گھر سے آرڈر دیکھنے کے لیے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm slip printer",
+   "ur": "80mm سلپ پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for order slips, size slips and receipts.",
+   "ur": "آرڈر کی پرچی، ناپ کی پرچی اور رسید کے لیے USB والا تھرمل پرنٹر۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print slips.",
+   "ur": "پرچیاں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "A4 printer",
+   "ur": "A4 پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Any normal printer for A4 order slips and statements.",
+   "ur": "A4 آرڈر پرچی اور اسٹیٹمنٹ کے لیے کوئی بھی عام پرنٹر۔"
+  },
+  {
+   "id": "u159",
+   "tag": "h3",
+   "en": "Your measuring tape",
+   "ur": "آپ کا ناپنے والا فیتہ"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Take the size the same way you always do. Only the register changes.",
+   "ur": "ناپ ویسے ہی لیں جیسے ہمیشہ لیتے ہیں۔ صرف رجسٹر بدلتا ہے۔"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u162",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u163",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "Our tailor shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا ٹیلر شاپ POS سافٹ ویئر فون پر، فون اور چھوٹے پرنٹر پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u165",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u166",
+   "tag": "p",
+   "en": "For a small tailor run by the owner",
+   "ur": "مالک خود چلائے، ایسی چھوٹی ٹیلر شاپ کے لیے"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Order slips on WhatsApp as a picture or PDF",
+   "ur": "آرڈر کی پرچیاں واٹس ایپ پر تصویر یا PDF میں"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Sizes, orders and day report",
+   "ur": "ناپ، آرڈر اور دن کی رپورٹ"
+  },
+  {
+   "id": "u170",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u171",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "p",
+   "en": "For a busy shop that needs paper slips",
+   "ur": "مصروف دکان کے لیے جسے کاغذی پرچیاں چاہئیں"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Paper slip for every order",
+   "ur": "ہر آرڈر کی کاغذی پرچی"
+  },
+  {
+   "id": "u176",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "p",
+   "en": "For boutiques with staff and a workshop",
+   "ur": "عملے اور ورکشاپ والے بوتیک کے لیے"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "80mm slip printer for order and size slips",
+   "ur": "آرڈر اور ناپ کی پرچیوں کے لیے 80mm سلپ پرنٹر"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "Owner checks orders on the phone",
+   "ur": "مالک فون پر آرڈر دیکھتا ہے"
+  },
+  {
+   "id": "u181",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u182",
+   "tag": "h2",
+   "en": "How tailor shop POS software works, from size to delivery",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر کیسے کام کرتا ہے، ناپ سے ڈیلیوری تک"
+  },
+  {
+   "id": "u183",
+   "tag": "p",
+   "en": "This is the full cycle of a stitching order in UpTrendPos tailor shop POS software. Each step feeds the next, so orders, payments and accounts always match.",
+   "ur": "UpTrendPos ٹیلر شاپ POS سافٹ ویئر میں سلائی کے آرڈر کا پورا سفر یہ ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے، اس لیے آرڈر، ادائیگیاں اور حسابات ہمیشہ آپس میں ملتے ہیں۔"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Take the size[[/s1]][[s2]]Find the customer by ID or phone, or add a new one. Save or update his size.[[/s2]]",
+   "ur": "[[s1]]ناپ لیں[[/s1]][[s2]]گاہک کو آئی ڈی یا فون سے ڈھونڈیں، یا نیا گاہک شامل کریں۔ اس کا ناپ محفوظ یا اپڈیٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Book the order[[/s1]][[s2]]Add the suits, the stitching rate and the delivery date. Take the advance and give the order slip.[[/s2]]",
+   "ur": "[[s1]]آرڈر بک کریں[[/s1]][[s2]]سوٹ، سلائی ریٹ اور ڈیلیوری کی تاریخ لکھیں۔ ایڈوانس لیں اور آرڈر کی پرچی دیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Cut and stitch[[/s1]][[s2]]Assign the cutting master and the stitching master. Print the size slip for the workshop.[[/s2]]",
+   "ur": "[[s1]]کٹائی اور سلائی[[/s1]][[s2]]کٹائی ماسٹر اور سلائی ماسٹر مقرر کریں۔ ورکشاپ کے لیے ناپ کی پرچی پرنٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "[[s1]]Ready and deliver[[/s1]][[s2]]Mark the suit ready. At delivery, take the balance and send the receipt on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]تیار اور ڈیلیور[[/s1]][[s2]]سوٹ کو تیار لکھیں۔ ڈیلیوری پر بقایا لیں اور رسید واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "[[s1]]See your month[[/s1]][[s2]]Orders, payments and expenses go into your accounts on their own. Check what is due to collect.[[/s2]]",
+   "ur": "[[s1]]اپنا مہینہ دیکھیں[[/s1]][[s2]]آرڈر، ادائیگیاں اور خرچے خود بخود آپ کے حسابات میں جاتے ہیں۔ دیکھیں کتنی رقم وصول کرنی باقی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u190",
+   "tag": "h2",
+   "en": "Keep your tailor shop working during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی ٹیلر شاپ کا کام چلتا رکھیں"
+  },
+  {
+   "id": "u191",
+   "tag": "p",
+   "en": "Light and internet can go at any time, most of all in the Eid rush. Our tailor shop POS software is built offline-first: your work saves on your PC or phone and syncs to your account when the internet is back.",
+   "ur": "بجلی اور انٹرنیٹ کسی بھی وقت جا سکتے ہیں، خاص طور پر عید کے رش میں۔ ہمارا ٹیلر شاپ POS سافٹ ویئر آف لائن کو پہلے رکھ کر بنا ہے: آپ کا کام آپ کے کمپیوٹر یا فون پر محفوظ ہوتا ہے اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Work saves on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]کام ڈیوائس پر محفوظ ہوتا ہے، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Syncs when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر سنک[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check orders and dues from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے آرڈر اور واجبات دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so the khata stays the same on every device.",
+   "ur": "کیش بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ کھاتہ ہر ڈیوائس پر ایک جیسا رہے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u197",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your tailor shop",
+   "ur": "آپ کی ٹیلر شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u198",
+   "tag": "p",
+   "en": "Small changes at the counter save time and arguments every day. This is what tailors get from tailor shop POS software made for the way they work.",
+   "ur": "کاؤنٹر پر چھوٹی تبدیلیاں روز وقت اور بحث بچاتی ہیں۔ درزیوں کو اپنے کام کے طریقے پر بنے ٹیلر شاپ POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]No more lost sizes[[/s1]][[s2]]Every size is saved on the customer, safe in your account, not in a register.[[/s2]]",
+   "ur": "[[s1]]ناپ اب گم نہیں ہوتے[[/s1]][[s2]]ہر ناپ گاہک پر محفوظ ہے، آپ کے اکاؤنٹ میں، رجسٹر میں نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Deliveries on time[[/s1]][[s2]]Every order has a date and a status, so the Eid rush stays under control.[[/s2]]",
+   "ur": "[[s1]]وقت پر ڈیلیوری[[/s1]][[s2]]ہر آرڈر کی تاریخ اور اسٹیٹس ہے، اس لیے عید کا رش قابو میں رہتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]No advance disputes[[/s1]][[s2]]The advance and the balance are on the order, the slip and the receipt.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس پر کوئی جھگڑا نہیں[[/s1]][[s2]]ایڈوانس اور بقایا آرڈر، پرچی اور رسید پر درج ہوتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]A calmer workshop[[/s1]][[s2]]Masters know their orders, and the size slip goes with the cloth.[[/s2]]",
+   "ur": "[[s1]]پرسکون ورکشاپ[[/s1]][[s2]]ماسٹروں کو اپنے آرڈر معلوم ہوتے ہیں، اور ناپ کی پرچی کپڑے کے ساتھ جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Faster counter[[/s1]][[s2]]Search by ID, name or phone and the size opens in seconds.[[/s2]]",
+   "ur": "[[s1]]تیز کاؤنٹر[[/s1]][[s2]]آئی ڈی، نام یا فون سے تلاش کریں اور ناپ چند سیکنڈ میں کھل جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Real income[[/s1]][[s2]]Payments, udhaar and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل آمدنی[[/s1]][[s2]]ادائیگیاں، ادھار اور خرچے ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کتنا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u206",
+   "tag": "h2",
+   "en": "Reports a tailor shop owner checks every day",
+   "ur": "وہ رپورٹس جو ٹیلر شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u207",
+   "tag": "p",
+   "en": "Our tailor shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا ٹیلر شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Today's payments[[/s1]][[s2]]Advances, balances and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی ادائیگیاں[[/s1]][[s2]]ایڈوانس، بقایا اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]Every customer who owes you, sorted by how old the udhaar is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر وہ گاہک جس کے ذمے آپ کی رقم ہے، ادھار کتنا پرانا ہے اس ترتیب سے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Orders by status[[/s1]][[s2]]How many suits are booked, in cutting, in stitching and ready.[[/s2]]",
+   "ur": "[[s1]]اسٹیٹس کے حساب سے آرڈر[[/s1]][[s2]]کتنے سوٹ بک ہیں، کٹائی میں، سلائی میں اور تیار ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "[[s1]]Expenses and profit[[/s1]][[s2]]Rent, bills, thread and staff costs against your income.[[/s2]]",
+   "ur": "[[s1]]خرچے اور منافع[[/s1]][[s2]]کرایہ، بل، دھاگہ اور عملے کے خرچے آپ کی آمدنی کے مقابلے میں۔[[/s2]]"
+  },
+  {
+   "id": "u212",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Supplier payables",
+   "ur": "سپلائرز کی واجب ادائیگیاں"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Balance sheet",
+   "ur": "بیلنس شیٹ"
+  },
+  {
+   "id": "u223",
+   "tag": "span",
+   "en": "Safety and invoices",
+   "ur": "حفاظت اور انوائس"
+  },
+  {
+   "id": "u224",
+   "tag": "h2",
+   "en": "Safe customer records and clean bills",
+   "ur": "گاہکوں کا محفوظ ریکارڈ اور صاف بل"
+  },
+  {
+   "id": "u225",
+   "tag": "p",
+   "en": "Your customers' sizes are your business. Bigger boutiques also need FBR invoices. Our tailor shop POS software handles both.",
+   "ur": "آپ کے گاہکوں کے ناپ ہی آپ کا کاروبار ہیں۔ بڑے بوتیک کو FBR انوائس بھی چاہیے۔ ہمارا ٹیلر شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u226",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Sizes and orders backed up in your account",
+   "ur": "ناپ اور آرڈر آپ کے اکاؤنٹ میں بیک اپ"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u232",
+   "tag": "h3",
+   "en": "FBR-ready bills for big boutiques",
+   "ur": "بڑے بوتیک کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u238",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u239",
+   "tag": "h2",
+   "en": "Tailor shop POS software for every kind of stitching business",
+   "ur": "ہر قسم کے سلائی کے کاروبار کے لیے ٹیلر شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "From a one-man tailor in the bazaar to a boutique with a full workshop, UpTrendPos tailor shop POS software fits the way you work.",
+   "ur": "بازار کے اکیلے درزی سے لے کر پوری ورکشاپ والے بوتیک تک، UpTrendPos ٹیلر شاپ POS سافٹ ویئر آپ کے کام کے طریقے پر پورا اترتا ہے۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Gents tailor",
+   "ur": "جینٹس ٹیلر"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Shalwar kameez, sizes by ID and fast delivery tracking at Eid.",
+   "ur": "شلوار قمیض، آئی ڈی پر ناپ اور عید پر تیز ڈیلیوری کی نگرانی۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Ladies boutique",
+   "ur": "لیڈیز بوتیک"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Suits with custom sizes, advance booking and a workshop slip for every order.",
+   "ur": "اپنے ناپ کے سوٹ، ایڈوانس بکنگ اور ہر آرڈر کے لیے ورکشاپ کی پرچی۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Coat and waistcoat maker",
+   "ur": "کوٹ اور واسکٹ بنانے والے"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Coat and waistcoat sizes saved, with cutting and stitching masters.",
+   "ur": "کوٹ اور واسکٹ کے ناپ محفوظ، کٹائی اور سلائی ماسٹروں کے ساتھ۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Tailor with a big workshop",
+   "ur": "بڑی ورکشاپ والا درزی"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Many karigars as staff, each order assigned, and salaries on the Enterprise plan.",
+   "ur": "بہت سے کاریگر عملے میں، ہر آرڈر کسی کے ذمے، اور Enterprise پلان پر تنخواہیں۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Cloth shop with stitching",
+   "ur": "سلائی کے ساتھ کپڑے کی دکان"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Stitching orders today, ready-made and fabric sales on the same counter soon.",
+   "ur": "سلائی کے آرڈر آج سے، ریڈی میڈ اور کپڑے کی فروخت اسی کاؤنٹر پر جلد۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Boutique with branches",
+   "ur": "برانچوں والا بوتیک"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Each branch with its own orders and staff, and one owner view.",
+   "ur": "ہر برانچ کے اپنے آرڈر اور عملہ، اور مالک کے لیے ایک ہی منظر۔"
+  },
+  {
+   "id": "u253",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u254",
+   "tag": "h2",
+   "en": "Which plan fits your tailor shop?",
+   "ur": "آپ کی ٹیلر شاپ کے لیے کون سا پلان ٹھیک ہے؟"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Every plan includes customer sizes, stitching orders and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں گاہکوں کے ناپ، سلائی کے آرڈر اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u257",
+   "tag": "h3",
+   "en": "One tailor shop",
+   "ur": "ایک ٹیلر شاپ"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Sizes, orders, workshop slips, payments, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 تک یوزرز۔ ناپ، آرڈر، ورکشاپ کی پرچیاں، ادائیگیاں، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "A busy boutique",
+   "ur": "ایک مصروف بوتیک"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 تک یوزرز۔ ساتھ میں FBR انوائس، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u263",
+   "tag": "h3",
+   "en": "A big workshop",
+   "ur": "ایک بڑی ورکشاپ"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary for your karigars.",
+   "ur": "2 تک برانچیں اور 9 یوزرز، ہر ماڈیول کے ساتھ، بشمول آپ کے کاریگروں کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u266",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "h2",
+   "en": "Tailor shop POS software questions",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر کے سوال و جواب"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Which is the best tailor shop POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین ٹیلر شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "The best tailor shop POS software is the one built for stitching orders, not just shelf sales. Check five things: sizes saved by customer, delivery dates, order status, advance and balance, and a workshop slip. UpTrendPos is tailoring software that does all five, and you can test it free for 7 days.",
+   "ur": "بہترین ٹیلر شاپ POS سافٹ ویئر وہ ہے جو سلائی کے آرڈرز کے لیے بنا ہو، صرف شیلف کی فروخت کے لیے نہیں۔ پانچ چیزیں دیکھیں: گاہک پر محفوظ ناپ، ڈیلیوری کی تاریخیں، آرڈر کا اسٹیٹس، ایڈوانس اور بقایا، اور ورکشاپ کی پرچی۔ UpTrendPos ٹیلرنگ سافٹ ویئر یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Can I keep my old register numbers?",
+   "ur": "کیا میں اپنے پرانے رجسٹر نمبر رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. When you add a customer, you can type his old register number as his customer ID, for example 1283. He keeps the same number he knows, and you can search by it, by name or by phone.",
+   "ur": "جی ہاں۔ گاہک شامل کرتے وقت اس کا پرانا رجسٹر نمبر ہی اس کی آئی ڈی کے طور پر لکھ سکتے ہیں، مثلاً 1283۔ اس کا وہی نمبر رہتا ہے جو اسے یاد ہے، اور آپ اسی نمبر، نام یا فون سے تلاش کر سکتے ہیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Which sizes can I save?",
+   "ur": "میں کون سے ناپ محفوظ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "You can save sizes for shalwar kameez, coat, waistcoat and more on each customer. The sizes stay on his record and open on every new order, so you do not measure a regular customer again.",
+   "ur": "آپ ہر گاہک پر شلوار قمیض، کوٹ، واسکٹ اور مزید کے ناپ محفوظ کر سکتے ہیں۔ ناپ اس کے ریکارڈ پر رہتے ہیں اور ہر نئے آرڈر پر کھلتے ہیں، اس لیے پرانے گاہک کا ناپ دوبارہ نہیں لینا پڑتا۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "What if a customer's size changes?",
+   "ur": "اگر گاہک کا ناپ بدل جائے تو؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Just update the size on his next order. The new size is saved on the customer and used for every order after it, so the old size is never used by mistake.",
+   "ur": "بس اس کے اگلے آرڈر پر ناپ اپڈیٹ کر دیں۔ نیا ناپ گاہک پر محفوظ ہو جاتا ہے اور اس کے بعد ہر آرڈر میں استعمال ہوتا ہے، اس لیے غلطی سے پرانا ناپ کبھی استعمال نہیں ہوتا۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "How does this tailor shop software track orders?",
+   "ur": "یہ ٹیلر شاپ سافٹ ویئر آرڈرز پر نظر کیسے رکھتا ہے؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Every stitching order has a delivery date and a status: booked, cutting, stitching, ready and delivered. You can see where each suit is and who is working on it at any time.",
+   "ur": "سلائی کے ہر آرڈر کی ڈیلیوری کی تاریخ اور اسٹیٹس ہوتا ہے: بک، کٹائی، سلائی، تیار اور ڈیلیور۔ آپ کسی بھی وقت دیکھ سکتے ہیں کہ ہر سوٹ کہاں ہے اور اس پر کون کام کر رہا ہے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can I assign orders to my karigars?",
+   "ur": "کیا میں آرڈر اپنے کاریگروں کو دے سکتا ہوں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. Pick a cutting master and a stitching master from your staff on each order. Karigars are kept as staff in HRM, and attendance and salary come with the Enterprise plan.",
+   "ur": "جی ہاں۔ ہر آرڈر پر اپنے عملے میں سے کٹائی ماسٹر اور سلائی ماسٹر چنیں۔ کاریگر عملے کے حصے (ایچ آر ایم) میں رہتے ہیں، اور حاضری اور تنخواہ Enterprise پلان کے ساتھ ملتی ہیں۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "How do I handle advance and balance?",
+   "ur": "ایڈوانس اور بقایا کیسے سنبھالوں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Take the advance when you book the order. The balance shows on the order and the slip. When the customer collects his suit, take the balance and give or send the receipt.",
+   "ur": "آرڈر بک کرتے وقت ایڈوانس لیں۔ بقایا آرڈر اور پرچی پر نظر آتا ہے۔ جب گاہک اپنا سوٹ لینے آئے تو بقایا لیں اور رسید دیں یا بھیجیں۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Can I send the order slip on WhatsApp?",
+   "ur": "کیا میں آرڈر کی پرچی واٹس ایپ پر بھیج سکتا ہوں؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Yes. Send the order slip on WhatsApp, or print it on a thermal printer or on A4 paper. A separate size slip can also be printed for your workshop, like a kitchen print in a restaurant.",
+   "ur": "جی ہاں۔ آرڈر کی پرچی واٹس ایپ پر بھیجیں، یا تھرمل پرنٹر یا A4 کاغذ پر پرنٹ کریں۔ ورکشاپ کے لیے ناپ کی الگ پرچی بھی پرنٹ ہو سکتی ہے، جیسے ریسٹورنٹ میں کچن پرنٹ۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "Will my customers get a message when the suit is ready?",
+   "ur": "کیا سوٹ تیار ہونے پر میرے گاہکوں کو پیغام ملے گا؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Our customer app is coming soon. With it, your customer will get a notification at every status of his order, from booked to ready. Until then, you can send the slip and receipt on WhatsApp.",
+   "ur": "ہماری گاہک ایپ جلد آ رہی ہے۔ اس کے ساتھ آپ کے گاہک کو آرڈر کے ہر اسٹیٹس پر، بکنگ سے تیار تک، نوٹیفکیشن ملے گا۔ تب تک آپ پرچی اور رسید واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "How much does tailor shop POS software cost?",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one tailor shop, Pro suits a busy boutique and Enterprise suits a big workshop. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک ٹیلر شاپ کے لیے، Pro مصروف بوتیک کے لیے اور Enterprise بڑی ورکشاپ کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u288",
+   "tag": "summary",
+   "en": "Can I also sell ready-made suits and fabric?",
+   "ur": "کیا میں ریڈی میڈ سوٹ اور کپڑا بھی بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "Ready-made suits and fabric on the same counter are coming soon to the tailor setup. Today you can already run stitching orders, payments, purchases, expenses and accounts in one place.",
+   "ur": "ریڈی میڈ سوٹ اور کپڑا ایک ہی کاؤنٹر پر ٹیلر سیٹ اپ میں جلد آ رہا ہے۔ آج آپ سلائی کے آرڈر، ادائیگیاں، خریداری، خرچے اور حسابات ایک جگہ چلا سکتے ہیں۔"
+  },
+  {
+   "id": "u290",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u291",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u292",
+   "tag": "div",
+   "en": "[[a1]]Clothing & Garments[[/a1]] [[a2]]Shoes & Footwear[[/a2]] [[a3]]Undergarments & Hosiery[[/a3]] [[a4]]Artificial Jewellery[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کپڑے اور گارمنٹس[[/a1]] [[a2]]جوتوں کی دکان[[/a2]] [[a3]]انڈر گارمنٹس اور ہوزری[[/a3]] [[a4]]آرٹیفیشل جیولری شاپ[[/a4]] [[a5]]تمام 30+ قسم کے کاروبار[[/a5]]"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]20 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]20 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u297",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your tailor shop for 7 days",
+   "ur": "اپنی ٹیلر شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u298",
+   "tag": "p",
+   "en": "Add your regular customers and their sizes today and book your first order, or message us and we will set it up with you. Simple tailor shop POS software, made for Pakistani tailors.",
+   "ur": "آج ہی اپنے پرانے گاہک اور ان کے ناپ شامل کریں اور پہلا آرڈر بک کریں، یا ہمیں پیغام بھیجیں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ ٹیلر شاپ POS سافٹ ویئر، پاکستانی درزیوں کے لیے بنا۔"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u300",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Tailor Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Tailor shop POS software for tailors and boutiques: sizes saved per customer, stitching orders, delivery dates, advance and balance, WhatsApp slips.",
+   "ur": "درزیوں اور بوتیک کے لیے ٹیلر شاپ POS سافٹ ویئر: گاہک کا ناپ محفوظ، سلائی کے آرڈر، ڈیلیوری کی تاریخ، ایڈوانس اور بقایا، واٹس ایپ پرچیاں۔ 7 دن مفت۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "tailor shop POS software, tailor shop software, tailoring software, boutique software",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر, ٹیلر شاپ سافٹ ویئر, ٹیلرنگ سافٹ ویئر, بوتیک سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Sizes by customer ID, Order status, Workshop size slip, Advance and balance, Delivery dates, Slip on WhatsApp.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: گاہک کی آئی ڈی پر ناپ، آرڈر کا اسٹیٹس، ورکشاپ کی ناپ کی پرچی، ایڈوانس اور بقایا، ڈیلیوری کی تاریخیں، واٹس ایپ پر پرچی۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Tailor shop highlights",
+   "ur": "ٹیلر شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Tailor shop software customer search by ID 1283 with saved kameez, shalwar and coat sizes, and an edit screen to save a new size",
+   "ur": "ٹیلر شاپ سافٹ ویئر میں آئی ڈی 1283 سے گاہک کی تلاش، محفوظ قمیض، شلوار اور کوٹ کے ناپ، اور نیا ناپ محفوظ کرنے کی اسکرین"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Stitching orders board in tailor shop POS software: booked, cutting, stitching and ready, with masters and delivery dates, plus a workshop size slip",
+   "ur": "ٹیلر شاپ POS سافٹ ویئر میں سلائی کے آرڈرز کا بورڈ: بک، کٹائی، سلائی اور تیار، ماسٹروں اور ڈیلیوری کی تاریخوں کے ساتھ، اور ورکشاپ کی ناپ کی پرچی"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Tailor shop POS hardware: Windows PC, thermal slip printer, small Type-C printer, owner phone and measuring tape",
+   "ur": "ٹیلر شاپ POS ہارڈویئر: ونڈوز کمپیوٹر، تھرمل سلپ پرنٹر، چھوٹا Type-C پرنٹر، مالک کا فون اور ناپنے والا فیتہ"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How tailor shop software works: take the size, book the order, cut and stitch, ready and deliver, see your month",
+   "ur": "ٹیلر شاپ سافٹ ویئر کیسے کام کرتا ہے: ناپ لیں، آرڈر بک کریں، کٹائی اور سلائی، تیار اور ڈیلیور، اپنا مہینہ دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
