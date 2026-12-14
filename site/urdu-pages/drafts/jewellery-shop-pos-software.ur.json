@@ -1,0 +1,1866 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Jewellery & Gold Shop[[/s1]]",
+   "ur": "[[s1]]جیولری اور گولڈ شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Jewellery and gold shop",
+   "ur": "جیولری اور گولڈ شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Jewellery shop POS software for gold rate, [[s1]]making charge and qist.[[/s1]]",
+   "ur": "جیولری شاپ POS سافٹ ویئر، سونے کے ریٹ، [[s1]]میکنگ چارج اور قسطوں کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is jewellery shop POS software for jewellery and gold shops in Pakistan. Daily gold rate and making charge on the bill. Weights stay in grams, every design and size is its own item with its own stock, and udhaar sits on a clean customer khata. Qist plans are on Pro and Enterprise. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں جیولری اور گولڈ شاپس کے لیے جیولری شاپ POS سافٹ ویئر ہے۔ روزانہ کا سونے کا ریٹ اور میکنگ چارج بل پر آتا ہے۔ وزن گرام میں رہتا ہے، ہر ڈیزائن اور سائز اپنے اسٹاک کے ساتھ الگ آئٹم ہے، اور ادھار گاہک کے صاف کھاتے پر رہتا ہے۔ قسطوں کے پلان Pro اور Enterprise میں ہیں۔ انٹرنیٹ بند ہو جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free jewellery shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] جیولری شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Gold rate, making charge and designs · Demo in Urdu or English",
+   "ur": "سونے کا ریٹ، میکنگ چارج اور ڈیزائن · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Daily gold rate and making charge on the bill",
+   "ur": "روزانہ سونے کا ریٹ اور میکنگ چارج بل پر"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Weights in grams",
+   "ur": "وزن گرام میں"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Every design and size in stock",
+   "ur": "ہر ڈیزائن اور سائز اسٹاک میں"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Daily gold rate on the bill",
+   "ur": "[[s1]][[s2]][[/s1]]روزانہ سونے کا ریٹ بل پر"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Making charge on the bill",
+   "ur": "[[s1]][[s2]][[/s1]]میکنگ چارج بل پر"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Weights in grams",
+   "ur": "[[s1]][[s2]][[/s1]]وزن گرام میں"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Design x size",
+   "ur": "[[s1]][[s2]][[/s1]]ڈیزائن اور سائز"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Qist with guarantor",
+   "ur": "[[s1]][[s2]][[/s1]]ضامن کے ساتھ قسط"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Gold rate and designs[[/a1]]",
+   "ur": "[[a1]]سونے کا ریٹ اور ڈیزائن[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems jewellery shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر جیولری شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A jewellery shop sells small pieces of high value. The gold rate moves, making charges differ, weights must be exact and many customers pay in parts. A calculator and a receipt book cannot keep all of this straight. Good jewellery shop POS software fixes these problems first.",
+   "ur": "جیولری شاپ چھوٹی مگر قیمتی چیزیں بیچتی ہے۔ سونے کا ریٹ بدلتا رہتا ہے، میکنگ چارج الگ الگ ہوتے ہیں، وزن بالکل درست ہونا چاہیے اور بہت سے گاہک حصوں میں ادائیگی کرتے ہیں۔ کیلکولیٹر اور رسید بک یہ سب درست نہیں رکھ سکتے۔ اچھا جیولری شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Bills worked out on a calculator",
+   "ur": "بل کیلکولیٹر پر بنتے ہیں"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Every morning the rate changes. Your salesman works out each bill on a calculator and writes it by hand, and one wrong figure costs you money.",
+   "ur": "ہر صبح ریٹ بدل جاتا ہے۔ آپ کا سیلزمین ہر بل کیلکولیٹر پر نکالتا اور ہاتھ سے لکھتا ہے، اور ایک غلط رقم آپ کا نقصان کر دیتی ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Daily gold rate and making charge on the bill. The bill is printed or sent on WhatsApp, clean and the same every time.",
+   "ur": "روزانہ کا سونے کا ریٹ اور میکنگ چارج بل پر۔ بل پرنٹ ہوتا ہے یا واٹس ایپ پر جاتا ہے، صاف اور ہر بار ایک جیسا۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Weights in a rough register",
+   "ur": "وزن کچے رجسٹر میں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Pieces are weighed and the weight is written in a register. Later nobody can read it, and the stock in the safe does not match the book.",
+   "ur": "زیور تولے جاتے ہیں اور وزن رجسٹر میں لکھا جاتا ہے۔ بعد میں کوئی اسے پڑھ نہیں پاتا، اور سیف کا اسٹاک کھاتے سے نہیں ملتا۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Weights in grams on the item and on the bill, so the record and the safe tell the same story.",
+   "ur": "وزن گرام میں آئٹم پر بھی اور بل پر بھی، تاکہ ریکارڈ اور سیف ایک ہی بات بتائیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Which design is in stock?",
+   "ur": "کون سا ڈیزائن اسٹاک میں ہے؟"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "The same ring comes in three designs and many sizes. A customer asks for size 14 and you open every box to check.",
+   "ur": "ایک ہی انگوٹھی تین ڈیزائن اور کئی سائز میں آتی ہے۔ گاہک سائز 14 مانگتا ہے اور آپ ہر ڈبا کھول کر دیکھتے ہیں۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Every design in every size is its own item with its own stock. You see it on the screen in a second.",
+   "ur": "ہر ڈیزائن کا ہر سائز اپنے اسٹاک کے ساتھ الگ آئٹم ہے۔ آپ اسے ایک سیکنڈ میں اسکرین پر دیکھ لیتے ہیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Udhaar in a khata",
+   "ur": "ادھار کھاتے میں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Families pay part now and part after the wedding. The khata gets full of cuttings and you lose track of who owes what.",
+   "ur": "خاندان کچھ رقم ابھی اور باقی شادی کے بعد دیتے ہیں۔ کھاتہ کٹنگ سے بھر جاتا ہے اور پتہ نہیں چلتا کس کے ذمے کتنا ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Udhaar on the customer ledger with every payment, and a statement on WhatsApp in one tap.",
+   "ur": "ادھار گاہک کے کھاتے پر ہر ادائیگی کے ساتھ، اور ایک ٹیپ میں واٹس ایپ پر اسٹیٹمنٹ۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Qist in a register",
+   "ur": "قسطیں رجسٹر میں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A bridal set is sold on monthly qist. The register never matches what was collected, and the guarantor's number is on a loose slip.",
+   "ur": "برائیڈل سیٹ ماہانہ قسطوں پر بکتا ہے۔ رجسٹر کبھی وصولی سے نہیں ملتا، اور ضامن کا نمبر ایک کھلی پرچی پر ہوتا ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Qist plans with a guarantor on Pro and Enterprise, with each installment on the record.",
+   "ur": "Pro اور Enterprise میں ضامن کے ساتھ قسطوں کے پلان، ہر قسط ریکارڈ پر۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Costly pieces, weak control",
+   "ur": "قیمتی زیور، کمزور کنٹرول"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Many hands touch the counter. A bill is changed or deleted and you never find out who did it.",
+   "ur": "کاؤنٹر پر بہت سے ہاتھ لگتے ہیں۔ کوئی بل بدل یا ڈیلیٹ ہو جاتا ہے اور آپ کو کبھی پتہ نہیں چلتا کس نے کیا۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Own login for each staff member, cash sessions per shift, and an audit trail of deletes and changes on Pro and Enterprise.",
+   "ur": "ہر ملازم کا اپنا لاگ اِن، ہر شفٹ کا کیش سیشن، اور Pro اور Enterprise میں ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for jewellery shops",
+   "ur": "جیولری شاپس کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Gold rate, designs and weights in one jewellery shop POS software",
+   "ur": "سونے کا ریٹ، ڈیزائن اور وزن ایک جیولری شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps are made for fixed-price items. A jewellery shop needs the day's gold rate, a making charge, exact weights and the same design in many sizes. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس مقررہ قیمت والی چیزوں کے لیے بنی ہیں۔ جیولری شاپ کو دن کا سونے کا ریٹ، میکنگ چارج، درست وزن اور ایک ہی ڈیزائن کئی سائز میں چاہیے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Every design in every size, with its own stock",
+   "ur": "ہر ڈیزائن کا ہر سائز، اپنے اسٹاک کے ساتھ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Pick a piece, choose its designs and sizes, and the variant generator makes every item at once: the ring in leaf design size 12, leaf size 14, flower size 12, and so on. Each item gets its own code and stock, and the weight is kept in grams. Your shop starts with an empty list, so you add only the pieces you sell.",
+   "ur": "ایک زیور چنیں، اس کے ڈیزائن اور سائز منتخب کریں، اور ویریئنٹ جنریٹر سارے آئٹم ایک ساتھ بنا دیتا ہے: پتی ڈیزائن والی انگوٹھی سائز 12, پتی سائز 14, پھول سائز 12, وغیرہ۔ ہر آئٹم کا اپنا کوڈ اور اسٹاک ہوتا ہے، اور وزن گرام میں رہتا ہے۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے، اس لیے آپ صرف وہی زیور شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Design x size in one go",
+   "ur": "ڈیزائن اور سائز ایک ساتھ"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Own code and stock for each",
+   "ur": "ہر ایک کا اپنا کوڈ اور اسٹاک"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Weights in grams",
+   "ur": "وزن گرام میں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Gold rate on the bill, then udhaar or qist",
+   "ur": "بل پر سونے کا ریٹ، پھر ادھار یا قسط"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Daily gold rate and making charge on the bill. Make the bill at the counter, print it or send it on WhatsApp as a picture or PDF. If the customer pays part now, the rest goes on the customer ledger as udhaar, and every later payment sits on the same ledger. For big wedding sets, Pro and Enterprise add qist plans with a guarantor.",
+   "ur": "روزانہ کا سونے کا ریٹ اور میکنگ چارج بل پر۔ کاؤنٹر پر بل بنائیں، پرنٹ کریں یا واٹس ایپ پر تصویر یا PDF کی صورت میں بھیجیں۔ اگر گاہک ابھی کچھ رقم دے تو باقی ادھار کے طور پر گاہک کے کھاتے میں چلی جاتی ہے، اور بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے۔ شادی کے بڑے سیٹس کے لیے Pro اور Enterprise میں ضامن کے ساتھ قسطوں کے پلان بھی ہیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Daily gold rate and making charge on the bill",
+   "ur": "روزانہ سونے کا ریٹ اور میکنگ چارج بل پر"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ادھار"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Qist with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ قسط [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our jewellery shop POS software",
+   "ur": "ہمارے جیولری شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete jewellery shop POS software for Pakistani jewellery and gold shops. Billing, designs, weights, udhaar, stock and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی جیولری اور گولڈ شاپس کے لیے مکمل جیولری شاپ POS سافٹ ویئر ہے۔ بلنگ، ڈیزائن، وزن، ادھار، اسٹاک اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Bill with the gold rate",
+   "ur": "سونے کے ریٹ کے ساتھ بل"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Daily gold rate on the bill",
+   "ur": "روزانہ سونے کا ریٹ بل پر"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Making charge on the bill",
+   "ur": "میکنگ چارج بل پر"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Print or WhatsApp",
+   "ur": "پرنٹ یا واٹس ایپ"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Track every design",
+   "ur": "ہر ڈیزائن پر نظر"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Design x size",
+   "ur": "ڈیزائن اور سائز"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Own code and stock",
+   "ur": "اپنا کوڈ اور اسٹاک"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Keep exact weights",
+   "ur": "درست وزن رکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Weights in grams",
+   "ur": "وزن گرام میں"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "On the item and the bill",
+   "ur": "آئٹم پر اور بل پر"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Stock audit",
+   "ur": "اسٹاک آڈٹ"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Run the khata",
+   "ur": "کھاتہ چلائیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Udhaar on the ledger",
+   "ur": "ادھار کھاتے پر"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Payments in parts",
+   "ur": "حصوں میں ادائیگی"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Sell on qist",
+   "ur": "قسطوں پر بیچیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Monthly installments",
+   "ur": "ماہانہ قسطیں"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Guarantor saved",
+   "ur": "ضامن محفوظ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Pro and Enterprise",
+   "ur": "Pro اور Enterprise"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Jewellery shop POS software features, in full detail",
+   "ur": "جیولری شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a jewellery or gold shop gets in UpTrendPos. Choose Jewellery & Gold Shop when you sign up and these tools open ready for you.",
+   "ur": "یہاں وہ سب کچھ ہے جو جیولری یا گولڈ شاپ کو UpTrendPos میں ملتا ہے۔ سائن اپ پر جیولری اور گولڈ شاپ منتخب کریں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Daily gold rate and making charge on the bill",
+   "ur": "روزانہ سونے کا ریٹ اور میکنگ چارج بل پر"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Weights in grams on the bill",
+   "ur": "وزن گرام میں بل پر"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Search by design name or code",
+   "ur": "ڈیزائن کے نام یا کوڈ سے تلاش"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر وہی انوائس نمبر رہتا ہے"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "A4 quotation for wedding sets",
+   "ur": "شادی کے سیٹس کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Designs and stock",
+   "ur": "ڈیزائن اور اسٹاک"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Variant generator: design x size",
+   "ur": "ویریئنٹ جنریٹر: ڈیزائن اور سائز"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Weights in grams",
+   "ur": "وزن گرام میں"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Categories for rings, sets, bangles and more",
+   "ur": "انگوٹھیوں، سیٹس، چوڑیوں اور مزید کے لیے کیٹیگریز"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Stock audit, damage and adjustment entries",
+   "ur": "اسٹاک آڈٹ، نقصان اور ایڈجسٹمنٹ کی انٹریز"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Customers, udhaar and qist",
+   "ur": "گاہک، ادھار اور قسطیں"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Udhaar and payments on the customer ledger",
+   "ur": "ادھار اور ادائیگیاں گاہک کے کھاتے پر"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Qist plans with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ قسط پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Special prices for regular customers [[e1]]Coming soon[[/e1]]",
+   "ur": "مستقل گاہکوں کے لیے خاص قیمتیں [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Loyalty points [[e1]]Coming soon[[/e1]]",
+   "ur": "لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses in your accounts",
+   "ur": "آپ کے حسابات میں اخراجات"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Barcode labels for small tags [[e1]]Pro+[[/e1]]",
+   "ur": "چھوٹے ٹیگز کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our jewellery shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے جیولری شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Jewellery shop POS hardware you need",
+   "ur": "جیولری شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly machines. Our jewellery shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا جیولری شاپ POS سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the counter, A4 invoices and quotes for wedding sets.",
+   "ur": "کاؤنٹر کے لیے، شادی کے سیٹس کی A4 انوائس اور کوٹیشن کے ساتھ۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and balances from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور بیلنس دیکھے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "Scans the small tag on each piece for a fast bill.",
+   "ur": "ہر زیور کا چھوٹا ٹیگ اسکین کرتا ہے، تاکہ بل جلدی بنے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for bills and payment receipts. No ink needed.",
+   "ur": "بلوں اور ادائیگی کی رسیدوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Print small tags with code and design for each piece. [[e1]]Pro+[[/e1]]",
+   "ur": "ہر زیور کے لیے کوڈ اور ڈیزائن والے چھوٹے ٹیگ پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our jewellery shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا جیولری شاپ POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a small jewellery shop",
+   "ur": "چھوٹی جیولری شاپ کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper receipt for every payment",
+   "ur": "ہر ادائیگی کی کاغذی رسید"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For big jewellers with staff",
+   "ur": "عملے والے بڑے جیولرز کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How jewellery shop POS software works, from design to profit",
+   "ur": "جیولری شاپ POS سافٹ ویئر کیسے کام کرتا ہے، ڈیزائن سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is the full cycle of a jewellery shop in UpTrendPos jewellery shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "یہ UpTrendPos جیولری شاپ POS سافٹ ویئر میں جیولری شاپ کا پورا چکر ہے۔ ہر قدم اگلے سے جڑا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بیلنس اور آپ کے حسابات خود بخود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Make designs[[/s1]][[s2]]Use the variant generator: every design in every size, with weight in grams.[[/s2]]",
+   "ur": "[[s1]]ڈیزائن بنائیں[[/s1]][[s2]]ویریئنٹ جنریٹر استعمال کریں: ہر ڈیزائن ہر سائز میں، وزن گرام میں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier. Stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]اپنے سپلائر سے خریداری درج کریں۔ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Make the bill[[/s1]][[s2]]Daily gold rate and making charge on the bill. Print it or send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]بل بنائیں[[/s1]][[s2]]روزانہ سونے کا ریٹ اور میکنگ چارج بل پر۔ پرنٹ کریں یا واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Udhaar or qist[[/s1]][[s2]]The unpaid part goes on the customer ledger, or on a qist plan on Pro and Enterprise.[[/s2]]",
+   "ur": "[[s1]]ادھار یا قسط[[/s1]][[s2]]بقایا رقم گاہک کے کھاتے میں جاتی ہے، یا Pro اور Enterprise میں قسطوں کے پلان پر۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your jewellery shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی جیولری شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "A family that came for a wedding set should not wait for the internet. Our jewellery shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "جو خاندان شادی کا سیٹ لینے آیا ہے اسے انٹرنیٹ کا انتظار نہیں کرنا چاہیے۔ ہمارا جیولری شاپ POS سافٹ ویئر آف لائن فرسٹ بنا ہے: کیش بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and balances from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور بیلنس دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar and qist need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے، تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your jewellery shop",
+   "ur": "آپ کی جیولری شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Jewellery sales are high value, often for weddings, and often paid in parts. This is what shop owners get from jewellery shop POS software made for the way they sell.",
+   "ur": "جیولری کی سیل بڑی رقم کی ہوتی ہے، اکثر شادیوں کے لیے، اور اکثر حصوں میں ادا ہوتی ہے۔ اپنے بیچنے کے طریقے کے لیے بنے جیولری شاپ POS سافٹ ویئر سے دکان مالکان کو یہ ملتا ہے۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Clean bills[[/s1]][[s2]]Daily gold rate and making charge on the bill, the same way every time.[[/s2]]",
+   "ur": "[[s1]]صاف بل[[/s1]][[s2]]روزانہ سونے کا ریٹ اور میکنگ چارج بل پر، ہر بار ایک ہی طریقے سے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Exact weights[[/s1]][[s2]]Weights in grams on every item and every bill.[[/s2]]",
+   "ur": "[[s1]]درست وزن[[/s1]][[s2]]ہر آئٹم اور ہر بل پر وزن گرام میں۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Right design in stock[[/s1]][[s2]]Each design in each size has its own stock.[[/s2]]",
+   "ur": "[[s1]]صحیح ڈیزائن اسٹاک میں[[/s1]][[s2]]ہر ڈیزائن کے ہر سائز کا اپنا اسٹاک ہے۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]No udhaar disputes[[/s1]][[s2]]Every payment is on the customer ledger.[[/s2]]",
+   "ur": "[[s1]]ادھار پر کوئی جھگڑا نہیں[[/s1]][[s2]]ہر ادائیگی گاہک کے کھاتے پر ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Qist on record[[/s1]][[s2]]Installments and guarantor saved, on Pro and Enterprise.[[/s2]]",
+   "ur": "[[s1]]قسطیں ریکارڈ پر[[/s1]][[s2]]قسطیں اور ضامن محفوظ، Pro اور Enterprise میں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a jewellery shop owner checks every day",
+   "ur": "وہ رپورٹس جو جیولری شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our jewellery shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا جیولری شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Pieces sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والے زیور، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Balances to collect[[/s1]][[s2]]What each customer still owes as udhaar or on qist, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والے بیلنس[[/s1]][[s2]]ہر گاہک کے ذمے ادھار یا قسط میں کتنا باقی ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Designs and sizes in stock, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں موجود ڈیزائن اور سائز، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Costly pieces and part payments need tight control. Big jewellers may also need FBR invoices. Our jewellery shop POS software handles both.",
+   "ur": "قیمتی زیور اور حصوں میں ادائیگی کے لیے سخت کنٹرول چاہیے۔ بڑے جیولرز کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا جیولری شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Stock audits recorded",
+   "ur": "اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "FBR-ready bills for big jewellers",
+   "ur": "بڑے جیولرز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Jewellery shop POS software for every kind of jewellery business",
+   "ur": "ہر قسم کے جیولری کاروبار کے لیے جیولری شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "From a small gold shop in a sarafa bazaar to a big jeweller on the main road, UpTrendPos jewellery shop POS software fits the way you sell.",
+   "ur": "صرافہ بازار کی چھوٹی گولڈ شاپ سے مین روڈ کے بڑے جیولر تک، UpTrendPos جیولری شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Gold jewellery shop",
+   "ur": "گولڈ جیولری شاپ"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Rings, chains and bangles with the daily gold rate and making charge on the bill.",
+   "ur": "انگوٹھیاں، چینز اور چوڑیاں، بل پر روزانہ سونے کے ریٹ اور میکنگ چارج کے ساتھ۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Bridal jewellery",
+   "ur": "برائیڈل جیولری"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Wedding sets with an A4 quote, udhaar and balance on one ledger.",
+   "ur": "شادی کے سیٹس A4 کوٹیشن کے ساتھ، ادھار اور بیلنس ایک ہی کھاتے پر۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Design-heavy shop",
+   "ur": "زیادہ ڈیزائن والی دکان"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "The same piece in many designs and sizes, each with its own stock.",
+   "ur": "ایک ہی زیور کئی ڈیزائن اور سائز میں، ہر ایک کا اپنا اسٹاک۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Jewellery on qist",
+   "ur": "قسطوں پر جیولری"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Monthly installments with a guarantor, on Pro and Enterprise.",
+   "ur": "ضامن کے ساتھ ماہانہ قسطیں، Pro اور Enterprise میں۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Family jewellers",
+   "ur": "خاندانی جیولرز"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Father and sons at one counter, each with an own login and cash session.",
+   "ur": "ایک کاؤنٹر پر والد اور بیٹے، ہر ایک کا اپنا لاگ اِن اور کیش سیشن۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Jewellery chain",
+   "ur": "جیولری چین"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u252",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u253",
+   "tag": "h2",
+   "en": "Which plan fits your jewellery shop?",
+   "ur": "آپ کی جیولری شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Every plan includes the daily gold rate and making charge on the bill, weights in grams and the variant generator. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں روزانہ سونے کا ریٹ اور میکنگ چارج بل پر، وزن گرام میں اور ویریئنٹ جنریٹر شامل ہے۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "One jewellery shop",
+   "ur": "ایک جیولری شاپ"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, designs, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، ڈیزائن، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A busy jeweller",
+   "ur": "مصروف جیولر"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں ضامن کے ساتھ قسط، FBR انوائس، بارکوڈ لیبل، پرافٹ ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A jewellery chain",
+   "ur": "جیولری چین"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "h2",
+   "en": "Jewellery shop POS software questions",
+   "ur": "جیولری شاپ POS سافٹ ویئر کے سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Which is the best jewellery shop POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا جیولری شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "The best jewellery shop POS software is the one built for the way a gold shop sells, not for fixed-price items. Check five things: gold rate and making charge on the bill, weights in grams, designs in every size, udhaar and qist, and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا جیولری شاپ POS سافٹ ویئر وہ ہے جو گولڈ شاپ کے بیچنے کے طریقے کے لیے بنا ہو، مقررہ قیمت والی چیزوں کے لیے نہیں۔ پانچ چیزیں دیکھیں: بل پر سونے کا ریٹ اور میکنگ چارج، وزن گرام میں، ہر سائز میں ڈیزائن، ادھار اور قسط، اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Can the gold rate and making charge be on the bill?",
+   "ur": "کیا سونے کا ریٹ اور میکنگ چارج بل پر آ سکتا ہے؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "Yes. Daily gold rate and making charge on the bill. Print the bill on a thermal printer or as an A4 invoice with your logo, or send it on WhatsApp as a picture or PDF.",
+   "ur": "جی ہاں۔ روزانہ سونے کا ریٹ اور میکنگ چارج بل پر۔ بل تھرمل پرنٹر پر یا اپنے لوگو کے ساتھ A4 انوائس کے طور پر پرنٹ کریں، یا واٹس ایپ پر تصویر یا PDF کی صورت میں بھیجیں۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Can I keep weights in grams?",
+   "ur": "کیا میں وزن گرام میں رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes. Weights are kept in grams on the item and on the bill, so your record matches what is in the safe.",
+   "ur": "جی ہاں۔ وزن آئٹم پر اور بل پر گرام میں رہتا ہے، تاکہ آپ کا ریکارڈ سیف میں موجود مال سے ملے۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "Can I keep stock for each design and size?",
+   "ur": "کیا میں ہر ڈیزائن اور سائز کا الگ اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Yes. Use the variant generator: pick the piece, its designs and its sizes, and every item is made in one go with its own code and stock.",
+   "ur": "جی ہاں۔ ویریئنٹ جنریٹر استعمال کریں: زیور، اس کے ڈیزائن اور سائز چنیں، اور ہر آئٹم اپنے کوڈ اور اسٹاک کے ساتھ ایک ساتھ بن جاتا ہے۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Can customers pay in parts?",
+   "ur": "کیا گاہک حصوں میں ادائیگی کر سکتے ہیں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp.",
+   "ur": "جی ہاں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے۔ بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے، اور آپ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Can I sell jewellery on qist?",
+   "ur": "کیا میں جیولری قسطوں پر بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Yes, on Pro and Enterprise plans. Set up a qist plan with a guarantor and record each installment. Qist needs internet so every device shows the same balance.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ ضامن کے ساتھ قسطوں کا پلان بنائیں اور ہر قسط درج کریں۔ قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Do you have a ready list of jewellery?",
+   "ur": "کیا آپ کے پاس جیولری کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "No. Your shop starts with an empty list and you add the pieces you sell. The variant generator makes every design and size in one go.",
+   "ur": "نہیں۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے اور آپ وہ زیور شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر ہر ڈیزائن اور سائز ایک ساتھ بنا دیتا ہے۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "I sell artificial jewellery, not gold. Which page is for me?",
+   "ur": "میں سونا نہیں، آرٹیفیشل جیولری بیچتا ہوں۔ میرے لیے کون سا صفحہ ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "See our [[a1]]artificial jewellery shop POS software[[/a1]], made for many designs and colours, small tags and fast billing.",
+   "ur": "ہمارا [[a1]]آرٹیفیشل جیولری شاپ POS سافٹ ویئر[[/a1]] دیکھیں، جو بہت سے ڈیزائن اور رنگوں، چھوٹے ٹیگز اور تیز بلنگ کے لیے بنا ہے۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "How much does jewellery shop POS software cost?",
+   "ur": "جیولری شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one jewellery shop, Pro suits a busy jeweller, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک جیولری شاپ کے لیے، Pro مصروف جیولر کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u289",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u290",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u291",
+   "tag": "div",
+   "en": "[[a1]]Artificial Jewellery Shop[[/a1]] [[a2]]Watch Shop[[/a2]] [[a3]]Perfume & Attar Shop[[/a3]] [[a4]]Cosmetics & Beauty Store[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]آرٹیفیشل جیولری شاپ[[/a1]] [[a2]]گھڑیوں کی دکان[[/a2]] [[a3]]پرفیوم اور عطر شاپ[[/a3]] [[a4]]کاسمیٹکس اور بیوٹی اسٹور[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u296",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your jewellery shop for 7 days",
+   "ur": "اپنی جیولری شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Add your first designs today and make your first bill, or message us and we will set it up with you. Simple jewellery shop POS software, made for Pakistani jewellery and gold shops.",
+   "ur": "آج ہی اپنے پہلے ڈیزائن شامل کریں اور پہلا بل بنائیں، یا ہمیں پیغام بھیجیں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ جیولری شاپ POS سافٹ ویئر، پاکستانی جیولری اور گولڈ شاپس کے لیے بنا۔"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Jewellery Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "جیولری شاپ POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Jewellery shop POS software for gold shops in Pakistan: daily gold rate and making charge on the bill, weights in grams, designs in every size and qist.",
+   "ur": "گولڈ شاپس کے لیے جیولری شاپ POS سافٹ ویئر: بل پر روزانہ سونے کا ریٹ اور میکنگ چارج، وزن گرام میں، ہر سائز میں ڈیزائن اور قسطیں۔ 7 دن مفت۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "jewellery shop POS software, jewellery shop software, gold shop software, jewellery billing software",
+   "ur": "جیولری شاپ POS سافٹ ویئر, جیولری شاپ سافٹ ویئر, گولڈ شاپ سافٹ ویئر, جیولری بلنگ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Gold rate on the bill, Weights in grams, Design x size, Udhaar on the ledger, Qist with guarantor, Own staff logins.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: بل پر سونے کا ریٹ، وزن گرام میں، ڈیزائن اور سائز، کھاتے پر ادھار، ضامن کے ساتھ قسط، عملے کے اپنے لاگ اِن۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Jewellery shop highlights",
+   "ur": "جیولری شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Jewellery shop software variant generator: one ring made in three designs and three sizes, each with its own code, stock and weight in grams",
+   "ur": "جیولری شاپ سافٹ ویئر کا ویریئنٹ جنریٹر: ایک انگوٹھی تین ڈیزائن اور تین سائز میں، ہر ایک کا اپنا کوڈ، اسٹاک اور گرام میں وزن"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Customer udhaar khata and a qist plan with guarantor for a bridal set in jewellery shop POS software",
+   "ur": "جیولری شاپ POS سافٹ ویئر میں گاہک کا ادھار کھاتہ اور برائیڈل سیٹ کے لیے ضامن کے ساتھ قسطوں کا پلان"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Jewellery shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "جیولری شاپ POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How jewellery shop software works: make designs, receive stock, bill with gold rate and making charge, take udhaar or qist and see profit",
+   "ur": "جیولری شاپ سافٹ ویئر کیسے کام کرتا ہے: ڈیزائن بنائیں، اسٹاک وصول کریں، سونے کے ریٹ اور میکنگ چارج کے ساتھ بل بنائیں، ادھار یا قسط لیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
