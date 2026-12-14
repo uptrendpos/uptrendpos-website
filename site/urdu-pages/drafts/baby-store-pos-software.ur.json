@@ -1,0 +1,1848 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Baby & Diaper Store[[/s1]]",
+   "ur": "[[s1]]بے بی شاپ اور ڈائپر اسٹور[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Baby & diaper store",
+   "ur": "بے بی اور ڈائپر اسٹور"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Baby store POS software for [[s1]]diapers, packs and pieces.[[/s1]]",
+   "ur": "بے بی اسٹور POS سافٹ ویئر، [[s1]]ڈائپر کے پیک اور پیس کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is baby store POS software for diaper and baby care shops in Pakistan. Sell a full pack or loose pieces, keep stock for every diaper size, get batch and expiry alerts for baby food and wipes, and bill fast with a barcode scanner. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں ڈائپر اور بے بی کیئر کی دکانوں کے لیے بے بی اسٹور POS سافٹ ویئر ہے۔ پورا پیک یا کھلے پیس بیچیں، ڈائپر کے ہر سائز کا الگ اسٹاک رکھیں، بچوں کی خوراک اور وائپس کے لیے بیچ اور ایکسپائری الرٹس پائیں، اور بارکوڈ اسکینر سے تیز بل بنائیں۔ انٹرنیٹ چلا جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free baby store demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] بے بی اسٹور کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Pack and piece units ready · Demo in Urdu or English",
+   "ur": "پیک اور پیس کے یونٹ تیار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Pack or piece",
+   "ur": "پیک یا پیس"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Stock for every diaper size",
+   "ur": "ڈائپر کے ہر سائز کا اسٹاک"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Batch and expiry alerts",
+   "ur": "بیچ اور ایکسپائری الرٹس"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Pack or piece",
+   "ur": "[[s1]][[s2]][[/s1]]پیک یا پیس"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Every diaper size",
+   "ur": "[[s1]][[s2]][[/s1]]ڈائپر کا ہر سائز"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Batch and expiry alerts",
+   "ur": "[[s1]][[s2]][[/s1]]بیچ اور ایکسپائری الرٹس"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode billing",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ بلنگ"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Damage entries",
+   "ur": "[[s1]][[s2]][[/s1]]ڈیمج کی انٹری"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Packs and expiry[[/a1]]",
+   "ur": "[[a1]]پیک اور ایکسپائری[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems baby store owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر بے بی اسٹور والوں کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A baby store sells diapers in packs and loose pieces, in many sizes, next to baby food and wipes that expire. One wrong count means an angry mother and a lost customer. Good baby store POS software fixes these problems first.",
+   "ur": "بے بی اسٹور ڈائپر پیک میں بھی بیچتا ہے اور کھلے پیس میں بھی، بہت سے سائز میں، اور ساتھ ہی بچوں کی خوراک اور وائپس بھی جن کی ایکسپائری ہوتی ہے۔ ایک غلط گنتی کا مطلب ہے ناراض ماں اور ہاتھ سے نکلا گاہک۔ اچھا بے بی اسٹور POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Loose pieces never counted",
+   "ur": "کھلے پیس کبھی گنے نہیں جاتے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "You open a pack to sell 5 diapers. After a week, nobody knows how many packs and pieces are left.",
+   "ur": "5 ڈائپر بیچنے کے لیے آپ ایک پیک کھولتے ہیں۔ ایک ہفتے بعد کسی کو پتا نہیں ہوتا کہ کتنے پیک اور کتنے پیس باقی ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Sell a full pack or loose pieces. Stock is kept in pieces, so it always adds up.",
+   "ur": "پورا پیک یا کھلے پیس بیچیں۔ اسٹاک پیس میں رکھا جاتا ہے، اس لیے حساب ہمیشہ پورا رہتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "The right size is out",
+   "ur": "صحیح سائز ختم ہو جاتا ہے"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "A mother asks for size 4 and it is finished. She goes to the next shop and does not come back.",
+   "ur": "ایک ماں سائز 4 مانگتی ہے اور وہ ختم ہے۔ وہ اگلی دکان پر چلی جاتی ہے اور واپس نہیں آتی۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Every diaper size has its own stock, with low stock alerts and a demand list.",
+   "ur": "ڈائپر کے ہر سائز کا اپنا اسٹاک ہوتا ہے، کم اسٹاک الرٹس اور ڈیمانڈ لسٹ کے ساتھ۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Expired baby food on the shelf",
+   "ur": "شیلف پر ایکسپائر شدہ بچوں کی خوراک"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Cereal, formula and juice expire at the back of the shelf, and you find them too late.",
+   "ur": "سیریل، فارمولا دودھ اور جوس شیلف کے پیچھے پڑے پڑے ایکسپائر ہو جاتے ہیں، اور آپ کو بہت دیر سے پتا چلتا ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Batch and expiry alerts show what expires soon, so you sell it first or return it.",
+   "ur": "بیچ اور ایکسپائری الرٹس بتاتے ہیں کہ کیا جلد ایکسپائر ہونے والا ہے، تاکہ آپ اسے پہلے بیچیں یا واپس کر دیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Typing many sizes and packs",
+   "ur": "بہت سے سائز اور پیک لکھنا"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Each diaper brand comes in 5 sizes and 2 pack sizes. Typing them all takes days.",
+   "ur": "ڈائپر کا ہر برانڈ 5 سائز اور 2 پیک سائز میں آتا ہے۔ ان سب کو لکھنے میں دن لگ جاتے ہیں۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "The variant generator makes every size of a product in one go, each with its own stock.",
+   "ur": "ویریئنٹ جنریٹر ایک پروڈکٹ کے سارے سائز ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا اسٹاک۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Wrong price at the counter",
+   "ur": "کاؤنٹر پر غلط قیمت"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Prices change often, and each staff member says a different price.",
+   "ur": "قیمتیں اکثر بدلتی ہیں، اور عملے کا ہر فرد الگ قیمت بتاتا ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Scan the barcode and the fixed price comes on the bill.",
+   "ur": "بارکوڈ اسکین کریں اور مقررہ قیمت بل پر آ جاتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Regular mothers on credit",
+   "ur": "مستقل مائیں ادھار پر"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Families buy every week on credit, and the amounts sit in a diary.",
+   "ur": "گھرانے ہر ہفتے ادھار پر خریدتے ہیں، اور رقمیں ایک ڈائری میں پڑی رہتی ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Udhaar khata for every customer, with a statement on WhatsApp.",
+   "ur": "ہر گاہک کا ادھار کھاتہ، اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for baby stores",
+   "ur": "بے بی اسٹورز کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Packs, sizes and expiry in one baby store POS software",
+   "ur": "پیک، سائز اور ایکسپائری، ایک بے بی اسٹور POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps sell everything as one piece. A baby store sells diapers by the pack and by the piece, in many sizes, next to products that expire. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس ہر چیز کو ایک پیس کی طرح بیچتی ہیں۔ بے بی اسٹور ڈائپر پیک میں بھی بیچتا ہے اور پیس میں بھی، بہت سے سائز میں، اور ساتھ وہ پروڈکٹس بھی جن کی ایکسپائری ہوتی ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Sell a full pack or loose pieces",
+   "ur": "پورا پیک یا کھلے پیس بیچیں"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set the units once for each item: a carton of 4 packs, a pack of 40 diapers. At the counter, sell a full pack or 5 loose pieces, and the stock drops in pieces. 350+ baby and diaper products are already loaded: search, tick, add and set your own price. Sell something new? Add it in seconds.",
+   "ur": "ہر آئٹم کے یونٹ ایک بار سیٹ کریں: 4 پیک کا ایک کارٹن، 40 ڈائپر کا ایک پیک۔ کاؤنٹر پر پورا پیک یا 5 کھلے پیس بیچیں، اور اسٹاک پیس کے حساب سے کم ہوتا ہے۔ 350+ بے بی اور ڈائپر پروڈکٹس پہلے سے موجود ہیں: تلاش کریں، ٹک کریں، شامل کریں اور اپنی قیمت لگائیں۔ کوئی نئی چیز بیچنی ہے؟ سیکنڈوں میں شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Carton, pack and piece on one bill",
+   "ur": "کارٹن، پیک اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Stock always counted right",
+   "ur": "اسٹاک ہمیشہ درست گنا ہوا"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Own price for a pack and for a piece",
+   "ur": "پیک اور پیس کی الگ الگ قیمت"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Wipes, bottles and baby care as normal items",
+   "ur": "وائپس، فیڈر اور بے بی کیئر عام آئٹم کی طرح"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Every diaper size counted, every expiry seen",
+   "ur": "ڈائپر کا ہر سائز گنا ہوا، ہر ایکسپائری سامنے"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Each diaper size is its own item with its own stock, so you see which sizes are running low before the weekend rush. Enter the batch and expiry date when baby food and wipes come in. The dashboard shows expiring and expired items, and the batch-wise report lists every batch with its date.",
+   "ur": "ڈائپر کا ہر سائز ایک الگ آئٹم ہے جس کا اپنا اسٹاک ہے، اس لیے ہفتے کے آخر کے رش سے پہلے ہی آپ دیکھ لیتے ہیں کہ کون سے سائز کم ہو رہے ہیں۔ بچوں کی خوراک اور وائپس آنے پر بیچ اور ایکسپائری کی تاریخ درج کریں۔ ڈیش بورڈ ایکسپائر ہونے والی اور ایکسپائر شدہ چیزیں دکھاتا ہے، اور بیچ وار رپورٹ ہر بیچ کو اس کی تاریخ کے ساتھ دکھاتی ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Own stock for every diaper size",
+   "ur": "ڈائپر کے ہر سائز کا اپنا اسٹاک"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Batch number and expiry date on every purchase",
+   "ur": "ہر خریداری پر بیچ نمبر اور ایکسپائری تاریخ"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Expiring and expired item alerts",
+   "ur": "ایکسپائر ہونے والی اور ایکسپائر شدہ چیزوں کے الرٹس"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our baby store POS software",
+   "ur": "ہمارے بے بی اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete baby store POS software for Pakistani diaper and baby care shops. Packs, sizes, expiry, billing and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی ڈائپر اور بے بی کیئر کی دکانوں کے لیے مکمل بے بی اسٹور POS سافٹ ویئر ہے۔ پیک، سائز، ایکسپائری، بلنگ اور حسابات سب ایک ساتھ چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Sell pack or piece",
+   "ur": "پیک یا پیس بیچیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Carton to pack to piece",
+   "ur": "کارٹن سے پیک، پیک سے پیس"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Own price for each",
+   "ur": "ہر ایک کی اپنی قیمت"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Stock in pieces",
+   "ur": "اسٹاک پیس میں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Track every size",
+   "ur": "ہر سائز کا حساب"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Newborn to XL",
+   "ur": "نیو بورن سے ایکسٹرا لارج تک"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Stop expiry loss",
+   "ur": "ایکسپائری کا نقصان روکیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Batch and expiry on purchase",
+   "ur": "خریداری پر بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Expiry alerts",
+   "ur": "ایکسپائری الرٹس"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Return before the date",
+   "ur": "تاریخ سے پہلے واپس کریں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Bill fast",
+   "ur": "تیز بلنگ"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Barcode scanner or camera",
+   "ur": "بارکوڈ اسکینر یا کیمرہ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Bill on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Keep udhaar",
+   "ur": "ادھار رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Khata for regular families",
+   "ur": "مستقل گھرانوں کا کھاتہ"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Payments on the ledger",
+   "ur": "ادائیگیاں کھاتے میں"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Baby store POS software features, in full detail",
+   "ur": "بے بی اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a baby or diaper store gets in UpTrendPos. Choose Baby and Diaper Store when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو بے بی یا ڈائپر اسٹور کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت بے بی شاپ اور ڈائپر اسٹور چنیں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Items and units",
+   "ur": "آئٹم اور یونٹس"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Units for carton, pack and piece",
+   "ur": "کارٹن، پیک اور پیس کے یونٹس"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Diapers sold by the pack or by the piece",
+   "ur": "ڈائپر پیک میں یا پیس میں بکتے ہیں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Own sale price for each unit",
+   "ur": "ہر یونٹ کی اپنی فروخت قیمت"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Feeding, bath, toys and baby care as normal items",
+   "ur": "فیڈنگ، نہانے کا سامان، کھلونے اور بے بی کیئر عام آئٹم کی طرح"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Sizes and variants",
+   "ur": "سائز اور ویریئنٹس"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Variant generator: size x pack items in one go",
+   "ur": "ویریئنٹ جنریٹر: سائز x پیک کے آئٹم ایک ساتھ"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Diaper sizes from newborn to XL",
+   "ur": "ڈائپر کے سائز نیو بورن سے ایکسٹرا لارج تک"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Baby clothes by age size",
+   "ur": "بچوں کے کپڑے عمر کے سائز کے حساب سے"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Low stock alerts for each size",
+   "ur": "ہر سائز کے لیے کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u113",
+   "tag": "h3",
+   "en": "Batch and expiry",
+   "ur": "بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Batch number and expiry date on every purchase",
+   "ur": "ہر خریداری پر بیچ نمبر اور ایکسپائری تاریخ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Expiring and expired item alerts",
+   "ur": "ایکسپائر ہونے والی اور ایکسپائر شدہ چیزوں کے الرٹس"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Batch-wise stock and expiry report",
+   "ur": "بیچ وار اسٹاک اور ایکسپائری رپورٹ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Return expired stock to the supplier",
+   "ur": "ایکسپائر مال سپلائر کو واپس کریں"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u119",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Scan with a USB scanner or the phone camera",
+   "ur": "USB اسکینر یا فون کیمرے سے اسکین کریں"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Search by product, size or brand",
+   "ur": "پروڈکٹ، سائز یا برانڈ سے تلاش کریں"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u126",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Udhaar khata for regular families",
+   "ur": "مستقل گھرانوں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Loyalty points for regular buyers [[e1]]Coming soon[[/e1]]",
+   "ur": "مستقل گاہکوں کے لیے لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u132",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Barcode labels for items without a barcode [[e1]]Pro+[[/e1]]",
+   "ur": "جن چیزوں پر بارکوڈ نہیں، ان کے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "More branches with their own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u140",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our baby store POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے بے بی اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u141",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u142",
+   "tag": "h2",
+   "en": "Baby store POS hardware you need",
+   "ur": "بے بی اسٹور کے لیے ضروری POS ہارڈویئر"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "You do not need costly machines. Our baby store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا بے بی اسٹور POS سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u144",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "For the main counter in a busy baby store.",
+   "ur": "مصروف بے بی اسٹور کے مین کاؤنٹر کے لیے۔"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and expiry from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ایکسپائری دیکھ سکے۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "Most diapers and baby products have a barcode. Scan it and the item and price come on the bill.",
+   "ur": "زیادہ تر ڈائپر اور بے بی پروڈکٹس پر بارکوڈ ہوتا ہے۔ اسے اسکین کریں اور آئٹم اور قیمت بل پر آ جاتے ہیں۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Print stickers for loose items with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والی کھلی چیزوں کے لیے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u158",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Our baby store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا بے بی اسٹور POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u160",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "For a small diaper shop",
+   "ur": "چھوٹی ڈائپر شاپ کے لیے"
+  },
+  {
+   "id": "u162",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u163",
+   "tag": "li",
+   "en": "Scan barcodes with the phone camera",
+   "ur": "فون کیمرے سے بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Bills on WhatsApp as a picture or PDF",
+   "ur": "بل واٹس ایپ پر تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u165",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u166",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u167",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u171",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "p",
+   "en": "For baby stores with staff",
+   "ur": "عملے والے بے بی اسٹورز کے لیے"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "USB scanner and 80mm printer",
+   "ur": "USB اسکینر اور 80mm پرنٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Owner checks sales and expiry on the phone",
+   "ur": "مالک فون پر فروخت اور ایکسپائری دیکھتا ہے"
+  },
+  {
+   "id": "u176",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u177",
+   "tag": "h2",
+   "en": "How baby store POS software works, from carton to profit",
+   "ur": "بے بی اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، کارٹن سے منافع تک"
+  },
+  {
+   "id": "u178",
+   "tag": "p",
+   "en": "This is the full cycle of a baby store in UpTrendPos baby store POS software. Each step feeds the next: when you sell a pack or a piece, the stock of that exact size and your accounts change on their own.",
+   "ur": "یہ UpTrendPos بے بی اسٹور POS سافٹ ویئر میں بے بی اسٹور کا پورا چکر ہے۔ ہر قدم اگلے سے جڑا ہے: جب آپ پیک یا پیس بیچتے ہیں تو اسی سائز کا اسٹاک اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier with cartons, cost, batch and expiry date.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے آیا مال کارٹن، لاگت، بیچ اور ایکسپائری کی تاریخ کے ساتھ مال وصولی رسید میں محفوظ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "[[s1]]Sell pack or piece[[/s1]][[s2]]Scan the barcode and choose a full pack or loose pieces.[[/s2]]",
+   "ur": "[[s1]]پیک یا پیس بیچیں[[/s1]][[s2]]بارکوڈ اسکین کریں اور پورا پیک یا کھلے پیس چنیں۔[[/s2]]"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Watch the sizes[[/s1]][[s2]]See which diaper sizes are low and add them to the demand list.[[/s2]]",
+   "ur": "[[s1]]سائز پر نظر رکھیں[[/s1]][[s2]]دیکھیں ڈائپر کے کون سے سائز کم ہیں اور انہیں ڈیمانڈ لسٹ میں ڈالیں۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Check expiry[[/s1]][[s2]]See what expires soon and sell it first or return it to the supplier.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری دیکھیں[[/s1]][[s2]]دیکھیں کیا جلد ایکسپائر ہو رہا ہے اور اسے پہلے بیچیں یا سپلائر کو واپس کریں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u185",
+   "tag": "h2",
+   "en": "Keep your baby store billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنے بے بی اسٹور کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u186",
+   "tag": "p",
+   "en": "Light and internet can go at any time, even when a mother is waiting at the counter. Our baby store POS software is built offline-first: bills save on your PC or phone and sync when the internet is back.",
+   "ur": "بجلی اور انٹرنیٹ کسی بھی وقت جا سکتے ہیں، چاہے کاؤنٹر پر کوئی ماں انتظار کر رہی ہو۔ ہمارا بے بی اسٹور POS سافٹ ویئر آف لائن کو پہلے رکھ کر بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u187",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and expiry from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے فروخت اور ایکسپائری دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u191",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u192",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your baby store",
+   "ur": "آپ کے بے بی اسٹور کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Baby stock is packs, pieces, sizes and dates. This is what shop owners get from baby store POS software made for the way they sell.",
+   "ur": "بے بی اسٹاک کا مطلب ہے پیک، پیس، سائز اور تاریخیں۔ دکان والوں کو ایسے بے بی اسٹور POS سافٹ ویئر سے یہ ملتا ہے جو ان کے بیچنے کے طریقے کے لیے بنا ہو۔"
+  },
+  {
+   "id": "u194",
+   "tag": "li",
+   "en": "[[s1]]Stock that adds up[[/s1]][[s2]]Packs and loose pieces always match what you bought.[[/s2]]",
+   "ur": "[[s1]]اسٹاک جس کا حساب پورا ہو[[/s1]][[s2]]پیک اور کھلے پیس ہمیشہ آپ کی خریداری سے ملتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u195",
+   "tag": "li",
+   "en": "[[s1]]No lost size sales[[/s1]][[s2]]You know which diaper sizes are low before a mother asks.[[/s2]]",
+   "ur": "[[s1]]کسی سائز کی سیل ضائع نہیں[[/s1]][[s2]]ماں کے پوچھنے سے پہلے ہی آپ کو پتا ہوتا ہے کہ ڈائپر کے کون سے سائز کم ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]Less expiry loss[[/s1]][[s2]]You see expiring batches in time to sell them first or return them.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری سے کم نقصان[[/s1]][[s2]]ایکسپائر ہونے والے بیچ وقت پر نظر آتے ہیں، تاکہ آپ انہیں پہلے بیچیں یا واپس کریں۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]One price for all[[/s1]][[s2]]The barcode brings the fixed price, so every staff member charges the same.[[/s2]]",
+   "ur": "[[s1]]سب کے لیے ایک قیمت[[/s1]][[s2]]بارکوڈ مقررہ قیمت لاتا ہے، اس لیے ہر ملازم ایک جیسی قیمت لیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Happy regular families[[/s1]][[s2]]Udhaar on a ledger and bills on WhatsApp build trust.[[/s2]]",
+   "ur": "[[s1]]خوش مستقل گھرانے[[/s1]][[s2]]کھاتے میں ادھار اور واٹس ایپ پر بل بھروسہ بناتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u201",
+   "tag": "h2",
+   "en": "Reports a baby store owner checks every day",
+   "ur": "وہ رپورٹس جو بے بی اسٹور کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u202",
+   "tag": "p",
+   "en": "Our baby store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا بے بی اسٹور POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Packs and pieces sold, discounts, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والے پیک اور پیس، ڈسکاؤنٹ، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Expiry by batch[[/s1]][[s2]]Every batch that expires soon, and what has already expired.[[/s2]]",
+   "ur": "[[s1]]بیچ کے حساب سے ایکسپائری[[/s1]][[s2]]ہر وہ بیچ جو جلد ایکسپائر ہو رہا ہے، اور جو پہلے ہی ایکسپائر ہو چکا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Stock by size[[/s1]][[s2]]Packs and pieces left in each diaper size, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]سائز کے حساب سے اسٹاک[[/s1]][[s2]]ڈائپر کے ہر سائز میں باقی پیک اور پیس، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "Batch report",
+   "ur": "بیچ رپورٹ"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u218",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u219",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u220",
+   "tag": "p",
+   "en": "Many small items and dates need tight control. Baby stores in malls and chains may also need FBR invoices. Our baby store POS software handles both.",
+   "ur": "بہت سی چھوٹی چیزوں اور تاریخوں پر سخت کنٹرول چاہیے۔ مالز اور چینز کے بے بی اسٹورز کو FBR انوائس کی ضرورت بھی ہو سکتی ہے۔ ہمارا بے بی اسٹور POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u221",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Damage and stock audits recorded",
+   "ur": "ڈیمج اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u227",
+   "tag": "h3",
+   "en": "FBR-ready bills for mall baby stores",
+   "ur": "مال کے بے بی اسٹورز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u233",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u234",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u235",
+   "tag": "h2",
+   "en": "Baby store POS software for every kind of baby business",
+   "ur": "ہر طرح کے بے بی کاروبار کے لیے بے بی اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "From a small diaper counter to a chain of baby stores, UpTrendPos baby store POS software fits the way you sell.",
+   "ur": "چھوٹے ڈائپر کاؤنٹر سے بے بی اسٹورز کی چین تک، UpTrendPos بے بی اسٹور POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u237",
+   "tag": "h3",
+   "en": "Diaper shop",
+   "ur": "ڈائپر شاپ"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "Diapers in every size, sold by the pack or by the piece.",
+   "ur": "ہر سائز کے ڈائپر، پیک میں یا پیس میں۔"
+  },
+  {
+   "id": "u239",
+   "tag": "h3",
+   "en": "Baby care store",
+   "ur": "بے بی کیئر اسٹور"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Wipes, lotions, feeding bottles and bath items with barcode billing.",
+   "ur": "وائپس، لوشن، فیڈر اور نہانے کا سامان، بارکوڈ بلنگ کے ساتھ۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Baby food counter",
+   "ur": "بچوں کی خوراک کا کاؤنٹر"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Cereal, formula and juice with batch and expiry alerts.",
+   "ur": "سیریل، فارمولا دودھ اور جوس، بیچ اور ایکسپائری الرٹس کے ساتھ۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Baby clothes and gifts",
+   "ur": "بچوں کے کپڑے اور تحائف"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Baby clothes by age size and gift sets on the same bill.",
+   "ur": "عمر کے سائز کے حساب سے بچوں کے کپڑے اور گفٹ سیٹ ایک ہی بل پر۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Mall baby store",
+   "ur": "مال کا بے بی اسٹور"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Many counters, cash sessions per shift and FBR bills where needed.",
+   "ur": "کئی کاؤنٹر، ہر شفٹ کا کیش سیشن اور جہاں ضرورت ہو FBR بل۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Baby store chain",
+   "ur": "بے بی اسٹورز کی چین"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Each branch with its own stock and batches, and one owner view.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور بیچ، اور مالک کے لیے ایک ہی جگہ پورا منظر۔"
+  },
+  {
+   "id": "u249",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u250",
+   "tag": "h2",
+   "en": "Which plan fits your baby store?",
+   "ur": "آپ کے بے بی اسٹور کے لیے کون سا پلان مناسب ہے؟"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Every plan includes pack and piece units, diaper size stock, batch and expiry alerts, and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں پیک اور پیس کے یونٹس، ڈائپر کے سائز کا اسٹاک، بیچ اور ایکسپائری الرٹس، اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u253",
+   "tag": "h3",
+   "en": "One baby store",
+   "ur": "ایک بے بی اسٹور"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Units, sizes, expiry, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ یونٹس، سائز، ایکسپائری، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "A busy baby store",
+   "ur": "مصروف بے بی اسٹور"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds barcode labels, FBR invoices, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں بارکوڈ لیبل، FBR انوائس، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A baby store chain",
+   "ur": "بے بی اسٹورز کی چین"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u262",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u263",
+   "tag": "h2",
+   "en": "Baby store POS software questions",
+   "ur": "بے بی اسٹور POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u264",
+   "tag": "summary",
+   "en": "Which is the best baby store POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین بے بی اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "The best baby store POS software is the one built for packs and sizes, not just bills. Check five things: pack and piece selling, stock for every diaper size, batch and expiry alerts, barcode billing and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین بے بی اسٹور POS سافٹ ویئر وہ ہے جو صرف بلوں کے لیے نہیں بلکہ پیک اور سائز کے لیے بنا ہو۔ پانچ چیزیں دیکھیں: پیک اور پیس میں بیچنا، ڈائپر کے ہر سائز کا اسٹاک، بیچ اور ایکسپائری الرٹس، بارکوڈ بلنگ اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u266",
+   "tag": "summary",
+   "en": "Can I sell diapers by the pack and by the piece?",
+   "ur": "کیا میں ڈائپر پیک میں بھی اور پیس میں بھی بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "Yes. Set the pack size once, such as 40 diapers. Sell a full pack or 5 loose pieces on the same bill. Stock is counted in pieces, so packs and loose pieces always add up.",
+   "ur": "جی ہاں۔ پیک کا سائز ایک بار سیٹ کریں، جیسے 40 ڈائپر۔ ایک ہی بل پر پورا پیک یا 5 کھلے پیس بیچیں۔ اسٹاک پیس میں گنا جاتا ہے، اس لیے پیک اور کھلے پیس کا حساب ہمیشہ پورا رہتا ہے۔"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Can I keep stock for every diaper size?",
+   "ur": "کیا میں ڈائپر کے ہر سائز کا اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Yes. Each size is its own item with its own stock and price. The variant generator makes all sizes of a product in one go, and low stock alerts show which sizes to reorder.",
+   "ur": "جی ہاں۔ ہر سائز ایک الگ آئٹم ہے جس کا اپنا اسٹاک اور اپنی قیمت ہے۔ ویریئنٹ جنریٹر ایک پروڈکٹ کے سارے سائز ایک ساتھ بنا دیتا ہے، اور کم اسٹاک الرٹس بتاتے ہیں کہ کون سے سائز دوبارہ منگوانے ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "How does this diaper shop software track expiry?",
+   "ur": "یہ ڈائپر شاپ سافٹ ویئر ایکسپائری کا حساب کیسے رکھتا ہے؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Enter the batch and expiry date when baby food, formula or wipes come in. The dashboard shows expiring and expired items, and the batch-wise report lists every batch with its date. Sell the oldest stock first, or return it to the supplier before it becomes a loss.",
+   "ur": "جب بچوں کی خوراک، فارمولا دودھ یا وائپس آئیں تو بیچ اور ایکسپائری کی تاریخ درج کریں۔ ڈیش بورڈ ایکسپائر ہونے والی اور ایکسپائر شدہ چیزیں دکھاتا ہے، اور بیچ وار رپورٹ ہر بیچ کو اس کی تاریخ کے ساتھ دکھاتی ہے۔ سب سے پرانا اسٹاک پہلے بیچیں، یا نقصان بننے سے پہلے سپلائر کو واپس کر دیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Do you have a ready list of baby products?",
+   "ur": "کیا آپ کے پاس بے بی پروڈکٹس کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. 350+ baby and diaper products are already loaded. Search, tick the ones you sell, add them and set your own stock and price. Most baby products have a barcode, so scanning makes billing fast. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "جی ہاں۔ 350+ بے بی اور ڈائپر پروڈکٹس پہلے سے موجود ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں، شامل کریں اور اپنا اسٹاک اور قیمت لگائیں۔ زیادہ تر بے بی پروڈکٹس پر بارکوڈ ہوتا ہے، اس لیے اسکین کرنے سے بلنگ تیز ہوتی ہے۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے پورے کیٹلاگ سے بھی کوئی بھی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Can I sell baby clothes and toys too?",
+   "ur": "کیا میں بچوں کے کپڑے اور کھلونے بھی بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes. Baby clothes can be made by age size with the variant generator, and toys, gifts and bath items sell as normal items on the same bill.",
+   "ur": "جی ہاں۔ بچوں کے کپڑے ویریئنٹ جنریٹر سے عمر کے سائز کے حساب سے بنائے جا سکتے ہیں، اور کھلونے، تحائف اور نہانے کا سامان عام آئٹم کی طرح ایک ہی بل پر بکتے ہیں۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "How do I handle damaged packs?",
+   "ur": "خراب پیک کا کیا کروں؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Record torn or damaged packs as damage. The stock goes down and the cost is recorded, so your stock count and profit stay right.",
+   "ur": "پھٹے یا خراب پیک کو ڈیمج میں درج کریں۔ اسٹاک کم ہو جاتا ہے اور لاگت درج ہو جاتی ہے، اس لیے آپ کی اسٹاک گنتی اور منافع درست رہتے ہیں۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Can I give regular families udhaar?",
+   "ur": "کیا میں مستقل گھرانوں کو ادھار دے سکتا ہوں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. Every customer can have a khata. Credit sales and payments go on the ledger, and you can send the statement on WhatsApp.",
+   "ur": "جی ہاں۔ ہر گاہک کا کھاتہ ہو سکتا ہے۔ ادھار فروخت اور ادائیگیاں کھاتے میں جاتی ہیں، اور آپ اسٹیٹمنٹ واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "How much does baby store POS software cost?",
+   "ur": "بے بی اسٹور POS سافٹ ویئر کتنے کا ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one baby store, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک بے بی اسٹور کے لیے، Pro مصروف اسٹور کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہماری [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock and batches. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ اسٹاف لاگ اِن اور کیش سیشن کے ساتھ کاؤنٹر بڑھائیں، اور ہر برانچ اپنا اسٹاک اور بیچ الگ رکھتی ہے۔ مالک ایک ہی اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u286",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u287",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u288",
+   "tag": "div",
+   "en": "[[a1]]Cosmetics & Beauty Store[[/a1]] [[a2]]Pharmacy & Medical Store[[/a2]] [[a3]]Grocery & Kiryana Store[[/a3]] [[a4]]Toys & Gift Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کاسمیٹکس اور بیوٹی اسٹور[[/a1]] [[a2]]فارمیسی اور میڈیکل اسٹور[[/a2]] [[a3]]کریانہ اسٹور اور مارٹ[[/a3]] [[a4]]کھلونے اور گفٹ شاپ[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u290",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u291",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u293",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your baby store for 7 days",
+   "ur": "UpTrendPos کو اپنے بے بی اسٹور میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u294",
+   "tag": "p",
+   "en": "Add your first diapers by pack and piece today and make your first bill, or message us and we will set it up with you. Simple baby store POS software, made for Pakistani baby shops.",
+   "ur": "آج ہی اپنے پہلے ڈائپر پیک اور پیس کے ساتھ شامل کریں اور اپنا پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ بے بی اسٹور POS سافٹ ویئر، پاکستانی بے بی شاپس کے لیے بنا۔"
+  },
+  {
+   "id": "u295",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u296",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Baby Store POS Software in Pakistan | UpTrendPos",
+   "ur": "بے بی اسٹور POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Baby store POS software for diaper and baby care shops in Pakistan: 350+ products ready, pack or piece, every diaper size, batch and expiry alerts.",
+   "ur": "پاکستان میں ڈائپر اور بے بی کیئر دکانوں کے لیے بے بی اسٹور POS سافٹ ویئر: 350+ پروڈکٹس تیار، پیک یا پیس، ہر ڈائپر سائز، بیچ اور ایکسپائری الرٹس۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "baby store POS software, diaper shop software, baby shop POS, baby care shop software",
+   "ur": "بے بی اسٹور POS سافٹ ویئر, ڈائپر شاپ سافٹ ویئر, بے بی شاپ POS, بے بی کیئر شاپ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 350+ products ready, Pack or piece, Stock for every size, Batch and expiry alerts, Barcode billing, Udhaar khata.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد اس کے ٹولز گھومتے ہیں۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 350+ پروڈکٹس تیار، پیک یا پیس، ہر سائز کا اسٹاک، بیچ اور ایکسپائری الرٹس، بارکوڈ بلنگ، ادھار کھاتہ۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Baby store highlights",
+   "ur": "بے بی اسٹور کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Diaper shop software units: diapers bought by the carton, sold by the pack or by the piece, with stock kept in pieces",
+   "ur": "ڈائپر شاپ سافٹ ویئر کے یونٹس: ڈائپر کارٹن میں خریدے، پیک یا پیس میں بیچے، اور اسٹاک پیس میں رکھا جاتا ہے"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Packs left in each diaper size and batch expiry alerts for baby cereal, formula and wipes in baby store POS software",
+   "ur": "بے بی اسٹور POS سافٹ ویئر میں ڈائپر کے ہر سائز کے باقی پیک، اور بچوں کے سیریل، فارمولا دودھ اور وائپس کے بیچ کی ایکسپائری الرٹس"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Baby store POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "بے بی اسٹور کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How diaper shop software works: receive stock with expiry, sell a pack or a piece, watch sizes, check expiry and see profit",
+   "ur": "ڈائپر شاپ سافٹ ویئر کیسے کام کرتا ہے: ایکسپائری کے ساتھ مال وصول کریں، پیک یا پیس بیچیں، سائز پر نظر رکھیں، ایکسپائری دیکھیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
