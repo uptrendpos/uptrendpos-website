@@ -1,0 +1,1884 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Hardware, Sanitary & Building Material[[/s1]]",
+   "ur": "[[s1]]ہارڈویئر، سینیٹری اور بلڈنگ میٹریل[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Hardware, sanitary and building material shop",
+   "ur": "ہارڈویئر، سینیٹری اور بلڈنگ میٹریل کی دکان"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Hardware store POS software that finds [[s1]]any item in seconds.[[/s1]]",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر جو ڈھونڈے [[s1]]ہر آئٹم چند سیکنڈ میں۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is hardware store POS software for hardware, sanitary and building material shops in Pakistan. Find any item from thousands in a few letters, sell cement by the bag, pipe by the foot or meter and screws from a box one by one, send A4 quotes to contractors and keep udhaar for plumbers in a khata. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں ہارڈویئر، سینیٹری اور بلڈنگ میٹریل کی دکانوں کے لیے ہارڈویئر اسٹور POS سافٹ ویئر ہے۔ ہزاروں میں سے کوئی بھی آئٹم چند حروف لکھ کر ڈھونڈیں، سیمنٹ بوری میں، پائپ فٹ یا میٹر میں اور پیچ ڈبے میں سے ایک ایک کر کے بیچیں، ٹھیکیداروں کو A4 کوٹیشن بھیجیں اور پلمبروں کا ادھار کھاتے میں رکھیں۔ انٹرنیٹ بند ہو جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free hardware shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] ہارڈویئر شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Bag, foot, meter, box and piece units · Demo in Urdu or English",
+   "ur": "بوری، فٹ، میٹر، ڈبا اور پیس کے یونٹ · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Quick search in thousands of items",
+   "ur": "ہزاروں آئٹمز میں فوری تلاش"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "A4 quotes for contractors",
+   "ur": "ٹھیکیداروں کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Udhaar for plumbers",
+   "ur": "پلمبروں کا ادھار"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Quick search in thousands of items",
+   "ur": "[[s1]][[s2]][[/s1]]ہزاروں آئٹمز میں فوری تلاش"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Cement by the bag",
+   "ur": "[[s1]][[s2]][[/s1]]سیمنٹ بوری میں"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Pipe by the foot or meter",
+   "ur": "[[s1]][[s2]][[/s1]]پائپ فٹ یا میٹر میں"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Screws by the piece",
+   "ur": "[[s1]][[s2]][[/s1]]پیچ پیس میں"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotes for contractors",
+   "ur": "[[s1]][[s2]][[/s1]]ٹھیکیداروں کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar for plumbers",
+   "ur": "[[s1]][[s2]][[/s1]]پلمبروں کا ادھار"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Search and quotes[[/a1]]",
+   "ur": "[[a1]]تلاش اور کوٹیشن[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems hardware shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر ہارڈویئر شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A hardware and sanitary shop has thousands of small items, many sizes of the same fitting and a lot of credit to plumbers and contractors. A register and memory cannot keep up. Good hardware store POS software fixes these problems first.",
+   "ur": "ہارڈویئر اور سینیٹری کی دکان میں ہزاروں چھوٹے آئٹم، ایک ہی فٹنگ کے کئی سائز اور پلمبروں اور ٹھیکیداروں کا بہت سا ادھار ہوتا ہے۔ رجسٹر اور یادداشت یہ سب نہیں سنبھال سکتے۔ اچھا ہارڈویئر اسٹور POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Customer waits while you search",
+   "ur": "آپ ڈھونڈتے ہیں، گاہک انتظار کرتا ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A plumber asks for a 3/4 inch elbow. You and your helper look through shelves and old bills to find the price.",
+   "ur": "پلمبر 3/4 انچ کی ایلبو مانگتا ہے۔ آپ اور آپ کا ہیلپر قیمت معلوم کرنے کے لیے شیلف اور پرانے بل دیکھتے رہتے ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Type a few letters and see every matching item with its price and stock in seconds.",
+   "ur": "چند حروف لکھیں اور ملتا جلتا ہر آئٹم قیمت اور اسٹاک کے ساتھ چند سیکنڈ میں دیکھیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Bags, feet and boxes in one bill",
+   "ur": "بوری، فٹ اور ڈبے ایک ہی بل میں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Cement goes by the bag, pipe by the foot, screws by the piece and tiles by the box. A simple register cannot hold all these units.",
+   "ur": "سیمنٹ بوری میں، پائپ فٹ میں، پیچ پیس میں اور ٹائلیں ڈبے میں بکتی ہیں۔ سادہ رجسٹر یہ سارے یونٹ نہیں سنبھال سکتا۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Set the units once for each item. Sell in any unit and stock stays right.",
+   "ur": "ہر آئٹم کے یونٹ ایک بار سیٹ کریں۔ کسی بھی یونٹ میں بیچیں، اسٹاک درست رہتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Quotes for contractors get lost",
+   "ur": "ٹھیکیداروں کی کوٹیشن گم ہو جاتی ہے"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "A contractor asks for a full bathroom price. The paper quote is lost by the time he comes back to buy.",
+   "ur": "ٹھیکیدار پورے باتھ روم کی قیمت پوچھتا ہے۔ جب تک وہ خریدنے واپس آتا ہے، کاغذ کی کوٹیشن گم ہو چکی ہوتی ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Make an A4 quote with your logo, send it on WhatsApp and turn it into a sale in one tap.",
+   "ur": "اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں اور ایک ٹیپ میں سیل میں بدلیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Udhaar in a diary",
+   "ur": "ادھار ڈائری میں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Plumbers, masons and contractors take goods on credit all month. At the end, nobody agrees on the balance.",
+   "ur": "پلمبر، مستری اور ٹھیکیدار پورا مہینہ ادھار پر مال لیتے ہیں۔ آخر میں بقایا رقم پر کوئی متفق نہیں ہوتا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Udhaar khata for every plumber and contractor, with a statement on WhatsApp.",
+   "ur": "ہر پلمبر اور ٹھیکیدار کا ادھار کھاتہ، اور اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Many sizes of one fitting",
+   "ur": "ایک فٹنگ کے کئی سائز"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "The same elbow comes in 1/2, 3/4 and 1 inch, in PVC and PPR. Stock of each size is a guess.",
+   "ur": "ایک ہی ایلبو 1/2, 3/4 اور 1 انچ میں آتی ہے، پی وی سی میں بھی اور پی پی آر میں بھی۔ ہر سائز کا اسٹاک بس اندازہ ہوتا ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "The variant generator makes every size and type as its own item with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر ہر سائز اور قسم کو الگ آئٹم بناتا ہے، جس کا اپنا اسٹاک اور اپنی قیمت ہوتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Broken and missing items",
+   "ur": "ٹوٹے ہوئے اور غائب آئٹم"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "A cracked basin, a broken tile box, a missing pack of screws. Stock still shows them as if they are on the shelf.",
+   "ur": "دراڑ والا بیسن، ٹائلوں کا ٹوٹا ہوا ڈبا، پیچوں کا غائب پیکٹ۔ اسٹاک میں یہ اب بھی ایسے نظر آتے ہیں جیسے شیلف پر پڑے ہوں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Record damage and run a stock audit. Stock and cost stay right.",
+   "ur": "خراب مال درج کریں اور اسٹاک آڈٹ کریں۔ اسٹاک اور لاگت درست رہتی ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for hardware and sanitary shops",
+   "ur": "ہارڈویئر اور سینیٹری کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Quick search, units and quotes in one hardware store POS software",
+   "ur": "فوری تلاش، یونٹ اور کوٹیشن، سب ایک ہارڈویئر اسٹور POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps are made for a small list of items sold one by one. A hardware shop has thousands of items, sells in bags, feet and boxes, and quotes contractors before they buy. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس ایک ایک کر کے بکنے والے آئٹمز کی چھوٹی فہرست کے لیے بنی ہیں۔ ہارڈویئر شاپ میں ہزاروں آئٹم ہوتے ہیں، مال بوری، فٹ اور ڈبے میں بکتا ہے، اور ٹھیکیدار خریدنے سے پہلے کوٹیشن لیتے ہیں۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Buy by the box or bundle, sell by the bag, foot or piece",
+   "ur": "ڈبے یا بنڈل میں خریدیں، بوری، فٹ یا پیس میں بیچیں"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set the units once for each item: a bundle of pipe in feet, a box of 100 screws, a carton of taps. At the counter, sell 40 feet of pipe, 10 bags of cement or 50 screws, and the stock drops in the same unit. Your shop starts with an empty list, so you add only the items you sell.",
+   "ur": "ہر آئٹم کے یونٹ ایک بار سیٹ کریں: پائپ کا بنڈل فٹ میں، 100 پیچوں کا ڈبا، ٹونٹیوں کا کارٹن۔ کاؤنٹر پر 40 فٹ پائپ، 10 بوری سیمنٹ یا 50 پیچ بیچیں، اور اسٹاک اسی یونٹ میں کم ہو جاتا ہے۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے، اس لیے آپ صرف وہی آئٹم شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Cement and sand by the bag",
+   "ur": "سیمنٹ اور ریت بوری میں"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Pipe by the foot or meter",
+   "ur": "پائپ فٹ یا میٹر میں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Screws, nails and fittings by piece or box",
+   "ur": "پیچ، کیل اور فٹنگز پیس یا ڈبے میں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Tiles by the box, steel bars by the kg",
+   "ur": "ٹائلیں ڈبے میں، سریا کلو میں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Quick search and quotes for contractors",
+   "ur": "ٹھیکیداروں کے لیے فوری تلاش اور کوٹیشن"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Type \"elbow\" and see every elbow you keep, with size, price and stock, out of thousands of items. Scan a barcode where the box has one. Make an A4 quotation for a bathroom or a full house job and send it on WhatsApp. When the contractor comes back, convert it to a sale in one tap.",
+   "ur": "”ایلبو“ لکھیں اور ہزاروں آئٹمز میں سے اپنی ہر ایلبو سائز، قیمت اور اسٹاک کے ساتھ دیکھیں۔ جس ڈبے پر بارکوڈ ہو اسے اسکین کریں۔ باتھ روم یا پورے گھر کے کام کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ ٹھیکیدار واپس آئے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Search by name in a few letters",
+   "ur": "چند حروف میں نام سے تلاش"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Scan the barcode on boxed items",
+   "ur": "ڈبے والے آئٹمز کا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our hardware store POS software",
+   "ur": "ہمارے ہارڈویئر اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete hardware store POS software for Pakistani hardware, sanitary and building material shops. Search, units, quotes, udhaar, stock and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی ہارڈویئر، سینیٹری اور بلڈنگ میٹریل کی دکانوں کے لیے مکمل ہارڈویئر اسٹور POS سافٹ ویئر ہے۔ تلاش، یونٹ، کوٹیشن، ادھار، اسٹاک اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Find any item fast",
+   "ur": "کوئی بھی آئٹم فوراً ڈھونڈیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Search by name",
+   "ur": "نام سے تلاش"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Scan a barcode",
+   "ur": "بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Price and stock on screen",
+   "ur": "قیمت اور اسٹاک اسکرین پر"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Sell in any unit",
+   "ur": "کسی بھی یونٹ میں بیچیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Bag, foot and meter",
+   "ur": "بوری، فٹ اور میٹر"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Box to piece",
+   "ur": "ڈبے سے پیس تک"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Stock in the right unit",
+   "ur": "اسٹاک درست یونٹ میں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Quote contractors",
+   "ur": "ٹھیکیداروں کو کوٹیشن دیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "A4 quotation",
+   "ur": "A4 کوٹیشن"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Convert to a sale",
+   "ur": "سیل میں بدلیں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Keep udhaar",
+   "ur": "ادھار رکھیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Khata for plumbers",
+   "ur": "پلمبروں کا کھاتہ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Payments on the ledger",
+   "ur": "ادائیگیاں کھاتے میں"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Track every size",
+   "ur": "ہر سائز کا حساب"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Size and type",
+   "ur": "سائز اور قسم"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Hardware store POS software features, in full detail",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a hardware, sanitary or building material shop gets in UpTrendPos. Choose Hardware Store when you sign up and these tools open ready for you.",
+   "ur": "ہارڈویئر، سینیٹری یا بلڈنگ میٹریل کی دکان کو UpTrendPos میں جو کچھ ملتا ہے وہ سب یہاں ہے۔ سائن اپ کرتے وقت ہارڈویئر اسٹور چنیں اور یہ ٹولز آپ کے لیے تیار کھلتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Items and units",
+   "ur": "آئٹم اور یونٹس"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Units for bag, foot, meter, kg, box, carton and piece",
+   "ur": "بوری، فٹ، میٹر، کلو، ڈبا، کارٹن اور پیس کے یونٹ"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Pipe sold by the foot or meter",
+   "ur": "پائپ فٹ یا میٹر میں فروخت"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Screws and fittings sold by piece or box",
+   "ur": "پیچ اور فٹنگز پیس یا ڈبے میں فروخت"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Variant generator: size x type",
+   "ur": "ویریئنٹ جنریٹر: سائز اور قسم"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Quotes and bills",
+   "ur": "کوٹیشن اور بل"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Send the quote on WhatsApp",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice",
+   "ur": "تھرمل رسید یا A4 انوائس"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر وہی انوائس نمبر رہتا ہے"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Your signature and your team's signatures on quotations",
+   "ur": "کوٹیشن پر آپ کے اور آپ کی ٹیم کے دستخط"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Sales orders: book a bulk order now, deliver later [[e1]]Enterprise[[/e1]]",
+   "ur": "سیلز آرڈر: بڑا آرڈر ابھی بک کریں، ڈیلیوری بعد میں دیں [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u116",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Quick search in thousands of items",
+   "ur": "ہزاروں آئٹمز میں فوری تلاش"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Scan the barcode on boxed items",
+   "ur": "ڈبے والے آئٹمز کا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Price lists and offers with dates: dealer and retail prices",
+   "ur": "تاریخوں کے ساتھ پرائس لسٹ اور آفرز: ڈیلر اور ریٹیل قیمتیں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Discount limits for each cashier (% and Rs)",
+   "ur": "ہر کیشیئر کے لیے ڈسکاؤنٹ کی حد (% اور Rs)"
+  },
+  {
+   "id": "u125",
+   "tag": "h3",
+   "en": "Plumbers, contractors and udhaar",
+   "ur": "پلمبر، ٹھیکیدار اور ادھار"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Udhaar khata for plumbers, masons and contractors",
+   "ur": "پلمبروں، مستریوں اور ٹھیکیداروں کا ادھار کھاتہ"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Payments recorded on the ledger",
+   "ur": "ادائیگیاں کھاتے میں درج"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Special price lists for contractors [[e1]]Coming soon[[/e1]]",
+   "ur": "ٹھیکیداروں کے لیے خاص پرائس لسٹ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u131",
+   "tag": "h3",
+   "en": "Suppliers and stock",
+   "ur": "سپلائر اور اسٹاک"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u138",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff commission rules and report",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Barcode labels for loose items [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Enterprise[[/e2]] means the Enterprise plan. [[e3]]Coming soon[[/e3]] items are not live yet. Everything else is in every plan of our hardware store POS software. [[a4]]See what each plan includes[[/a4]] or [[a5]]see all features[[/a5]].",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]Enterprise[[/e2]] کا مطلب ہے Enterprise پلان۔ [[e3]]جلد آ رہا ہے[[/e3]] والے آئٹم ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے ہارڈویئر اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a4]]دیکھیں ہر پلان میں کیا شامل ہے[[/a4]] یا [[a5]]تمام فیچرز دیکھیں[[/a5]]۔"
+  },
+  {
+   "id": "u147",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u148",
+   "tag": "h2",
+   "en": "Hardware store POS hardware you need",
+   "ur": "ہارڈویئر اسٹور POS کے لیے کون سے آلات چاہییں"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "You do not need costly machines. Our hardware store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینیں نہیں چاہییں۔ ہمارا ہارڈویئر اسٹور POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "For the counter, quick search, quotes and A4 invoices.",
+   "ur": "کاؤنٹر، فوری تلاش، کوٹیشن اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and udhaar from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ادھار دیکھ سکے۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Scans the barcode on boxed taps, locks and fittings.",
+   "ur": "ڈبے والی ٹونٹیوں، تالوں اور فٹنگز کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u158",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Print stickers for loose items with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والی کھلی چیزوں کے لیے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u163",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u164",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u165",
+   "tag": "p",
+   "en": "Our hardware store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا ہارڈویئر اسٹور POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر یا مکمل کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب میں ایک ہی اکاؤنٹ استعمال ہوتا ہے۔"
+  },
+  {
+   "id": "u166",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u167",
+   "tag": "p",
+   "en": "For a small hardware shop",
+   "ur": "چھوٹی ہارڈویئر شاپ کے لیے"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u171",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u172",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u177",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "p",
+   "en": "For big hardware and sanitary stores with staff",
+   "ur": "عملے والے بڑے ہارڈویئر اور سینیٹری اسٹورز کے لیے"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u182",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u183",
+   "tag": "h2",
+   "en": "How hardware store POS software works, from supplier to profit",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، سپلائر سے منافع تک"
+  },
+  {
+   "id": "u184",
+   "tag": "p",
+   "en": "This is the full cycle of a hardware shop in UpTrendPos hardware store POS software. Each step feeds the next: when you sell bags, feet or pieces, the stock in that unit and your accounts change on their own.",
+   "ur": "یہ UpTrendPos ہارڈویئر اسٹور POS سافٹ ویئر میں ہارڈویئر شاپ کا پورا چکر ہے۔ ہر قدم اگلے قدم سے جڑا ہے: جب آپ بوری، فٹ یا پیس بیچتے ہیں تو اس یونٹ کا اسٹاک اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier: bags, bundles, boxes and cartons with their cost.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے آئے مال کی جی آر این محفوظ کریں: بوریاں، بنڈل، ڈبے اور کارٹن اپنی لاگت کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Quote a contractor[[/s1]][[s2]]Make an A4 quote for a bathroom or house job and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]ٹھیکیدار کو کوٹیشن دیں[[/s1]][[s2]]باتھ روم یا گھر کے کام کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "[[s1]]Find and sell[[/s1]][[s2]]Search any item in seconds and bill it in bags, feet, meters or pieces.[[/s2]]",
+   "ur": "[[s1]]ڈھونڈیں اور بیچیں[[/s1]][[s2]]کوئی بھی آئٹم چند سیکنڈ میں تلاش کریں اور بوری، فٹ، میٹر یا پیس میں بل بنائیں۔[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "[[s1]]Udhaar and damage[[/s1]][[s2]]Plumbers' and contractors' credit goes to their khata. Broken items go in as damage.[[/s2]]",
+   "ur": "[[s1]]ادھار اور خراب مال[[/s1]][[s2]]پلمبروں اور ٹھیکیداروں کا ادھار ان کے کھاتے میں جاتا ہے۔ ٹوٹے ہوئے آئٹم خراب مال میں درج ہوتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u191",
+   "tag": "h2",
+   "en": "Keep your hardware shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی ہارڈویئر شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Contractors come early and want their goods fast, light or no light. Our hardware store POS software is built offline-first: bills save on your PC or phone and sync when the internet is back.",
+   "ur": "ٹھیکیدار صبح سویرے آتے ہیں اور بجلی ہو یا نہ ہو، مال جلدی چاہتے ہیں۔ ہمارا ہارڈویئر اسٹور POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u193",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u195",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u197",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u198",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your hardware shop",
+   "ur": "آپ کی ہارڈویئر شاپ کے لیے UpTrendPos کے اہم فائدے"
+  },
+  {
+   "id": "u199",
+   "tag": "p",
+   "en": "Hardware stock is thousands of small items in many units. This is what shop owners get from hardware store POS software made for the way they sell.",
+   "ur": "ہارڈویئر کا اسٹاک کئی یونٹس میں ہزاروں چھوٹے آئٹمز کا ہوتا ہے۔ دکان مالکان کو اپنے بیچنے کے طریقے کے مطابق بنے ہارڈویئر اسٹور POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Faster counter[[/s1]][[s2]]Any item, its price and its stock in a few letters, so no customer waits.[[/s2]]",
+   "ur": "[[s1]]تیز کاؤنٹر[[/s1]][[s2]]کوئی بھی آئٹم، اس کی قیمت اور اسٹاک چند حروف میں، تاکہ کسی گاہک کو انتظار نہ کرنا پڑے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Stock that adds up[[/s1]][[s2]]Bags, feet and pieces sold always match what you bought.[[/s2]]",
+   "ur": "[[s1]]اسٹاک جو پورا ملے[[/s1]][[s2]]بکی ہوئی بوریاں، فٹ اور پیس ہمیشہ آپ کی خریداری سے ملتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Quotes that close[[/s1]][[s2]]A4 quotes on WhatsApp turn into sales in one tap.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن جو سیل بنے[[/s1]][[s2]]واٹس ایپ پر بھیجی گئی A4 کوٹیشن ایک ٹیپ میں سیل بن جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Clean udhaar[[/s1]][[s2]]Every plumber's and contractor's credit is on a ledger, not in a diary.[[/s2]]",
+   "ur": "[[s1]]صاف ادھار[[/s1]][[s2]]ہر پلمبر اور ٹھیکیدار کا ادھار ڈائری میں نہیں، کھاتے میں ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Less hidden loss[[/s1]][[s2]]Damage entries and stock audits show what is broken or missing.[[/s2]]",
+   "ur": "[[s1]]کم چھپا ہوا نقصان[[/s1]][[s2]]خراب مال کی انٹریاں اور اسٹاک آڈٹ دکھاتے ہیں کہ کیا ٹوٹا ہے یا غائب ہے۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u207",
+   "tag": "h2",
+   "en": "Reports a hardware shop owner checks every day",
+   "ur": "وہ رپورٹس جو ہارڈویئر شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u208",
+   "tag": "p",
+   "en": "Our hardware store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا ہارڈویئر اسٹور POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Items, bags and feet sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکے ہوئے آئٹم، بوریاں اور فٹ، منافع اور دراز میں موجود کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each plumber and contractor owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر پلمبر اور ٹھیکیدار کے ذمے کتنا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Bags, feet and pieces left of every item, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]ہر آئٹم کی باقی بوریاں، فٹ اور پیس، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u213",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u224",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u225",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u226",
+   "tag": "p",
+   "en": "Credit to many contractors and thousands of items need tight control. Big hardware stores may also need FBR invoices. Our hardware store POS software handles both.",
+   "ur": "بہت سے ٹھیکیداروں کا ادھار اور ہزاروں آئٹم مضبوط کنٹرول مانگتے ہیں۔ بڑے ہارڈویئر اسٹورز کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا ہارڈویئر اسٹور POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u227",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Damage and stock audits recorded",
+   "ur": "ڈیمج اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u233",
+   "tag": "h3",
+   "en": "FBR-ready bills for big hardware stores",
+   "ur": "بڑے ہارڈویئر اسٹورز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u237",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u238",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u240",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u241",
+   "tag": "h2",
+   "en": "Hardware store POS software for every kind of hardware business",
+   "ur": "ہر قسم کے ہارڈویئر کاروبار کے لیے ہارڈویئر اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "From a small hardware shop in a mohalla to a big building material store on the main road, UpTrendPos hardware store POS software fits the way you sell.",
+   "ur": "محلے کی چھوٹی ہارڈویئر شاپ سے لے کر مین روڈ کے بڑے بلڈنگ میٹریل اسٹور تک، UpTrendPos ہارڈویئر اسٹور POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق ہے۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Hardware shop",
+   "ur": "ہارڈویئر شاپ"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Tools, locks, hinges, screws and nails sold by piece, pack or box.",
+   "ur": "اوزار، تالے، قبضے، پیچ اور کیل، پیس، پیکٹ یا ڈبے میں فروخت۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Sanitary store",
+   "ur": "سینیٹری اسٹور"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Taps, pipes, fittings, basins and commode sets by size and type.",
+   "ur": "ٹونٹیاں، پائپ، فٹنگز، بیسن اور کموڈ سیٹ، سائز اور قسم کے حساب سے۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Building material store",
+   "ur": "بلڈنگ میٹریل اسٹور"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Cement by the bag, steel bars by the kg and pipe by the foot.",
+   "ur": "سیمنٹ بوری میں، سریا کلو میں اور پائپ فٹ میں۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Contractor supplier",
+   "ur": "ٹھیکیداروں کا سپلائر"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "A4 quotes for building jobs and udhaar for regular contractors.",
+   "ur": "تعمیراتی کاموں کے لیے A4 کوٹیشن اور مستقل ٹھیکیداروں کے لیے ادھار۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Tiles and fittings shop",
+   "ur": "ٹائلز اور فٹنگز کی دکان"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Tiles by the box and fittings by the piece, with low stock alerts.",
+   "ur": "ٹائلیں ڈبے میں اور فٹنگز پیس میں، کم اسٹاک الرٹس کے ساتھ۔"
+  },
+  {
+   "id": "u253",
+   "tag": "h3",
+   "en": "Hardware store chain",
+   "ur": "ہارڈویئر اسٹور چین"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u255",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u256",
+   "tag": "h2",
+   "en": "Which plan fits your hardware shop?",
+   "ur": "آپ کی ہارڈویئر شاپ کے لیے کون سا پلان ٹھیک ہے؟"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Every plan includes quick search, bag, foot, box and piece units, A4 quotes and udhaar. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں فوری تلاش، بوری، فٹ، ڈبے اور پیس کے یونٹ، A4 کوٹیشن اور ادھار شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "One hardware shop",
+   "ur": "ایک ہارڈویئر شاپ"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Units, quotes, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ یونٹ، کوٹیشن، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A busy hardware store",
+   "ur": "مصروف ہارڈویئر اسٹور"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u265",
+   "tag": "h3",
+   "en": "A hardware store chain",
+   "ur": "ہارڈویئر اسٹور چین"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u268",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u269",
+   "tag": "h2",
+   "en": "Hardware store POS software questions",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Which is the best hardware store POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین ہارڈویئر اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "The best hardware store POS software is the one built for thousands of items and many units, not a small grocery list. Check five things: quick search, bag, foot and box units, A4 quotes, udhaar for contractors and offline billing. UpTrendPos does all of them, and you can test it free for 7 days.",
+   "ur": "بہترین ہارڈویئر اسٹور POS سافٹ ویئر وہ ہے جو ہزاروں آئٹمز اور کئی یونٹس کے لیے بنا ہو، کریانے کی چھوٹی فہرست کے لیے نہیں۔ پانچ چیزیں دیکھیں: فوری تلاش، بوری، فٹ اور ڈبے کے یونٹ، A4 کوٹیشن، ٹھیکیداروں کا ادھار اور آف لائن بلنگ۔ UpTrendPos یہ سب کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "I have thousands of items. How fast can I find one?",
+   "ur": "میرے پاس ہزاروں آئٹم ہیں۔ ایک آئٹم کتنی جلدی مل سکتا ہے؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Type a few letters of the name, such as \"elbow\" or \"tap\", and every matching item shows with its size, price and stock. Items with a barcode can be scanned with a USB scanner or the phone camera.",
+   "ur": "نام کے چند حروف لکھیں، جیسے ”ایلبو“ یا ”ٹونٹی“، اور ملتا جلتا ہر آئٹم اپنے سائز، قیمت اور اسٹاک کے ساتھ نظر آتا ہے۔ بارکوڈ والے آئٹم USB اسکینر یا فون کے کیمرے سے اسکین ہو سکتے ہیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Can I sell cement by the bag and pipe by the foot?",
+   "ur": "کیا میں سیمنٹ بوری میں اور پائپ فٹ میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes. Set the unit once for each item: bag for cement, foot or meter for pipe, kg for steel bars. When you sell, the stock drops in the same unit.",
+   "ur": "جی ہاں۔ ہر آئٹم کا یونٹ ایک بار سیٹ کریں: سیمنٹ کے لیے بوری، پائپ کے لیے فٹ یا میٹر، سریے کے لیے کلو۔ جب آپ بیچتے ہیں تو اسٹاک اسی یونٹ میں کم ہوتا ہے۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Can I sell screws and fittings from a box one by one?",
+   "ur": "کیا میں ڈبے میں سے پیچ اور فٹنگز ایک ایک کر کے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Yes. Set the box or carton size once. Sell by the piece or the full box, and the stock always shows the right number of pieces.",
+   "ur": "جی ہاں۔ ڈبے یا کارٹن کا سائز ایک بار سیٹ کریں۔ پیس میں بیچیں یا پورا ڈبا، اسٹاک ہمیشہ پیس کی درست تعداد دکھاتا ہے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can I give contractors a quotation?",
+   "ur": "کیا میں ٹھیکیداروں کو کوٹیشن دے سکتا ہوں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo for a bathroom or a full house job and send it on WhatsApp. When the contractor comes back, convert it to a sale in one tap.",
+   "ur": "جی ہاں۔ باتھ روم یا پورے گھر کے کام کے لیے اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ ٹھیکیدار واپس آئے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Does this hardware shop software keep udhaar for plumbers and contractors?",
+   "ur": "کیا یہ ہارڈویئر شاپ سافٹ ویئر پلمبروں اور ٹھیکیداروں کا ادھار رکھتا ہے؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. Every plumber, mason or contractor gets a khata. Credit sales and payments go on the ledger, and you can send the statement on WhatsApp.",
+   "ur": "جی ہاں۔ ہر پلمبر، مستری یا ٹھیکیدار کا اپنا کھاتہ ہوتا ہے۔ ادھار فروخت اور ادائیگیاں کھاتے میں جاتی ہیں، اور آپ اسٹیٹمنٹ واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Do you have a ready list of hardware items?",
+   "ur": "کیا آپ کے پاس ہارڈویئر آئٹمز کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "No. Your shop starts with an empty list and you add the items you sell. The variant generator makes every size and type of a fitting in one go, each with its own stock and price.",
+   "ur": "نہیں۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے اور آپ وہی آئٹم شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر ایک فٹنگ کا ہر سائز اور قسم ایک ہی بار میں بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "I also sell wire, switches and LED lights. Which page is for me?",
+   "ur": "میں تار، سوئچ اور LED لائٹس بھی بیچتا ہوں۔ میرے لیے کون سا صفحہ ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "If electrical goods are your main business, see our [[a1]]electrical store POS software[[/a1]], made for wire by the meter and LED stock.",
+   "ur": "اگر آپ کا اصل کاروبار بجلی کا سامان ہے تو ہمارا [[a1]]الیکٹریکل اسٹور POS سافٹ ویئر[[/a1]] دیکھیں، جو میٹر کے حساب سے تار اور LED اسٹاک کے لیے بنا ہے۔"
+  },
+  {
+   "id": "u288",
+   "tag": "summary",
+   "en": "How much does hardware store POS software cost?",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one hardware shop, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک ہارڈویئر شاپ کے لیے، Pro مصروف اسٹور کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u290",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u292",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u293",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u294",
+   "tag": "div",
+   "en": "[[a1]]Paint Store[[/a1]] [[a2]]Glass & Aluminium Shop[[/a2]] [[a3]]Electrical & LED Lighting[[/a3]] [[a4]]Furniture Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]پینٹ اسٹور[[/a1]] [[a2]]گلاس اور ایلومینیم شاپ[[/a2]] [[a3]]الیکٹریکل اور LED لائٹس[[/a3]] [[a4]]فرنیچر شاپ[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u295",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u297",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u298",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u299",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your hardware shop for 7 days",
+   "ur": "اپنی ہارڈویئر شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u300",
+   "tag": "p",
+   "en": "Add your first items today and make your first bill, or message us and we will set it up with you. Simple hardware store POS software, made for Pakistani hardware and sanitary shops.",
+   "ur": "آج ہی اپنے پہلے آئٹم شامل کریں اور پہلا بل بنائیں، یا ہمیں پیغام بھیجیں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ ہارڈویئر اسٹور POS سافٹ ویئر، پاکستانی ہارڈویئر اور سینیٹری کی دکانوں کے لیے بنا۔"
+  },
+  {
+   "id": "u301",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u302",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Hardware Store POS Software in Pakistan | UpTrendPos",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Hardware store POS software for hardware and sanitary shops in Pakistan: quick search, cement by the bag, pipe by the foot, A4 quotes and udhaar.",
+   "ur": "پاکستان میں ہارڈویئر اور سینیٹری کی دکانوں کے لیے ہارڈویئر اسٹور POS سافٹ ویئر: فوری تلاش، سیمنٹ بوری میں، پائپ فٹ میں، A4 کوٹیشن اور ادھار۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "hardware store POS software, hardware shop software, sanitary store billing software, building material shop software",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر, ہارڈویئر شاپ سافٹ ویئر, سینیٹری اسٹور بلنگ سافٹ ویئر, بلڈنگ میٹریل شاپ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Quick search, Bag, foot, piece, A4 quotes, Udhaar khata, Size x type, Damage entries.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: فوری تلاش، بوری، فٹ، پیس، A4 کوٹیشن، ادھار کھاتہ، سائز اور قسم، خراب مال کی انٹریاں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Hardware shop highlights",
+   "ur": "ہارڈویئر شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Hardware shop software units: cement sold by the bag, pipe sold by the foot, screws bought by the box and sold by the piece",
+   "ur": "ہارڈویئر شاپ سافٹ ویئر کے یونٹ: سیمنٹ بوری میں، پائپ فٹ میں، پیچ ڈبے میں خریدے اور پیس میں بیچے"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "A4 quotation for a contractor and quick item search by name in hardware store POS software",
+   "ur": "ہارڈویئر اسٹور POS سافٹ ویئر میں ٹھیکیدار کے لیے A4 کوٹیشن اور نام سے آئٹم کی فوری تلاش"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Hardware shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "ہارڈویئر شاپ POS کے آلات: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How hardware shop software works: receive stock, quote a contractor, find and sell items, keep udhaar and see profit",
+   "ur": "ہارڈویئر شاپ سافٹ ویئر کیسے کام کرتا ہے: مال وصول کریں، ٹھیکیدار کو کوٹیشن دیں، آئٹم ڈھونڈیں اور بیچیں، ادھار رکھیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
