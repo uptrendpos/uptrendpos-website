@@ -1,0 +1,1860 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Paint Store[[/s1]]",
+   "ur": "[[s1]]پینٹ اسٹور[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Paint and colour shop",
+   "ur": "پینٹ اور کلر شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Paint store POS software that knows [[s1]]every shade and pack size.[[/s1]]",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر، جسے [[s1]]ہر شیڈ اور ہر پیک سائز کی خبر ہے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is paint store POS software for paint and colour shops in Pakistan. Make every shade in every pack size in one go, sell by the litre, gallon or drum, send A4 quotes to painters and contractors and keep their udhaar in a khata. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان کی پینٹ اور کلر شاپس کے لیے پینٹ اسٹور POS سافٹ ویئر ہے۔ ہر شیڈ کو ہر پیک سائز میں ایک ساتھ بنائیں، لیٹر، گیلن یا ڈرم میں بیچیں، پینٹروں اور ٹھیکیداروں کو A4 کوٹیشن بھیجیں اور ان کا ادھار کھاتے میں رکھیں۔ انٹرنیٹ بند ہو جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free paint shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] پینٹ شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Shade x pack size in one go · Demo in Urdu or English",
+   "ur": "شیڈ اور پیک سائز ایک ساتھ · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Every shade and pack size",
+   "ur": "ہر شیڈ اور ہر پیک سائز"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "A4 quotes for painters",
+   "ur": "پینٹروں کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Udhaar for contractors",
+   "ur": "ٹھیکیداروں کے لیے ادھار"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Shade x pack size",
+   "ur": "[[s1]][[s2]][[/s1]]شیڈ اور پیک سائز"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Litre, gallon and drum",
+   "ur": "[[s1]][[s2]][[/s1]]لیٹر، گیلن اور ڈرم"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotes for painters",
+   "ur": "[[s1]][[s2]][[/s1]]پینٹروں کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar for contractors",
+   "ur": "[[s1]][[s2]][[/s1]]ٹھیکیداروں کا ادھار"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Low stock by shade",
+   "ur": "[[s1]][[s2]][[/s1]]ہر شیڈ کا کم اسٹاک الرٹ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Damage entries",
+   "ur": "[[s1]][[s2]][[/s1]]خراب مال کی انٹریاں"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Shades and quotes[[/a1]]",
+   "ur": "[[a1]]شیڈز اور کوٹیشن[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems paint shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر پینٹ شاپ کے مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A paint shop keeps the same paint in many shades and many pack sizes, and sells a lot on credit to painters and contractors. A register cannot follow this. Good paint store POS software fixes these problems first.",
+   "ur": "پینٹ شاپ ایک ہی پینٹ کئی شیڈز اور کئی پیک سائز میں رکھتی ہے، اور پینٹروں اور ٹھیکیداروں کو بہت سا مال ادھار پر بیچتی ہے۔ رجسٹر یہ سب نہیں سنبھال سکتا۔ اچھا پینٹ اسٹور POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Which shade is left?",
+   "ur": "کون سا شیڈ بچا ہے؟"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Off White sells every day, Sky Blue sits for months. You find out a shade is finished only when a painter asks for it.",
+   "ur": "آف وائٹ روز بکتا ہے، اسکائی بلیو مہینوں پڑا رہتا ہے۔ شیڈ ختم ہونے کا پتہ تب چلتا ہے جب کوئی پینٹر اسے مانگتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Each shade and pack size is its own item with its own stock, and low stock alerts tell you in time.",
+   "ur": "ہر شیڈ اور پیک سائز اپنے اسٹاک کے ساتھ الگ آئٹم ہے، اور کم اسٹاک الرٹس آپ کو وقت پر بتا دیتے ہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Quarter, gallon and drum mixed up",
+   "ur": "کوارٹر، گیلن اور ڈرم آپس میں مل جائیں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "The same paint comes in a quarter, a gallon and a drum, each at its own price. Prices get mixed up at the counter.",
+   "ur": "ایک ہی پینٹ کوارٹر، گیلن اور ڈرم میں آتا ہے، ہر ایک کی اپنی قیمت ہے۔ کاؤنٹر پر قیمتیں آپس میں مل جاتی ہیں۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Set every pack size once with its own price. Pick the shade and size and the right price comes on the bill.",
+   "ur": "ہر پیک سائز اپنی قیمت کے ساتھ ایک بار سیٹ کریں۔ شیڈ اور سائز چنیں، بل پر صحیح قیمت آ جاتی ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Quotes for a full house on paper",
+   "ur": "پورے گھر کی کوٹیشن کاغذ پر"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "A contractor asks for the price of a full house paint job. The paper quote is lost by the time he comes back.",
+   "ur": "ٹھیکیدار پورے گھر کے پینٹ کی قیمت پوچھتا ہے۔ جب تک وہ واپس آتا ہے، کاغذ کی کوٹیشن گم ہو چکی ہوتی ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Make an A4 quote with your logo, send it on WhatsApp and turn it into a sale in one tap.",
+   "ur": "اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں اور ایک ٹیپ میں سیل میں بدلیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Painters' udhaar in a diary",
+   "ur": "پینٹروں کا ادھار ڈائری میں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Painters and contractors take paint on credit for every job. At the end of the month, nobody agrees on the balance.",
+   "ur": "پینٹر اور ٹھیکیدار ہر کام کے لیے ادھار پر پینٹ لیتے ہیں۔ مہینے کے آخر میں بقایا رقم پر کوئی متفق نہیں ہوتا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Udhaar khata for every painter and contractor, with a statement on WhatsApp.",
+   "ur": "ہر پینٹر اور ٹھیکیدار کا ادھار کھاتہ، اور اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Hundreds of items to add",
+   "ur": "سینکڑوں آئٹم شامل کرنے ہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "One paint in 20 shades and 3 pack sizes is 60 items. Adding them one by one takes days.",
+   "ur": "ایک پینٹ کے 20 شیڈز اور 3 پیک سائز کا مطلب ہے 60 آئٹم۔ انہیں ایک ایک کر کے شامل کرنے میں کئی دن لگتے ہیں۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "The variant generator makes all shade and size items in one go, each with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر تمام شیڈز اور سائز کے آئٹم ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Dented and leaking tins",
+   "ur": "پچکے اور رسنے والے ڈبے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "A dented drum or a leaking tin is put aside, but stock still counts it.",
+   "ur": "پچکا ہوا ڈرم یا رستا ہوا ڈبہ ایک طرف رکھ دیا جاتا ہے، مگر اسٹاک میں وہ پھر بھی گنا جاتا ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Record it as damage or return it to the supplier. Stock and cost stay right.",
+   "ur": "اسے خراب مال میں درج کریں یا سپلائر کو واپس کریں۔ اسٹاک اور لاگت درست رہتی ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for paint shops",
+   "ur": "پینٹ کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Shades, pack sizes and quotes in one paint store POS software",
+   "ur": "شیڈز، پیک سائز اور کوٹیشن، ایک ہی پینٹ اسٹور POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps sell everything as one plain item. A paint shop sells one paint in many shades and many pack sizes, often against a quote and on credit. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس ہر چیز کو ایک سادہ آئٹم کی طرح بیچتی ہیں۔ پینٹ شاپ ایک ہی پینٹ کئی شیڈز اور کئی پیک سائز میں بیچتی ہے، اکثر کوٹیشن پر اور ادھار پر۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Every shade in every pack size, in one go",
+   "ur": "ہر شیڈ ہر پیک سائز میں، ایک ساتھ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Pick the paint, choose its shades and its pack sizes, and the variant generator makes every item at once: Off White in a quarter, a gallon and a drum, and so on for every shade. Each item gets its own code, stock and price. Your shop starts with an empty list, so you add only the paints you sell.",
+   "ur": "پینٹ چنیں، اس کے شیڈز اور پیک سائز چنیں، اور ویریئنٹ جنریٹر ہر آئٹم ایک ہی بار میں بنا دیتا ہے: آف وائٹ کوارٹر، گیلن اور ڈرم میں، اور اسی طرح ہر شیڈ۔ ہر آئٹم کو اپنا کوڈ، اسٹاک اور قیمت ملتی ہے۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے، اس لیے آپ صرف وہی پینٹ شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Shade x pack size in one go",
+   "ur": "شیڈ اور پیک سائز ایک ساتھ"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Quarter, gallon and drum prices",
+   "ur": "کوارٹر، گیلن اور ڈرم کی قیمتیں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Loose paint by the litre where you sell it",
+   "ur": "جہاں آپ کھلا پینٹ بیچتے ہیں، وہاں لیٹر کے حساب سے"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Low stock alerts for each shade",
+   "ur": "ہر شیڈ کے لیے کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Quotes and udhaar for painters and contractors",
+   "ur": "پینٹروں اور ٹھیکیداروں کے لیے کوٹیشن اور ادھار"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Make an A4 quotation for a house or building paint job and send it on WhatsApp. When the painter comes back, convert it to a sale in one tap. Every painter and contractor gets a khata, so credit for each job and every payment sit on one ledger.",
+   "ur": "گھر یا عمارت کے پینٹ کے کام کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ پینٹر واپس آئے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔ ہر پینٹر اور ٹھیکیدار کا اپنا کھاتہ ہوتا ہے، اس لیے ہر کام کا ادھار اور ہر ادائیگی ایک ہی کھاتے میں رہتی ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Udhaar khata for painters",
+   "ur": "پینٹروں کے لیے ادھار کھاتہ"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our paint store POS software",
+   "ur": "ہمارے پینٹ اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete paint store POS software for Pakistani paint and colour shops. Shades, pack sizes, quotes, udhaar, stock and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی پینٹ اور کلر شاپس کے لیے مکمل پینٹ اسٹور POS سافٹ ویئر ہے۔ شیڈز، پیک سائز، کوٹیشن، ادھار، اسٹاک اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Make every shade",
+   "ur": "ہر شیڈ بنائیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Shade x pack size",
+   "ur": "شیڈ اور پیک سائز"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Own code and price",
+   "ur": "اپنا کوڈ اور قیمت"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Sell any pack",
+   "ur": "کوئی بھی پیک بیچیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Quarter and gallon",
+   "ur": "کوارٹر اور گیلن"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Drum",
+   "ur": "ڈرم"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Loose by the litre",
+   "ur": "کھلا پینٹ لیٹر میں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Quote painters",
+   "ur": "پینٹروں کو کوٹیشن دیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "A4 quotation",
+   "ur": "A4 کوٹیشن"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Convert to a sale",
+   "ur": "سیل میں بدلیں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Keep udhaar",
+   "ur": "ادھار رکھیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Khata for painters",
+   "ur": "پینٹروں کا کھاتہ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Payments on the ledger",
+   "ur": "ادائیگیاں کھاتے میں"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Reorder in time",
+   "ur": "وقت پر دوبارہ منگوائیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Low stock by shade",
+   "ur": "ہر شیڈ کا کم اسٹاک الرٹ"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Demand list",
+   "ur": "ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Purchase order",
+   "ur": "پرچیز آرڈر"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Paint store POS software features, in full detail",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a paint and colour shop gets in UpTrendPos. Choose Paint Store when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو پینٹ اور کلر شاپ کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت پینٹ اسٹور چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Shades and pack sizes",
+   "ur": "شیڈز اور پیک سائز"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Variant generator: shade x pack size",
+   "ur": "ویریئنٹ جنریٹر: شیڈ اور پیک سائز"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Units for litre, gallon, drum, box and piece",
+   "ur": "لیٹر، گیلن، ڈرم، ڈبے اور پیس کے یونٹ"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Each shade and size with its own stock and price",
+   "ur": "ہر شیڈ اور سائز کا اپنا اسٹاک اور اپنی قیمت"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Low stock alerts for each shade",
+   "ur": "ہر شیڈ کے لیے کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Quotes and bills",
+   "ur": "کوٹیشن اور بل"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Send the quote on WhatsApp",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice",
+   "ur": "تھرمل رسید یا A4 انوائس"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر وہی انوائس نمبر رہتا ہے"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Search paint by name, shade or code",
+   "ur": "پینٹ نام، شیڈ یا کوڈ سے تلاش کریں"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Scan the barcode on the tin",
+   "ur": "پینٹ کے ڈبے کا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Painters, contractors and udhaar",
+   "ur": "پینٹر، ٹھیکیدار اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Udhaar khata for painters and contractors",
+   "ur": "پینٹروں اور ٹھیکیداروں کا ادھار کھاتہ"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Payments recorded on the ledger",
+   "ur": "ادائیگیاں کھاتے میں درج"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Special price lists for painters [[e1]]Coming soon[[/e1]]",
+   "ur": "پینٹروں کے لیے خاص پرائس لسٹ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "h3",
+   "en": "Suppliers and stock",
+   "ur": "سپلائر اور اسٹاک"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Barcode labels for tins with no barcode [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والے پینٹ کے ڈبوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u142",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our paint store POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے پینٹ اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u143",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u144",
+   "tag": "h2",
+   "en": "Paint store POS hardware you need",
+   "ur": "پینٹ اسٹور کے لیے ضروری POS ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "You do not need costly machines. Our paint store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا پینٹ اسٹور POS سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "For the counter, quotes and A4 invoices.",
+   "ur": "کاؤنٹر، کوٹیشن اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and udhaar from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ادھار دیکھ سکے۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "Scans the barcode on paint tins and boxes.",
+   "ur": "پینٹ کے ڈبوں اور کارٹنوں کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Print stickers for tins and items with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والے ڈبوں اور آئٹمز کے لیے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u159",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u160",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Our paint store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا پینٹ اسٹور POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u162",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "For a small paint shop",
+   "ur": "پینٹ کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u167",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u168",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u169",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u173",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "p",
+   "en": "For big paint stores with staff",
+   "ur": "عملے والے بڑے پینٹ اسٹورز کے لیے"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u178",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "h2",
+   "en": "How paint store POS software works, from supplier to profit",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، سپلائر سے منافع تک"
+  },
+  {
+   "id": "u180",
+   "tag": "p",
+   "en": "This is the full cycle of a paint shop in UpTrendPos paint store POS software. Each step feeds the next: when you sell a shade in any pack size, its stock and your accounts change on their own.",
+   "ur": "یہ UpTrendPos پینٹ اسٹور POS سافٹ ویئر میں پینٹ شاپ کا پورا چکر ہے۔ ہر قدم اگلے سے جڑا ہے: جب آپ کوئی شیڈ کسی بھی پیک سائز میں بیچتے ہیں تو اس کا اسٹاک اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Make shades[[/s1]][[s2]]Use the variant generator: every shade in every pack size in one go.[[/s2]]",
+   "ur": "[[s1]]شیڈز بنائیں[[/s1]][[s2]]ویریئنٹ جنریٹر استعمال کریں: ہر شیڈ ہر پیک سائز میں، ایک ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier: drums, gallons and quarters with their cost.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے آئے مال کی جی آر این محفوظ کریں: ڈرم، گیلن اور کوارٹر اپنی لاگت کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Quote a painter[[/s1]][[s2]]Make an A4 quote for a paint job and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]پینٹر کو کوٹیشن دیں[[/s1]][[s2]]پینٹ کے کام کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Sell and udhaar[[/s1]][[s2]]Convert the quote or bill at the counter. Painters' credit goes to their khata.[[/s2]]",
+   "ur": "[[s1]]سیل اور ادھار[[/s1]][[s2]]کوٹیشن کو سیل میں بدلیں یا کاؤنٹر پر بل بنائیں۔ پینٹروں کا ادھار ان کے کھاتے میں جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u187",
+   "tag": "h2",
+   "en": "Keep your paint shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی پینٹ شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u188",
+   "tag": "p",
+   "en": "Painters come early to pick up paint for the day's job, light or no light. Our paint store POS software is built offline-first: bills save on your PC or phone and sync when the internet is back.",
+   "ur": "پینٹر دن کے کام کا پینٹ لینے صبح سویرے آتے ہیں، بجلی ہو یا نہ ہو۔ ہمارا پینٹ اسٹور POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u193",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u194",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your paint shop",
+   "ur": "آپ کی پینٹ شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Paint stock is many shades in many pack sizes. This is what shop owners get from paint store POS software made for the way they sell.",
+   "ur": "پینٹ کا اسٹاک کئی شیڈز اور کئی پیک سائز میں ہوتا ہے۔ دکان والوں کو اپنے بیچنے کے طریقے کے مطابق بنے پینٹ اسٹور POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]Right shade in stock[[/s1]][[s2]]Low stock alerts for each shade, so a fast colour never runs out.[[/s2]]",
+   "ur": "[[s1]]صحیح شیڈ اسٹاک میں[[/s1]][[s2]]ہر شیڈ کے لیے کم اسٹاک الرٹس، تاکہ تیز بکنے والا رنگ کبھی ختم نہ ہو۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Right price every time[[/s1]][[s2]]Quarter, gallon and drum each carry their own price.[[/s2]]",
+   "ur": "[[s1]]ہر بار صحیح قیمت[[/s1]][[s2]]کوارٹر، گیلن اور ڈرم، ہر ایک کی اپنی قیمت ہوتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Quotes that close[[/s1]][[s2]]A4 quotes on WhatsApp turn into sales in one tap.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن جو سیل بنے[[/s1]][[s2]]واٹس ایپ پر بھیجی گئی A4 کوٹیشن ایک ٹیپ میں سیل بن جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Clean udhaar[[/s1]][[s2]]Every painter's and contractor's credit is on a ledger, not in a diary.[[/s2]]",
+   "ur": "[[s1]]صاف ادھار[[/s1]][[s2]]ہر پینٹر اور ٹھیکیدار کا ادھار ڈائری میں نہیں، کھاتے میں ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Less hidden loss[[/s1]][[s2]]Damage entries show what is lost to dented and leaking tins.[[/s2]]",
+   "ur": "[[s1]]کم چھپا ہوا نقصان[[/s1]][[s2]]خراب مال کی انٹریاں دکھاتی ہیں کہ پچکے اور رسنے والے ڈبوں سے کتنا نقصان ہوا۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u203",
+   "tag": "h2",
+   "en": "Reports a paint shop owner checks every day",
+   "ur": "وہ رپورٹس جو پینٹ شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u204",
+   "tag": "p",
+   "en": "Our paint store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا پینٹ اسٹور POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Shades and packs sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]بکنے والے شیڈز اور پیک، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each painter and contractor owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر پینٹر اور ٹھیکیدار کے ذمے کتنا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Packs left of every shade, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]ہر شیڈ کے باقی پیک، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u220",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u221",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "Credit to many painters and costly stock need tight control. Big paint stores may also need FBR invoices. Our paint store POS software handles both.",
+   "ur": "بہت سے پینٹروں کے ادھار اور مہنگے اسٹاک پر سخت کنٹرول چاہیے۔ بڑے پینٹ اسٹورز کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا پینٹ اسٹور POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u223",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Damage and stock audits recorded",
+   "ur": "خراب مال اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u229",
+   "tag": "h3",
+   "en": "FBR-ready bills for big paint stores",
+   "ur": "بڑے پینٹ اسٹورز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u235",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u236",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u237",
+   "tag": "h2",
+   "en": "Paint store POS software for every kind of paint business",
+   "ur": "ہر طرح کے پینٹ کاروبار کے لیے پینٹ اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "From a small colour shop in a mohalla to a big paint store on the main road, UpTrendPos paint store POS software fits the way you sell.",
+   "ur": "محلے کی چھوٹی کلر شاپ سے لے کر مین روڈ کے بڑے پینٹ اسٹور تک، UpTrendPos پینٹ اسٹور POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق ہے۔"
+  },
+  {
+   "id": "u239",
+   "tag": "h3",
+   "en": "Paint and colour shop",
+   "ur": "پینٹ اور کلر شاپ"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Emulsion, enamel and distemper in every shade and pack size.",
+   "ur": "ایملشن، اینمل اور ڈسٹمپر، ہر شیڈ اور ہر پیک سائز میں۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Paint and hardware shop",
+   "ur": "پینٹ اور ہارڈویئر شاپ"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Paint with brushes, rollers, putty and tools on one bill.",
+   "ur": "پینٹ کے ساتھ برش، رولر، پٹی اور اوزار ایک ہی بل پر۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Contractor supplier",
+   "ur": "ٹھیکیداروں کا سپلائر"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "A4 quotes for building jobs and udhaar for regular contractors.",
+   "ur": "تعمیراتی کاموں کے لیے A4 کوٹیشن اور مستقل ٹھیکیداروں کے لیے ادھار۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Painters' shop",
+   "ur": "پینٹروں کی دکان"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Daily paint for regular painters on udhaar, with statements on WhatsApp.",
+   "ur": "مستقل پینٹروں کے لیے روز کا پینٹ ادھار پر، اور اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Paint dealer",
+   "ur": "پینٹ ڈیلر"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Big purchases by the drum, supplier ledgers and A4 invoices.",
+   "ur": "ڈرم کے حساب سے بڑی خریداری، سپلائرز کے کھاتے اور A4 انوائس۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Paint store chain",
+   "ur": "پینٹ اسٹورز کی چین"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u251",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u252",
+   "tag": "h2",
+   "en": "Which plan fits your paint shop?",
+   "ur": "آپ کی پینٹ شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Every plan includes the variant generator, litre, gallon and drum units, A4 quotes and udhaar. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ویریئنٹ جنریٹر، لیٹر، گیلن اور ڈرم کے یونٹ، A4 کوٹیشن اور ادھار شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u255",
+   "tag": "h3",
+   "en": "One paint shop",
+   "ur": "ایک پینٹ شاپ"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Shades, quotes, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ شیڈز، کوٹیشن، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "A busy paint store",
+   "ur": "ایک مصروف پینٹ اسٹور"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u261",
+   "tag": "h3",
+   "en": "A paint store chain",
+   "ur": "پینٹ اسٹورز کی چین"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u264",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u265",
+   "tag": "h2",
+   "en": "Paint store POS software questions",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u266",
+   "tag": "summary",
+   "en": "Which is the best paint store POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین پینٹ اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "The best paint store POS software is the one built for shades and pack sizes, not a plain item list. Check five things: shade x pack size items, litre, gallon and drum units, A4 quotes, udhaar for painters and offline billing. UpTrendPos does all of them, and you can test it free for 7 days.",
+   "ur": "بہترین پینٹ اسٹور POS سافٹ ویئر وہ ہے جو شیڈز اور پیک سائز کے لیے بنا ہو، نہ کہ آئٹمز کی سادہ فہرست کے لیے۔ پانچ چیزیں دیکھیں: شیڈ اور پیک سائز کے آئٹم، لیٹر، گیلن اور ڈرم کے یونٹ، A4 کوٹیشن، پینٹروں کا ادھار اور آف لائن بلنگ۔ UpTrendPos یہ سب کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Can I keep stock for every shade and pack size?",
+   "ur": "کیا میں ہر شیڈ اور پیک سائز کا الگ اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Yes. Use the variant generator: pick the paint, its shades and its pack sizes, and every item is made in one go with its own code, stock and price.",
+   "ur": "جی ہاں۔ ویریئنٹ جنریٹر استعمال کریں: پینٹ، اس کے شیڈز اور پیک سائز چنیں، اور ہر آئٹم اپنے کوڈ، اسٹاک اور قیمت کے ساتھ ایک ہی بار میں بن جاتا ہے۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Can I sell by the litre, gallon and drum?",
+   "ur": "کیا میں لیٹر، گیلن اور ڈرم کے حساب سے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. Set the units once for each paint. Sell a quarter, a gallon or a drum, or loose paint by the litre where you sell it, and the stock drops in the right unit.",
+   "ur": "جی ہاں۔ ہر پینٹ کے یونٹ ایک بار سیٹ کریں۔ کوارٹر، گیلن یا ڈرم بیچیں، یا جہاں آپ کھلا پینٹ بیچتے ہیں وہاں لیٹر کے حساب سے، اور اسٹاک صحیح یونٹ میں کم ہوتا ہے۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Can I give painters and contractors a quotation?",
+   "ur": "کیا میں پینٹروں اور ٹھیکیداروں کو کوٹیشن دے سکتا ہوں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo for a paint job and send it on WhatsApp. When the painter comes back, convert it to a sale in one tap.",
+   "ur": "جی ہاں۔ پینٹ کے کام کے لیے اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ پینٹر واپس آئے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Does this paint shop software keep udhaar for painters?",
+   "ur": "کیا یہ پینٹ شاپ سافٹ ویئر پینٹروں کا ادھار رکھتا ہے؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes. Every painter or contractor gets a khata. Credit sales and payments go on the ledger, and you can send the statement on WhatsApp.",
+   "ur": "جی ہاں۔ ہر پینٹر یا ٹھیکیدار کا اپنا کھاتہ ہوتا ہے۔ ادھار فروخت اور ادائیگیاں کھاتے میں جاتی ہیں، اور آپ اسٹیٹمنٹ واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Does it run a tinting machine or keep colour mixing formulas?",
+   "ur": "کیا یہ ٹنٹنگ مشین چلاتا ہے یا رنگ ملانے کے فارمولے رکھتا ہے؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "No. UpTrendPos keeps ready shades as items with their own stock and price. It does not connect to a tinting machine or keep mixing formulas.",
+   "ur": "نہیں۔ UpTrendPos تیار شیڈز کو ان کے اپنے اسٹاک اور قیمت کے ساتھ آئٹم کے طور پر رکھتا ہے۔ یہ ٹنٹنگ مشین سے نہیں جڑتا اور رنگ ملانے کے فارمولے نہیں رکھتا۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Do you have a ready list of paints?",
+   "ur": "کیا آپ کے پاس پینٹس کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "No. Your shop starts with an empty list and you add the paints you sell. The variant generator makes every shade and pack size in one go.",
+   "ur": "نہیں۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے اور آپ وہ پینٹ شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر ہر شیڈ اور پیک سائز ایک ساتھ بنا دیتا ہے۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "I also sell pipes, taps and building material. Which page is for me?",
+   "ur": "میں پائپ، نل اور بلڈنگ میٹریل بھی بیچتا ہوں۔ میرے لیے کون سا صفحہ ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "If hardware and sanitary goods are your main business, see our [[a1]]hardware store POS software[[/a1]], made for thousands of items and many units.",
+   "ur": "اگر آپ کا اصل کام ہارڈویئر اور سینیٹری کا سامان ہے تو ہمارا [[a1]]ہارڈویئر اسٹور POS سافٹ ویئر[[/a1]] دیکھیں، جو ہزاروں آئٹمز اور کئی یونٹس کے لیے بنا ہے۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "How much does paint store POS software cost?",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one paint shop, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک پینٹ شاپ کے لیے، Pro مصروف اسٹور کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u288",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u289",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u290",
+   "tag": "div",
+   "en": "[[a1]]Hardware & Sanitary[[/a1]] [[a2]]Glass & Aluminium Shop[[/a2]] [[a3]]Crockery & Household Shop[[/a3]] [[a4]]Electrical & LED Lighting[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]ہارڈویئر اور سینیٹری[[/a1]] [[a2]]گلاس اور ایلومینیم شاپ[[/a2]] [[a3]]کراکری اور گھریلو سامان[[/a3]] [[a4]]الیکٹریکل اور LED لائٹس[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u295",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your paint shop for 7 days",
+   "ur": "اپنی پینٹ شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Make your first shades today and print your first bill, or message us and we will set it up with you. Simple paint store POS software, made for Pakistani paint shops.",
+   "ur": "آج ہی اپنے پہلے شیڈز بنائیں اور پہلا بل پرنٹ کریں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان پینٹ اسٹور POS سافٹ ویئر، پاکستانی پینٹ شاپس کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u297",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Paint Store POS Software in Pakistan | UpTrendPos",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Paint store POS software for paint shops in Pakistan: every shade in every pack size, litre, gallon and drum, A4 quotes and udhaar for painters.",
+   "ur": "پاکستان کی پینٹ شاپس کے لیے پینٹ اسٹور POS سافٹ ویئر: ہر شیڈ ہر پیک سائز میں، لیٹر، گیلن اور ڈرم، A4 کوٹیشن اور پینٹروں کا ادھار کھاتہ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "paint store POS software, paint shop software, paint shop billing software, paint dealer software",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر, پینٹ شاپ سافٹ ویئر, پینٹ شاپ بلنگ سافٹ ویئر, پینٹ ڈیلر سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Stock per shade, Quarter, gallon, drum, A4 quotes, Udhaar khata, Variant generator, Damage entries.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: ہر شیڈ کا اسٹاک، کوارٹر، گیلن، ڈرم، A4 کوٹیشن، ادھار کھاتہ، ویریئنٹ جنریٹر، خراب مال کی انٹریاں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Paint shop highlights",
+   "ur": "پینٹ شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Paint shop software variant generator: one emulsion made in four shades and three pack sizes, each with its own code, stock and price",
+   "ur": "پینٹ شاپ سافٹ ویئر کا ویریئنٹ جنریٹر: ایک ایملشن چار شیڈز اور تین پیک سائز میں، ہر ایک کا اپنا کوڈ، اسٹاک اور قیمت"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "A4 quotation for a painter and udhaar khata for painters and contractors in paint store POS software",
+   "ur": "پینٹ اسٹور POS سافٹ ویئر میں پینٹر کے لیے A4 کوٹیشن، اور پینٹروں اور ٹھیکیداروں کا ادھار کھاتہ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Paint shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "پینٹ شاپ کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How paint shop software works: make shades, receive stock, quote a painter, sell on udhaar and see profit",
+   "ur": "پینٹ شاپ سافٹ ویئر کیسے کام کرتا ہے: شیڈز بنائیں، مال وصول کریں، پینٹر کو کوٹیشن دیں، ادھار پر بیچیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
