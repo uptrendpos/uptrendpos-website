@@ -1,0 +1,1896 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Poultry, Meat & Seafood[[/s1]]",
+   "ur": "[[s1]]پولٹری، گوشت اور سی فوڈ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Poultry, meat and seafood",
+   "ur": "پولٹری، گوشت اور سی فوڈ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Meat shop POS software for kg and gram bills, [[s1]]udhaar and daily cash.[[/s1]]",
+   "ur": "گوشت کی دکان کا POS سافٹ ویئر: کلو اور گرام کے بل، [[s1]]ادھار اور روز کا کیش۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is meat shop POS software for chicken, mutton, beef and fish shops in Pakistan. Sell by the kg or by the gram, type the weight from your own scale and the bill works out the amount. Hotels and regular families buy on udhaar on a clean customer khata, every shift opens and closes its own cash drawer, and spoiled stock goes in as damage. It keeps billing when the light and the internet go off.",
+   "ur": "UpTrendPos پاکستان میں مرغی، بکرے، گائے کے گوشت اور مچھلی کی دکانوں کے لیے گوشت کی دکان کا POS سافٹ ویئر ہے۔ کلو یا گرام میں بیچیں، اپنے کانٹے سے وزن دیکھ کر لکھیں اور بل رقم خود نکال لیتا ہے۔ ہوٹل اور مستقل گھرانے صاف گاہک کھاتے پر ادھار لیتے ہیں، ہر شفٹ اپنی کیش دراز خود کھولتی اور بند کرتی ہے، اور خراب مال نقصان میں درج ہوتا ہے۔ بجلی اور انٹرنیٹ چلے جائیں تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free meat shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] گوشت کی دکان کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Kg and gram bills, udhaar and cash sessions · Demo in Urdu or English",
+   "ur": "کلو اور گرام کے بل، ادھار اور کیش سیشن · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Bill by kg or gram",
+   "ur": "کلو یا گرام میں بل"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Udhaar for hotels on record",
+   "ur": "ہوٹلوں کا ادھار ریکارڈ پر"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Cash drawer closed every shift",
+   "ur": "کیش دراز ہر شفٹ پر بند"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Kg and gram on one bill",
+   "ur": "[[s1]][[s2]][[/s1]]ایک بل پر کلو اور گرام"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Type the weight",
+   "ur": "[[s1]][[s2]][[/s1]]وزن لکھیں"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Rate per kg",
+   "ur": "[[s1]][[s2]][[/s1]]فی کلو ریٹ"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar for hotels",
+   "ur": "[[s1]][[s2]][[/s1]]ہوٹلوں کا ادھار"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Cash session per shift",
+   "ur": "[[s1]][[s2]][[/s1]]ہر شفٹ کا کیش سیشن"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Damage for spoiled stock",
+   "ur": "[[s1]][[s2]][[/s1]]خراب مال کا نقصان"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Weight and udhaar[[/a1]]",
+   "ur": "[[a1]]وزن اور ادھار[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems meat shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر گوشت کی دکان کے مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A meat shop sells by weight, all day, at a fast pace. Rates change, hotels buy on udhaar, and what is not sold today can spoil by tomorrow. A register, a calculator and a few loose slips cannot keep all of this straight. Good meat shop POS software fixes these problems first.",
+   "ur": "گوشت کی دکان میں سارا دن تیزی سے وزن کے حساب سے مال بکتا ہے۔ ریٹ بدلتے ہیں، ہوٹل ادھار لیتے ہیں، اور جو آج نہ بکے وہ کل تک خراب ہو سکتا ہے۔ رجسٹر، کیلکولیٹر اور چند کھلی پرچیاں یہ سب سیدھا نہیں رکھ سکتیں۔ گوشت کی دکان کا اچھا POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Wrong amount on the calculator",
+   "ur": "کیلکولیٹر پر غلط رقم"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A customer takes 1.25 kg of chicken and 750 grams of mince. The boy works it out on a calculator in the rush and gets it wrong.",
+   "ur": "گاہک 1.25 کلو مرغی اور 750 گرام قیمہ لیتا ہے۔ لڑکا رش میں کیلکولیٹر پر حساب لگاتا ہے اور غلطی ہو جاتی ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Type the weight from your scale. The bill multiplies weight by the rate per kg, so the amount is right every time.",
+   "ur": "اپنے کانٹے سے وزن دیکھ کر لکھیں۔ بل وزن کو فی کلو ریٹ سے ضرب دیتا ہے، اس لیے رقم ہر بار درست آتی ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Rates change every day",
+   "ur": "ریٹ روز بدلتے ہیں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Chicken rate goes up in the morning and down at night. Old rates stay on the slip and the counter charges both.",
+   "ur": "مرغی کا ریٹ صبح بڑھتا ہے اور رات کو کم ہو جاتا ہے۔ پرچی پر پرانے ریٹ رہ جاتے ہیں اور کاؤنٹر پر دونوں ریٹ لگتے رہتے ہیں۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Change the rate per kg on the item once, and every new bill uses the new rate.",
+   "ur": "آئٹم پر فی کلو ریٹ ایک بار بدلیں، اور ہر نیا بل نئے ریٹ پر بنتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Hotels and dhabas on udhaar",
+   "ur": "ہوٹل اور ڈھابے ادھار پر"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Hotels, caterers and regular families take meat on udhaar every day. The khata fills with cuttings and nobody agrees on the balance.",
+   "ur": "ہوٹل، کیٹرر اور مستقل گھرانے روز ادھار پر گوشت لیتے ہیں۔ کھاتے میں جگہ جگہ کاٹ پیٹ ہوتی ہے اور بقایا رقم پر کوئی متفق نہیں ہوتا۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Udhaar on the customer ledger with every payment, and a statement on WhatsApp in one tap.",
+   "ur": "ادھار گاہک کے کھاتے پر ہر ادائیگی کے ساتھ، اور ایک ٹیپ میں واٹس ایپ پر اسٹیٹمنٹ۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Cash short at night",
+   "ur": "رات کو کیش کم"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Two people work the counter in the day and one at night. At closing the drawer is short and nobody knows which shift it was.",
+   "ur": "دن میں دو لوگ کاؤنٹر پر ہوتے ہیں اور رات کو ایک۔ بند کرتے وقت دراز میں کیش کم نکلتا ہے اور کسی کو معلوم نہیں ہوتا کہ کمی کس شفٹ میں ہوئی۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Cash sessions: each shift opens and closes its own drawer, so the cash is checked against the bills.",
+   "ur": "کیش سیشن: ہر شفٹ اپنی دراز خود کھولتی اور بند کرتی ہے، اس لیے کیش بلوں سے ملا کر چیک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Spoiled stock never recorded",
+   "ur": "خراب مال کبھی درج نہیں ہوتا"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Meat that goes bad after load-shedding is thrown away, but the book still shows it in stock.",
+   "ur": "لوڈشیڈنگ کے بعد خراب ہونے والا گوشت پھینک دیا جاتا ہے، لیکن رجسٹر میں وہ اب بھی اسٹاک میں نظر آتا ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Record it as damage. Stock stays true and the loss shows in your accounts.",
+   "ur": "اسے نقصان میں درج کریں۔ اسٹاک درست رہتا ہے اور نقصان آپ کے حسابات میں نظر آتا ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes, the internet goes, and the queue for meat on a Sunday morning keeps growing.",
+   "ur": "بجلی جاتی ہے، انٹرنیٹ جاتا ہے، اور اتوار کی صبح گوشت لینے والوں کی قطار لمبی ہوتی جاتی ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our meat shop POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا گوشت کی دکان کا POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for meat shops",
+   "ur": "گوشت کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Kg, grams and udhaar in one meat shop POS software",
+   "ur": "کلو، گرام اور ادھار، سب گوشت کی دکان کے ایک POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps think every item is sold by the piece. A meat shop sells almost everything by weight, changes rates often and gives credit to regular buyers. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس سمجھتی ہیں کہ ہر چیز پیس کے حساب سے بکتی ہے۔ گوشت کی دکان میں تقریباً ہر چیز وزن سے بکتی ہے، ریٹ بار بار بدلتے ہیں اور مستقل گاہکوں کو ادھار دیا جاتا ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Sell by the kg or the gram, with stock in kg",
+   "ur": "کلو یا گرام میں بیچیں، اسٹاک کلو میں"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set each item with a rate per kg: whole chicken, boneless, mutton, beef, mince or fish. At the counter, type the weight shown on your own scale, like 1.25 kg or 750 grams, and the bill works out the amount. Stock goes down by the exact weight sold. Your shop starts with an empty list, so you add only what you sell. Packed items like frozen nuggets or spices can be bought by the carton and sold by the pack or piece on the same bill. The Daily Weight Book shows one screen per day with the kg you bought, sold, have left and lost, and the profit of the day. Stock in, sell and close the day from the same place. If your scale prints barcode labels, scan the label and the weight and price go on the bill.",
+   "ur": "ہر آئٹم پر فی کلو ریٹ سیٹ کریں: ثابت مرغی، بون لیس، بکرے کا گوشت، گائے کا گوشت، قیمہ یا مچھلی۔ کاؤنٹر پر اپنے کانٹے پر نظر آنے والا وزن لکھیں، جیسے 1.25 کلو یا 750 گرام، اور بل رقم خود نکال لیتا ہے۔ اسٹاک اتنا ہی کم ہوتا ہے جتنا وزن بکا۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے، اس لیے آپ صرف وہی شامل کرتے ہیں جو آپ بیچتے ہیں۔ فروزن نگٹس یا مصالحے جیسی پیک چیزیں کارٹن میں خرید کر اسی بل پر پیک یا پیس میں بیچی جا سکتی ہیں۔ روزانہ وزن کھاتہ ہر دن کی ایک اسکرین دکھاتا ہے: کتنے کلو خریدے، کتنے بیچے، کتنے باقی ہیں اور کتنے ضائع ہوئے، ساتھ میں دن کا منافع۔ مال لینا، بیچنا اور دن بند کرنا سب ایک ہی جگہ سے کریں۔ اگر آپ کا کانٹا بارکوڈ لیبل پرنٹ کرتا ہے تو لیبل اسکین کریں، وزن اور قیمت بل پر آ جاتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Kg and gram on one bill",
+   "ur": "ایک بل پر کلو اور گرام"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Rate per kg on each item",
+   "ur": "ہر آئٹم پر فی کلو ریٹ"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Stock down by the exact weight",
+   "ur": "جتنا وزن بکا، اتنا ہی اسٹاک کم"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Carton, pack and piece for packed items",
+   "ur": "پیک چیزوں کے لیے کارٹن، پیک اور پیس"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Daily Weight Book for every day",
+   "ur": "ہر دن کا روزانہ وزن کھاتہ"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "Udhaar for hotels, and a cash drawer for every shift",
+   "ur": "ہوٹلوں کا ادھار، اور ہر شفٹ کی اپنی کیش دراز"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Hotels, caterers and regular families often pay later. The unpaid part goes on the customer ledger as udhaar, and every later payment sits on the same ledger. Send a statement as PDF or on WhatsApp in one tap. Each shift opens a cash session with the opening cash and closes it at the end, so the owner sees what each shift sold and collected. Spoiled or cut-waste stock is entered as damage, so the stock and the loss are both on record.",
+   "ur": "ہوٹل، کیٹرر اور مستقل گھرانے اکثر بعد میں ادائیگی کرتے ہیں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے، اور بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے۔ ایک ٹیپ میں اسٹیٹمنٹ PDF میں یا واٹس ایپ پر بھیجیں۔ ہر شفٹ ابتدائی کیش کے ساتھ کیش سیشن کھولتی ہے اور آخر میں اسے بند کرتی ہے، اس لیے مالک دیکھ سکتا ہے کہ ہر شفٹ نے کتنا بیچا اور کتنا وصول کیا۔ خراب مال یا کٹائی کا ضائع حصہ نقصان میں درج ہوتا ہے، اس لیے اسٹاک اور نقصان دونوں ریکارڈ پر رہتے ہیں۔"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ادھار"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Cash session per shift",
+   "ur": "ہر شفٹ کا کیش سیشن"
+  },
+  {
+   "id": "u70",
+   "tag": "li",
+   "en": "Damage entries for spoiled stock",
+   "ur": "خراب مال کے لیے نقصان کی انٹریز"
+  },
+  {
+   "id": "u71",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u72",
+   "tag": "h2",
+   "en": "What you can do with our meat shop POS software",
+   "ur": "ہمارے گوشت کی دکان کے POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u73",
+   "tag": "p",
+   "en": "UpTrendPos is complete meat shop POS software for Pakistani poultry, meat and seafood shops. Billing, weight, stock, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں پولٹری، گوشت اور سی فوڈ کی دکانوں کے لیے مکمل POS سافٹ ویئر ہے۔ بلنگ، وزن، اسٹاک، ادھار اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u74",
+   "tag": "h3",
+   "en": "Bill by weight",
+   "ur": "وزن سے بل بنائیں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Type kg or grams",
+   "ur": "کلو یا گرام لکھیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Rate per kg",
+   "ur": "فی کلو ریٹ"
+  },
+  {
+   "id": "u77",
+   "tag": "li",
+   "en": "Print or WhatsApp",
+   "ur": "پرنٹ یا واٹس ایپ"
+  },
+  {
+   "id": "u78",
+   "tag": "h3",
+   "en": "Track every cut",
+   "ur": "ہر کٹ کا حساب رکھیں"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Whole, boneless, mince",
+   "ur": "ثابت، بون لیس، قیمہ"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u81",
+   "tag": "li",
+   "en": "Own stock and rate",
+   "ur": "اپنا اسٹاک اور ریٹ"
+  },
+  {
+   "id": "u82",
+   "tag": "h3",
+   "en": "Sell packed items",
+   "ur": "پیک چیزیں بیچیں"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Frozen packs by the piece",
+   "ur": "فروزن پیک پیس کے حساب سے"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Cartons in stock",
+   "ur": "اسٹاک میں کارٹن"
+  },
+  {
+   "id": "u85",
+   "tag": "li",
+   "en": "Batch and expiry on purchase",
+   "ur": "خریداری پر بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u86",
+   "tag": "h3",
+   "en": "Run the khata",
+   "ur": "کھاتہ چلائیں"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Udhaar for hotels",
+   "ur": "ہوٹلوں کا ادھار"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Payments in parts",
+   "ur": "حصوں میں ادائیگی"
+  },
+  {
+   "id": "u89",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u90",
+   "tag": "h3",
+   "en": "Close every shift",
+   "ur": "ہر شفٹ بند کریں"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Opening cash",
+   "ur": "ابتدائی کیش"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Closing count",
+   "ur": "بند کرتے وقت گنتی"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Cashier records",
+   "ur": "کیشیئر کا ریکارڈ"
+  },
+  {
+   "id": "u94",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Damage on record",
+   "ur": "نقصان ریکارڈ پر"
+  },
+  {
+   "id": "u97",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u98",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u99",
+   "tag": "h2",
+   "en": "Meat shop POS software features, in full detail",
+   "ur": "گوشت کی دکان کے POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u100",
+   "tag": "p",
+   "en": "Here is everything a poultry, meat or seafood shop gets in UpTrendPos. Choose Poultry, Meat and Seafood when you sign up and these tools open ready for you.",
+   "ur": "پولٹری، گوشت یا سی فوڈ کی دکان کو UpTrendPos میں جو کچھ ملتا ہے، وہ سب یہاں ہے۔ سائن اپ کرتے وقت ”پولٹری، گوشت اور سی فوڈ“ چنیں اور یہ ٹولز آپ کے لیے تیار کھلتے ہیں۔"
+  },
+  {
+   "id": "u101",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Search by name or scan a barcode on packed items",
+   "ur": "نام سے تلاش کریں یا پیک چیزوں کا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Type the weight from your scale in kg or grams",
+   "ur": "اپنے کانٹے سے وزن دیکھ کر کلو یا گرام میں لکھیں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Weighing-scale barcodes: scan the label from your scale and the weight and price go on the bill",
+   "ur": "کانٹے کے بارکوڈ: اپنے کانٹے کا لیبل اسکین کریں، وزن اور قیمت بل پر آ جاتے ہیں"
+  },
+  {
+   "id": "u109",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر وہی انوائس نمبر رہتا ہے"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "A4 quotation for hotels, caterers and wedding orders",
+   "ur": "ہوٹلوں، کیٹررز اور شادی کے آرڈرز کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u116",
+   "tag": "h3",
+   "en": "Items and stock",
+   "ur": "آئٹمز اور اسٹاک"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Units: kg, gram, carton, pack and piece on one bill",
+   "ur": "یونٹ: ایک بل پر کلو، گرام، کارٹن، پیک اور پیس"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Variant generator: cut x type, like boneless x skinless",
+   "ur": "ویریئنٹ جنریٹر: کٹ x قسم، جیسے بون لیس x بغیر کھال"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Categories for chicken, mutton, beef and fish",
+   "ur": "مرغی، بکرے، گائے کے گوشت اور مچھلی کی کیٹیگریز"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Batch number and expiry date for frozen packs",
+   "ur": "فروزن پیک کے لیے بیچ نمبر اور ایکسپائری تاریخ"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Stock audit, damage and adjustment entries",
+   "ur": "اسٹاک آڈٹ، نقصان اور ایڈجسٹمنٹ کی انٹریز"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Daily Weight Book: kg bought, sold, left and lost, with the profit of the day",
+   "ur": "روزانہ وزن کھاتہ: خریدے، بیچے، باقی اور ضائع کلو، ساتھ میں دن کا منافع"
+  },
+  {
+   "id": "u124",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Udhaar and payments on the customer ledger",
+   "ur": "ادھار اور ادائیگیاں گاہک کے کھاتے پر"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Customer installments (qist) [[e1]]Pro+[[/e1]]",
+   "ur": "گاہکوں کی قسطیں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Special rates for hotels and caterers [[e1]]Coming soon[[/e1]]",
+   "ur": "ہوٹلوں اور کیٹررز کے لیے خاص ریٹ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Delivery scheduling [[e1]]Coming soon[[/e1]]",
+   "ur": "ڈیلیوری کا شیڈول [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u131",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Expenses like ice, bags and rent in your accounts",
+   "ur": "برف، تھیلوں اور کرائے جیسے اخراجات آپ کے حسابات میں"
+  },
+  {
+   "id": "u138",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Barcode labels for packed items [[e1]]Pro+[[/e1]]",
+   "ur": "پیک چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Staff commission rules and report",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our meat shop POS software. [[a3]]See what each plan includes[[/a3]] or [[a4]]see all features[[/a4]].",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والی چیزیں ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے گوشت کی دکان کے POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]] یا [[a4]]تمام فیچرز دیکھیں[[/a4]]۔"
+  },
+  {
+   "id": "u147",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u148",
+   "tag": "h2",
+   "en": "Meat shop POS hardware you need",
+   "ur": "گوشت کی دکان کے POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "You do not need costly machines. Our meat shop POS software works with common devices you can buy in any computer market in Pakistan, next to the scale you already use.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا گوشت کی دکان کا POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں، اور کانٹا وہی رہتا ہے جو آپ پہلے سے استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "For the counter, A4 invoices and quotes for hotels and caterers.",
+   "ur": "کاؤنٹر، A4 انوائس اور ہوٹلوں اور کیٹررز کی کوٹیشن کے لیے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and udhaar from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ادھار دیکھ سکے۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "Your own weighing scale",
+   "ur": "آپ کا اپنا کانٹا"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Weigh as you do today, then type the weight into the bill. No cable needed.",
+   "ur": "جیسے آج تولتے ہیں ویسے ہی تولیں، پھر وزن بل میں لکھ دیں۔ کسی کیبل کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "A thermal printer by USB for fast bills. No ink needed.",
+   "ur": "تیز بلوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u158",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Scans packed and frozen items for a fast bill.",
+   "ur": "تیز بل کے لیے پیک اور فروزن چیزیں اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u163",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u164",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u165",
+   "tag": "p",
+   "en": "Our meat shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا گوشت کی دکان کا POS سافٹ ویئر صرف فون پر، چھوٹے پرنٹر والے فون پر، یا کاؤنٹر کے مکمل کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u166",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u167",
+   "tag": "p",
+   "en": "For a small chicken shop",
+   "ur": "مرغی کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u171",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u172",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Paper bill with weight and rate",
+   "ur": "وزن اور ریٹ کے ساتھ کاغذ کا بل"
+  },
+  {
+   "id": "u177",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "p",
+   "en": "For a busy meat shop with staff",
+   "ur": "عملے والی مصروف گوشت کی دکان کے لیے"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "80mm printer and A4 printer",
+   "ur": "80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u182",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u183",
+   "tag": "h2",
+   "en": "How meat shop POS software works, from stock to profit",
+   "ur": "گوشت کی دکان کا POS سافٹ ویئر کیسے کام کرتا ہے، اسٹاک سے منافع تک"
+  },
+  {
+   "id": "u184",
+   "tag": "p",
+   "en": "This is the full day of a meat shop in UpTrendPos meat shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "UpTrendPos میں گوشت کی دکان کا پورا دن یہ ہے۔ اس POS سافٹ ویئر میں ہر قدم اگلے قدم کو آگے بڑھاتا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بقایا اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Open the shift[[/s1]][[s2]]Start a cash session with the opening cash in the drawer.[[/s2]]",
+   "ur": "[[s1]]شفٹ کھولیں[[/s1]][[s2]]دراز میں موجود ابتدائی کیش کے ساتھ کیش سیشن شروع کریں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier in kg. Stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے کی گئی خریداری کلو میں درج کریں۔ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "[[s1]]Bill by weight[[/s1]][[s2]]Type the weight from your scale. The bill uses the rate per kg. Print or send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]وزن سے بل بنائیں[[/s1]][[s2]]اپنے کانٹے سے وزن دیکھ کر لکھیں۔ بل فی کلو ریٹ لگاتا ہے۔ پرنٹ کریں یا واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "[[s1]]Udhaar and damage[[/s1]][[s2]]The unpaid part goes on the customer ledger. Spoiled stock goes in as damage.[[/s2]]",
+   "ur": "[[s1]]ادھار اور نقصان[[/s1]][[s2]]بقایا رقم گاہک کے کھاتے میں جاتی ہے۔ خراب مال نقصان میں درج ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "li",
+   "en": "[[s1]]Close the day[[/s1]][[s2]]Close the cash session and check the day report: sales, cash, udhaar and profit.[[/s2]]",
+   "ur": "[[s1]]دن بند کریں[[/s1]][[s2]]کیش سیشن بند کریں اور دن کی رپورٹ دیکھیں: فروخت، کیش، ادھار اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u191",
+   "tag": "h2",
+   "en": "Keep your meat shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی گوشت کی دکان کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "The Sunday and Eid rush does not wait for the internet. Our meat shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "اتوار اور عید کا رش انٹرنیٹ کا انتظار نہیں کرتا۔ ہمارا گوشت کی دکان کا POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u193",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u195",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسط) کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک ہی بقایا نظر آئے۔"
+  },
+  {
+   "id": "u197",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u198",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your meat shop",
+   "ur": "آپ کی گوشت کی دکان کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u199",
+   "tag": "p",
+   "en": "Meat sales are fast, by weight and often on credit. This is what shop owners get from meat shop POS software made for the way they sell.",
+   "ur": "گوشت تیزی سے، وزن کے حساب سے اور اکثر ادھار پر بکتا ہے۔ جو POS سافٹ ویئر گوشت کی دکان کے بیچنے کے طریقے کے مطابق بنا ہو، اس سے دکانداروں کو یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Right amount every time[[/s1]][[s2]]Weight x rate per kg, worked out by the bill, not by hand.[[/s2]]",
+   "ur": "[[s1]]ہر بار درست رقم[[/s1]][[s2]]وزن x فی کلو ریٹ، حساب بل کرتا ہے، ہاتھ سے نہیں کرنا پڑتا۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Stock you can trust[[/s1]][[s2]]Stock goes down by the exact kg and grams sold.[[/s2]]",
+   "ur": "[[s1]]بھروسے والا اسٹاک[[/s1]][[s2]]جتنے کلو اور گرام بکیں، اسٹاک اتنا ہی کم ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]No udhaar disputes[[/s1]][[s2]]Every hotel and family payment is on the customer ledger.[[/s2]]",
+   "ur": "[[s1]]ادھار پر کوئی جھگڑا نہیں[[/s1]][[s2]]ہر ہوٹل اور گھرانے کی ادائیگی گاہک کے کھاتے پر ہوتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Cash checked per shift[[/s1]][[s2]]Cash sessions show what each shift sold and collected.[[/s2]]",
+   "ur": "[[s1]]ہر شفٹ کا کیش چیک[[/s1]][[s2]]کیش سیشن دکھاتے ہیں کہ ہر شفٹ نے کتنا بیچا اور کتنا وصول کیا۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Losses on record[[/s1]][[s2]]Damage entries in the meat shop POS software show spoiled stock and its cost.[[/s2]]",
+   "ur": "[[s1]]نقصان ریکارڈ پر[[/s1]][[s2]]گوشت کی دکان کے POS سافٹ ویئر میں نقصان کی انٹریز خراب مال اور اس کی لاگت دکھاتی ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u207",
+   "tag": "h2",
+   "en": "Reports a meat shop owner checks every day",
+   "ur": "وہ رپورٹس جو گوشت کی دکان کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u208",
+   "tag": "p",
+   "en": "Our meat shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا گوشت کی دکان کا POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Kg sold, sales, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]بکے ہوئے کلو، فروخت، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each hotel, caterer and family still owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر ہوٹل، کیٹرر اور گھرانے نے ابھی کتنا دینا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "[[s1]]Stock and damage[[/s1]][[s2]]Stock left in kg, and what was spoiled or cut as waste this week.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور نقصان[[/s1]][[s2]]کلو میں بچا ہوا اسٹاک، اور اس ہفتے کتنا مال خراب ہوا یا کٹائی میں ضائع ہوا۔[[/s2]]"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "[[s1]]Cash sessions[[/s1]][[s2]]Opening cash, sales and closing count for every shift and cashier.[[/s2]]",
+   "ur": "[[s1]]کیش سیشن[[/s1]][[s2]]ہر شفٹ اور کیشیئر کا ابتدائی کیش، فروخت اور بند کرتے وقت کی گنتی۔[[/s2]]"
+  },
+  {
+   "id": "u213",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Expenses",
+   "ur": "اخراجات"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u224",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u225",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u226",
+   "tag": "p",
+   "en": "Cash all day and credit to hotels need tight control. Big meat shops may also need FBR invoices. Our meat shop POS software handles both.",
+   "ur": "سارا دن کے کیش اور ہوٹلوں کے ادھار پر سخت کنٹرول چاہیے۔ گوشت کی بڑی دکانوں کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا گوشت کی دکان کا POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u227",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Stock audits recorded",
+   "ur": "اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u233",
+   "tag": "h3",
+   "en": "FBR-ready bills for big shops",
+   "ur": "بڑی دکانوں کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u237",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u238",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u240",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u241",
+   "tag": "h2",
+   "en": "Meat shop POS software for every kind of meat business",
+   "ur": "گوشت کے ہر طرح کے کاروبار کے لیے POS سافٹ ویئر"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "From a small chicken shop in the mohalla to a busy meat and seafood shop in the main bazaar, UpTrendPos meat shop POS software fits the way you sell.",
+   "ur": "محلے میں مرغی کی چھوٹی دکان سے لے کر مین بازار میں گوشت اور سی فوڈ کی مصروف دکان تک، UpTrendPos کا گوشت کی دکان کا POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Chicken and poultry shop",
+   "ur": "مرغی اور پولٹری کی دکان"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Live-rate items by kg and grams, with fast bills in the rush.",
+   "ur": "روز کے ریٹ والے آئٹمز کلو اور گرام میں، اور رش میں تیز بل۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Mutton and beef shop",
+   "ur": "بکرے اور گائے کے گوشت کی دکان"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Cuts like boneless and mince, each with its own rate per kg.",
+   "ur": "بون لیس اور قیمے جیسے کٹ، ہر ایک کا اپنا فی کلو ریٹ۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Fish and seafood shop",
+   "ur": "مچھلی اور سی فوڈ کی دکان"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Fresh fish by weight and frozen packs by the piece.",
+   "ur": "تازہ مچھلی وزن سے اور فروزن پیک پیس کے حساب سے۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Supplier to hotels",
+   "ur": "ہوٹلوں کو سپلائی کرنے والے"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Hotels, dhabas and caterers on udhaar, each with a clean ledger.",
+   "ur": "ہوٹل، ڈھابے اور کیٹرر ادھار پر، ہر ایک کا اپنا صاف کھاتہ۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Frozen meat store",
+   "ur": "فروزن گوشت کا اسٹور"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Cartons and packs with batch number and expiry date on purchase.",
+   "ur": "کارٹن اور پیک، خریداری پر بیچ نمبر اور ایکسپائری تاریخ کے ساتھ۔"
+  },
+  {
+   "id": "u253",
+   "tag": "h3",
+   "en": "Meat shop chain",
+   "ur": "گوشت کی دکانوں کی چین"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u255",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u256",
+   "tag": "h2",
+   "en": "Which plan fits your meat shop?",
+   "ur": "آپ کی گوشت کی دکان کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Every plan includes kg and gram billing, udhaar, cash sessions, damage entries and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں کلو اور گرام کی بلنگ، ادھار، کیش سیشن، نقصان کی انٹریز اور آف لائن بلنگ شامل ہیں۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "One meat shop",
+   "ur": "گوشت کی ایک دکان"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, stock, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، اسٹاک، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A busy meat shop",
+   "ur": "مصروف گوشت کی دکان"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u265",
+   "tag": "h3",
+   "en": "A meat shop chain",
+   "ur": "گوشت کی دکانوں کی چین"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u268",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u269",
+   "tag": "h2",
+   "en": "Meat shop POS software questions",
+   "ur": "گوشت کی دکان کے POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Which is the best meat shop POS software in Pakistan?",
+   "ur": "پاکستان میں گوشت کی دکان کا بہترین POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "The best meat shop POS software is the one built for the way a meat shop sells. Check five things: bills by kg and grams, a rate per kg you can change, udhaar for hotels, cash sessions per shift, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "گوشت کی دکان کا بہترین POS سافٹ ویئر وہ ہے جو گوشت کی دکان کے بیچنے کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: کلو اور گرام میں بل، فی کلو ریٹ جو آپ بدل سکیں، ہوٹلوں کا ادھار، ہر شفٹ کا کیش سیشن، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Can I sell by kg and by grams?",
+   "ur": "کیا میں کلو اور گرام میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. Set each item with a rate per kg. At the counter type 1.25 kg or 750 grams and the bill works out the amount. Stock goes down by the exact weight.",
+   "ur": "جی ہاں۔ ہر آئٹم پر فی کلو ریٹ سیٹ کریں۔ کاؤنٹر پر 1.25 کلو یا 750 گرام لکھیں اور بل رقم خود نکال لیتا ہے۔ اسٹاک اتنا ہی کم ہوتا ہے جتنا وزن بکا۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Does it connect to my weighing scale by cable?",
+   "ur": "کیا یہ کیبل سے میرے کانٹے کے ساتھ جڑتا ہے؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "No. You weigh on your own scale as you do today and type the weight into the bill. It takes a second and works with any scale.",
+   "ur": "نہیں۔ آپ آج کی طرح اپنے کانٹے پر تولتے ہیں اور وزن بل میں لکھ دیتے ہیں۔ اس میں ایک سیکنڈ لگتا ہے اور یہ ہر کانٹے کے ساتھ چلتا ہے۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Can I change the chicken rate every day?",
+   "ur": "کیا میں مرغی کا ریٹ روز بدل سکتا ہوں؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Yes. Change the rate per kg on the item and every new bill uses it. Old bills keep the rate they were made with.",
+   "ur": "جی ہاں۔ آئٹم پر فی کلو ریٹ بدلیں اور ہر نیا بل اسی ریٹ پر بنتا ہے۔ پرانے بلوں پر وہی ریٹ رہتا ہے جس پر وہ بنے تھے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can hotels and caterers buy on udhaar?",
+   "ur": "کیا ہوٹل اور کیٹرر ادھار پر خرید سکتے ہیں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp.",
+   "ur": "جی ہاں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے۔ بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے، اور آپ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Can I check the cash of each shift?",
+   "ur": "کیا میں ہر شفٹ کا کیش چیک کر سکتا ہوں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. Each shift opens a cash session with the opening cash and closes it with the count. The owner sees sales and cash for every shift and cashier.",
+   "ur": "جی ہاں۔ ہر شفٹ ابتدائی کیش کے ساتھ کیش سیشن کھولتی ہے اور گنتی کر کے اسے بند کرتی ہے۔ مالک ہر شفٹ اور ہر کیشیئر کی فروخت اور کیش دیکھتا ہے۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Is there a daily weight book for chicken?",
+   "ur": "کیا مرغی کے لیے روزانہ وزن کھاتہ ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Yes. The Daily Weight Book shows one screen per day with the kg you bought, sold, have left and lost, and the profit of the day. You stock in, sell and close the day from the same place. It works for every item you sell by weight, like chicken, mutton, beef and fish.",
+   "ur": "جی ہاں۔ روزانہ وزن کھاتہ ہر دن کی ایک اسکرین دکھاتا ہے: کتنے کلو خریدے، کتنے بیچے، کتنے باقی ہیں اور کتنے ضائع ہوئے، ساتھ میں دن کا منافع۔ آپ مال لینا، بیچنا اور دن بند کرنا ایک ہی جگہ سے کرتے ہیں۔ یہ وزن سے بکنے والے ہر آئٹم کے لیے چلتا ہے، جیسے مرغی، بکرے کا گوشت، گائے کا گوشت اور مچھلی۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "How do I record meat that spoiled?",
+   "ur": "خراب ہونے والا گوشت کیسے درج کروں؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Enter it as damage with the weight. Stock goes down and the loss shows in your accounts, so your stock count stays true.",
+   "ur": "اسے وزن کے ساتھ نقصان میں درج کریں۔ اسٹاک کم ہو جاتا ہے اور نقصان آپ کے حسابات میں نظر آتا ہے، اس لیے آپ کے اسٹاک کی گنتی درست رہتی ہے۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Do you have a ready list of meat items?",
+   "ur": "کیا آپ کے پاس گوشت کے آئٹمز کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "No. Your shop starts with an empty list and you add only what you sell, like whole chicken, boneless, mutton, beef, mince and fish. You can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "نہیں۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے اور آپ صرف وہی شامل کرتے ہیں جو آپ بیچتے ہیں، جیسے ثابت مرغی، بون لیس، بکرے کا گوشت، گائے کا گوشت، قیمہ اور مچھلی۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے مکمل کیٹلاگ سے بھی نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u288",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u290",
+   "tag": "summary",
+   "en": "How much does meat shop POS software cost?",
+   "ur": "گوشت کی دکان کے POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one meat shop, Pro suits a busy shop, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic گوشت کی ایک دکان کے لیے، Pro مصروف دکان کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u292",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u294",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u295",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u296",
+   "tag": "div",
+   "en": "[[a1]]Grocery & Kiryana Store[[/a1]] [[a2]]Crockery & Household Shop[[/a2]] [[a3]]Agri Inputs[[/a3]] [[a4]]Veterinary Store[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کریانہ اسٹور اور مارٹ[[/a1]] [[a2]]کراکری اور گھریلو سامان[[/a2]] [[a3]]بیج، کھاد اور زرعی ادویات[[/a3]] [[a4]]ویٹرنری میڈیکل اسٹور[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u298",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u299",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u300",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u301",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your meat shop for 7 days",
+   "ur": "اپنی گوشت کی دکان میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u302",
+   "tag": "p",
+   "en": "Add your first items today and make your first bill by weight, or message us and we will set it up with you. Simple meat shop POS software, made for Pakistani poultry, meat and seafood shops.",
+   "ur": "آج ہی اپنے پہلے آئٹمز شامل کریں اور وزن سے پہلا بل بنائیں، یا ہمیں پیغام بھیجیں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ گوشت کی دکان کا سادہ POS سافٹ ویئر، پاکستان کی پولٹری، گوشت اور سی فوڈ کی دکانوں کے لیے بنا۔"
+  },
+  {
+   "id": "u303",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u304",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Meat Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "گوشت کی دکان کا POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Meat shop POS software for chicken, mutton, beef and fish shops in Pakistan: bills by kg and grams, rate per kg, udhaar for hotels and cash sessions.",
+   "ur": "پاکستان میں مرغی، بکرے، گائے کے گوشت اور مچھلی کی دکانوں کے لیے گوشت کی دکان کا POS سافٹ ویئر: کلو اور گرام میں بل، فی کلو ریٹ، ہوٹلوں کا ادھار اور کیش سیشن۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "meat shop POS software, chicken shop software, meat shop billing software, poultry shop POS Pakistan",
+   "ur": "گوشت کی دکان کا POS سافٹ ویئر, مرغی کی دکان کا سافٹ ویئر, گوشت کی دکان بلنگ سافٹ ویئر, پولٹری شاپ POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Weight x rate per kg, Rate per kg on the item, Udhaar on the ledger, Cash session per shift, Damage entries, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: وزن x فی کلو ریٹ، آئٹم پر فی کلو ریٹ، کھاتے پر ادھار، ہر شفٹ کا کیش سیشن، نقصان کی انٹریز، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Meat shop highlights",
+   "ur": "گوشت کی دکان کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Meat shop software item list with chicken, mutton, beef and fish bought by kg and sold by kg or gram, each with its own stock and rate",
+   "ur": "گوشت کی دکان کے سافٹ ویئر میں آئٹمز کی فہرست: مرغی، بکرے، گائے کا گوشت اور مچھلی، کلو میں خریدے اور کلو یا گرام میں بیچے، ہر ایک کا اپنا اسٹاک اور ریٹ"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Hotel udhaar ledger and a shift cash session closing in meat shop POS software",
+   "ur": "گوشت کی دکان کے POS سافٹ ویئر میں ہوٹل کا ادھار کھاتہ اور شفٹ کا کیش سیشن بند ہوتے ہوئے"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Meat shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "گوشت کی دکان کے POS آلات: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How meat shop software works: open the cash session, receive stock by kg, bill by weight, put udhaar on the ledger and close the day",
+   "ur": "گوشت کی دکان کا سافٹ ویئر کیسے کام کرتا ہے: کیش سیشن کھولیں، کلو میں مال وصول کریں، وزن سے بل بنائیں، ادھار کھاتے پر ڈالیں اور دن بند کریں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
