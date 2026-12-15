@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.10
+Version: 1.9.11
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.11 (16 Dec 2026) =
+* Letterhead invoice preview block (.utp-lh): jewellery page section under the hero with the colour A4 letterhead bill, YouTube video link and 6 bill points (EN + UR right-to-left).
+
 = 1.9.10 (14 Dec 2026) =
 * Urdu numbered steps (.utp-rep): text padding moves to the right with the number badge, so the badge no longer sits on the first words of each step (8 Urdu industry pages).
 
