@@ -1,0 +1,2040 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Auto Spare Parts[[/s1]]",
+   "ur": "[[s1]]آٹو اسپیئر پارٹس[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Auto spare parts shop",
+   "ur": "آٹو اسپیئر پارٹس کی دکان"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Auto parts POS software that finds [[s1]]every part by name or code.[[/s1]]",
+   "ur": "آٹو پارٹس POS سافٹ ویئر جو ڈھونڈے [[s1]]ہر پارٹ نام یا کوڈ سے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is auto parts POS software for car and bike spare parts shops in Pakistan. Find any part fast by name, part code or barcode, start with 1,100+ auto parts ready to add from the catalog, keep supplier bills and balances in one place, give udhaar to mechanics in a khata and see what to reorder before a fast part runs out. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں گاڑی اور موٹر سائیکل کے اسپیئر پارٹس کی دکانوں کے لیے آٹو پارٹس POS سافٹ ویئر ہے۔ کوئی بھی پارٹ نام، پارٹ کوڈ یا بارکوڈ سے جلدی ڈھونڈیں، کیٹلاگ میں شامل کرنے کے لیے تیار 1,100+ آٹو پارٹس سے شروع کریں، سپلائرز کے بل اور بقایا ایک جگہ رکھیں، مکینکوں کو ادھار کھاتے میں دیں اور تیزی سے بکنے والا پارٹ ختم ہونے سے پہلے دیکھیں کہ کیا دوبارہ منگوانا ہے۔ انٹرنیٹ بند ہو جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free auto parts shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] آٹو پارٹس شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Search by name, code or barcode · Demo in Urdu or English",
+   "ur": "نام، کوڈ یا بارکوڈ سے تلاش · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Find parts by name or code",
+   "ur": "نام یا کوڈ سے پارٹ ڈھونڈیں"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Udhaar for mechanics",
+   "ur": "مکینکوں کا ادھار"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Search by name or part code",
+   "ur": "[[s1]][[s2]][[/s1]]نام یا پارٹ کوڈ سے تلاش"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Scan the barcode",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Box to piece",
+   "ur": "[[s1]][[s2]][[/s1]]ڈبے سے پیس تک"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Loose oil by the litre",
+   "ur": "[[s1]][[s2]][[/s1]]کھلا آئل لیٹر میں"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar for mechanics",
+   "ur": "[[s1]][[s2]][[/s1]]مکینکوں کا ادھار"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Supplier ledger",
+   "ur": "[[s1]][[s2]][[/s1]]سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Demand list",
+   "ur": "[[s1]][[s2]][[/s1]]ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Search and ledgers[[/a1]]",
+   "ur": "[[a1]]تلاش اور کھاتے[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Catalog[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u27",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "h2",
+   "en": "Common problems auto parts shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر آٹو پارٹس شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u29",
+   "tag": "p",
+   "en": "An auto spare parts shop has thousands of small parts with codes, many suppliers and a lot of credit to mechanics. A register and memory cannot keep up. Good auto parts POS software fixes these problems first.",
+   "ur": "آٹو اسپیئر پارٹس کی دکان میں کوڈ والے ہزاروں چھوٹے پارٹس، بہت سے سپلائر اور مکینکوں کا بہت سا ادھار ہوتا ہے۔ رجسٹر اور یادداشت یہ سب نہیں سنبھال سکتے۔ اچھا آٹو پارٹس POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u30",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u31",
+   "tag": "h3",
+   "en": "Mechanic waits while you search",
+   "ur": "آپ ڈھونڈتے ہیں، مکینک انتظار کرتا ہے"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "A mechanic reads out a part code on the phone. You check shelves, boxes and old bills to find the price.",
+   "ur": "مکینک فون پر پارٹ کوڈ پڑھ کر بتاتا ہے۔ آپ قیمت معلوم کرنے کے لیے شیلف، ڈبے اور پرانے بل دیکھتے رہتے ہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "p",
+   "en": "Type the name or code, or scan the barcode, and see the part with its price and stock in seconds.",
+   "ur": "نام یا کوڈ لکھیں، یا بارکوڈ اسکین کریں، اور پارٹ کو اس کی قیمت اور اسٹاک کے ساتھ چند سیکنڈ میں دیکھیں۔"
+  },
+  {
+   "id": "u34",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u35",
+   "tag": "h3",
+   "en": "Fast parts run out",
+   "ur": "تیزی سے بکنے والے پارٹس ختم"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Spark plugs, filters and clutch plates sell every day. You notice they are finished only when a customer asks.",
+   "ur": "اسپارک پلگ، فلٹر اور کلچ پلیٹیں روز بکتی ہیں۔ ان کے ختم ہونے کا پتا تب چلتا ہے جب گاہک مانگتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "Low stock alerts and a demand list show what to reorder before it runs out.",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ بتاتے ہیں کہ مال ختم ہونے سے پہلے کیا دوبارہ منگوانا ہے۔"
+  },
+  {
+   "id": "u38",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u39",
+   "tag": "h3",
+   "en": "Supplier bills in a file",
+   "ur": "سپلائرز کے بل فائل میں"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "You buy from many suppliers on credit. Nobody knows which bill is paid and how much is still due.",
+   "ur": "آپ کئی سپلائرز سے ادھار پر مال لیتے ہیں۔ کسی کو معلوم نہیں ہوتا کہ کون سا بل ادا ہو چکا ہے اور کتنی رقم ابھی باقی ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "Purchase order, GRN and purchase invoice with a ledger and balance for every supplier.",
+   "ur": "پرچیز آرڈر، جی آر این اور پرچیز انوائس، اور ہر سپلائر کا اپنا کھاتہ اور بقایا۔"
+  },
+  {
+   "id": "u42",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u43",
+   "tag": "h3",
+   "en": "Mechanics' udhaar in a diary",
+   "ur": "مکینکوں کا ادھار ڈائری میں"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Regular mechanics take parts on credit all month. At the end, nobody agrees on the balance.",
+   "ur": "مستقل مکینک پورا مہینہ ادھار پر پارٹس لیتے ہیں۔ آخر میں بقایا رقم پر کوئی متفق نہیں ہوتا۔"
+  },
+  {
+   "id": "u45",
+   "tag": "p",
+   "en": "Udhaar khata for every mechanic and workshop, with a statement on WhatsApp.",
+   "ur": "ہر مکینک اور ورکشاپ کا ادھار کھاتہ، اور اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u46",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u47",
+   "tag": "h3",
+   "en": "Boxes and drums sold loose",
+   "ur": "ڈبے اور ڈرم کا مال کھلا بکتا ہے"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Plugs come in a box of 10, oil comes in a drum, but they sell one piece or one litre at a time.",
+   "ur": "ڈبے میں پلگ ہوتے ہیں 10, اور آئل ڈرم میں آتا ہے، لیکن دونوں ایک ایک پیس یا ایک ایک لیٹر کر کے بکتے ہیں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Set the box or drum size once. Sell by the piece or litre and stock stays right.",
+   "ur": "ڈبے یا ڈرم کا سائز ایک بار سیٹ کریں۔ پیس یا لیٹر میں بیچیں، اسٹاک درست رہتا ہے۔"
+  },
+  {
+   "id": "u50",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u51",
+   "tag": "h3",
+   "en": "Returns and wrong parts",
+   "ur": "واپسی اور غلط پارٹس"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "A part comes back because it was the wrong one, or a faulty part goes back to the supplier. Stock and accounts never match.",
+   "ur": "کوئی پارٹ غلط نکلنے پر واپس آتا ہے، یا خراب پارٹ سپلائر کو واپس جاتا ہے۔ اسٹاک اور حسابات کبھی نہیں ملتے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "Returns keep the same invoice number, and returns to the supplier update stock and the ledger.",
+   "ur": "واپسی پر وہی انوائس نمبر رہتا ہے، اور سپلائر کو واپسی سے اسٹاک اور کھاتہ دونوں اپڈیٹ ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u54",
+   "tag": "span",
+   "en": "Made for auto spare parts shops",
+   "ur": "آٹو اسپیئر پارٹس کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u55",
+   "tag": "h2",
+   "en": "Fast search, units and supplier ledgers in one auto parts POS software",
+   "ur": "فوری تلاش، یونٹ اور سپلائرز کے کھاتے، سب ایک آٹو پارٹس POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u56",
+   "tag": "p",
+   "en": "Most billing apps are made for a short list of items with no codes. An auto parts shop has thousands of parts, buys from many suppliers on credit and sells to mechanics on udhaar. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس بغیر کوڈ والے آئٹمز کی چھوٹی فہرست کے لیے بنی ہیں۔ آٹو پارٹس شاپ میں ہزاروں پارٹس ہوتے ہیں، مال کئی سپلائرز سے ادھار پر آتا ہے اور مکینکوں کو ادھار پر بکتا ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u58",
+   "tag": "h3",
+   "en": "Every part by name, code or barcode",
+   "ur": "ہر پارٹ نام، کوڈ یا بارکوڈ سے"
+  },
+  {
+   "id": "u59",
+   "tag": "p",
+   "en": "Save each part with its own code, then find it by typing the name or code, or by scanning the barcode on the box. Set units once: a box of 10 plugs, a carton of oil cans, a drum of loose oil. Sell one plug or 3 litres of oil, and the stock drops in the same unit. 1,100+ auto parts are ready in the catalog, so you add only the parts you sell.",
+   "ur": "ہر پارٹ کو اس کے اپنے کوڈ کے ساتھ محفوظ کریں، پھر نام یا کوڈ لکھ کر، یا ڈبے کا بارکوڈ اسکین کر کے اسے ڈھونڈیں۔ یونٹ ایک بار سیٹ کریں: 10 پلگ کا ڈبا، آئل کے کین کا کارٹن، کھلے آئل کا ڈرم۔ ایک پلگ یا 3 لیٹر آئل بیچیں، اور اسٹاک اسی یونٹ میں کم ہو جاتا ہے۔ کیٹلاگ میں 1,100+ آٹو پارٹس تیار ہیں، اس لیے آپ صرف وہی پارٹس شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Search by name or part code",
+   "ur": "نام یا پارٹ کوڈ سے تلاش"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Scan the barcode with a scanner or phone camera",
+   "ur": "اسکینر یا فون کیمرے سے بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Box to piece and drum to litre",
+   "ur": "ڈبے سے پیس اور ڈرم سے لیٹر تک"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Price and stock on screen while you bill",
+   "ur": "بل بناتے وقت قیمت اور اسٹاک اسکرین پر"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "Supplier ledger and udhaar for mechanics",
+   "ur": "سپلائر کا کھاتہ اور مکینکوں کا ادھار"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Every purchase invoice goes on the supplier ledger, so you see what you owe each supplier and since when. On the sale side, every mechanic and workshop gets a khata. Credit sales and payments go on the ledger, and you send the statement on WhatsApp.",
+   "ur": "ہر پرچیز انوائس سپلائر کے کھاتے میں جاتی ہے، اس لیے آپ دیکھ سکتے ہیں کہ کس سپلائر کو کتنا دینا ہے اور کب سے۔ فروخت کی طرف ہر مکینک اور ورکشاپ کا اپنا کھاتہ ہوتا ہے۔ ادھار فروخت اور ادائیگیاں کھاتے میں جاتی ہیں، اور آپ اسٹیٹمنٹ واٹس ایپ پر بھیج دیتے ہیں۔"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Purchase order, GRN and purchase invoice",
+   "ur": "پرچیز آرڈر، جی آر این اور پرچیز انوائس"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Supplier balance due",
+   "ur": "سپلائر کی واجب الادا رقم"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Udhaar khata for mechanics",
+   "ur": "مکینکوں کا ادھار کھاتہ"
+  },
+  {
+   "id": "u70",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u71",
+   "tag": "span",
+   "en": "Ready auto parts catalog",
+   "ur": "آٹو پارٹس کا تیار کیٹلاگ"
+  },
+  {
+   "id": "u72",
+   "tag": "h2",
+   "en": "1,100+ auto parts ready to add in our auto parts POS software",
+   "ur": "ہمارے آٹو پارٹس POS سافٹ ویئر میں 1,100+ آٹو پارٹس شامل کرنے کے لیے تیار"
+  },
+  {
+   "id": "u73",
+   "tag": "p",
+   "en": "You do not have to type every part from zero. Open Add from Catalog and you see 1,100+ auto spare parts products ready to add. Pick the parts you sell, add them to your shop, then set your own price and stock.",
+   "ur": "آپ کو ہر پارٹ شروع سے لکھنے کی ضرورت نہیں۔ ”کیٹلاگ سے شامل کریں“ کھولیں اور 1,100+ آٹو اسپیئر پارٹس شامل کرنے کے لیے تیار دیکھیں۔ جو پارٹس آپ بیچتے ہیں وہ چنیں، اپنی دکان میں شامل کریں، پھر اپنی قیمت اور اسٹاک درج کریں۔"
+  },
+  {
+   "id": "u74",
+   "tag": "h3",
+   "en": "Add from Catalog",
+   "ur": "کیٹلاگ سے شامل کریں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Search by part name or company",
+   "ur": "پارٹ یا کمپنی کے نام سے تلاش کریں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Tick the parts you sell",
+   "ur": "جو پارٹس آپ بیچتے ہیں ان پر ٹک لگائیں"
+  },
+  {
+   "id": "u77",
+   "tag": "li",
+   "en": "Tap \"Add to My Products\"",
+   "ur": "”میری پروڈکٹس میں شامل کریں“ پر ٹیپ کریں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Or pick categories and tap \"Add all\"",
+   "ur": "یا کیٹیگریز چنیں اور ”سب شامل کریں“ پر ٹیپ کریں"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Categories such as Adhesives & Chemicals and Fuel & Air System",
+   "ur": "کیٹیگریز جیسے چپکانے والی چیزیں اور کیمیکلز، اور فیول اور ایئر سسٹم"
+  },
+  {
+   "id": "u80",
+   "tag": "h3",
+   "en": "Then set price and stock",
+   "ur": "پھر قیمت اور اسٹاک درج کریں"
+  },
+  {
+   "id": "u81",
+   "tag": "li",
+   "en": "The catalog has no prices and no stock",
+   "ur": "کیٹلاگ میں نہ قیمتیں ہیں نہ اسٹاک"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Set your price and stock in Update Stock",
+   "ur": "”اسٹاک اپڈیٹ“ میں اپنی قیمت اور اسٹاک درج کریں"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Or receive stock from your supplier with a GRN",
+   "ur": "یا جی آر این سے سپلائر کا مال وصول کریں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Add any missing part yourself in a minute",
+   "ur": "جو پارٹ نہ ملے اسے ایک منٹ میں خود شامل کریں"
+  },
+  {
+   "id": "u85",
+   "tag": "p",
+   "en": "Your prices and stock are always your own. The catalog only saves you the typing.",
+   "ur": "قیمتیں اور اسٹاک ہمیشہ آپ کے اپنے ہوتے ہیں۔ کیٹلاگ صرف آپ کو لکھنے کی محنت سے بچاتا ہے۔"
+  },
+  {
+   "id": "u86",
+   "tag": "span",
+   "en": "Use it in Urdu",
+   "ur": "اردو میں استعمال کریں"
+  },
+  {
+   "id": "u87",
+   "tag": "h2",
+   "en": "Use auto parts POS software in Urdu or English",
+   "ur": "آٹو پارٹس POS سافٹ ویئر اردو یا انگریزی میں چلائیں"
+  },
+  {
+   "id": "u88",
+   "tag": "p",
+   "en": "Your staff can work in the language they read best. The whole app works in Urdu or English, from the dashboard to the sale. Change it in the side menu: Language, then App Language.",
+   "ur": "آپ کا عملہ اسی زبان میں کام کر سکتا ہے جو وہ سب سے اچھی پڑھتا ہے۔ ڈیش بورڈ سے سیل تک پوری ایپ اردو یا انگریزی میں چلتی ہے۔ زبان سائیڈ مینیو سے بدلیں: پہلے زبان، پھر ایپ کی زبان۔"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "App in Urdu",
+   "ur": "ایپ اردو میں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Dashboard, sale screen and reports in Urdu",
+   "ur": "ڈیش بورڈ، سیل اسکرین اور رپورٹس اردو میں"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Side menu > Language > App Language",
+   "ur": "سائیڈ مینیو، زبان، ایپ کی زبان"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Same screen layout, only the words change",
+   "ur": "اسکرین کی ترتیب وہی، صرف الفاظ بدلتے ہیں"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Switch back to English any time",
+   "ur": "جب چاہیں واپس انگریزی پر آ جائیں"
+  },
+  {
+   "id": "u94",
+   "tag": "h3",
+   "en": "Urdu bills and receipts",
+   "ur": "اردو بل اور رسیدیں"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Bills and receipts can print in Urdu",
+   "ur": "بل اور رسیدیں اردو میں پرنٹ ہو سکتی ہیں"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Clean Urdu letters on the print",
+   "ur": "پرنٹ پر صاف اردو حروف"
+  },
+  {
+   "id": "u97",
+   "tag": "li",
+   "en": "Part names stay as you type them",
+   "ur": "پارٹس کے نام ویسے ہی رہتے ہیں جیسے آپ لکھتے ہیں"
+  },
+  {
+   "id": "u98",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "h2",
+   "en": "What you can do with our auto parts POS software",
+   "ur": "ہمارے آٹو پارٹس POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u100",
+   "tag": "p",
+   "en": "UpTrendPos is complete auto parts POS software for Pakistani car and bike spare parts shops. Search, units, suppliers, udhaar, stock and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں گاڑی اور موٹر سائیکل کے اسپیئر پارٹس کی دکانوں کے لیے مکمل آٹو پارٹس POS سافٹ ویئر ہے۔ تلاش، یونٹ، سپلائر، ادھار، اسٹاک اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u101",
+   "tag": "h3",
+   "en": "Find any part fast",
+   "ur": "کوئی بھی پارٹ جلدی ڈھونڈیں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Search by name",
+   "ur": "نام سے تلاش"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Search by part code",
+   "ur": "پارٹ کوڈ سے تلاش"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Scan a barcode",
+   "ur": "بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u105",
+   "tag": "h3",
+   "en": "Manage suppliers",
+   "ur": "سپلائرز کو سنبھالیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "PO, GRN and invoice",
+   "ur": "پرچیز آرڈر، جی آر این اور انوائس"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Returns to supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u109",
+   "tag": "h3",
+   "en": "Keep udhaar",
+   "ur": "ادھار رکھیں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Khata for mechanics",
+   "ur": "مکینکوں کا کھاتہ"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Payments on the ledger",
+   "ur": "ادائیگیاں کھاتے میں"
+  },
+  {
+   "id": "u113",
+   "tag": "h3",
+   "en": "Reorder in time",
+   "ur": "وقت پر دوبارہ منگوائیں"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Demand list",
+   "ur": "ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Purchase order in A4",
+   "ur": "A4 میں پرچیز آرڈر"
+  },
+  {
+   "id": "u117",
+   "tag": "h3",
+   "en": "Sell loose",
+   "ur": "کھلا مال بیچیں"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Box to piece",
+   "ur": "ڈبے سے پیس تک"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Drum to litre",
+   "ur": "ڈرم سے لیٹر تک"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Stock in the right unit",
+   "ur": "اسٹاک درست یونٹ میں"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u125",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u126",
+   "tag": "h2",
+   "en": "Auto parts POS software features, in full detail",
+   "ur": "آٹو پارٹس POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u127",
+   "tag": "p",
+   "en": "Here is everything a car or bike spare parts shop gets in UpTrendPos. Choose Auto Spare Parts when you sign up and these tools open ready for you.",
+   "ur": "گاڑی یا موٹر سائیکل کے اسپیئر پارٹس کی دکان کو UpTrendPos میں جو کچھ ملتا ہے، وہ سب یہاں ہے۔ سائن اپ کرتے وقت آٹو اسپیئر پارٹس چنیں اور یہ ٹولز آپ کے لیے تیار کھلتے ہیں۔"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Parts and units",
+   "ur": "پارٹس اور یونٹ"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Each part with its own name and part code",
+   "ur": "ہر پارٹ اپنے نام اور پارٹ کوڈ کے ساتھ"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "1,100+ auto parts ready to add from the catalog",
+   "ur": "کیٹلاگ سے شامل کرنے کے لیے 1,100+ آٹو پارٹس تیار"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Search by name or code, or scan the barcode",
+   "ur": "نام یا کوڈ سے تلاش، یا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Units for box, carton, piece, can and litre",
+   "ur": "ڈبا، کارٹن، پیس، کین اور لیٹر کے یونٹ"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Variant generator: grade x pack size",
+   "ur": "ویریئنٹ جنریٹر: گریڈ x پیک سائز"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u136",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice",
+   "ur": "تھرمل رسید یا A4 انوائس"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u143",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u145",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u146",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u147",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u148",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Mechanics and udhaar",
+   "ur": "مکینک اور ادھار"
+  },
+  {
+   "id": "u150",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u151",
+   "tag": "li",
+   "en": "Udhaar khata for mechanics and workshops",
+   "ur": "مکینکوں اور ورکشاپس کا ادھار کھاتہ"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u153",
+   "tag": "li",
+   "en": "Payments recorded on the ledger",
+   "ur": "ادائیگیاں کھاتے میں درج"
+  },
+  {
+   "id": "u154",
+   "tag": "li",
+   "en": "A4 quotation, converted to a sale in one tap",
+   "ur": "A4 کوٹیشن، ایک ٹیپ میں سیل میں تبدیل"
+  },
+  {
+   "id": "u155",
+   "tag": "li",
+   "en": "Special price lists for mechanics [[e1]]Coming soon[[/e1]]",
+   "ur": "مکینکوں کے لیے خاص پرائس لسٹ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "Stock control",
+   "ur": "اسٹاک پر کنٹرول"
+  },
+  {
+   "id": "u157",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u158",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u159",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u160",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر وہی انوائس نمبر رہتا ہے"
+  },
+  {
+   "id": "u161",
+   "tag": "li",
+   "en": "Stock transfer between branches [[e1]]Coming soon[[/e1]]",
+   "ur": "برانچوں کے درمیان اسٹاک ٹرانسفر [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u162",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u163",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Staff commission rules and report",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Barcode labels for parts with no barcode [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والے پارٹس کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our auto parts POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والی چیزیں ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے آٹو پارٹس POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u171",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u172",
+   "tag": "h2",
+   "en": "Auto parts POS hardware you need",
+   "ur": "آٹو پارٹس POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u173",
+   "tag": "p",
+   "en": "You do not need costly machines. Our auto parts POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا آٹو پارٹس POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For the counter, part search, purchase bills and A4 invoices.",
+   "ur": "کاؤنٹر، پارٹس کی تلاش، خریداری کے بل اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u176",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u177",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and udhaar from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ادھار دیکھ سکے۔"
+  },
+  {
+   "id": "u178",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u179",
+   "tag": "p",
+   "en": "Scans the barcode on boxed filters, plugs and bulbs.",
+   "ur": "ڈبے والے فلٹر، پلگ اور بلب کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u180",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u183",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u184",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u185",
+   "tag": "p",
+   "en": "Print stickers for parts with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والے پارٹس کے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u186",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "Our auto parts POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا آٹو پارٹس POS سافٹ ویئر صرف فون پر، چھوٹے پرنٹر والے فون پر، یا کاؤنٹر کے مکمل کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u191",
+   "tag": "p",
+   "en": "For a small bike parts shop",
+   "ur": "موٹر سائیکل پارٹس کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u192",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u193",
+   "tag": "li",
+   "en": "Bills and statements on WhatsApp",
+   "ur": "بل اور اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u194",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u195",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u196",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u197",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u201",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u202",
+   "tag": "p",
+   "en": "For big auto parts stores with staff",
+   "ur": "عملے والے بڑے آٹو پارٹس اسٹورز کے لیے"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u206",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u207",
+   "tag": "h2",
+   "en": "How auto parts POS software works, from supplier to profit",
+   "ur": "آٹو پارٹس POS سافٹ ویئر کیسے کام کرتا ہے، سپلائر سے منافع تک"
+  },
+  {
+   "id": "u208",
+   "tag": "p",
+   "en": "This is the full cycle of a spare parts shop in UpTrendPos auto parts POS software. Each step feeds the next: when you sell a part, the stock, the demand list and your accounts change on their own.",
+   "ur": "UpTrendPos آٹو پارٹس POS سافٹ ویئر میں اسپیئر پارٹس کی دکان کا پورا چکر یہ ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے: جب آپ کوئی پارٹ بیچتے ہیں تو اسٹاک، ڈیمانڈ لسٹ اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Receive parts[[/s1]][[s2]]Save the GRN and purchase invoice from your supplier. Average cost and the supplier balance update.[[/s2]]",
+   "ur": "[[s1]]پارٹس وصول کریں[[/s1]][[s2]]سپلائر کے مال کی جی آر این اور پرچیز انوائس محفوظ کریں۔ اوسط لاگت اور سپلائر کا بقایا اپڈیٹ ہو جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Find the part[[/s1]][[s2]]Type the name or part code, or scan the barcode.[[/s2]]",
+   "ur": "[[s1]]پارٹ ڈھونڈیں[[/s1]][[s2]]نام یا پارٹ کوڈ لکھیں، یا بارکوڈ اسکین کریں۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "[[s1]]Sell or udhaar[[/s1]][[s2]]Bill for cash or bank, or put it on the mechanic's khata.[[/s2]]",
+   "ur": "[[s1]]نقد یا ادھار بیچیں[[/s1]][[s2]]نقد یا بینک سے بل بنائیں، یا رقم مکینک کے کھاتے میں ڈالیں۔[[/s2]]"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "[[s1]]Reorder[[/s1]][[s2]]The demand list shows fast parts running low. Make a purchase order.[[/s2]]",
+   "ur": "[[s1]]دوبارہ منگوائیں[[/s1]][[s2]]ڈیمانڈ لسٹ تیزی سے بکنے والے وہ پارٹس دکھاتی ہے جو کم رہ گئے ہیں۔ پرچیز آرڈر بنائیں۔[[/s2]]"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u214",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u215",
+   "tag": "h2",
+   "en": "Keep your auto parts shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی آٹو پارٹس شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u216",
+   "tag": "p",
+   "en": "A mechanic with a car open in his workshop cannot wait for the internet. Our auto parts POS software is built offline-first: bills save on your PC or phone and sync when the internet is back.",
+   "ur": "جس مکینک کی ورکشاپ میں گاڑی کھلی کھڑی ہو، وہ انٹرنیٹ کا انتظار نہیں کر سکتا۔ ہمارا آٹو پارٹس POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u217",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u218",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u219",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u220",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your auto parts shop",
+   "ur": "آپ کی آٹو پارٹس شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Spare parts stock is thousands of small parts with codes and many suppliers. This is what shop owners get from auto parts POS software made for the way they sell.",
+   "ur": "اسپیئر پارٹس کا اسٹاک یعنی کوڈ والے ہزاروں چھوٹے پارٹس اور بہت سے سپلائر۔ جو آٹو پارٹس POS سافٹ ویئر دکانداروں کے بیچنے کے طریقے کے مطابق بنا ہو، اس سے انہیں یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "[[s1]]Faster counter[[/s1]][[s2]]Any part, its price and its stock by name or code in seconds.[[/s2]]",
+   "ur": "[[s1]]تیز کاؤنٹر[[/s1]][[s2]]کوئی بھی پارٹ، اس کی قیمت اور اسٹاک، نام یا کوڈ سے چند سیکنڈ میں۔[[/s2]]"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "[[s1]]Fewer lost sales[[/s1]][[s2]]The demand list shows fast parts before they run out.[[/s2]]",
+   "ur": "[[s1]]کم ضائع ہونے والی سیل[[/s1]][[s2]]ڈیمانڈ لسٹ تیزی سے بکنے والے پارٹس ختم ہونے سے پہلے دکھا دیتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "[[s1]]Clear supplier dues[[/s1]][[s2]]Every supplier bill and payment is on a ledger.[[/s2]]",
+   "ur": "[[s1]]سپلائر کا صاف حساب[[/s1]][[s2]]سپلائر کا ہر بل اور ہر ادائیگی کھاتے میں ہوتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "[[s1]]Clean udhaar[[/s1]][[s2]]Every mechanic's credit is on a khata, not in a diary.[[/s2]]",
+   "ur": "[[s1]]صاف ادھار[[/s1]][[s2]]ہر مکینک کا ادھار کھاتے میں ہوتا ہے، ڈائری میں نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "[[s1]]Stock that adds up[[/s1]][[s2]]Boxes, drums, returns and damage all counted right.[[/s2]]",
+   "ur": "[[s1]]اسٹاک جو پورا ملے[[/s1]][[s2]]ڈبے، ڈرم، واپسی اور خراب مال، سب کی درست گنتی۔[[/s2]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u230",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u231",
+   "tag": "h2",
+   "en": "Reports an auto parts shop owner checks every day",
+   "ur": "وہ رپورٹس جو آٹو پارٹس شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "p",
+   "en": "Our auto parts POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا آٹو پارٹس POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Parts sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]بکے ہوئے پارٹس، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each mechanic and workshop owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر مکینک اور ورکشاپ نے کتنا دینا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Parts left, parts running low and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]بچے ہوئے پارٹس، کم ہوتے پارٹس اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u238",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u239",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u240",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u241",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u242",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u243",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u244",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u245",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u246",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u247",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u248",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u249",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Credit to many mechanics and costly stock need tight control. Big auto parts stores may also need FBR invoices. Our auto parts POS software handles both.",
+   "ur": "بہت سے مکینکوں کے ادھار اور مہنگے اسٹاک پر سخت کنٹرول چاہیے۔ بڑے آٹو پارٹس اسٹورز کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا آٹو پارٹس POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u252",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u253",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u254",
+   "tag": "li",
+   "en": "Damage and stock audits recorded",
+   "ur": "ڈیمج اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u255",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u256",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u257",
+   "tag": "h3",
+   "en": "FBR-ready bills for big auto parts stores",
+   "ur": "بڑے آٹو پارٹس اسٹورز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u258",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u259",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u260",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u261",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u262",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u264",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u265",
+   "tag": "h2",
+   "en": "Auto parts POS software for every kind of spare parts business",
+   "ur": "اسپیئر پارٹس کے ہر طرح کے کاروبار کے لیے آٹو پارٹس POS سافٹ ویئر"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "From a small bike parts shop near a workshop to a big store in the auto market, UpTrendPos auto parts POS software fits the way you sell.",
+   "ur": "ورکشاپ کے پاس موٹر سائیکل پارٹس کی چھوٹی دکان سے لے کر آٹو مارکیٹ کے بڑے اسٹور تک، UpTrendPos آٹو پارٹس POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u267",
+   "tag": "h3",
+   "en": "Car spare parts shop",
+   "ur": "گاڑیوں کے اسپیئر پارٹس کی دکان"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "Filters, brake parts, bulbs and engine parts with their part codes.",
+   "ur": "فلٹر، بریک پارٹس، بلب اور انجن پارٹس، اپنے پارٹ کوڈ کے ساتھ۔"
+  },
+  {
+   "id": "u269",
+   "tag": "h3",
+   "en": "Motorcycle parts shop",
+   "ur": "موٹر سائیکل پارٹس کی دکان"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "Fast-moving bike parts sold by the piece, with udhaar for mechanics.",
+   "ur": "موٹر سائیکل کے تیزی سے بکنے والے پارٹس پیس کے حساب سے، اور مکینکوں کے لیے ادھار۔"
+  },
+  {
+   "id": "u271",
+   "tag": "h3",
+   "en": "Lubricants and oil shop",
+   "ur": "لبریکنٹس اور آئل کی دکان"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Engine oil by the can, loose oil by the litre, filters by the piece.",
+   "ur": "انجن آئل کین میں، کھلا آئل لیٹر میں، فلٹر پیس میں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "h3",
+   "en": "Workshop supplier",
+   "ur": "ورکشاپ کو سپلائی کرنے والے"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Daily parts for mechanics on udhaar, with statements on WhatsApp.",
+   "ur": "مکینکوں کے لیے روز کے پارٹس ادھار پر، اور اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u275",
+   "tag": "h3",
+   "en": "Parts wholesaler",
+   "ur": "پارٹس کے ہول سیلر"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Big purchases, supplier ledgers and A4 invoices for shops you supply.",
+   "ur": "بڑی خریداری، سپلائرز کے کھاتے، اور جن دکانوں کو آپ مال دیتے ہیں ان کے لیے A4 انوائس۔"
+  },
+  {
+   "id": "u277",
+   "tag": "h3",
+   "en": "Auto parts chain",
+   "ur": "آٹو پارٹس چین"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u279",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u280",
+   "tag": "h2",
+   "en": "Which plan fits your auto parts shop?",
+   "ur": "آپ کی آٹو پارٹس شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Every plan includes search by name and code, box and litre units, supplier ledgers and udhaar. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں نام اور کوڈ سے تلاش، ڈبے اور لیٹر کے یونٹ، سپلائرز کے کھاتے اور ادھار شامل ہیں۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u283",
+   "tag": "h3",
+   "en": "One auto parts shop",
+   "ur": "ایک آٹو پارٹس شاپ"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Search, units, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ تلاش، یونٹ، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u286",
+   "tag": "h3",
+   "en": "A busy auto parts store",
+   "ur": "مصروف آٹو پارٹس اسٹور"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u289",
+   "tag": "h3",
+   "en": "An auto parts chain",
+   "ur": "آٹو پارٹس چین"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u292",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u293",
+   "tag": "h2",
+   "en": "Auto parts POS software questions",
+   "ur": "آٹو پارٹس POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u294",
+   "tag": "summary",
+   "en": "Which is the best auto parts POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین آٹو پارٹس POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u295",
+   "tag": "p",
+   "en": "The best auto parts POS software is the one built for thousands of parts with codes, not a short grocery list. Check five things: search by name or code, supplier ledgers, udhaar for mechanics, a demand list and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین آٹو پارٹس POS سافٹ ویئر وہ ہے جو کوڈ والے ہزاروں پارٹس کے لیے بنا ہو، کریانے کی چھوٹی فہرست کے لیے نہیں۔ پانچ چیزیں دیکھیں: نام یا کوڈ سے تلاش، سپلائرز کے کھاتے، مکینکوں کا ادھار، ڈیمانڈ لسٹ اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u296",
+   "tag": "summary",
+   "en": "Can I find a part by its code?",
+   "ur": "کیا میں پارٹ کو اس کے کوڈ سے ڈھونڈ سکتا ہوں؟"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Yes. Save each part with its own code. Type the code or a few letters of the name, or scan the barcode, and the part shows with its price and stock.",
+   "ur": "جی ہاں۔ ہر پارٹ کو اس کے اپنے کوڈ کے ساتھ محفوظ کریں۔ کوڈ یا نام کے چند حروف لکھیں، یا بارکوڈ اسکین کریں، اور پارٹ اپنی قیمت اور اسٹاک کے ساتھ سامنے آ جاتا ہے۔"
+  },
+  {
+   "id": "u298",
+   "tag": "summary",
+   "en": "Can it tell me which part fits which vehicle?",
+   "ur": "کیا یہ بتا سکتا ہے کہ کون سا پارٹ کس گاڑی میں لگتا ہے؟"
+  },
+  {
+   "id": "u299",
+   "tag": "p",
+   "en": "No. UpTrendPos finds parts by name, part code or barcode. You can put the vehicle name in the part name, such as \"Clutch Plate 70cc\", so a search for \"70cc\" shows those parts.",
+   "ur": "نہیں۔ UpTrendPos پارٹس کو نام، پارٹ کوڈ یا بارکوڈ سے ڈھونڈتا ہے۔ آپ پارٹ کے نام میں گاڑی کا نام لکھ سکتے ہیں، جیسے ”کلچ پلیٹ 70 سی سی“، پھر ”70 سی سی“ لکھ کر تلاش کرنے پر وہی پارٹس سامنے آتے ہیں۔"
+  },
+  {
+   "id": "u300",
+   "tag": "summary",
+   "en": "Does this auto parts shop software keep udhaar for mechanics?",
+   "ur": "کیا یہ آٹو پارٹس شاپ سافٹ ویئر مکینکوں کا ادھار رکھتا ہے؟"
+  },
+  {
+   "id": "u301",
+   "tag": "p",
+   "en": "Yes. Every mechanic or workshop gets a khata. Credit sales and payments go on the ledger, and you can send the statement on WhatsApp.",
+   "ur": "جی ہاں۔ ہر مکینک یا ورکشاپ کا اپنا کھاتہ ہوتا ہے۔ ادھار فروخت اور ادائیگیاں کھاتے میں جاتی ہیں، اور آپ اسٹیٹمنٹ واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u302",
+   "tag": "summary",
+   "en": "Can I keep supplier bills and balances?",
+   "ur": "کیا میں سپلائرز کے بل اور بقایا رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u303",
+   "tag": "p",
+   "en": "Yes. Make a purchase order, receive goods with a GRN and save the purchase invoice. Each supplier has a ledger with the balance due, and the average cost updates on its own.",
+   "ur": "جی ہاں۔ پرچیز آرڈر بنائیں، جی آر این سے مال وصول کریں اور پرچیز انوائس محفوظ کریں۔ ہر سپلائر کا کھاتہ واجب الادا رقم کے ساتھ ہوتا ہے، اور اوسط لاگت خود اپڈیٹ ہوتی ہے۔"
+  },
+  {
+   "id": "u304",
+   "tag": "summary",
+   "en": "How do I know which parts to reorder?",
+   "ur": "مجھے کیسے پتا چلے گا کہ کون سے پارٹس دوبارہ منگوانے ہیں؟"
+  },
+  {
+   "id": "u305",
+   "tag": "p",
+   "en": "Low stock alerts show parts running low, and the demand list shows what to reorder. Make a purchase order from it and print it in A4 for your supplier.",
+   "ur": "کم اسٹاک الرٹس وہ پارٹس دکھاتے ہیں جو کم ہو رہے ہیں، اور ڈیمانڈ لسٹ بتاتی ہے کہ کیا دوبارہ منگوانا ہے۔ اسی سے پرچیز آرڈر بنائیں اور اپنے سپلائر کے لیے A4 میں پرنٹ کریں۔"
+  },
+  {
+   "id": "u306",
+   "tag": "summary",
+   "en": "Can I sell loose oil by the litre and plugs one by one?",
+   "ur": "کیا میں کھلا آئل لیٹر میں اور پلگ ایک ایک کر کے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u307",
+   "tag": "p",
+   "en": "Yes. Set the drum or box size once. Sell by the litre or piece, and the stock always shows the right amount.",
+   "ur": "جی ہاں۔ ڈرم یا ڈبے کا سائز ایک بار سیٹ کریں۔ لیٹر یا پیس میں بیچیں، اسٹاک ہمیشہ درست مقدار دکھاتا ہے۔"
+  },
+  {
+   "id": "u308",
+   "tag": "summary",
+   "en": "Do I have to type all my parts?",
+   "ur": "کیا مجھے اپنے سارے پارٹس خود لکھنے پڑیں گے؟"
+  },
+  {
+   "id": "u309",
+   "tag": "p",
+   "en": "No. Our auto parts POS software has 1,100+ auto parts ready. Open Add from Catalog, search by name or company, tick the parts you sell and tap \"Add to My Products\", or pick categories and tap \"Add all\". The catalog has no prices or stock, so set your own in Update Stock or with a GRN. Add any missing part yourself, with its code. The variant generator makes every grade and pack size of an oil in one go.",
+   "ur": "نہیں۔ ہمارے آٹو پارٹس POS سافٹ ویئر میں 1,100+ آٹو پارٹس تیار ہیں۔ ”کیٹلاگ سے شامل کریں“ کھولیں، نام یا کمپنی سے تلاش کریں، جو پارٹس آپ بیچتے ہیں ان پر ٹک لگائیں اور ”میری پروڈکٹس میں شامل کریں“ پر ٹیپ کریں، یا کیٹیگریز چنیں اور ”سب شامل کریں“ پر ٹیپ کریں۔ کیٹلاگ میں قیمتیں یا اسٹاک نہیں ہوتا، اس لیے ”اسٹاک اپڈیٹ“ میں یا جی آر این سے اپنا درج کریں۔ جو پارٹ نہ ملے اسے اس کے کوڈ کے ساتھ خود شامل کریں۔ ویریئنٹ جنریٹر ایک آئل کا ہر گریڈ اور پیک سائز ایک ہی بار میں بنا دیتا ہے۔"
+  },
+  {
+   "id": "u310",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u311",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u312",
+   "tag": "summary",
+   "en": "How much does auto parts POS software cost?",
+   "ur": "آٹو پارٹس POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u313",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one auto parts shop, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]]. If you sell bikes or cars, see our [[a2]]vehicle showroom software[[/a2]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک آٹو پارٹس شاپ کے لیے، Pro مصروف اسٹور کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔ اگر آپ موٹر سائیکلیں یا گاڑیاں بیچتے ہیں تو ہمارا [[a2]]وہیکل شوروم سافٹ ویئر[[/a2]] دیکھیں۔"
+  },
+  {
+   "id": "u314",
+   "tag": "summary",
+   "en": "Can my staff use it in Urdu?",
+   "ur": "کیا میرا عملہ اسے اردو میں استعمال کر سکتا ہے؟"
+  },
+  {
+   "id": "u315",
+   "tag": "p",
+   "en": "Yes. The whole app works in Urdu or English, from the dashboard to the sale. Each person chooses it in the side menu: Language, then App Language. The screen layout stays the same, only the words change. Bills and receipts can also print in Urdu, with clean Urdu letters.",
+   "ur": "جی ہاں۔ ڈیش بورڈ سے سیل تک پوری ایپ اردو یا انگریزی میں چلتی ہے۔ ہر شخص سائیڈ مینیو سے اپنی زبان چنتا ہے: پہلے زبان، پھر ایپ کی زبان۔ اسکرین کی ترتیب وہی رہتی ہے، صرف الفاظ بدلتے ہیں۔ بل اور رسیدیں بھی صاف اردو حروف میں پرنٹ ہو سکتی ہیں۔"
+  },
+  {
+   "id": "u316",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u317",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u318",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u319",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u320",
+   "tag": "div",
+   "en": "[[a1]]Tyre Shop[[/a1]] [[a2]]Battery Shop[[/a2]] [[a3]]Vehicle Showroom[[/a3]] [[a4]]Hardware & Sanitary[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]ٹائر شاپ[[/a1]] [[a2]]بیٹری شاپ[[/a2]] [[a3]]وہیکل شوروم[[/a3]] [[a4]]ہارڈویئر اور سینیٹری[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u321",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u322",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u323",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u324",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u325",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your auto parts shop for 7 days",
+   "ur": "اپنی آٹو پارٹس شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u326",
+   "tag": "p",
+   "en": "Add your first parts today and make your first bill, or message us and we will set it up with you. Simple auto parts POS software, made for Pakistani spare parts shops.",
+   "ur": "آج ہی اپنے پہلے پارٹس شامل کریں اور پہلا بل بنائیں، یا ہمیں پیغام بھیجیں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ آٹو پارٹس POS سافٹ ویئر، پاکستانی اسپیئر پارٹس کی دکانوں کے لیے بنا۔"
+  },
+  {
+   "id": "u327",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u328",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Auto Parts POS Software in Pakistan | UpTrendPos",
+   "ur": "آٹو پارٹس POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Auto parts POS software for car and bike spare parts shops in Pakistan: find parts by name or code, supplier ledger, udhaar for mechanics, demand list.",
+   "ur": "پاکستان میں گاڑی اور موٹر سائیکل کے اسپیئر پارٹس کی دکانوں کے لیے آٹو پارٹس POS سافٹ ویئر: نام یا کوڈ سے تلاش، سپلائر کا کھاتہ، مکینکوں کا ادھار، ڈیمانڈ لسٹ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "auto parts POS software, auto parts shop software, spare parts shop billing software, motorcycle parts shop software",
+   "ur": "آٹو پارٹس POS سافٹ ویئر, آٹو پارٹس شاپ سافٹ ویئر, اسپیئر پارٹس شاپ بلنگ سافٹ ویئر, موٹر سائیکل پارٹس شاپ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Name or code search, Demand list, Supplier ledger, Udhaar khata, Box to piece, Clean returns.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: نام یا کوڈ سے تلاش، ڈیمانڈ لسٹ، سپلائر کا کھاتہ، ادھار کھاتہ، ڈبے سے پیس تک، صاف واپسی۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Auto parts shop highlights",
+   "ur": "آٹو پارٹس شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Auto parts shop software: spare parts with part codes, bought by the box or drum and sold by the piece, can or litre",
+   "ur": "آٹو پارٹس شاپ سافٹ ویئر: پارٹ کوڈ والے اسپیئر پارٹس، ڈبے یا ڈرم میں خریدے اور پیس، کین یا لیٹر میں بیچے"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Supplier ledger with purchase invoices and mechanic udhaar khata in auto parts POS software",
+   "ur": "آٹو پارٹس POS سافٹ ویئر میں پرچیز انوائس کے ساتھ سپلائر کا کھاتہ اور مکینک کا ادھار کھاتہ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Auto parts shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "آٹو پارٹس شاپ POS کے آلات: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How auto parts shop software works: receive parts, find by code, sell or give udhaar, reorder from the demand list and see profit",
+   "ur": "آٹو پارٹس شاپ سافٹ ویئر کیسے کام کرتا ہے: پارٹس وصول کریں، کوڈ سے ڈھونڈیں، بیچیں یا ادھار دیں، ڈیمانڈ لسٹ سے دوبارہ منگوائیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
