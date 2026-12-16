@@ -1,0 +1,1860 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Electrical & LED Lighting[[/s1]]",
+   "ur": "[[s1]]الیکٹریکل اور LED لائٹس[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Electrical & LED lighting shop",
+   "ur": "الیکٹریکل اور LED لائٹس کی دکان"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Electrical store POS software that sells [[s1]]wire by the meter.[[/s1]]",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر، جو [[s1]]تار میٹر کے حساب سے بیچتا ہے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is electrical store POS software for electric and LED lighting shops in Pakistan. Buy wire by the coil and sell it by the meter, sell switches from a box one by one, send A4 quotes to electricians and keep their udhaar in a khata. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان کی بجلی کے سامان اور LED لائٹس کی دکانوں کے لیے الیکٹریکل اسٹور POS سافٹ ویئر ہے۔ تار کوائل میں خریدیں اور میٹر میں بیچیں، ڈبے میں سے سوئچ ایک ایک کر کے بیچیں، الیکٹریشنوں کو A4 کوٹیشن بھیجیں اور ان کا ادھار کھاتے میں رکھیں۔ انٹرنیٹ بند ہو جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free electrical shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] الیکٹریکل شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Coil, box and piece units ready · Demo in Urdu or English",
+   "ur": "کوائل، ڈبے اور پیس کے یونٹ تیار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Wire by the meter",
+   "ur": "تار میٹر کے حساب سے"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Quotes for contractors",
+   "ur": "ٹھیکیداروں کے لیے کوٹیشن"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Udhaar for electricians",
+   "ur": "الیکٹریشنوں کے لیے ادھار"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Wire by the meter",
+   "ur": "[[s1]][[s2]][[/s1]]تار میٹر کے حساب سے"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Boxes sold by the piece",
+   "ur": "[[s1]][[s2]][[/s1]]ڈبے کا مال پیس میں"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotes for contractors",
+   "ur": "[[s1]][[s2]][[/s1]]ٹھیکیداروں کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]LED by watt and colour",
+   "ur": "[[s1]][[s2]][[/s1]]LED واٹ اور رنگ کے حساب سے"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Damage entries",
+   "ur": "[[s1]][[s2]][[/s1]]خراب مال کی انٹریاں"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Units and quotes[[/a1]]",
+   "ur": "[[a1]]یونٹ اور کوٹیشن[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems electrical shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر الیکٹریکل شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "An electrical shop buys in coils, boxes and cartons but sells in meters and pieces, often on credit to electricians. A register cannot follow this. Good electrical store POS software fixes these problems first.",
+   "ur": "الیکٹریکل شاپ کوائل، ڈبے اور کارٹن میں خریدتی ہے لیکن میٹر اور پیس میں بیچتی ہے، اور اکثر الیکٹریشنوں کو ادھار پر۔ رجسٹر یہ حساب نہیں رکھ سکتا۔ اچھا الیکٹریکل اسٹور POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Wire stock never matches",
+   "ur": "تار کا اسٹاک کبھی نہیں ملتا"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "You buy a 90 meter coil and sell 15 meters here, 7 meters there. Nobody knows how many meters are left.",
+   "ur": "آپ 90 میٹر کی کوائل خریدتے ہیں، پھر کسی کو 15 میٹر اور کسی کو 7 میٹر بیچتے ہیں۔ کسی کو پتا نہیں ہوتا کہ کتنے میٹر باقی ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Buy by the coil, sell by the meter. Stock drops in meters on every bill.",
+   "ur": "کوائل میں خریدیں، میٹر میں بیچیں۔ ہر بل پر اسٹاک میٹر میں کم ہوتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Open boxes, lost pieces",
+   "ur": "کھلے ڈبے، گم پیس"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Switches, sockets and bulbs come in boxes but sell one by one. Loose pieces are never counted.",
+   "ur": "سوئچ، ساکٹ اور بلب ڈبوں میں آتے ہیں لیکن ایک ایک کر کے بکتے ہیں۔ کھلے پیس کبھی گنے نہیں جاتے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Set the box size once. Sell by the piece or the full box, and stock stays right.",
+   "ur": "ڈبے کا سائز ایک بار سیٹ کریں۔ ایک پیس بیچیں یا پورا ڈبا، اسٹاک درست رہتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Quotes written on paper",
+   "ur": "کاغذ پر لکھی کوٹیشن"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "An electrician asks for a full house wiring price. The paper quote gets lost before he comes back.",
+   "ur": "الیکٹریشن پورے گھر کی وائرنگ کی قیمت پوچھتا ہے۔ اس کے واپس آنے سے پہلے کاغذ کی کوٹیشن گم ہو جاتی ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Make an A4 quote, send it on WhatsApp and turn it into a sale in one tap.",
+   "ur": "A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں اور ایک ٹیپ میں سیل میں بدلیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Electricians' udhaar in a diary",
+   "ur": "الیکٹریشنوں کا ادھار ڈائری میں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Regular electricians take goods on credit all month, and the diary never adds up.",
+   "ur": "مستقل الیکٹریشن پورا مہینہ ادھار پر مال لیتے ہیں، اور ڈائری کا حساب کبھی پورا نہیں ہوتا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Udhaar khata for every electrician and contractor, with a statement on WhatsApp.",
+   "ur": "ہر الیکٹریشن اور ٹھیکیدار کا ادھار کھاتہ، اور اسٹیٹمنٹ واٹس ایپ پر۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Fused and broken items",
+   "ur": "فیوز اور ٹوٹے ہوئے آئٹم"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Fused bulbs and broken fittings are thrown away, but stock still shows them.",
+   "ur": "فیوز بلب اور ٹوٹی ہوئی فٹنگز پھینک دی جاتی ہیں، لیکن اسٹاک میں وہ پھر بھی نظر آتی ہیں۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Record them as damage. Stock and cost stay right.",
+   "ur": "انہیں خراب مال میں درج کریں۔ اسٹاک اور لاگت درست رہتے ہیں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Many models of one LED",
+   "ur": "ایک LED کے کئی ماڈل"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Same bulb in 9W, 12W and 18W, cool and warm. The shelf and the register never match.",
+   "ur": "ایک ہی بلب 9W، 12W اور 18W میں، کول اور وارم۔ شیلف اور رجسٹر کبھی نہیں ملتے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "The variant generator makes every watt and colour as its own item with its own stock.",
+   "ur": "ویریئنٹ جنریٹر ہر واٹ اور ہر رنگ کو الگ آئٹم بناتا ہے، جس کا اپنا اسٹاک ہوتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for electrical shops",
+   "ur": "الیکٹریکل دکانوں کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Meters, pieces and quotes in one electrical store POS software",
+   "ur": "میٹر، پیس اور کوٹیشن، ایک ہی الیکٹریکل اسٹور POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps sell everything as one piece. An electrical shop buys in coils and boxes and sells in meters and pieces, often against a quote. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس ہر چیز کو ایک پیس کی طرح بیچتی ہیں۔ الیکٹریکل شاپ کوائل اور ڈبوں میں خریدتی ہے اور میٹر اور پیس میں بیچتی ہے، اکثر کوٹیشن پر۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Buy by coil or box, sell by meter or piece",
+   "ur": "کوائل یا ڈبے میں خریدیں، میٹر یا پیس میں بیچیں"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set the units once for each item: a coil of 90 meters, a box of 20 switches, a carton of 50 bulbs. At the counter, sell 15 meters of wire or 4 switches, and the stock drops in the same unit. 50+ LED lighting items are ready to add. You add the rest of your electrical stock yourself.",
+   "ur": "ہر آئٹم کے یونٹ ایک بار سیٹ کریں: 90 میٹر کی کوائل، 20 سوئچ کا ڈبا، 50 بلب کا کارٹن۔ کاؤنٹر پر 15 میٹر تار بیچیں یا 4 سوئچ، اسٹاک اسی یونٹ میں کم ہوتا ہے۔ 50+ LED لائٹس کے آئٹم شامل کرنے کے لیے تیار ہیں۔ بجلی کا باقی سامان آپ خود شامل کرتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Wire and cable sold by the meter",
+   "ur": "تار اور کیبل میٹر کے حساب سے فروخت"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Switches, sockets and bulbs by piece or box",
+   "ur": "سوئچ، ساکٹ اور بلب پیس یا ڈبے میں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Stock always in the unit you sell",
+   "ur": "اسٹاک ہمیشہ اسی یونٹ میں جس میں آپ بیچتے ہیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Cost per meter and per piece worked out for you",
+   "ur": "فی میٹر اور فی پیس لاگت کا حساب خود بخود"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Quotes for contractors and LED stock by model",
+   "ur": "ٹھیکیداروں کے لیے کوٹیشن اور ماڈل کے حساب سے LED اسٹاک"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Make an A4 quotation for a house or shop wiring job and send it on WhatsApp. When the electrician comes back, convert it to a sale in one tap. LED bulbs, tube lights and panels can be made by watt and light colour, so you see which model is running low.",
+   "ur": "گھر یا دکان کی وائرنگ کے کام کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ الیکٹریشن واپس آئے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔ LED بلب، ٹیوب لائٹس اور پینل واٹ اور روشنی کے رنگ کے حساب سے بنائے جا سکتے ہیں، اس لیے آپ کو نظر آتا ہے کہ کون سا ماڈل کم ہو رہا ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "LED by watt and light colour",
+   "ur": "LED واٹ اور روشنی کے رنگ کے حساب سے"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our electrical store POS software",
+   "ur": "ہمارے الیکٹریکل اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete electrical store POS software for Pakistani electric and LED shops. Units, quotes, udhaar, stock and accounts all work together.",
+   "ur": "UpTrendPos پاکستان کی بجلی کے سامان اور LED لائٹس کی دکانوں کے لیے مکمل الیکٹریکل اسٹور POS سافٹ ویئر ہے۔ یونٹ، کوٹیشن، ادھار، اسٹاک اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Sell by the meter",
+   "ur": "میٹر میں بیچیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Coil to meter",
+   "ur": "کوائل سے میٹر"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Box to piece",
+   "ur": "ڈبے سے پیس تک"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Stock in the right unit",
+   "ur": "اسٹاک درست یونٹ میں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Quote contractors",
+   "ur": "ٹھیکیداروں کو کوٹیشن دیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "A4 quotation",
+   "ur": "A4 کوٹیشن"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Convert to a sale",
+   "ur": "سیل میں بدلیں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Keep udhaar",
+   "ur": "ادھار رکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Khata for electricians",
+   "ur": "الیکٹریشنوں کا کھاتہ"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Payments on the ledger",
+   "ur": "ادائیگیاں کھاتے میں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Track LED models",
+   "ur": "LED ماڈلز کا حساب رکھیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Watt and colour",
+   "ur": "واٹ اور رنگ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Count losses",
+   "ur": "نقصان کا حساب رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Damage entries",
+   "ur": "خراب مال کی انٹریاں"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Stock audit",
+   "ur": "اسٹاک آڈٹ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Returns to supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Electrical store POS software features, in full detail",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything an electrical or LED lighting shop gets in UpTrendPos. Choose Electrical Store when you sign up and these tools open ready for you.",
+   "ur": "یہاں وہ سب کچھ ہے جو الیکٹریکل یا LED لائٹس کی دکان کو UpTrendPos میں ملتا ہے۔ سائن اپ پر الیکٹریکل اسٹور منتخب کریں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Items and units",
+   "ur": "آئٹم اور یونٹس"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Units for coil, meter, box, carton and piece",
+   "ur": "کوائل، میٹر، ڈبے، کارٹن اور پیس کے یونٹ"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Wire and cable sold by the meter",
+   "ur": "تار اور کیبل میٹر کے حساب سے فروخت"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Fittings sold by piece or box",
+   "ur": "فٹنگز پیس یا ڈبے میں فروخت"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Variant generator: watt x light colour",
+   "ur": "ویریئنٹ جنریٹر: واٹ اور روشنی کا رنگ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Quotes and bills",
+   "ur": "کوٹیشن اور بل"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Send the quote on WhatsApp",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice",
+   "ur": "تھرمل رسید یا A4 انوائس"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر وہی انوائس نمبر رہتا ہے"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Search wire, switch or breaker by name",
+   "ur": "تار، سوئچ یا بریکر نام سے تلاش کریں"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Scan the barcode on boxed items",
+   "ur": "ڈبے والے آئٹمز کا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Electricians and udhaar",
+   "ur": "الیکٹریشن اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Udhaar khata for electricians and contractors",
+   "ur": "الیکٹریشنوں اور ٹھیکیداروں کا ادھار کھاتہ"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Payments recorded on the ledger",
+   "ur": "ادائیگیاں کھاتے میں درج"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Special price lists for electricians [[e1]]Coming soon[[/e1]]",
+   "ur": "الیکٹریشنوں کے لیے خاص پرائس لسٹ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "h3",
+   "en": "Suppliers and stock",
+   "ur": "سپلائر اور اسٹاک"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Barcode labels for loose items [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u142",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our electrical store POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے الیکٹریکل اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u143",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u144",
+   "tag": "h2",
+   "en": "Electrical store POS hardware you need",
+   "ur": "الیکٹریکل اسٹور POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "You do not need costly machines. Our electrical store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا الیکٹریکل اسٹور POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "For the counter, quotes and A4 invoices.",
+   "ur": "کاؤنٹر، کوٹیشن اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and udhaar from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ادھار دیکھ سکے۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "Scans the barcode on boxed bulbs, breakers and fittings.",
+   "ur": "ڈبے والے بلب، بریکر اور فٹنگز کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "A thermal printer by USB for the counter. No ink needed.",
+   "ur": "کاؤنٹر کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Print stickers for loose items with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والی کھلی چیزوں کے لیے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u159",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u160",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Our electrical store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا الیکٹریکل اسٹور POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u162",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "For a small electric shop",
+   "ur": "بجلی کے سامان کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u167",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u168",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u169",
+   "tag": "p",
+   "en": "For a busy small shop that needs receipts",
+   "ur": "مصروف چھوٹی دکان کے لیے جسے رسید چاہیے"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Paper receipt for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u173",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "p",
+   "en": "For big electrical stores with staff",
+   "ur": "عملے والے بڑے الیکٹریکل اسٹورز کے لیے"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u178",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "h2",
+   "en": "How electrical store POS software works, from coil to profit",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، کوائل سے منافع تک"
+  },
+  {
+   "id": "u180",
+   "tag": "p",
+   "en": "This is the full cycle of an electrical shop in UpTrendPos electrical store POS software. Each step feeds the next: when you sell meters or pieces, the stock in that unit and your accounts change on their own.",
+   "ur": "UpTrendPos الیکٹریکل اسٹور POS سافٹ ویئر میں الیکٹریکل شاپ کا پورا چکر یہ ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے: جب آپ میٹر یا پیس بیچتے ہیں تو اس یونٹ کا اسٹاک اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Save the GRN from your supplier: coils, boxes and cartons with their cost.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]سپلائر سے آئے مال کی جی آر این محفوظ کریں: کوائل، ڈبے اور کارٹن اپنی لاگت کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Quote a contractor[[/s1]][[s2]]Make an A4 quote for a wiring job and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]ٹھیکیدار کو کوٹیشن دیں[[/s1]][[s2]]وائرنگ کے کام کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Sell by the meter[[/s1]][[s2]]Convert the quote, or bill at the counter in meters, pieces or packs.[[/s2]]",
+   "ur": "[[s1]]میٹر میں بیچیں[[/s1]][[s2]]کوٹیشن کو سیل میں بدلیں، یا کاؤنٹر پر میٹر، پیس یا پیک میں بل بنائیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Udhaar and damage[[/s1]][[s2]]Electricians' credit goes to their khata. Fused or broken items go in as damage.[[/s2]]",
+   "ur": "[[s1]]ادھار اور خراب مال[[/s1]][[s2]]الیکٹریشنوں کا ادھار ان کے کھاتے میں جاتا ہے۔ فیوز یا ٹوٹے ہوئے آئٹم خراب مال میں درج ہوتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u187",
+   "tag": "h2",
+   "en": "Keep your electrical shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی الیکٹریکل شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u188",
+   "tag": "p",
+   "en": "An electrical shop is busiest when the light goes and everyone needs a UPS wire or a breaker. Our electrical store POS software is built offline-first: bills save on your PC or phone and sync when the internet is back.",
+   "ur": "الیکٹریکل شاپ پر سب سے زیادہ رش تب ہوتا ہے جب بجلی جاتی ہے اور ہر کسی کو یو پی ایس کی تار یا بریکر چاہیے ہوتا ہے۔ ہمارا الیکٹریکل اسٹور POS سافٹ ویئر شروع سے آف لائن چلنے کے لیے بنایا گیا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar needs internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u193",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u194",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your electrical shop",
+   "ur": "آپ کی الیکٹریکل شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Electrical stock is coils, boxes and many small pieces. This is what shop owners get from electrical store POS software made for the way they sell.",
+   "ur": "بجلی کے سامان کا اسٹاک کوائل، ڈبے اور بہت سے چھوٹے پیس ہوتا ہے۔ دکان والوں کو اپنے بیچنے کے طریقے کے مطابق بنے الیکٹریکل اسٹور POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]Wire that adds up[[/s1]][[s2]]Meters sold and meters left always match the coils you bought.[[/s2]]",
+   "ur": "[[s1]]تار جس کا حساب پورا ہو[[/s1]][[s2]]بکے ہوئے اور باقی میٹر ہمیشہ آپ کی خریدی ہوئی کوائلوں سے ملتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]No lost pieces[[/s1]][[s2]]Boxes opened for single pieces still count right.[[/s2]]",
+   "ur": "[[s1]]کوئی پیس گم نہیں[[/s1]][[s2]]ایک ایک پیس بیچنے کے لیے کھولے گئے ڈبوں کی گنتی بھی درست رہتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Quotes that close[[/s1]][[s2]]A4 quotes on WhatsApp turn into sales in one tap.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن جو سیل بنے[[/s1]][[s2]]واٹس ایپ پر بھیجی گئی A4 کوٹیشن ایک ٹیپ میں سیل بن جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Clean udhaar[[/s1]][[s2]]Every electrician's credit is on a ledger, not in a diary.[[/s2]]",
+   "ur": "[[s1]]صاف ادھار[[/s1]][[s2]]ہر الیکٹریشن کا ادھار کھاتے میں ہوتا ہے، ڈائری میں نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Less hidden loss[[/s1]][[s2]]Damage entries show what is lost to fused and broken items.[[/s2]]",
+   "ur": "[[s1]]کم چھپا ہوا نقصان[[/s1]][[s2]]خراب مال کی انٹریاں دکھاتی ہیں کہ فیوز اور ٹوٹے ہوئے آئٹمز سے کتنا نقصان ہوا۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u203",
+   "tag": "h2",
+   "en": "Reports an electrical shop owner checks every day",
+   "ur": "رپورٹس جو الیکٹریکل شاپ مالک ہر روز دیکھتا ہے"
+  },
+  {
+   "id": "u204",
+   "tag": "p",
+   "en": "Our electrical store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا الیکٹریکل اسٹور POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Items and meters sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکے ہوئے آئٹم اور میٹر، منافع اور دراز میں موجود کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each electrician and contractor owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر الیکٹریشن اور ٹھیکیدار کے ذمے کتنا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Meters of wire and pieces of fittings left, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]کتنے میٹر تار اور کتنے پیس فٹنگز باقی ہیں، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u220",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u221",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "Credit to many electricians and costly stock need tight control. Big electrical stores may also need FBR invoices. Our electrical store POS software handles both.",
+   "ur": "بہت سے الیکٹریشنوں کے ادھار اور مہنگے اسٹاک پر سخت کنٹرول چاہیے۔ بڑے الیکٹریکل اسٹورز کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا الیکٹریکل اسٹور POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u223",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Damage and stock audits recorded",
+   "ur": "خراب مال اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u229",
+   "tag": "h3",
+   "en": "FBR-ready bills for big electrical stores",
+   "ur": "بڑے الیکٹریکل اسٹورز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u235",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u236",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u237",
+   "tag": "h2",
+   "en": "Electrical store POS software for every kind of electrical business",
+   "ur": "ہر طرح کے الیکٹریکل کاروبار کے لیے الیکٹریکل اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "From a small electric shop in a mohalla to a big store in an electric market, UpTrendPos electrical store POS software fits the way you sell.",
+   "ur": "محلے کی چھوٹی دکان سے لے کر الیکٹرک مارکیٹ کے بڑے اسٹور تک، UpTrendPos الیکٹریکل اسٹور POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق ہے۔"
+  },
+  {
+   "id": "u239",
+   "tag": "h3",
+   "en": "Electric shop",
+   "ur": "بجلی کے سامان کی دکان"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Wire, switches, sockets and breakers sold by meter and piece.",
+   "ur": "تار، سوئچ، ساکٹ اور بریکر، میٹر اور پیس میں فروخت۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "LED and lighting shop",
+   "ur": "LED اور لائٹس کی دکان"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Bulbs, tube lights, panels and fancy lights by watt and colour.",
+   "ur": "بلب، ٹیوب لائٹس، پینل اور فینسی لائٹس، واٹ اور رنگ کے حساب سے۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Fans and fittings shop",
+   "ur": "پنکھوں اور فٹنگز کی دکان"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Ceiling, pedestal and exhaust fans with their fittings and parts.",
+   "ur": "چھت والے، پیڈسٹل اور ایگزاسٹ پنکھے، اپنی فٹنگز اور پارٹس کے ساتھ۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Contractor supplier",
+   "ur": "ٹھیکیداروں کا سپلائر"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "A4 quotes for wiring jobs and udhaar for regular electricians.",
+   "ur": "وائرنگ کے کاموں کے لیے A4 کوٹیشن اور مستقل الیکٹریشنوں کے لیے ادھار۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Big electric market store",
+   "ur": "الیکٹرک مارکیٹ کا بڑا اسٹور"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Many counters, cash sessions per shift and FBR bills where needed.",
+   "ur": "کئی کاؤنٹر، ہر شفٹ کا کیش سیشن اور جہاں ضرورت ہو FBR بل۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Electrical store chain",
+   "ur": "الیکٹریکل اسٹورز کی چین"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u251",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u252",
+   "tag": "h2",
+   "en": "Which plan fits your electrical shop?",
+   "ur": "آپ کی الیکٹریکل شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Every plan includes coil, box and piece units, A4 quotes, udhaar and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں کوائل، ڈبے اور پیس کے یونٹ، A4 کوٹیشن، ادھار اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u255",
+   "tag": "h3",
+   "en": "One electrical shop",
+   "ur": "ایک الیکٹریکل شاپ"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Units, quotes, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ یونٹ، کوٹیشن، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "A busy electrical store",
+   "ur": "مصروف الیکٹریکل اسٹور"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u261",
+   "tag": "h3",
+   "en": "An electrical store chain",
+   "ur": "الیکٹریکل اسٹورز کی چین"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u264",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u265",
+   "tag": "h2",
+   "en": "Electrical store POS software questions",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "summary",
+   "en": "Which is the best electrical store POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا الیکٹریکل اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "The best electrical store POS software is the one built for coils and boxes, not groceries. Check five things: wire by the meter, box to piece selling, A4 quotes, udhaar for electricians and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا الیکٹریکل اسٹور POS سافٹ ویئر وہ ہے جو کوائل اور ڈبوں کے لیے بنا ہو، کریانہ کے لیے نہیں۔ پانچ چیزیں دیکھیں: تار میٹر کے حساب سے، ڈبے میں سے پیس کی فروخت، A4 کوٹیشن، الیکٹریشنوں کا ادھار اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Can I buy wire by the coil and sell it by the meter?",
+   "ur": "کیا میں تار کوائل میں خرید کر میٹر میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Yes. Set the coil size once, such as 90 meters. When you sell 15 meters, the stock drops by 15 meters, and the cost per meter is worked out for you.",
+   "ur": "جی ہاں۔ کوائل کا سائز ایک بار سیٹ کریں، جیسے 90 میٹر۔ جب آپ 15 میٹر بیچتے ہیں تو اسٹاک 15 میٹر کم ہو جاتا ہے، اور فی میٹر لاگت کا حساب خود بخود ہو جاتا ہے۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Can I sell switches and bulbs from a box one by one?",
+   "ur": "کیا میں ڈبے میں سے سوئچ اور بلب ایک ایک کر کے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. Set the box or carton size once. Sell by the piece or the full box, and the stock always shows the right number of pieces.",
+   "ur": "جی ہاں۔ ڈبے یا کارٹن کا سائز ایک بار سیٹ کریں۔ پیس میں بیچیں یا پورا ڈبا، اسٹاک ہمیشہ پیس کی درست تعداد دکھاتا ہے۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Can I give electricians a quotation?",
+   "ur": "کیا میں الیکٹریشنوں کو کوٹیشن دے سکتا ہوں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo and send it on WhatsApp. When the electrician comes back, convert it to a sale in one tap.",
+   "ur": "جی ہاں۔ اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ الیکٹریشن واپس آئے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Does this electrical shop software keep udhaar for electricians?",
+   "ur": "کیا یہ الیکٹریکل شاپ سافٹ ویئر الیکٹریشنوں کا ادھار رکھتا ہے؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes. Every electrician or contractor gets a khata. Credit sales and payments go on the ledger, and you can send the statement on WhatsApp.",
+   "ur": "جی ہاں۔ ہر الیکٹریشن یا ٹھیکیدار کا اپنا کھاتہ ہوتا ہے۔ ادھار فروخت اور ادائیگیاں کھاتے میں جاتی ہیں، اور آپ اسٹیٹمنٹ واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Do you have a ready list of electrical items?",
+   "ur": "کیا آپ کے پاس بجلی کے سامان کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "50+ LED lighting items are ready to add. You add the rest of your electrical stock yourself. The variant generator makes every watt and colour of an LED model in one go.",
+   "ur": "50+ LED لائٹس کے آئٹم شامل کرنے کے لیے تیار ہیں۔ بجلی کا باقی سامان آپ خود شامل کرتے ہیں۔ ویریئنٹ جنریٹر ایک LED ماڈل کے تمام واٹ اور رنگ ایک ساتھ بنا دیتا ہے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "How do I handle fused bulbs and broken fittings?",
+   "ur": "فیوز بلب اور ٹوٹی ہوئی فٹنگز کا حساب کیسے رکھوں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Record them as damage. The stock goes down and the cost is recorded, so your stock count and profit stay right. Items that go back to the supplier are recorded as a return.",
+   "ur": "انہیں خراب مال میں درج کریں۔ اسٹاک کم ہو جاتا ہے اور لاگت درج ہو جاتی ہے، اس لیے آپ کی اسٹاک گنتی اور منافع درست رہتے ہیں۔ جو آئٹم سپلائر کو واپس جاتے ہیں وہ واپسی میں درج ہوتے ہیں۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "I also sell solar panels and inverters. Which page is for me?",
+   "ur": "میں سولر پینل اور انورٹر بھی بیچتا ہوں۔ میرے لیے کون سا صفحہ ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "If solar is your main business, see our [[a1]]solar shop POS software[[/a1]], which comes with a ready catalog and serial tracking.",
+   "ur": "اگر سولر آپ کا اصل کاروبار ہے تو ہمارا [[a1]]سولر شاپ POS سافٹ ویئر[[/a1]] دیکھیں، جس میں تیار کیٹلاگ اور سیریل نمبر ٹریکنگ ملتی ہے۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "How much does electrical store POS software cost?",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one electrical shop, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک الیکٹریکل شاپ کے لیے، Pro مصروف اسٹور کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ عملے کے الگ لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u288",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u289",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u290",
+   "tag": "div",
+   "en": "[[a1]]Solar Shop[[/a1]] [[a2]]Electronics & CCTV Shop[[/a2]] [[a3]]Hardware & Sanitary[[/a3]] [[a4]]Battery Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]سولر شاپ[[/a1]] [[a2]]الیکٹرونکس اور CCTV شاپ[[/a2]] [[a3]]ہارڈویئر اور سینیٹری[[/a3]] [[a4]]بیٹری شاپ[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u295",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your electrical shop for 7 days",
+   "ur": "UpTrendPos کو اپنی الیکٹریکل شاپ میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Add your first coil and your first box today and make your first bill, or message us and we will set it up with you. Simple electrical store POS software, made for Pakistani electric shops.",
+   "ur": "آج ہی اپنی پہلی کوائل اور پہلا ڈبا شامل کریں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان الیکٹریکل اسٹور POS سافٹ ویئر، پاکستان کی بجلی کے سامان کی دکانوں کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u297",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Electrical Store POS Software in Pakistan | UpTrendPos",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Electrical store POS software for electric and LED shops in Pakistan: wire by the meter, boxes by the piece, A4 quotes and udhaar for electricians.",
+   "ur": "بجلی کے سامان اور LED لائٹس کی دکانوں کے لیے الیکٹریکل اسٹور POS سافٹ ویئر: تار میٹر میں، ڈبے کا مال پیس میں، A4 کوٹیشن اور الیکٹریشنوں کا ادھار کھاتہ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "electrical store POS software, electrical shop software, LED light shop software, electric store billing software",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر, الیکٹریکل شاپ سافٹ ویئر, LED لائٹس شاپ سافٹ ویئر, بجلی کی دکان کا بلنگ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Wire by the meter, Box to piece, A4 quotes, Udhaar khata, Damage entries, Watt x colour.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: تار میٹر کے حساب سے، ڈبے سے پیس، A4 کوٹیشن، ادھار کھاتہ، خراب مال کی انٹریاں، واٹ اور رنگ۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Electrical shop highlights",
+   "ur": "الیکٹریکل شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Electrical shop software units: wire bought as a 90 meter coil and sold by the meter, switches bought by the box and sold by the piece",
+   "ur": "الیکٹریکل شاپ سافٹ ویئر کے یونٹ: تار 90 میٹر کی کوائل میں خریدی اور میٹر میں بیچی گئی، سوئچ ڈبے میں خریدے اور پیس میں بیچے گئے"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "A4 quotation for an electrician and LED bulb stock by watt and light colour in electrical store POS software",
+   "ur": "الیکٹریکل اسٹور POS سافٹ ویئر میں الیکٹریشن کے لیے A4 کوٹیشن اور واٹ اور روشنی کے رنگ کے حساب سے LED بلب کا اسٹاک"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Electrical shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "الیکٹریکل شاپ کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How electrical shop software works: receive coils and boxes, quote a contractor, sell by the meter, keep udhaar and see profit",
+   "ur": "الیکٹریکل شاپ سافٹ ویئر کیسے کام کرتا ہے: کوائل اور ڈبے وصول کریں، ٹھیکیدار کو کوٹیشن دیں، میٹر میں بیچیں، ادھار رکھیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
