@@ -1,0 +1,1878 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Furniture Shop[[/s1]]",
+   "ur": "[[s1]]فرنیچر شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Furniture shop and showroom",
+   "ur": "فرنیچر شاپ اور شوروم"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Furniture shop POS software for quotes, [[s1]]advances and qist.[[/s1]]",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر، جس میں کوٹیشن، [[s1]]ایڈوانس اور قسطیں سب ہیں۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is furniture shop POS software for furniture showrooms and shops in Pakistan. Send an A4 quote, take an advance on the customer ledger, turn the quote into a sale in one tap and keep every model in every colour and finish with its own stock. Qist plans are on Pro and Enterprise. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں فرنیچر کے شورومز اور دکانوں کے لیے فرنیچر شاپ POS سافٹ ویئر ہے۔ A4 کوٹیشن بھیجیں، ایڈوانس گاہک کے کھاتے میں لیں، ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں، اور ہر ماڈل کو ہر رنگ اور فنش میں اس کے اپنے اسٹاک کے ساتھ رکھیں۔ قسطوں کے پلان Pro اور Enterprise میں ہیں۔ انٹرنیٹ بند ہو جائے تو بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free furniture shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] فرنیچر شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Quotes, advances and models in every finish · Demo in Urdu or English",
+   "ur": "کوٹیشن، ایڈوانس اور ہر فنش میں ماڈل · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "A4 quote to sale in one tap",
+   "ur": "ایک ٹیپ میں A4 کوٹیشن سے سیل"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Advance on the customer ledger",
+   "ur": "ایڈوانس گاہک کے کھاتے میں"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Every model in every finish",
+   "ur": "ہر ماڈل ہر فنش میں"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotes with your logo",
+   "ur": "[[s1]][[s2]][[/s1]]آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Quote to sale in one tap",
+   "ur": "[[s1]][[s2]][[/s1]]ایک ٹیپ میں کوٹیشن سے سیل"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Advance on the ledger",
+   "ur": "[[s1]][[s2]][[/s1]]کھاتے میں ایڈوانس"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Model x finish",
+   "ur": "[[s1]][[s2]][[/s1]]ماڈل اور فنش"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Qist with guarantor",
+   "ur": "[[s1]][[s2]][[/s1]]ضامن کے ساتھ قسط"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Customer statements",
+   "ur": "[[s1]][[s2]][[/s1]]گاہکوں کے اسٹیٹمنٹ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Models and advances[[/a1]]",
+   "ur": "[[a1]]ماڈل اور ایڈوانس[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems furniture shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر فرنیچر شاپ کے مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A furniture shop sells costly items, gives quotes before the sale, takes advances and often sells on qist. A register and a receipt book cannot keep all of this straight. Good furniture shop POS software fixes these problems first.",
+   "ur": "فرنیچر شاپ مہنگا مال بیچتی ہے، سیل سے پہلے کوٹیشن دیتی ہے، ایڈوانس لیتی ہے اور اکثر قسطوں پر بیچتی ہے۔ رجسٹر اور رسید بک یہ سارا حساب سیدھا نہیں رکھ سکتے۔ اچھا فرنیچر شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Quotes on a notepad",
+   "ur": "کوٹیشن نوٹ پیڈ پر"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A family asks for the price of a full bedroom set. You write it on a notepad, and next week nobody remembers the price you gave.",
+   "ur": "ایک فیملی پورے بیڈ روم سیٹ کی قیمت پوچھتی ہے۔ آپ نوٹ پیڈ پر لکھ دیتے ہیں، اور اگلے ہفتے کسی کو یاد نہیں ہوتا کہ آپ نے کیا قیمت بتائی تھی۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Make an A4 quote with your logo, send it on WhatsApp and turn it into a sale in one tap.",
+   "ur": "اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں اور ایک ٹیپ میں سیل میں بدلیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Advances on a slip",
+   "ur": "ایڈوانس پرچی پر"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "A customer pays Rs 50,000 advance for a sofa set. The slip is lost, and at delivery there is an argument about how much was paid.",
+   "ur": "گاہک صوفہ سیٹ کے لیے Rs 50,000 ایڈوانس دیتا ہے۔ پرچی گم ہو جاتی ہے، اور ڈیلیوری کے وقت بحث ہوتی ہے کہ کتنے پیسے دیے گئے تھے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Record the advance on the customer ledger. The bill and every payment sit on one ledger, so the balance is clear.",
+   "ur": "ایڈوانس گاہک کے کھاتے میں درج کریں۔ بل اور ہر ادائیگی ایک ہی کھاتے میں رہتی ہے، اس لیے بیلنس صاف رہتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Which finish is in the showroom?",
+   "ur": "شوروم میں کون سی فنش ہے؟"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "The same bed comes in walnut, teak and white. You do not know which finish is in stock without walking to the godown.",
+   "ur": "ایک ہی بیڈ اخروٹ، ساگوان اور سفید فنش میں آتا ہے۔ گودام جائے بغیر آپ کو پتا نہیں چلتا کہ کون سی فنش اسٹاک میں ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Every model in every finish or colour is its own item with its own stock.",
+   "ur": "ہر ماڈل، ہر فنش یا رنگ میں، اپنے اسٹاک کے ساتھ الگ آئٹم ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Qist in a register",
+   "ur": "قسطیں رجسٹر میں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Customers buy on monthly installments, and the qist register never matches what was collected.",
+   "ur": "گاہک ماہانہ قسطوں پر خریدتے ہیں، اور قسطوں کا رجسٹر کبھی وصول ہونے والی رقم سے نہیں ملتا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Qist plans with a guarantor on Pro and Enterprise, with each installment on the record.",
+   "ur": "Pro اور Enterprise میں ضامن کے ساتھ قسطوں کے پلان، ہر قسط ریکارڈ پر۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Big balances, no statement",
+   "ur": "بڑے بقایا، کوئی اسٹیٹمنٹ نہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Customers owe large amounts after delivery, and you have no clean statement to send them.",
+   "ur": "ڈیلیوری کے بعد گاہکوں کی طرف بڑی رقمیں باقی رہتی ہیں، اور انہیں بھیجنے کے لیے آپ کے پاس کوئی صاف اسٹیٹمنٹ نہیں ہوتا۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Customer statements as PDF, print or WhatsApp, with every payment on the ledger.",
+   "ur": "گاہک کا اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر، اور ہر ادائیگی کھاتے میں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Damaged pieces never counted",
+   "ur": "خراب پیس کبھی گنے نہیں جاتے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "A scratched table or a broken chair is moved to the back, but stock still counts it.",
+   "ur": "خراش والی میز یا ٹوٹی کرسی پیچھے رکھ دی جاتی ہے، لیکن اسٹاک میں وہ اب بھی گنی جاتی ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Record it as damage or return it to the supplier. Stock and cost stay right.",
+   "ur": "اسے خراب مال میں درج کریں یا سپلائر کو واپس کریں۔ اسٹاک اور لاگت درست رہتی ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for furniture shops",
+   "ur": "فرنیچر کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Models, quotes and advances in one furniture shop POS software",
+   "ur": "ماڈل، کوٹیشن اور ایڈوانس، ایک ہی فرنیچر شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps are made for small cash sales. A furniture shop sells big-ticket items, quotes first, takes advances and keeps the same model in many finishes. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس چھوٹی نقد سیل کے لیے بنی ہیں۔ فرنیچر شاپ مہنگا سامان بیچتی ہے، پہلے کوٹیشن دیتی ہے، ایڈوانس لیتی ہے اور ایک ہی ماڈل کئی فنش میں رکھتی ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Every model in every finish, with its own stock",
+   "ur": "ہر ماڈل ہر فنش میں، اپنے اسٹاک کے ساتھ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Pick a model, choose its finishes and colours, and the variant generator makes every item at once: the sofa in walnut and grey, walnut and beige, teak and grey, and so on. Each item gets its own code, stock and price. A starter list of 70+ furniture items is ready; add your own models.",
+   "ur": "ماڈل چنیں، اس کی فنش اور رنگ منتخب کریں، اور ویریئنٹ جنریٹر سارے آئٹم ایک ساتھ بنا دیتا ہے: صوفہ اخروٹ اور گرے میں، اخروٹ اور بیج میں، ساگوان اور گرے میں، اور اسی طرح باقی۔ ہر آئٹم کو اپنا کوڈ، اسٹاک اور قیمت ملتی ہے۔ فرنیچر کے 70+ آئٹمز کی ابتدائی فہرست تیار ہے، اپنے ماڈل خود شامل کریں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Model x finish or colour in one go",
+   "ur": "ماڈل کے ساتھ فنش یا رنگ، ایک ہی بار میں"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Own code, stock and price",
+   "ur": "اپنا کوڈ، اسٹاک اور قیمت"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Quote first, then advance, then the sale",
+   "ur": "پہلے کوٹیشن، پھر ایڈوانس، پھر سیل"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Make an A4 quotation for a bedroom set or a full house and send it on WhatsApp. When the customer agrees, record the advance on the customer ledger. When the order is ready, convert the quote to a sale in one tap. The bill, the advance and every later payment sit on the same ledger, so the balance always shows what is left to pay.",
+   "ur": "بیڈ روم سیٹ یا پورے گھر کے فرنیچر کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ گاہک راضی ہو جائے تو ایڈوانس اس کے کھاتے میں درج کریں۔ آرڈر تیار ہو جائے تو ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں۔ بل، ایڈوانس اور بعد کی ہر ادائیگی ایک ہی کھاتے میں رہتی ہے، اس لیے بیلنس ہمیشہ دکھاتا ہے کہ کتنی رقم باقی ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Advance on the customer ledger",
+   "ur": "ایڈوانس گاہک کے کھاتے میں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our furniture shop POS software",
+   "ur": "ہمارے فرنیچر شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete furniture shop POS software for Pakistani furniture showrooms and shops. Quotes, advances, models, qist, stock and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی فرنیچر شورومز اور دکانوں کے لیے مکمل فرنیچر شاپ POS سافٹ ویئر ہے۔ کوٹیشن، ایڈوانس، ماڈل، قسطیں، اسٹاک اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Quote customers",
+   "ur": "گاہک کو کوٹیشن دیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "A4 quotation",
+   "ur": "A4 کوٹیشن"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Convert to a sale",
+   "ur": "سیل میں بدلیں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Take advances",
+   "ur": "ایڈوانس لیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "On the customer ledger",
+   "ur": "گاہک کے کھاتے میں"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Balance always clear",
+   "ur": "بیلنس ہمیشہ صاف"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Track every model",
+   "ur": "ہر ماڈل کا حساب رکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Model x finish",
+   "ur": "ماڈل اور فنش"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Own stock and price",
+   "ur": "اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Sell on qist",
+   "ur": "قسطوں پر بیچیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Monthly installments",
+   "ur": "ماہانہ قسطیں"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Guarantor saved",
+   "ur": "ضامن محفوظ"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Pro and Enterprise",
+   "ur": "Pro اور Enterprise"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Count every piece",
+   "ur": "ہر پیس کی گنتی رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Damage entries",
+   "ur": "ڈیمیج انٹریز"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Stock audit",
+   "ur": "اسٹاک آڈٹ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Returns to supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Furniture shop POS software features, in full detail",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a furniture shop or showroom gets in UpTrendPos. Choose Furniture Shop when you sign up and these tools open ready for you.",
+   "ur": "فرنیچر کی دکان یا شوروم کو UpTrendPos میں جو کچھ ملتا ہے، وہ سب یہاں ہے۔ سائن اپ کرتے وقت فرنیچر شاپ چنیں اور یہ ٹولز آپ کے لیے تیار کھلیں گے۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Quotes and bills",
+   "ur": "کوٹیشن اور بل"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Send the quote on WhatsApp",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "A4 invoice or thermal receipt",
+   "ur": "A4 انوائس یا تھرمل رسید"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Sales orders: take the order today, deliver the sofa later [[e1]]Enterprise[[/e1]]",
+   "ur": "سیلز آرڈر: آج آرڈر لیں، صوفہ بعد میں ڈیلیور کریں [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u108",
+   "tag": "h3",
+   "en": "Customers, advances and qist",
+   "ur": "گاہک، ایڈوانس اور قسطیں"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Advance payments on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ایڈوانس ادائیگیاں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Udhaar and payments on the ledger",
+   "ur": "کھاتے میں ادھار اور ادائیگیاں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Qist plans with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ قسط پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "WhatsApp reminders for installments and udhaar",
+   "ur": "قسطوں اور ادھار کے لیے واٹس ایپ یاد دہانی"
+  },
+  {
+   "id": "u115",
+   "tag": "h3",
+   "en": "Models and stock",
+   "ur": "ماڈل اور اسٹاک"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Variant generator: model x finish or colour",
+   "ur": "ویریئنٹ جنریٹر: ماڈل کے ساتھ فنش یا رنگ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Units for piece, box and carton",
+   "ur": "پیس، ڈبے اور کارٹن کے یونٹ"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Categories and brands",
+   "ur": "کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u122",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Search by model name or code",
+   "ur": "ماڈل کے نام یا کوڈ سے تلاش کریں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Scan the barcode on boxed items",
+   "ur": "ڈبے والے آئٹمز کا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Delivery scheduling [[e1]]Coming soon[[/e1]]",
+   "ur": "ڈیلیوری کا شیڈول [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u129",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Carpenter job orders [[e1]]Coming soon[[/e1]]",
+   "ur": "کارپینٹر کے جاب آرڈر [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u136",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Staff commission rules and report",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Salesman on each sale [[e1]]Enterprise[[/e1]]",
+   "ur": "ہر سیل پر سیلز مین [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Barcode labels for showroom pieces [[e1]]Pro+[[/e1]]",
+   "ur": "شوروم کے پیس کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Enterprise[[/e2]] means the Enterprise plan. [[e3]]Coming soon[[/e3]] items are not live yet. Everything else is in every plan of our furniture shop POS software. [[a4]]See what each plan includes[[/a4]] or [[a5]]see all features[[/a5]].",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]Enterprise[[/e2]] کا مطلب Enterprise پلان ہے۔ [[e3]]جلد آ رہا ہے[[/e3]] والے آئٹم ابھی لائیو نہیں۔ باقی سب کچھ ہمارے فرنیچر شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a4]]دیکھیں ہر پلان میں کیا شامل ہے[[/a4]] یا [[a5]]تمام فیچرز دیکھیں[[/a5]]۔"
+  },
+  {
+   "id": "u146",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u147",
+   "tag": "h2",
+   "en": "Furniture shop POS hardware you need",
+   "ur": "فرنیچر شاپ کے لیے ضروری POS ہارڈویئر"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "You do not need costly machines. Our furniture shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا فرنیچر شاپ POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For the counter, quotes and A4 invoices.",
+   "ur": "کاؤنٹر، کوٹیشن اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales, advances and balances from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے جو گھر سے سیل، ایڈوانس اور بیلنس دیکھنا چاہے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "Scans the barcode on boxed chairs, tables and fittings.",
+   "ur": "ڈبے والی کرسیوں، میزوں اور فٹنگز کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "A thermal printer by USB for advance and payment receipts. No ink needed.",
+   "ur": "ایڈوانس اور ادائیگی کی رسیدوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u159",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Print stickers with code and price for showroom pieces. [[e1]]Pro+[[/e1]]",
+   "ur": "شوروم کے پیس کے لیے کوڈ اور قیمت والے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u162",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u163",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "Our furniture shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا فرنیچر شاپ POS سافٹ ویئر صرف فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u165",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u166",
+   "tag": "p",
+   "en": "For a small furniture shop",
+   "ur": "چھوٹی فرنیچر شاپ کے لیے"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Stock, sales and balances",
+   "ur": "اسٹاک، سیل اور بیلنس"
+  },
+  {
+   "id": "u170",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u171",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Paper receipt for every advance",
+   "ur": "ہر ایڈوانس کی کاغذی رسید"
+  },
+  {
+   "id": "u176",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "p",
+   "en": "For big showrooms with staff",
+   "ur": "عملے والے بڑے شورومز کے لیے"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u181",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u182",
+   "tag": "h2",
+   "en": "How furniture shop POS software works, from quote to profit",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر کیسے کام کرتا ہے، کوٹیشن سے منافع تک"
+  },
+  {
+   "id": "u183",
+   "tag": "p",
+   "en": "This is the full cycle of a furniture shop in UpTrendPos furniture shop POS software. Each step feeds the next: when you convert a quote to a sale, the stock, the customer balance and your accounts change on their own.",
+   "ur": "یہ UpTrendPos کے فرنیچر شاپ POS سافٹ ویئر میں فرنیچر شاپ کا پورا چکر ہے۔ ہر قدم اگلے قدم سے جڑا ہے: جب آپ کوٹیشن کو سیل میں بدلتے ہیں تو اسٹاک، گاہک کا بیلنس اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Make models[[/s1]][[s2]]Use the variant generator: every model in every finish or colour.[[/s2]]",
+   "ur": "[[s1]]ماڈل بنائیں[[/s1]][[s2]]ویریئنٹ جنریٹر استعمال کریں: ہر ماڈل ہر فنش یا رنگ میں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Quote the customer[[/s1]][[s2]]Make an A4 quote and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]گاہک کو کوٹیشن دیں[[/s1]][[s2]]A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Take an advance[[/s1]][[s2]]Record the advance on the customer ledger and print a receipt.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس لیں[[/s1]][[s2]]ایڈوانس گاہک کے کھاتے میں درج کریں اور رسید پرنٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "[[s1]]Convert to a sale[[/s1]][[s2]]One tap turns the quote into a bill. The balance shows what is left.[[/s2]]",
+   "ur": "[[s1]]سیل میں بدلیں[[/s1]][[s2]]ایک ٹیپ میں کوٹیشن بل بن جاتی ہے۔ بیلنس دکھاتا ہے کہ کتنا باقی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u190",
+   "tag": "h2",
+   "en": "Keep your furniture shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی فرنیچر شاپ کی بلنگ چلتی رکھیں"
+  },
+  {
+   "id": "u191",
+   "tag": "p",
+   "en": "A family that has made up its mind should not wait for the internet. Our furniture shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "جو فیملی خریدنے کا فیصلہ کر چکی ہو، اسے انٹرنیٹ کا انتظار نہیں کرنا چاہیے۔ ہمارا فرنیچر شاپ POS سافٹ ویئر شروع سے آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and balances from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور بیلنس دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar and qist need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے، تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u197",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your furniture shop",
+   "ur": "آپ کی فرنیچر شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u198",
+   "tag": "p",
+   "en": "Furniture sales are big, slow and often on advance or qist. This is what shop owners get from furniture shop POS software made for the way they sell.",
+   "ur": "فرنیچر کی سیل بڑی ہوتی ہے، وقت لیتی ہے، اور اکثر ایڈوانس یا قسطوں پر ہوتی ہے۔ دکان کے مالک کو اپنے کام کے طریقے کے مطابق بنے فرنیچر شاپ POS سافٹ ویئر سے یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Quotes that close[[/s1]][[s2]]A4 quotes on WhatsApp turn into sales in one tap.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن جو سیل بنے[[/s1]][[s2]]واٹس ایپ پر بھیجی گئی A4 کوٹیشن ایک ٹیپ میں سیل بن جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]No advance disputes[[/s1]][[s2]]Every advance and payment is on the customer ledger.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس پر بحث نہیں[[/s1]][[s2]]ہر ایڈوانس اور ادائیگی گاہک کے کھاتے میں ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Right finish in stock[[/s1]][[s2]]Each model in each finish has its own stock.[[/s2]]",
+   "ur": "[[s1]]صحیح فنش اسٹاک میں[[/s1]][[s2]]ہر ماڈل کا ہر فنش میں اپنا اسٹاک ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Qist on record[[/s1]][[s2]]Installments and guarantor saved, on Pro and Enterprise.[[/s2]]",
+   "ur": "[[s1]]قسطیں ریکارڈ پر[[/s1]][[s2]]قسطیں اور ضامن محفوظ، Pro اور Enterprise میں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Less hidden loss[[/s1]][[s2]]Damage entries show what is lost to scratched and broken pieces.[[/s2]]",
+   "ur": "[[s1]]چھپا نقصان کم[[/s1]][[s2]]ڈیمیج انٹریز دکھاتی ہیں کہ خراش والے اور ٹوٹے پیس سے کتنا نقصان ہوا۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u206",
+   "tag": "h2",
+   "en": "Reports a furniture shop owner checks every day",
+   "ur": "وہ رپورٹس جو فرنیچر شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u207",
+   "tag": "p",
+   "en": "Our furniture shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا فرنیچر شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Pieces sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والے پیس، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Balances to collect[[/s1]][[s2]]What each customer still owes after an advance or on qist, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والے بیلنس[[/s1]][[s2]]ایڈوانس کے بعد یا قسطوں پر ہر گاہک کی طرف کتنا باقی ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Models and finishes in stock, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں موجود ماڈل اور فنش، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u212",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u223",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u224",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u225",
+   "tag": "p",
+   "en": "Big bills, advances and qist need tight control. Big furniture showrooms may also need FBR invoices. Our furniture shop POS software handles both.",
+   "ur": "بڑے بل، ایڈوانس اور قسطوں پر پکا کنٹرول چاہیے۔ بڑے فرنیچر شورومز کو FBR انوائس کی ضرورت بھی ہو سکتی ہے۔ ہمارا فرنیچر شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u226",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Damage and stock audits recorded",
+   "ur": "ڈیمیج اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u232",
+   "tag": "h3",
+   "en": "FBR-ready bills for big showrooms",
+   "ur": "بڑے شوروم کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u237",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u239",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u240",
+   "tag": "h2",
+   "en": "Furniture shop POS software for every kind of furniture business",
+   "ur": "ہر قسم کے فرنیچر کے کاروبار کے لیے فرنیچر شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "From a small furniture shop in a bazaar to a big showroom on the main road, UpTrendPos furniture shop POS software fits the way you sell.",
+   "ur": "بازار کی چھوٹی فرنیچر شاپ سے لے کر مین روڈ کے بڑے شوروم تک، UpTrendPos کا فرنیچر شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Home furniture showroom",
+   "ur": "گھریلو فرنیچر کا شوروم"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Sofa sets, beds and dining sets in many finishes and colours.",
+   "ur": "صوفہ سیٹ، بیڈ اور ڈائننگ سیٹ، کئی فنش اور رنگوں میں۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Office furniture shop",
+   "ur": "دفتری فرنیچر کی دکان"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Office chairs, tables and workstations with A4 quotes for companies.",
+   "ur": "دفتر کی کرسیاں، میزیں اور ورک اسٹیشن، کمپنیوں کے لیے A4 کوٹیشن کے ساتھ۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Wedding furniture",
+   "ur": "شادی کا فرنیچر"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Full dowry sets with an A4 quote, advance and balance on one ledger.",
+   "ur": "جہیز کے پورے سیٹ، A4 کوٹیشن کے ساتھ، ایڈوانس اور بیلنس ایک ہی کھاتے میں۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Furniture on qist",
+   "ur": "قسطوں پر فرنیچر"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Monthly installments with a guarantor, on Pro and Enterprise.",
+   "ur": "ضامن کے ساتھ ماہانہ قسطیں، Pro اور Enterprise میں۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Plastic and steel furniture",
+   "ur": "پلاسٹک اور اسٹیل کا فرنیچر"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Chairs and tables by the piece or set, with low stock alerts.",
+   "ur": "کرسیاں اور میزیں پیس یا سیٹ کے حساب سے، کم اسٹاک الرٹس کے ساتھ۔"
+  },
+  {
+   "id": "u252",
+   "tag": "h3",
+   "en": "Furniture chain",
+   "ur": "فرنیچر کی کئی برانچیں"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u254",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u255",
+   "tag": "h2",
+   "en": "Which plan fits your furniture shop?",
+   "ur": "آپ کی فرنیچر شاپ کے لیے کون سا پلان ٹھیک ہے؟"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Every plan includes A4 quotes, advances on the customer ledger and the variant generator. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں A4 کوٹیشن، گاہک کے کھاتے میں ایڈوانس اور ویریئنٹ جنریٹر شامل ہیں۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانسڈ ٹولز کا ہے۔"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "One furniture shop",
+   "ur": "ایک فرنیچر شاپ"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Quotes, advances, billing, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کوٹیشن، ایڈوانس، بلنگ، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u261",
+   "tag": "h3",
+   "en": "A busy furniture showroom",
+   "ur": "مصروف فرنیچر شوروم"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds qist with guarantor, FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ اس میں ضامن کے ساتھ قسطیں، FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل بھی شامل ہیں۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u264",
+   "tag": "h3",
+   "en": "A furniture chain",
+   "ur": "فرنیچر کی کئی برانچیں"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u267",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u268",
+   "tag": "h2",
+   "en": "Furniture shop POS software questions",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Which is the best furniture shop POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا فرنیچر شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "The best furniture shop POS software is the one built for quotes, advances and big bills, not small cash sales. Check five things: A4 quotes, advances on the customer ledger, models in every finish, qist and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا فرنیچر شاپ POS سافٹ ویئر وہ ہے جو کوٹیشن، ایڈوانس اور بڑے بلوں کے لیے بنا ہو، چھوٹی نقد سیل کے لیے نہیں۔ پانچ چیزیں دیکھیں: A4 کوٹیشن، گاہک کے کھاتے میں ایڈوانس، ہر فنش میں ماڈل، قسطیں اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Can I give a customer a quotation and turn it into a sale?",
+   "ur": "کیا میں گاہک کو کوٹیشن دے کر اسے سیل میں بدل سکتا ہوں؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo and send it on WhatsApp. When the customer agrees, convert it to a sale in one tap.",
+   "ur": "جی ہاں۔ اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ گاہک راضی ہو جائے تو ایک ٹیپ میں اسے سیل میں بدلیں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "How do I record an advance?",
+   "ur": "میں ایڈوانس کیسے درج کروں؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Record the advance as a payment on the customer ledger and print or send a receipt. When you make the bill, the bill and the advance sit on the same ledger, so the balance shows what is left to pay.",
+   "ur": "ایڈوانس کو گاہک کے کھاتے میں ادائیگی کے طور پر درج کریں اور رسید پرنٹ کریں یا بھیجیں۔ جب آپ بل بناتے ہیں تو بل اور ایڈوانس ایک ہی کھاتے میں ہوتے ہیں، اس لیے بیلنس دکھاتا ہے کہ کتنی رقم باقی ہے۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Can I keep stock for each finish and colour?",
+   "ur": "کیا میں ہر فنش اور رنگ کا الگ اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes. Use the variant generator: pick the model, its finishes and its colours, and every item is made in one go with its own code, stock and price.",
+   "ur": "جی ہاں۔ ویریئنٹ جنریٹر استعمال کریں: ماڈل، اس کی فنش اور رنگ چنیں، اور ہر آئٹم ایک ہی بار میں اپنے کوڈ، اسٹاک اور قیمت کے ساتھ بن جاتا ہے۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Can I sell furniture on qist?",
+   "ur": "کیا میں فرنیچر قسطوں پر بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Yes, on Pro and Enterprise plans. Set up a qist plan with a guarantor and record each installment. Qist needs internet so every device shows the same balance.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ ضامن کے ساتھ قسطوں کا پلان بنائیں اور ہر قسط درج کریں۔ قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Can I schedule deliveries or give job orders to carpenters?",
+   "ur": "کیا میں ڈیلیوری کا شیڈول بنا سکتا ہوں یا کارپینٹر کو جاب آرڈر دے سکتا ہوں؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Not yet. Delivery scheduling and carpenter job orders are coming soon. Today you can keep the quote, advance, bill and balance for every order.",
+   "ur": "ابھی نہیں۔ ڈیلیوری کا شیڈول اور کارپینٹر کے جاب آرڈر جلد آ رہے ہیں۔ آج آپ ہر آرڈر کی کوٹیشن، ایڈوانس، بل اور بیلنس رکھ سکتے ہیں۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Do you have a ready list of furniture?",
+   "ur": "کیا آپ کے پاس فرنیچر کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "A starter list of 70+ furniture items is ready; add your own models. The variant generator makes every finish and colour in one go.",
+   "ur": "فرنیچر کے 70+ آئٹمز کی ابتدائی فہرست تیار ہے، اپنے ماڈل خود شامل کریں۔ ویریئنٹ جنریٹر ہر فنش اور رنگ ایک ہی بار میں بنا دیتا ہے۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "I also sell home appliances on qist. Which page is for me?",
+   "ur": "میں گھریلو اپلائنسز بھی قسطوں پر بیچتا ہوں۔ میرے لیے کون سا صفحہ ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "If appliances are your main business, see our [[a1]]electronics store POS software[[/a1]], made for appliances with serial numbers and qist.",
+   "ur": "اگر آپ کا اصل کاروبار اپلائنسز کا ہے تو ہمارا [[a1]]الیکٹرونکس اسٹور POS سافٹ ویئر[[/a1]] دیکھیں، جو سیریل نمبر اور قسطوں والی اپلائنسز کے لیے بنا ہے۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "How much does furniture shop POS software cost?",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر کی قیمت کیا ہے؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one furniture shop, Pro suits a busy showroom, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک فرنیچر شاپ کے لیے، Pro مصروف شوروم کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے موزوں ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u289",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u291",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u292",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u293",
+   "tag": "div",
+   "en": "[[a1]]Crockery & Household Shop[[/a1]] [[a2]]Electronics & CCTV Shop[[/a2]] [[a3]]Glass & Aluminium Shop[[/a3]] [[a4]]Hardware & Sanitary[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کراکری اور گھریلو سامان[[/a1]] [[a2]]الیکٹرونکس اور CCTV شاپ[[/a2]] [[a3]]گلاس اور ایلومینیم شاپ[[/a3]] [[a4]]ہارڈویئر اور سینیٹری[[/a4]] [[a5]]کاروبار کی تمام 30+ اقسام[[/a5]]"
+  },
+  {
+   "id": "u294",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u297",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u298",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your furniture shop for 7 days",
+   "ur": "اپنی فرنیچر شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u299",
+   "tag": "p",
+   "en": "Add your first models today and send your first quote, or message us and we will set it up with you. Simple furniture shop POS software, made for Pakistani furniture shops.",
+   "ur": "آج ہی اپنے پہلے ماڈل شامل کریں اور پہلی کوٹیشن بھیجیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ مل کر سیٹ اپ کر دیں گے۔ سادہ فرنیچر شاپ POS سافٹ ویئر، پاکستانی فرنیچر کی دکانوں کے لیے بنا۔"
+  },
+  {
+   "id": "u300",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u301",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Furniture Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Furniture shop POS software for showrooms in Pakistan: A4 quotes to sale in one tap, advances on the customer ledger, models in every finish and qist.",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر: ایک ٹیپ میں A4 کوٹیشن سے سیل، گاہک کے کھاتے میں ایڈوانس، ہر فنش میں ماڈل کا اسٹاک اور قسطیں۔ 7 دن مفت آزمائیں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "furniture shop POS software, furniture store software, furniture showroom software, furniture billing software",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر, فرنیچر اسٹور سافٹ ویئر, فرنیچر شوروم سافٹ ویئر, فرنیچر بلنگ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: A4 quotes, Advance on the ledger, Model x finish, Qist with guarantor, Statements, Damage entries.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: A4 کوٹیشن، کھاتے میں ایڈوانس، ماڈل اور فنش، ضامن کے ساتھ قسط، اسٹیٹمنٹ، ڈیمیج انٹریز۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Furniture shop highlights",
+   "ur": "فرنیچر شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Furniture store software variant generator: one sofa model made in three wood finishes and two fabric colours, each with its own code and stock",
+   "ur": "فرنیچر اسٹور سافٹ ویئر کا ویریئنٹ جنریٹر: صوفے کا ایک ماڈل لکڑی کی تین فنش اور کپڑے کے دو رنگوں میں، ہر ایک کا اپنا کوڈ اور اسٹاک"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "A4 quotation for a bedroom set and an advance payment on the customer ledger in furniture shop POS software",
+   "ur": "فرنیچر شاپ POS سافٹ ویئر میں بیڈ روم سیٹ کی A4 کوٹیشن اور گاہک کے کھاتے میں ایڈوانس ادائیگی"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Furniture shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "فرنیچر شاپ کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How furniture shop software works: make models, quote the customer, take an advance, convert to a sale and see profit",
+   "ur": "فرنیچر شاپ سافٹ ویئر کیسے کام کرتا ہے: ماڈل بنائیں، گاہک کو کوٹیشن دیں، ایڈوانس لیں، سیل میں بدلیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
