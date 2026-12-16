@@ -1,0 +1,1866 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Glass & Aluminium Shop[[/s1]]",
+   "ur": "[[s1]]گلاس اور ایلومینیم شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Glass and aluminium shop",
+   "ur": "گلاس اور ایلومینیم شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Glass shop POS software for quotes, square feet [[s1]]and contractor udhaar.[[/s1]]",
+   "ur": "گلاس شاپ POS سافٹ ویئر، جس میں کوٹیشن، مربع فٹ [[s1]]اور ٹھیکیداروں کا ادھار سب ہیں۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is glass shop POS software for glass, mirror and aluminium shops in Pakistan. Send an A4 quotation first, take the advance on the customer ledger, and turn the quote into the final bill in one tap. Glass sells by the square foot, aluminium sections by the foot and fittings by the piece, all on one bill. Contractor udhaar sits on a clean khata, and billing keeps running when the light goes.",
+   "ur": "UpTrendPos پاکستان میں شیشے، آئینے اور ایلومینیم کی دکانوں کے لیے گلاس شاپ POS سافٹ ویئر ہے۔ پہلے A4 کوٹیشن بھیجیں، ایڈوانس گاہک کے کھاتے میں لیں، اور ایک ٹیپ میں کوٹیشن کو فائنل بل میں بدلیں۔ شیشہ مربع فٹ میں، ایلومینیم سیکشن فٹ میں اور فٹنگز پیس میں، سب ایک ہی بل پر بکتے ہیں۔ ٹھیکیداروں کا ادھار صاف کھاتے پر رہتا ہے، اور بجلی جانے پر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free glass shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] گلاس شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Quotes, square feet and contractor udhaar · Demo in Urdu or English",
+   "ur": "کوٹیشن، مربع فٹ اور ٹھیکیداروں کا ادھار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Quote first, then the bill",
+   "ur": "پہلے کوٹیشن، پھر بل"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Sq ft, foot and piece on one bill",
+   "ur": "مربع فٹ، فٹ اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Advance and udhaar on record",
+   "ur": "ایڈوانس اور ادھار ریکارڈ پر"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotation first",
+   "ur": "[[s1]][[s2]][[/s1]]پہلے A4 کوٹیشن"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Quote to sale in one tap",
+   "ur": "[[s1]][[s2]][[/s1]]ایک ٹیپ میں کوٹیشن سے سیل"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Glass by the sq ft",
+   "ur": "[[s1]][[s2]][[/s1]]شیشہ مربع فٹ میں"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Aluminium by the foot",
+   "ur": "[[s1]][[s2]][[/s1]]ایلومینیم فٹ میں"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Advance on the ledger",
+   "ur": "[[s1]][[s2]][[/s1]]کھاتے میں ایڈوانس"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar for contractors",
+   "ur": "[[s1]][[s2]][[/s1]]ٹھیکیداروں کا ادھار"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Breakage as damage",
+   "ur": "[[s1]][[s2]][[/s1]]ٹوٹ پھوٹ نقصان میں درج"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Quotes and units[[/a1]]",
+   "ur": "[[a1]]کوٹیشن اور یونٹس[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems glass shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر گلاس شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A glass shop works on quotes. A customer wants a rate for six windows, pays an advance, and the final bill comes a week later. Contractors take material on udhaar, and a sheet can crack on the way in. A diary and a calculator lose track of all this. Good glass shop POS software fixes these problems first.",
+   "ur": "گلاس شاپ کا کام کوٹیشن سے چلتا ہے۔ گاہک چھ کھڑکیوں کا ریٹ پوچھتا ہے، ایڈوانس دیتا ہے، اور فائنل بل ایک ہفتے بعد بنتا ہے۔ ٹھیکیدار ادھار پر مال لے جاتے ہیں، اور شیٹ دکان میں آتے ہوئے بھی ٹوٹ سکتی ہے۔ ڈائری اور کیلکولیٹر یہ سب یاد نہیں رکھ سکتے۔ اچھا گلاس شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Quotes on a rough slip",
+   "ur": "کچی پرچی پر کوٹیشن"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "You write a rate for a shower screen on paper. Two days later the customer comes back and nobody remembers the rate or the size you gave.",
+   "ur": "آپ شاور کے شیشے کا ریٹ کاغذ پر لکھ دیتے ہیں۔ دو دن بعد گاہک واپس آتا ہے اور کسی کو یاد نہیں ہوتا کہ آپ نے کیا ریٹ یا کیا سائز بتایا تھا۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "An A4 quotation with your logo, sent on WhatsApp and saved. Turn it into a sale in one tap when the customer says yes.",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن، جو واٹس ایپ پر بھیجی جاتی ہے اور محفوظ رہتی ہے۔ گاہک ہاں کرے تو ایک ٹیپ میں اسے سیل میں بدلیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Advance money forgotten",
+   "ur": "ایڈوانس کی رقم بھول جانا"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "A customer paid Rs 20,000 advance for the windows. When the final bill is made, nobody can find the slip and the customer argues.",
+   "ur": "گاہک نے کھڑکیوں کے لیے Rs 20,000 ایڈوانس دیا۔ فائنل بل بنتے وقت پرچی کسی کو نہیں ملتی اور گاہک بحث کرتا ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "The advance sits on the customer ledger, so the final bill shows exactly what is still due.",
+   "ur": "ایڈوانس گاہک کے کھاتے میں رہتا ہے، اس لیے فائنل بل پر صاف نظر آتا ہے کہ اب کتنی رقم باقی ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Square feet in the head",
+   "ur": "مربع فٹ کا حساب اندازے سے"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Glass is bought in big sheets and sold by the square foot. Your stock count is a guess, and you only know a sheet is finished when the rack is empty.",
+   "ur": "شیشہ بڑی شیٹوں میں خریدا جاتا ہے اور مربع فٹ میں بکتا ہے۔ آپ کے اسٹاک کی گنتی ایک اندازہ ہوتی ہے، اور شیٹ ختم ہونے کا پتا تب چلتا ہے جب ریک خالی ہو جائے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Units: sell glass by the sq ft, aluminium by the foot and fittings by the piece. Stock drops in the unit you sell.",
+   "ur": "یونٹس: شیشہ مربع فٹ میں، ایلومینیم فٹ میں اور فٹنگز پیس میں بیچیں۔ اسٹاک اسی یونٹ میں کم ہوتا ہے جس میں آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Contractor udhaar in a diary",
+   "ur": "ٹھیکیداروں کا ادھار ڈائری میں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Builders and window makers take material every week. The diary fills with cuttings and nobody agrees on the balance.",
+   "ur": "بلڈرز اور کھڑکیاں بنانے والے ہر ہفتے مال لے جاتے ہیں۔ ڈائری کاٹ چھانٹ سے بھر جاتی ہے اور بقایا رقم پر کوئی متفق نہیں ہوتا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Udhaar on the customer ledger with every payment, and a statement on WhatsApp in one tap.",
+   "ur": "ادھار گاہک کے کھاتے پر ہر ادائیگی کے ساتھ، اور ایک ٹیپ میں واٹس ایپ پر اسٹیٹمنٹ۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Broken glass, wrong stock",
+   "ur": "شیشہ ٹوٹا، اسٹاک غلط"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A sheet cracks while unloading or cutting. It goes in the scrap pile, but the stock still shows it as there.",
+   "ur": "مال اتارتے یا کاٹتے وقت شیٹ ٹوٹ جاتی ہے۔ وہ کباڑ میں چلی جاتی ہے، مگر اسٹاک میں اب بھی موجود نظر آتی ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Record breakage as damage, or return a faulty sheet to the supplier, so stock and the supplier balance stay right.",
+   "ur": "ٹوٹ پھوٹ کو نقصان میں درج کریں، یا خراب شیٹ سپلائر کو واپس کریں، تاکہ اسٹاک اور سپلائر کا بیلنس درست رہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes, the internet goes, and a customer with a site order is waiting at your counter.",
+   "ur": "بجلی جاتی ہے، انٹرنیٹ چلا جاتا ہے، اور سائٹ کا آرڈر لے کر آیا گاہک آپ کے کاؤنٹر پر انتظار کر رہا ہوتا ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our glass shop POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا گلاس شاپ POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for glass and aluminium shops",
+   "ur": "گلاس اور ایلومینیم شاپس کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Quotes, advance and square feet in one glass shop POS software",
+   "ur": "کوٹیشن، ایڈوانس اور مربع فٹ، ایک ہی گلاس شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps only know a quick counter sale. A glass shop gives a quote first, takes an advance, then makes the final bill, and sells the same stock in square feet, feet and pieces. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس صرف کاؤنٹر کی فوری سیل جانتی ہیں۔ گلاس شاپ پہلے کوٹیشن دیتی ہے، ایڈوانس لیتی ہے، پھر فائنل بل بناتی ہے، اور ایک ہی دکان کا مال مربع فٹ، فٹ اور پیس میں بیچتی ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Square feet, feet and pieces on one bill",
+   "ur": "مربع فٹ، فٹ اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set the unit for each item once. Clear and tinted glass sells by the square foot, aluminium sections sell by the foot, and handles, locks, rubber and screws sell by the piece or by the box. You type the square feet on the bill and stock drops in that unit, so the rack and the screen agree. Your shop starts with an empty list, so you add only what you sell. The variant generator can make, for example, every thickness in every shade in one go, each with its own stock and price.",
+   "ur": "ہر آئٹم کا یونٹ ایک بار سیٹ کریں۔ سادہ اور رنگین شیشہ مربع فٹ میں، ایلومینیم سیکشن فٹ میں، اور ہینڈل، لاک، ربڑ اور پیچ پیس یا ڈبے میں بکتے ہیں۔ آپ بل پر مربع فٹ لکھتے ہیں اور اسٹاک اسی یونٹ میں کم ہو جاتا ہے، اس لیے ریک اور اسکرین کی گنتی ایک رہتی ہے۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے، اس لیے آپ صرف وہی چیزیں شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر مثال کے طور پر ہر موٹائی ہر شیڈ میں ایک ہی بار میں بنا دیتا ہے، ہر ایک اپنے اسٹاک اور قیمت کے ساتھ۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Glass by the square foot",
+   "ur": "شیشہ مربع فٹ میں"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Aluminium sections by the foot",
+   "ur": "ایلومینیم سیکشن فٹ میں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Fittings by the piece or box",
+   "ur": "فٹنگز پیس یا ڈبے میں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Quote first, advance on the ledger, then the final bill",
+   "ur": "پہلے کوٹیشن، کھاتے میں ایڈوانس، پھر فائنل بل"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Make an A4 quotation with your logo for the job: glass in square feet, aluminium in feet, fittings in pieces. Send it on WhatsApp. When the customer agrees and pays an advance, record it on the customer ledger. When the work is ready, convert the quote to a sale in one tap, and the ledger shows the advance and what is left to pay. Contractors who buy every week get udhaar on the same ledger.",
+   "ur": "کام کے لیے اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں: شیشہ مربع فٹ میں، ایلومینیم فٹ میں، فٹنگز پیس میں۔ اسے واٹس ایپ پر بھیجیں۔ جب گاہک راضی ہو کر ایڈوانس دے تو اسے گاہک کے کھاتے میں درج کریں۔ کام تیار ہو جائے تو ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں، اور کھاتہ ایڈوانس اور باقی رقم دکھا دیتا ہے۔ ہر ہفتے خریدنے والے ٹھیکیداروں کا ادھار بھی اسی کھاتے پر رہتا ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "A4 quotation with logo",
+   "ur": "لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Quote to sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن سے سیل"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Advance on the customer ledger",
+   "ur": "ایڈوانس گاہک کے کھاتے میں"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our glass shop POS software",
+   "ur": "ہمارے گلاس شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete glass shop POS software for Pakistani glass, mirror and aluminium shops. Quotes, billing, stock, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں شیشے، آئینے اور ایلومینیم کی دکانوں کے لیے مکمل گلاس شاپ POS سافٹ ویئر ہے۔ کوٹیشن، بلنگ، اسٹاک، ادھار اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Quote the job",
+   "ur": "کام کی کوٹیشن دیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "A4 quotation with logo",
+   "ur": "لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Sale in one tap",
+   "ur": "ایک ٹیپ میں سیل"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Sell in any unit",
+   "ur": "کسی بھی یونٹ میں بیچیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Glass by the sq ft",
+   "ur": "شیشہ مربع فٹ میں"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Aluminium by the foot",
+   "ur": "ایلومینیم فٹ میں"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Fittings by the piece",
+   "ur": "فٹنگز پیس میں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Take the advance",
+   "ur": "ایڈوانس لیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Advance on the ledger",
+   "ur": "کھاتے میں ایڈوانس"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Balance on the final bill",
+   "ur": "باقی رقم فائنل بل پر"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Receipt on WhatsApp",
+   "ur": "واٹس ایپ پر رسید"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Run the khata",
+   "ur": "کھاتہ چلائیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Udhaar for contractors",
+   "ur": "ٹھیکیداروں کے لیے ادھار"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Payments in parts",
+   "ur": "حصوں میں ادائیگی"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Track every sheet",
+   "ur": "ہر شیٹ پر نظر رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Thickness x shade",
+   "ur": "موٹائی اور شیڈ"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Breakage as damage",
+   "ur": "ٹوٹ پھوٹ نقصان میں درج"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Supplier returns",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Glass shop POS software features, in full detail",
+   "ur": "گلاس شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a glass and aluminium shop gets in UpTrendPos. Choose Glass & Aluminium Shop when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو گلاس اور ایلومینیم شاپ کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت گلاس اور ایلومینیم شاپ چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode or search by name",
+   "ur": "بارکوڈ اسکین کریں یا نام سے تلاش کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Square feet, feet and pieces on one bill",
+   "ur": "مربع فٹ، فٹ اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Quotes and bills",
+   "ur": "کوٹیشن اور بل"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "A4 quotation with your logo, sent on WhatsApp",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن، واٹس ایپ پر"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Glass, aluminium and stock",
+   "ur": "شیشہ، ایلومینیم اور اسٹاک"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Units: sq ft, foot, piece, box",
+   "ur": "یونٹس: مربع فٹ، فٹ، پیس، ڈبہ"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Variant generator: thickness x shade",
+   "ur": "ویریئنٹ جنریٹر: موٹائی اور شیڈ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Categories for glass, mirror, aluminium and fittings",
+   "ur": "شیشے، آئینے، ایلومینیم اور فٹنگز کی کیٹیگریز"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Breakage and damage entries",
+   "ur": "ٹوٹ پھوٹ اور نقصان کی انٹریز"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Stock audit and adjustment entries",
+   "ur": "اسٹاک آڈٹ اور ایڈجسٹمنٹ کی انٹریز"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Customers, advance and udhaar",
+   "ur": "گاہک، ایڈوانس اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Advance payments on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ایڈوانس ادائیگیاں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Udhaar for contractors and builders",
+   "ur": "ٹھیکیداروں اور بلڈرز کے لیے ادھار"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Qist plans with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ قسط پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Special prices for contractors [[e1]]Coming soon[[/e1]]",
+   "ur": "ٹھیکیداروں کے لیے خاص قیمتیں [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier for faulty sheets",
+   "ur": "خراب شیٹوں کی سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses in your accounts",
+   "ur": "آپ کے حسابات میں اخراجات"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Barcode labels for fittings [[e1]]Pro+[[/e1]]",
+   "ur": "فٹنگز کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our glass shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے گلاس شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Glass shop POS hardware you need",
+   "ur": "گلاس شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly machines. Our glass shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا گلاس شاپ POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the counter, A4 quotations and A4 invoices for site jobs.",
+   "ur": "کاؤنٹر، A4 کوٹیشن اور سائٹ کے کام کی A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check quotes and udhaar from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے کہ گھر سے کوٹیشن اور ادھار دیکھ سکے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "Scans the barcode on boxed fittings for a fast bill.",
+   "ur": "تیز بل کے لیے ڈبے والی فٹنگز کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for counter bills and advance receipts. No ink needed.",
+   "ur": "کاؤنٹر کے بلوں اور ایڈوانس کی رسیدوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Print labels with code and price for fittings. [[e1]]Pro+[[/e1]]",
+   "ur": "فٹنگز کے لیے کوڈ اور قیمت والے لیبل پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our glass shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا گلاس شاپ POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a small glass shop",
+   "ur": "چھوٹی گلاس شاپ کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper receipt for each advance",
+   "ur": "ہر ایڈوانس کی کاغذی رسید"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For big glass and aluminium dealers",
+   "ur": "شیشے اور ایلومینیم کے بڑے ڈیلرز کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How glass shop POS software works, from quote to profit",
+   "ur": "گلاس شاپ POS سافٹ ویئر کیسے کام کرتا ہے، کوٹیشن سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is the full cycle of a glass shop in UpTrendPos glass shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "یہ UpTrendPos گلاس شاپ POS سافٹ ویئر میں گلاس شاپ کا پورا سلسلہ ہے۔ ہر قدم اگلے قدم کو چلاتا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بیلنس اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier. Sheets go in as square feet and sections as feet; stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]اپنے سپلائر سے خریداری درج کریں۔ شیٹیں مربع فٹ میں اور سیکشن فٹ میں درج ہوتے ہیں؛ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Send the quote[[/s1]][[s2]]Make an A4 quotation for the job and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن بھیجیں[[/s1]][[s2]]کام کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Take the advance[[/s1]][[s2]]Record the advance on the customer ledger and print or send a receipt.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس لیں[[/s1]][[s2]]ایڈوانس گاہک کے کھاتے میں درج کریں اور رسید پرنٹ کریں یا بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Make the final bill[[/s1]][[s2]]Convert the quote to a sale in one tap. The ledger shows the advance and what is left.[[/s2]]",
+   "ur": "[[s1]]فائنل بل بنائیں[[/s1]][[s2]]ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں۔ کھاتہ ایڈوانس اور باقی رقم دکھاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your glass shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی گلاس شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "A customer at the counter cannot wait for the internet. Our glass shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "کاؤنٹر پر کھڑا گاہک انٹرنیٹ کا انتظار نہیں کر سکتا۔ ہمارا گلاس شاپ POS سافٹ ویئر آف لائن فرسٹ بنایا گیا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسط) کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک ہی بقایا نظر آئے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your glass shop",
+   "ur": "آپ کی گلاس شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Glass jobs start with a quote, run on advances and often end on credit. This is what shop owners get from glass shop POS software made for the way they work.",
+   "ur": "شیشے کا کام کوٹیشن سے شروع ہوتا ہے، ایڈوانس پر چلتا ہے اور اکثر ادھار پر ختم ہوتا ہے۔ دکانداروں کو اپنے کام کے طریقے کے مطابق بنے گلاس شاپ POS سافٹ ویئر سے یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Quotes on record[[/s1]][[s2]]Every quotation is saved with its rates, so no one argues later.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن ریکارڈ پر[[/s1]][[s2]]ہر کوٹیشن اپنے ریٹ کے ساتھ محفوظ رہتی ہے، اس لیے بعد میں کوئی بحث نہیں ہوتی۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Advance never lost[[/s1]][[s2]]The advance sits on the customer ledger until the final bill.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس کبھی گم نہیں[[/s1]][[s2]]ایڈوانس فائنل بل تک گاہک کے کھاتے میں رہتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]True stock[[/s1]][[s2]]Glass in square feet, aluminium in feet and fittings in pieces.[[/s2]]",
+   "ur": "[[s1]]درست اسٹاک[[/s1]][[s2]]شیشہ مربع فٹ میں، ایلومینیم فٹ میں اور فٹنگز پیس میں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]No udhaar disputes[[/s1]][[s2]]Every contractor payment is on the customer ledger.[[/s2]]",
+   "ur": "[[s1]]ادھار پر کوئی جھگڑا نہیں[[/s1]][[s2]]ٹھیکیدار کی ہر ادائیگی گاہک کے کھاتے پر ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Breakage counted[[/s1]][[s2]]Damage entries and supplier returns in the glass shop POS software keep your stock count true.[[/s2]]",
+   "ur": "[[s1]]ٹوٹ پھوٹ کا حساب[[/s1]][[s2]]گلاس شاپ POS سافٹ ویئر میں نقصان کی انٹریز اور سپلائر کو واپسی آپ کے اسٹاک کی گنتی درست رکھتی ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a glass shop owner checks every day",
+   "ur": "رپورٹس جو گلاس شاپ مالک ہر روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our glass shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا گلاس شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Glass, aluminium and fittings sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکا ہوا شیشہ، ایلومینیم اور فٹنگز، منافع اور دراز میں موجود کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Balances to collect[[/s1]][[s2]]What each contractor and customer still owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی رقم[[/s1]][[s2]]ہر ٹھیکیدار اور گاہک پر کتنی رقم باقی ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Square feet of glass, feet of aluminium and fittings in stock, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں کتنے مربع فٹ شیشہ، کتنے فٹ ایلومینیم اور کتنی فٹنگز ہیں، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each glass and aluminium supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے شیشے اور ایلومینیم کے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Damage report",
+   "ur": "نقصان کی رپورٹ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Advances and credit sales need tight control. Big glass and aluminium dealers may also need FBR invoices. Our glass shop POS software handles both.",
+   "ur": "ایڈوانس اور ادھار فروخت پر سخت کنٹرول چاہیے۔ شیشے اور ایلومینیم کے بڑے ڈیلرز کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا گلاس شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Stock audits recorded",
+   "ur": "اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "FBR-ready bills for big dealers",
+   "ur": "بڑے ڈیلرز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Glass shop POS software for every kind of glass business",
+   "ur": "شیشے کے ہر طرح کے کاروبار کے لیے گلاس شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "From a small mirror shop in the bazaar to a big aluminium dealer on the main road, UpTrendPos glass shop POS software fits the way you sell.",
+   "ur": "بازار کی چھوٹی آئینے کی دکان سے مین روڈ کے بڑے ایلومینیم ڈیلر تک، UpTrendPos گلاس شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Glass and mirror shop",
+   "ur": "شیشے اور آئینے کی دکان"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Counter sales by the square foot, with quotes for home jobs.",
+   "ur": "کاؤنٹر پر مربع فٹ میں سیل، اور گھروں کے کام کی کوٹیشن۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Aluminium section dealer",
+   "ur": "ایلومینیم سیکشن ڈیلر"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Sections by the foot and fittings by the piece, with contractor udhaar.",
+   "ur": "سیکشن فٹ میں اور فٹنگز پیس میں، ٹھیکیداروں کے ادھار کے ساتھ۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Window and door workshop",
+   "ur": "کھڑکی اور دروازے کی ورکشاپ"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Quote first, take the advance, then make the final bill.",
+   "ur": "پہلے کوٹیشن، پھر ایڈوانس، پھر فائنل بل۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Supplier to contractors",
+   "ur": "ٹھیکیداروں کو سپلائی کرنے والے"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Builders and window makers on udhaar, each with a clean ledger.",
+   "ur": "بلڈرز اور کھڑکیاں بنانے والوں کو ادھار، ہر ایک کا اپنا صاف کھاتہ۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Glass wholesaler",
+   "ur": "شیشے کا ہول سیلر"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Purchase orders, GRN, supplier ledger and returns for faulty sheets.",
+   "ur": "پرچیز آرڈر، جی آر این، سپلائر کا کھاتہ اور خراب شیٹوں کی واپسی۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Glass shop chain",
+   "ur": "گلاس شاپس کی چین"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u252",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u253",
+   "tag": "h2",
+   "en": "Which plan fits your glass shop?",
+   "ur": "آپ کی گلاس شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Every plan includes A4 quotations, square feet and foot units, advance and udhaar on the ledger, and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں A4 کوٹیشن، مربع فٹ اور فٹ کے یونٹس، کھاتے میں ایڈوانس اور ادھار، اور آف لائن بلنگ شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "One glass shop",
+   "ur": "ایک گلاس شاپ"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Quotes, billing, stock, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کوٹیشن، بلنگ، اسٹاک، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A busy glass dealer",
+   "ur": "مصروف گلاس ڈیلر"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائسز، ضامن کے ساتھ قسط، بارکوڈ لیبل، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A glass shop chain",
+   "ur": "گلاس شاپس کی چین"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "h2",
+   "en": "Glass shop POS software questions",
+   "ur": "گلاس شاپ POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Which is the best glass shop POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا گلاس شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "The best glass shop POS software is the one built for the way a glass shop works. Check five things: A4 quotations that turn into a sale, square feet and foot units, advance on the customer ledger, udhaar for contractors, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا گلاس شاپ POS سافٹ ویئر وہ ہے جو گلاس شاپ کے کام کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: A4 کوٹیشن جو سیل میں بدل جائے، مربع فٹ اور فٹ کے یونٹس، گاہک کے کھاتے میں ایڈوانس، ٹھیکیداروں کے لیے ادھار، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Can I send a quotation before the final bill?",
+   "ur": "کیا میں فائنل بل سے پہلے کوٹیشن بھیج سکتا ہوں؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo and send it on WhatsApp. When the customer agrees, convert it to a sale in one tap, so you do not type the items again.",
+   "ur": "جی ہاں۔ اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ گاہک راضی ہو جائے تو ایک ٹیپ میں اسے سیل میں بدلیں، تاکہ آئٹمز دوبارہ نہ لکھنے پڑیں۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Can I sell glass by the square foot?",
+   "ur": "کیا میں شیشہ مربع فٹ میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes. Set the unit to square feet for glass, feet for aluminium sections and pieces for fittings. All three can be on one bill, and stock drops in the unit you sell.",
+   "ur": "جی ہاں۔ شیشے کے لیے مربع فٹ، ایلومینیم سیکشن کے لیے فٹ اور فٹنگز کے لیے پیس کا یونٹ سیٹ کریں۔ تینوں ایک ہی بل پر آ سکتے ہیں، اور اسٹاک اسی یونٹ میں کم ہوتا ہے جس میں آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "Does it work out square feet from width and height?",
+   "ur": "کیا یہ چوڑائی اور اونچائی سے مربع فٹ خود نکالتا ہے؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "No. You enter the square feet on the bill yourself. UpTrendPos does not calculate sizes or plan cutting from a sheet.",
+   "ur": "نہیں۔ بل پر مربع فٹ آپ خود لکھتے ہیں۔ UpTrendPos سائز کا حساب نہیں لگاتا اور نہ ہی شیٹ سے کٹائی کا پلان بناتا ہے۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "How do I record an advance payment?",
+   "ur": "میں ایڈوانس ادائیگی کیسے درج کروں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Record the advance on the customer ledger when the customer pays. When you make the final bill, the ledger shows the advance and the balance still due. Send the statement on WhatsApp.",
+   "ur": "جب گاہک رقم دے تو ایڈوانس گاہک کے کھاتے میں درج کریں۔ جب آپ فائنل بل بناتے ہیں تو کھاتہ ایڈوانس اور باقی واجب رقم دکھاتا ہے۔ اسٹیٹمنٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Can contractors and builders buy on udhaar?",
+   "ur": "کیا ٹھیکیدار اور بلڈرز ادھار پر خرید سکتے ہیں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp.",
+   "ur": "جی ہاں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے۔ بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے، اور آپ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "What happens when a sheet breaks?",
+   "ur": "شیٹ ٹوٹ جائے تو کیا ہوتا ہے؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Record it as a damage entry, so stock stays right. If the sheet came faulty from the supplier, return it to the supplier and the supplier balance updates.",
+   "ur": "اسے نقصان کی انٹری میں درج کریں، تاکہ اسٹاک درست رہے۔ اگر شیٹ سپلائر سے خراب آئی ہو تو اسے سپلائر کو واپس کریں اور سپلائر کا بیلنس اپڈیٹ ہو جاتا ہے۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Do you have a ready list of glass and aluminium items?",
+   "ur": "کیا آپ کے پاس شیشے اور ایلومینیم کے آئٹمز کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "No. Your shop starts with an empty list and you add only what you sell. The variant generator makes, for example, every thickness in every shade in one go. You can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "نہیں۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے اور آپ صرف وہی چیزیں شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر مثال کے طور پر ہر موٹائی ہر شیڈ میں ایک ہی بار میں بنا دیتا ہے۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے مکمل کیٹلاگ سے نام یا کیٹیگری کے ذریعے بھی پروڈکٹس شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "How much does glass shop POS software cost?",
+   "ur": "گلاس شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one glass shop, Pro suits a busy dealer, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک گلاس شاپ کے لیے، Pro مصروف ڈیلر کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u289",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u290",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u291",
+   "tag": "div",
+   "en": "[[a1]]Hardware & Sanitary[[/a1]] [[a2]]Paint Store[[/a2]] [[a3]]Furniture Shop[[/a3]] [[a4]]Electrical & LED[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]ہارڈویئر اور سینیٹری[[/a1]] [[a2]]پینٹ اسٹور[[/a2]] [[a3]]فرنیچر شاپ[[/a3]] [[a4]]الیکٹریکل اور LED[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u296",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your glass shop for 7 days",
+   "ur": "اپنی گلاس شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Add your first glass and aluminium items today and send your first quote, or message us and we will set it up with you. Simple glass shop POS software, made for Pakistani glass and aluminium shops.",
+   "ur": "آج ہی شیشے اور ایلومینیم کے اپنے پہلے آئٹمز شامل کریں اور پہلی کوٹیشن بھیجیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان گلاس شاپ POS سافٹ ویئر، پاکستان کی گلاس اور ایلومینیم شاپس کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Glass Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "گلاس شاپ POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Glass shop POS software for Pakistani glass and aluminium shops: A4 quotes to sale in one tap, sq ft and foot units, advance and contractor udhaar.",
+   "ur": "پاکستان میں شیشے اور ایلومینیم کی دکانوں کے لیے گلاس شاپ POS سافٹ ویئر: ایک ٹیپ میں A4 کوٹیشن سے سیل، مربع فٹ اور فٹ کے یونٹس، ایڈوانس اور ٹھیکیداروں کا ادھار۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "glass shop POS software, glass shop software, aluminium shop billing software, glass shop POS Pakistan",
+   "ur": "گلاس شاپ POS سافٹ ویئر, گلاس شاپ سافٹ ویئر, ایلومینیم شاپ بلنگ سافٹ ویئر, شیشے کی دکان کا سافٹ ویئر پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: A4 quotations, Advance on the ledger, Sq ft, foot, piece, Contractor ledger, Damage entries, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: A4 کوٹیشن، کھاتے میں ایڈوانس، مربع فٹ، فٹ اور پیس، ٹھیکیدار کا کھاتہ، نقصان کی انٹریز، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Glass shop highlights",
+   "ur": "گلاس شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Glass shop software units screen: glass sheets sold by the square foot, aluminium sections by the foot and fittings by the piece, each with its own stock",
+   "ur": "گلاس شاپ سافٹ ویئر کی یونٹس اسکرین: شیشے کی شیٹیں مربع فٹ میں، ایلومینیم سیکشن فٹ میں اور فٹنگز پیس میں، ہر ایک اپنے اسٹاک کے ساتھ"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "A4 quotation for a window job and the advance payment on the customer ledger in glass shop POS software",
+   "ur": "گلاس شاپ POS سافٹ ویئر میں کھڑکی کے کام کی A4 کوٹیشن اور گاہک کے کھاتے میں ایڈوانس ادائیگی"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Glass shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "گلاس شاپ کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How glass shop software works: receive sheets, send a quotation, take the advance, make the final bill and see profit",
+   "ur": "گلاس شاپ سافٹ ویئر کیسے کام کرتا ہے: شیٹیں وصول کریں، کوٹیشن بھیجیں، ایڈوانس لیں، فائنل بل بنائیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
