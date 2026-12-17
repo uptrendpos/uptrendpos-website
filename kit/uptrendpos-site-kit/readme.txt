@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.11
+Version: 1.9.12
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.12 (17 Dec 2026) =
+* Two new business types: Optical Shop, and Fruit, Dry Fruit & Vegetables (registry + icons).
+
 = 1.9.11 (16 Dec 2026) =
 * Letterhead invoice preview block (.utp-lh): jewellery page section under the hero with the colour A4 letterhead bill, YouTube video link and 6 bill points (EN + UR right-to-left).
 

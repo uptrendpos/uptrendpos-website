@@ -171,6 +171,8 @@ function utpk_sprite() {
 		'coal'     => '<path d="M3 19h18"/><path d="M5 19l2.5-5 3 1.5L13 10l3.5 3 2.5 6"/><path d="M12 4c1.5 1.5 1.5 3 0 4.5"/>', // 1.7.5 coal yard
 		'rug'      => '<rect x="5" y="4" width="14" height="16" rx="1"/><path d="M8 7h8v10H8zM5 4v-1M9 4v-1M13 4v-1M17 4v-1M7 20v1M11 20v1M15 20v1M19 20v1"/>', // 1.7.5 carpet
 		'print'    => '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/><path d="M17 12h.01"/>', // 1.8.0 printing studio
+		'glasses'  => '<circle cx="6.5" cy="14" r="3.5"/><circle cx="17.5" cy="14" r="3.5"/><path d="M10 13.5c1.2-1 2.8-1 4 0M3 13l2-6h1.5M21 13l-2-6h-1.5"/>', // 1.9.12 optical shop
+		'fruit'    => '<path d="M12 8c-2-1.6-7-1.4-7 4.2C5 17 8 21 10 21c.9 0 1.2-.5 2-.5s1.1.5 2 .5c2 0 5-4 5-8.8C19 6.6 14 6.4 12 8z"/><path d="M12 8c0-2 .8-4 3-5"/>', // 1.9.12 fruit shop
 		'sofa'     => '<path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2zM5 18v2M19 18v2"/>',
 		'car'      => '<path d="M5 16h14v-4l-2-5H7l-2 5z"/><path d="M3 12h18M5 16v3M19 16v3"/><circle cx="8" cy="13.5" r=".8"/><circle cx="16" cy="13.5" r=".8"/>',
 		'tyre'     => '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/>',

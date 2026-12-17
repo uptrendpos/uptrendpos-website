@@ -377,8 +377,8 @@
   "status": "published",
   "published": "2026-12-03",
   "card_en": "Square feet, rug sizes and room quotes.",
-  "name_ur": "\u0642\u0627\u0644\u06cc\u0646\u060c \u0631\u06af \u0627\u0648\u0631 \u0641\u0644\u0648\u0631\u0646\u06af \u0634\u0627\u067e",
-  "card_ur": "\u0645\u0631\u0628\u0639 \u0641\u0679\u060c \u0631\u06af \u06a9\u06d2 \u0633\u0627\u0626\u0632 \u0627\u0648\u0631 \u06a9\u0645\u0631\u06d2 \u06a9\u06cc \u06a9\u0648\u0679\u06cc\u0634\u0646\u06d4"
+  "name_ur": "قالین، رگ اور فلورنگ شاپ",
+  "card_ur": "مربع فٹ، رگ کے سائز اور کمرے کی کوٹیشن۔"
  },
  {
   "order": 25,
@@ -395,8 +395,8 @@
   ],
   "status": "published",
   "card_en": "Job cards, appointments and print order details.",
-  "name_ur": "\u067e\u0631\u0646\u0679\u0646\u06af \u0627\u0648\u0631 \u0641\u0648\u0679\u0648 \u0627\u0633\u0679\u0648\u0688\u06cc\u0648",
-  "card_ur": "\u062c\u0627\u0628 \u06a9\u0627\u0631\u0688\u060c \u0627\u067e\u0627\u0626\u0646\u0679\u0645\u0646\u0679 \u0627\u0648\u0631 \u067e\u0631\u0646\u0679 \u0622\u0631\u0688\u0631 \u06a9\u06cc \u062a\u0641\u0635\u06cc\u0644\u06d4",
+  "name_ur": "پرنٹنگ اور فوٹو اسٹوڈیو",
+  "card_ur": "جاب کارڈ، اپائنٹمنٹ اور پرنٹ آرڈر کی تفصیل۔",
   "published": "2026-12-04"
  },
  {
@@ -454,5 +454,41 @@
   "status": "published",
   "specials": "Update (Abdul, 5 Dec 2026): Auto Spare Parts now has a ready catalog of 1,129 products in the app (Add from Catalog shows '1129 ready products'). Add ONLY: (1) the figure '1,100+ products ready' in the hero line / intro and the catalog section (never the exact 1,129); (2) how it works, from the app screen: search by name or company, tick the parts you sell, tap 'Add to My Products', or pick categories and 'Add all'; categories such as Adhesives & Chemicals and Fuel & Air System; then set price and stock in Update Stock or GRN; the catalog has no prices or stock; (3) one FAQ 'Do I have to type all my parts?'; (4) a short section 'Use it in Urdu': the whole app works in Urdu or English (side menu > Language > App Language), from the dashboard to the sale; bills and receipts can print in Urdu, with clean Urdu letters; the screen layout stays the same, only the words change; plus one FAQ 'Can my staff use it in Urdu?'. Keep everything else. Rebuild with daily.py build and publish over the same URL.",
   "published": "2026-12-10"
+ },
+ {
+  "order": 31,
+  "slug": "optical-shop-pos-software",
+  "name": "Optical Shop",
+  "focus": "optical shop POS software",
+  "catalog": "0",
+  "specials": "New business type (Abdul, 17 Dec 2026; 'Optical Shop' is active in the app). Use FACTS 'Optical Shop'. Frames, sunglasses, lenses, contact lenses, cases and cleaning solution in one stock; frame model x colour (or size) as variants with the variant generator, each with its own stock and price; barcode labels on small frames (Pro+); batch and expiry on purchase for contact lenses and solution; A4 quotation, then one tap to a sale; advance paid on the bill and the rest as udhaar on the customer ledger; fitting charge as a service line on the bill; bill on WhatsApp; returns keep the same invoice number; supplier ledger for frame and lens suppliers; dead stock report for old frames. NEVER claim: eyesight number / prescription record (SPH, CYL, AXIS, PD), eye test, lens lab orders, order status, reminders for the next eye test, health claims, serial or warranty lookup. These are not confirmed in the app. No brand names. No catalog count. Root key 2 letters 'op'. Patterns: watch page (small counter items, variants), pharmacy page (expiry only). Only every-plan facts from FACTS.md plus this text. Put nothing else on the page.",
+  "related": [
+   "watch-shop-pos-software",
+   "pharmacy-pos-software",
+   "cosmetics-store-pos-software",
+   "jewellery-shop-pos-software"
+  ],
+  "status": "queued",
+  "card_en": "Frames, lenses and contact lens expiry.",
+  "name_ur": "آپٹیکل شاپ (عینک کی دکان)",
+  "card_ur": "فریم، لینس اور کانٹیکٹ لینس کی ایکسپائری۔"
+ },
+ {
+  "order": 32,
+  "slug": "fruit-shop-pos-software",
+  "name": "Fruit, Dry Fruit & Vegetables",
+  "focus": "fruit shop POS software",
+  "catalog": "0",
+  "specials": "New business type (Abdul, 17 Dec 2026). Use FACTS 'Fruit, Dry Fruit & Vegetables'. Sell by kg and gram (sell by weight / measure), by piece or by carton; Daily Weight Book: one screen per day with kg bought, sold, left and lost, with the day's profit; rotten or wasted fruit and vegetables entered as damage; weighing-scale barcodes (label with weight or price); buy in maund or carton and sell in kg; new price every morning; supplier (mandi) ledger and balance due; udhaar khata for homes, hotels and juice shops; dry fruit packs (250 g, 500 g, 1 kg) as variants, batch and expiry on packed dry fruit; stock by grade as variants; cash shifts per counter. NEVER claim: live mandi rates, auction, aarhat commission on this page (Crop Buying belongs to Agri Inputs), cold storage, home delivery or riders, a ready product list, or that a weighing scale is connected to the app. Do not tell the reader to pick 'Fruit' from the sign-up list: that category was not in the app list on 17 Dec 2026; say 'message us on WhatsApp and we set it up with you'. Keep it different from the grocery page: no kiryana wording in title, H1 or keywords. Root key 2 letters 'fv'. Patterns: meat page (kg, weight book), grocery page (udhaar). Only every-plan facts from FACTS.md plus this text. Put nothing else on the page.",
+  "related": [
+   "grocery-store-pos-software",
+   "meat-shop-pos-software",
+   "restaurant-pos-software",
+   "fertilizer-shop-pos-software"
+  ],
+  "status": "queued",
+  "card_en": "Sell by kg, with a daily weight book.",
+  "name_ur": "پھل، ڈرائی فروٹ اور سبزی کی دکان",
+  "card_ur": "کلو کے حساب سے سیل اور روز کی وزن بک۔"
  }
 ]
