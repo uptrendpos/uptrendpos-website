@@ -1,0 +1,1866 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Perfume & Attar Shop[[/s1]]",
+   "ur": "[[s1]]پرفیوم اور عطر شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Perfume and attar shop",
+   "ur": "پرفیوم اور عطر شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Perfume shop POS software with [[s1]]300+ fragrance products ready.[[/s1]]",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر، [[s1]]تیار 300+ خوشبو پروڈکٹس کے ساتھ۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is perfume shop POS software for perfume and attar shops in Pakistan. Start with 300+ perfume and attar products already loaded: search, tick and add the ones you sell, then set your own stock and price. Make every fragrance and bottle size in one go, sell loose attar by the ml, and record every tester so your stock stays true. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں پرفیوم اور عطر کی دکانوں کے لیے پرفیوم شاپ POS سافٹ ویئر ہے۔ پہلے سے موجود 300+ پرفیوم اور عطر پروڈکٹس سے شروع کریں: تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور شامل کریں، پھر اپنا اسٹاک اور قیمت لگائیں۔ ہر خوشبو اور بوتل کا ہر سائز ایک ساتھ بنائیں، کھلا عطر ملی لیٹر میں بیچیں، اور ہر ٹیسٹر درج کریں تاکہ اسٹاک درست رہے۔ انٹرنیٹ بند ہو تب بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free perfume shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] پرفیوم شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Product catalog ready on day one · Demo in Urdu or English",
+   "ur": "پہلے دن سے پروڈکٹ کیٹلاگ تیار · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "300+ products loaded",
+   "ur": "300+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Every fragrance and bottle size",
+   "ur": "ہر خوشبو اور بوتل کا ہر سائز"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Testers on record",
+   "ur": "ٹیسٹر ریکارڈ پر"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]300+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]300+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Fragrance x bottle size",
+   "ur": "[[s1]][[s2]][[/s1]]خوشبو اور بوتل کا سائز"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Loose attar by the ml",
+   "ur": "[[s1]][[s2]][[/s1]]کھلا عطر ملی لیٹر میں"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Testers as sample",
+   "ur": "[[s1]][[s2]][[/s1]]ٹیسٹر بطور سیمپل"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode billing",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ بلنگ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Catalog and sizes[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ اور سائز[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems perfume shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر پرفیوم شاپ والوں کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A perfume shop looks simple from outside. But one fragrance comes in three bottle sizes, attar sells from a big bottle by the ml, and testers leave the shelf every week. A register and a price list in your head cannot hold all of this. Good perfume shop POS software fixes these problems first.",
+   "ur": "پرفیوم شاپ باہر سے آسان کام لگتی ہے۔ لیکن ایک ہی خوشبو بوتل کے تین سائز میں آتی ہے، عطر بڑی بوتل سے ملی لیٹر کے حساب سے بکتا ہے، اور ہر ہفتے ٹیسٹر شیلف سے نکل جاتے ہیں۔ رجسٹر اور زبانی یاد قیمتیں یہ سب نہیں سنبھال سکتیں۔ اچھا پرفیوم شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Days of typing product names",
+   "ur": "پروڈکٹس کے نام لکھنے میں کئی دن"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Perfumes, attars, body sprays and gift boxes all need a name, a size and a category. Typing them one by one eats your days.",
+   "ur": "پرفیوم، عطر، باڈی اسپرے اور گفٹ باکس، سب کا نام، سائز اور کیٹیگری چاہیے۔ ایک ایک کر کے لکھنے میں کئی دن لگ جاتے ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Pick from 300+ perfume and attar products already loaded. Search, tick and add, then set your own stock and price.",
+   "ur": "پہلے سے موجود 300+ پرفیوم اور عطر پروڈکٹس میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں، پھر اپنا اسٹاک اور قیمت لگائیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "One fragrance, many bottles",
+   "ur": "ایک خوشبو، کئی بوتلیں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "The same oud comes in 30 ml, 50 ml and 100 ml. The stock book shows one line, so nobody knows which bottle is finished.",
+   "ur": "ایک ہی عود 30 ملی لیٹر، 50 ملی لیٹر اور 100 ملی لیٹر میں آتا ہے۔ اسٹاک رجسٹر میں ایک ہی لائن ہوتی ہے، اس لیے کسی کو پتا نہیں چلتا کہ کون سی بوتل ختم ہو گئی۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "The variant generator makes every fragrance and size in one go, each with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر ہر خوشبو اور ہر سائز ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Loose attar with no count",
+   "ur": "کھلا عطر، جس کی کوئی گنتی نہیں"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Attar comes in a big bottle and sells by the ml. After a week nobody can say how much is left or what it earned.",
+   "ur": "عطر بڑی بوتل میں آتا ہے اور ملی لیٹر میں بکتا ہے۔ ایک ہفتے بعد کوئی نہیں بتا سکتا کہ کتنا باقی ہے اور اس سے کتنی کمائی ہوئی۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Buy by the litre and sell by the ml. Stock stays in ml and goes down with every bill.",
+   "ur": "لیٹر میں خریدیں اور ملی لیٹر میں بیچیں۔ اسٹاک ملی لیٹر میں رہتا ہے اور ہر بل پر کم ہوتا ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Testers vanish from stock",
+   "ur": "ٹیسٹر اسٹاک سے غائب"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "A new tester is opened, one bottle goes to a regular buyer as a sample, one breaks in the box. The book still counts all three.",
+   "ur": "ایک نیا ٹیسٹر کھلتا ہے، ایک بوتل پرانے گاہک کو سیمپل میں چلی جاتی ہے، ایک ڈبے میں ٹوٹ جاتی ہے۔ رجسٹر میں تینوں اب بھی موجود ہوتی ہیں۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Record testers as sample and broken bottles as damage. Stock and cost stay true.",
+   "ur": "ٹیسٹر کو سیمپل اور ٹوٹی بوتلوں کو ڈیمیج کے طور پر درج کریں۔ اسٹاک اور لاگت درست رہتے ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "A new price from every salesman",
+   "ur": "ہر سیلز مین کی الگ قیمت"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Staff tell the price from memory. One says Rs 3,200, the other says Rs 2,800, and the buyer asks why.",
+   "ur": "عملہ قیمت یادداشت سے بتاتا ہے۔ ایک کہتا ہے Rs 3,200, دوسرا کہتا ہے Rs 2,800, اور گاہک پوچھتا ہے کہ ایسا کیوں۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Scan the barcode or search the name, and the same fixed price comes on every bill.",
+   "ur": "بارکوڈ اسکین کریں یا نام سے تلاش کریں، اور ہر بل پر وہی ایک مقررہ قیمت آتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Eid rush and load-shedding",
+   "ur": "عید کا رش اور لوڈشیڈنگ"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Chand Raat brings the biggest crowd of the year. The light goes, the internet goes, and buyers leave the queue.",
+   "ur": "چاند رات پر سال کا سب سے بڑا رش ہوتا ہے۔ بجلی جاتی ہے، انٹرنیٹ چلا جاتا ہے، اور گاہک قطار چھوڑ کر چلے جاتے ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our perfume shop POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا پرفیوم شاپ POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for perfume shops",
+   "ur": "پرفیوم شاپس کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Catalog, bottle sizes and loose attar in one perfume shop POS software",
+   "ur": "کیٹلاگ، بوتل کے سائز اور کھلا عطر، ایک ہی پرفیوم شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps treat a perfume like any single item. A perfume shop sells one fragrance in many bottle sizes, pours attar by the ml and opens testers for buyers. UpTrendPos keeps count of all of it.",
+   "ur": "زیادہ تر بلنگ ایپس پرفیوم کو ایک عام آئٹم سمجھتی ہیں۔ پرفیوم شاپ ایک ہی خوشبو بوتل کے کئی سائز میں بیچتی ہے، عطر ملی لیٹر کے حساب سے ڈال کر دیتی ہے اور گاہکوں کے لیے ٹیسٹر کھولتی ہے۔ UpTrendPos ان سب کا حساب رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "300+ perfume and attar products already loaded",
+   "ur": "300+ پرفیوم اور عطر پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a word like rose or oud, tick the products you sell and add them to your shop in one go. Then set your own stock and price, because the catalog never decides your rates. Sell something new, like a house blend under your own name? Add it in seconds. Your shop can also add products from the full UpTrendPos catalog of 38,000+ products by name or category, so a perfume shop that starts selling cosmetics or gift items can add them too.",
+   "ur": "گلاب یا عود جیسا کوئی لفظ تلاش کریں، جو پروڈکٹس آپ بیچتے ہیں انہیں ٹک کریں اور ایک ساتھ اپنی دکان میں شامل کریں۔ پھر اپنا اسٹاک اور قیمت لگائیں، کیونکہ آپ کے ریٹ کیٹلاگ طے نہیں کرتا۔ کوئی نئی چیز بیچتے ہیں، جیسے اپنے نام سے تیار کی ہوئی خوشبو؟ اسے سیکنڈوں میں شامل کریں۔ آپ کی دکان UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کر سکتی ہے، اس لیے جو پرفیوم شاپ کاسمیٹکس یا گفٹ کا سامان بیچنا شروع کرے وہ یہ بھی شامل کر سکتی ہے۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "300+ perfume and attar products loaded",
+   "ur": "300+ پرفیوم اور عطر پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Search, tick and add in one go",
+   "ur": "تلاش کریں، ٹک کریں اور ایک ساتھ شامل کریں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Your own stock and price on every item",
+   "ur": "ہر آئٹم پر آپ کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Add your own products any time",
+   "ur": "اپنے پروڈکٹس کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Every fragrance in every bottle size, each with its own stock",
+   "ur": "ہر خوشبو، بوتل کے ہر سائز میں، اپنے الگ اسٹاک کے ساتھ"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Open the variant generator, pick your fragrances, pick your bottle sizes, and all the items are made in one go. Four fragrances in three sizes gives you 12 items, each with its own stock and price. For loose attar, buy by the litre and sell by the ml. Type 12 ml at the counter and the bill works out the amount, while the stock in ml goes down on its own. When you open a tester, record it as sample, so the shelf and the software show the same number.",
+   "ur": "ویریئنٹ جنریٹر کھولیں، اپنی خوشبوئیں چنیں، بوتل کے سائز چنیں، اور تمام آئٹم ایک ساتھ بن جاتے ہیں۔ چار خوشبوئیں اور تین سائز مل کر 12 آئٹم بناتے ہیں، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔ کھلے عطر کے لیے لیٹر میں خریدیں اور ملی لیٹر میں بیچیں۔ کاؤنٹر پر 12 ملی لیٹر لکھیں تو بل رقم خود نکال لیتا ہے، اور ملی لیٹر میں اسٹاک خود کم ہو جاتا ہے۔ جب ٹیسٹر کھولیں تو اسے سیمپل کے طور پر درج کریں، تاکہ شیلف اور سافٹ ویئر کی گنتی ایک رہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Fragrance x bottle size in one go",
+   "ur": "خوشبو اور بوتل کے سائز ایک ساتھ"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Loose attar sold by the ml",
+   "ur": "کھلا عطر ملی لیٹر میں بیچیں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Testers recorded as sample",
+   "ur": "ٹیسٹر سیمپل کے طور پر درج"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our perfume shop POS software",
+   "ur": "ہمارے پرفیوم شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete perfume shop POS software for Pakistani perfume and attar shops. Catalog, bottle sizes, billing, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان کی پرفیوم اور عطر کی دکانوں کے لیے مکمل پرفیوم شاپ POS سافٹ ویئر ہے۔ کیٹلاگ، بوتل کے سائز، بلنگ، ادھار اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Start with a catalog",
+   "ur": "تیار کیٹلاگ سے شروع کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "300+ products loaded",
+   "ur": "300+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Search, tick and add",
+   "ur": "تلاش کریں، ٹک کریں، شامل کریں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Set your own price",
+   "ur": "اپنی قیمت خود لگائیں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Track every bottle",
+   "ur": "ہر بوتل کا ریکارڈ"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Fragrance x bottle size",
+   "ur": "خوشبو اور بوتل کا سائز"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Own stock and price",
+   "ur": "اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Sell loose attar",
+   "ur": "کھلا عطر بیچیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Buy by the litre",
+   "ur": "لیٹر میں خریدیں"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Sell by the ml",
+   "ur": "ملی لیٹر میں بیچیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Stock kept in ml",
+   "ur": "اسٹاک ملی لیٹر میں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Bill with a barcode",
+   "ur": "بارکوڈ سے بل بنائیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کا کیمرہ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Fixed price on every bill",
+   "ur": "ہر بل پر مقررہ قیمت"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Print or WhatsApp",
+   "ur": "پرنٹ یا واٹس ایپ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Count every tester",
+   "ur": "ہر ٹیسٹر کی گنتی رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Testers as sample",
+   "ur": "ٹیسٹر بطور سیمپل"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Broken bottles as damage",
+   "ur": "ٹوٹی بوتلیں بطور ڈیمیج"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Stock audit entries",
+   "ur": "اسٹاک آڈٹ کی انٹریز"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Slow and fast fragrances",
+   "ur": "کم اور زیادہ بکنے والی خوشبوئیں"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Perfume shop POS software features, in full detail",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a perfume or attar shop gets in UpTrendPos. Choose Perfume and Attar when you sign up, and these tools open ready for you.",
+   "ur": "UpTrendPos میں پرفیوم یا عطر کی دکان کو جو کچھ ملتا ہے وہ یہ ہے۔ سائن اپ کرتے وقت پرفیوم اور عطر چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode with a USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کے کیمرے سے بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Search any perfume by name",
+   "ur": "کوئی بھی پرفیوم نام سے تلاش کریں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill while the buyer tries a tester",
+   "ur": "جب تک گاہک ٹیسٹر آزمائے، بل ہولڈ پر رکھیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "A4 quotation for wedding and office gift orders",
+   "ur": "شادی اور دفتر کے گفٹ آرڈرز کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Products and stock",
+   "ur": "پروڈکٹس اور اسٹاک"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "300+ perfume and attar products ready to add",
+   "ur": "300+ پرفیوم اور عطر پروڈکٹس شامل کرنے کے لیے تیار"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Variant generator: fragrance x bottle size",
+   "ur": "ویریئنٹ جنریٹر: خوشبو اور بوتل کا سائز"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Units: litre, ml, carton, box, pack and piece on one bill",
+   "ur": "یونٹ: ایک بل پر لیٹر، ملی لیٹر، کارٹن، ڈبہ، پیک اور پیس"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Categories and brands, plus your own products",
+   "ur": "کیٹیگریز اور برانڈز، ساتھ آپ کے اپنے پروڈکٹس"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Batch number and expiry date on purchase, where a product carries one",
+   "ur": "خریداری پر بیچ نمبر اور ایکسپائری کی تاریخ، جس پروڈکٹ پر یہ لکھی ہو"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Low stock alerts, demand list and stock audit",
+   "ur": "کم اسٹاک الرٹس، ڈیمانڈ لسٹ اور اسٹاک آڈٹ"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Udhaar and payments on the customer ledger",
+   "ur": "ادھار اور ادائیگیاں گاہک کے کھاتے پر"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Customer installments (qist) [[e1]]Pro+[[/e1]]",
+   "ur": "گاہکوں کی قسطیں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Loyalty points [[e1]]Coming soon[[/e1]]",
+   "ur": "لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Season sale offers [[e1]]Coming soon[[/e1]]",
+   "ur": "سیزن سیل آفرز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses like bottles, packing and rent in your accounts",
+   "ur": "بوتلوں، پیکنگ اور کرائے جیسے اخراجات آپ کے حسابات میں"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Barcode labels for your own bottles [[e1]]Pro+[[/e1]]",
+   "ur": "آپ کی اپنی بوتلوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our perfume shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے پرفیوم شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Perfume shop POS hardware you need",
+   "ur": "پرفیوم شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly machines. Our perfume shop POS software works with common devices you can buy in any computer market in Pakistan, and a small counter has room for all of them.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا پرفیوم شاپ POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں، اور چھوٹے کاؤنٹر پر بھی ان سب کی جگہ بن جاتی ہے۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the counter, A4 invoices and gift order quotes.",
+   "ur": "کاؤنٹر، A4 انوائسز اور گفٹ آرڈر کی کوٹیشن کے لیے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small stall, or for the owner to check sales and stock from home.",
+   "ur": "چھوٹے اسٹال کے لیے، یا مالک کے لیے جو گھر سے سیل اور اسٹاک دیکھنا چاہے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "Reads the barcode on the bottle or box for a fast bill. A phone camera works too.",
+   "ur": "تیز بل کے لیے بوتل یا ڈبے پر لگا بارکوڈ پڑھتا ہے۔ فون کا کیمرہ بھی کام کرتا ہے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for fast bills. No ink needed.",
+   "ur": "تیز بلوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Prints labels for your own bottles and loose attar packs. [[e1]]Pro+[[/e1]]",
+   "ur": "آپ کی اپنی بوتلوں اور کھلے عطر کے پیک کے لیے لیبل پرنٹ کرتا ہے۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our perfume shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا پرفیوم شاپ POS سافٹ ویئر فون پر، فون اور چھوٹے پرنٹر پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For an attar stall or a small kiosk",
+   "ur": "عطر کے اسٹال یا چھوٹے کیوسک کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a kiosk that needs receipts",
+   "ur": "اس کیوسک کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper bill for every bottle",
+   "ur": "ہر بوتل پر کاغذی بل"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For a busy perfume shop with staff",
+   "ur": "عملے والی مصروف پرفیوم شاپ کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Barcode scanner, 80mm printer and A4 printer",
+   "ur": "بارکوڈ اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How perfume shop POS software works, from catalog to profit",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر کیسے کام کرتا ہے، کیٹلاگ سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is the full journey of a bottle in UpTrendPos perfume shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "UpTrendPos کے پرفیوم شاپ POS سافٹ ویئر میں ایک بوتل کا پورا سفر یہ ہے۔ ہر قدم اگلے قدم سے جڑا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بقایا اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Pick your products[[/s1]][[s2]]Search the 300+ product catalog, tick what you sell and make your bottle sizes.[[/s2]]",
+   "ur": "[[s1]]اپنے پروڈکٹس چنیں[[/s1]][[s2]]300+ پروڈکٹس کے کیٹلاگ میں تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور بوتل کے سائز بنائیں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier. Stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]اپنے سپلائر سے خریداری درج کریں۔ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Record testers[[/s1]][[s2]]Opened a tester or broke a bottle? Enter it as sample or damage.[[/s2]]",
+   "ur": "[[s1]]ٹیسٹر درج کریں[[/s1]][[s2]]ٹیسٹر کھولا یا بوتل ٹوٹ گئی؟ اسے سیمپل یا ڈیمیج کے طور پر درج کریں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Bill the sale[[/s1]][[s2]]Scan the bottle or type the ml of loose attar. Print the bill or send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]سیل کا بل بنائیں[[/s1]][[s2]]بوتل اسکین کریں یا کھلے عطر کے ملی لیٹر لکھیں۔ بل پرنٹ کریں یا واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Close the day[[/s1]][[s2]]Close the cash session and check the day report: sales, cash, udhaar and profit.[[/s2]]",
+   "ur": "[[s1]]دن بند کریں[[/s1]][[s2]]کیش سیشن بند کریں اور دن کی رپورٹ دیکھیں: فروخت، کیش، ادھار اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your perfume shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی پرفیوم شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "The Chand Raat crowd does not wait for the internet. Our perfume shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "چاند رات کا رش انٹرنیٹ کا انتظار نہیں کرتا۔ ہمارا پرفیوم شاپ POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and stock from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور اسٹاک دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسط) کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک ہی بقایا نظر آئے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your perfume shop",
+   "ur": "آپ کی پرفیوم شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Perfume is a small bottle with a big price, so a small mistake costs real money. This is what shop owners get from perfume shop POS software made for the way they sell.",
+   "ur": "پرفیوم کی بوتل چھوٹی اور قیمت بڑی ہوتی ہے، اس لیے چھوٹی سی غلطی بھی مہنگی پڑتی ہے۔ دکان کے مالکان کو اپنے بیچنے کے طریقے کے مطابق بنے پرفیوم شاپ POS سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]A running start[[/s1]][[s2]]Your shelf is on the software in hours, not weeks, with 300+ products ready.[[/s2]]",
+   "ur": "[[s1]]تیز آغاز[[/s1]][[s2]]300+ تیار پروڈکٹس کے ساتھ آپ کا شیلف ہفتوں میں نہیں، گھنٹوں میں سافٹ ویئر پر آ جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Stock by bottle size[[/s1]][[s2]]See exactly which size of which fragrance is left.[[/s2]]",
+   "ur": "[[s1]]بوتل کے سائز کے حساب سے اسٹاک[[/s1]][[s2]]صاف دیکھیں کہ کس خوشبو کا کون سا سائز باقی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Loose attar under control[[/s1]][[s2]]Know how many ml are left in every big bottle.[[/s2]]",
+   "ur": "[[s1]]کھلا عطر قابو میں[[/s1]][[s2]]جانیں کہ ہر بڑی بوتل میں کتنے ملی لیٹر باقی ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Testers on record[[/s1]][[s2]]Sample entries in the perfume shop POS software show what each tester cost you.[[/s2]]",
+   "ur": "[[s1]]ٹیسٹر ریکارڈ پر[[/s1]][[s2]]پرفیوم شاپ POS سافٹ ویئر میں سیمپل کی انٹریز دکھاتی ہیں کہ ہر ٹیسٹر آپ کو کتنے کا پڑا۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]One price for every buyer[[/s1]][[s2]]The barcode brings the same price, whoever is on the counter.[[/s2]]",
+   "ur": "[[s1]]ہر گاہک کے لیے ایک قیمت[[/s1]][[s2]]کاؤنٹر پر کوئی بھی ہو، بارکوڈ وہی قیمت لاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a perfume shop owner checks every day",
+   "ur": "وہ رپورٹس جو پرفیوم شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our perfume shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا پرفیوم شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Bottles and attar sold, sales, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والی بوتلیں اور عطر، سیل، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Stock by fragrance[[/s1]][[s2]]What is left in every bottle size, what is low and what to reorder.[[/s2]]",
+   "ur": "[[s1]]خوشبو کے حساب سے اسٹاک[[/s1]][[s2]]بوتل کے ہر سائز میں کیا باقی ہے، کیا کم ہے اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Samples and damage[[/s1]][[s2]]Testers opened and bottles broken, with their cost, in your inventory movements.[[/s2]]",
+   "ur": "[[s1]]سیمپل اور ڈیمیج[[/s1]][[s2]]کھولے گئے ٹیسٹر اور ٹوٹی بوتلیں، اپنی لاگت کے ساتھ، آپ کی انوینٹری موومنٹس میں۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each regular buyer and shop still owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر مستقل گاہک اور دکان نے ابھی کتنا دینا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Expenses",
+   "ur": "اخراجات"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Small costly bottles need tight control. Big perfume shops may also need FBR invoices. Our perfume shop POS software handles both.",
+   "ur": "چھوٹی اور مہنگی بوتلوں پر سخت کنٹرول چاہیے۔ پرفیوم کی بڑی دکانوں کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا پرفیوم شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Testers, damage and stock audits recorded",
+   "ur": "ٹیسٹر، ڈیمیج اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "FBR-ready bills for big shops",
+   "ur": "بڑی دکانوں کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Perfume shop POS software for every kind of fragrance business",
+   "ur": "خوشبو کے ہر طرح کے کاروبار کے لیے پرفیوم شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "From a small attar stall near the bazaar to a perfume counter in a shopping mall, UpTrendPos perfume shop POS software fits the way you sell.",
+   "ur": "بازار کے پاس عطر کے چھوٹے اسٹال سے لے کر شاپنگ مال کے پرفیوم کاؤنٹر تک، UpTrendPos کا پرفیوم شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Perfume shop",
+   "ur": "پرفیوم شاپ"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Imported and local perfumes in every bottle size, with barcode billing.",
+   "ur": "امپورٹڈ اور مقامی پرفیوم بوتل کے ہر سائز میں، بارکوڈ بلنگ کے ساتھ۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Attar shop",
+   "ur": "عطر کی دکان"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Loose attar by the ml, with roll-on bottles as their own items.",
+   "ur": "کھلا عطر ملی لیٹر میں، اور رول آن بوتلیں الگ آئٹم کے طور پر۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Mall kiosk",
+   "ur": "مال کا کیوسک"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "A small counter, a phone, a Type-C printer and separate staff logins.",
+   "ur": "چھوٹا کاؤنٹر، ایک فون، Type-C پرنٹر اور عملے کے الگ لاگ اِن۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Gift and wedding orders",
+   "ur": "گفٹ اور شادی کے آرڈر"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "A4 quotes for bulk orders that turn into a sale in one tap.",
+   "ur": "بڑے آرڈرز کے لیے A4 کوٹیشن، جو ایک ٹیپ میں سیل بن جاتی ہے۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Attar wholesaler",
+   "ur": "عطر کا ہول سیلر"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Sell by the litre to shops, with udhaar on a clean ledger.",
+   "ur": "دکانوں کو لیٹر کے حساب سے بیچیں، ادھار صاف کھاتے پر۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Perfume shop chain",
+   "ur": "پرفیوم شاپس کی چین"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u252",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u253",
+   "tag": "h2",
+   "en": "Which plan fits your perfume shop?",
+   "ur": "آپ کی پرفیوم شاپ کے لیے کون سا پلان ٹھیک ہے؟"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Every plan includes the 300+ product catalog, bottle size variants, loose attar by the ml, tester records and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں 300+ پروڈکٹس کا کیٹلاگ، بوتل کے سائز کے ویریئنٹس، ملی لیٹر میں کھلا عطر، ٹیسٹر کا ریکارڈ اور آف لائن بلنگ شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے لحاظ سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "One perfume shop",
+   "ur": "ایک پرفیوم شاپ"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، ویریئنٹس، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A busy perfume shop",
+   "ur": "مصروف پرفیوم شاپ"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A perfume shop chain",
+   "ur": "پرفیوم شاپس کی چین"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "h2",
+   "en": "Perfume shop POS software questions",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر کے سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Which is the best perfume shop POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین پرفیوم شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "The best perfume shop POS software is the one built for the way a perfume shop sells. Check five things: a ready product list, stock for every bottle size, loose attar by the ml, tester records, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین پرفیوم شاپ POS سافٹ ویئر وہ ہے جو پرفیوم شاپ کے بیچنے کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: پروڈکٹس کی تیار فہرست، بوتل کے ہر سائز کا اسٹاک، ملی لیٹر میں کھلا عطر، ٹیسٹر کا ریکارڈ، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Do I need to type all my perfumes myself?",
+   "ur": "کیا مجھے اپنے سارے پرفیوم خود لکھنے پڑیں گے؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "No. UpTrendPos has 300+ perfume and attar products already loaded. Search, tick the ones you sell and add them to your shop. If a product is missing, add it yourself in seconds. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "نہیں۔ UpTrendPos میں 300+ پرفیوم اور عطر پروڈکٹس پہلے سے موجود ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور اپنی دکان میں شامل کریں۔ کوئی پروڈکٹ نہ ملے تو سیکنڈوں میں خود شامل کریں۔ آپ UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی کوئی بھی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Does the catalog come with prices and stock?",
+   "ur": "کیا کیٹلاگ کے ساتھ قیمتیں اور اسٹاک بھی آتے ہیں؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "No. The catalog gives you the product names and details. You set your own stock and price, so your rates are always your own.",
+   "ur": "نہیں۔ کیٹلاگ آپ کو پروڈکٹس کے نام اور تفصیل دیتا ہے۔ اسٹاک اور قیمت آپ خود لگاتے ہیں، اس لیے ریٹ ہمیشہ آپ کے اپنے ہوتے ہیں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "Can I keep stock for each fragrance and bottle size?",
+   "ur": "کیا میں ہر خوشبو اور بوتل کے سائز کا الگ اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Yes. The variant generator takes your fragrances and bottle sizes and makes every item in one go. Each item has its own stock and price, so 50 ml and 100 ml of the same oud never mix.",
+   "ur": "جی ہاں۔ ویریئنٹ جنریٹر آپ کی خوشبوئیں اور بوتل کے سائز لے کر ہر آئٹم ایک ساتھ بنا دیتا ہے۔ ہر آئٹم کا اپنا اسٹاک اور قیمت ہوتی ہے، اس لیے ایک ہی عود کی 50 ملی لیٹر اور 100 ملی لیٹر والی بوتلیں کبھی آپس میں نہیں ملتیں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Can I sell loose attar by the ml?",
+   "ur": "کیا میں کھلا عطر ملی لیٹر میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes. Buy attar by the litre and sell it by the ml. Type the ml at the counter and the bill works out the amount. Stock stays in ml and goes down with every sale.",
+   "ur": "جی ہاں۔ عطر لیٹر میں خریدیں اور ملی لیٹر میں بیچیں۔ کاؤنٹر پر ملی لیٹر لکھیں تو بل رقم خود نکال لیتا ہے۔ اسٹاک ملی لیٹر میں رہتا ہے اور ہر سیل پر کم ہوتا ہے۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "How do I record testers?",
+   "ur": "ٹیسٹر کیسے درج کروں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Enter each tester as a sample in inventory movements. A broken bottle goes in as damage. Stock goes down and the cost stays on record, so your count matches the shelf.",
+   "ur": "ہر ٹیسٹر کو انوینٹری موومنٹس میں سیمپل کے طور پر درج کریں۔ ٹوٹی بوتل ڈیمیج کے طور پر درج ہوتی ہے۔ اسٹاک کم ہو جاتا ہے اور لاگت ریکارڈ پر رہتی ہے، اس لیے آپ کی گنتی شیلف سے ملتی ہے۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Can I scan barcodes on perfume bottles?",
+   "ur": "کیا میں پرفیوم کی بوتلوں کا بارکوڈ اسکین کر سکتا ہوں؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Yes. Use a USB barcode scanner or your phone camera. The item and its fixed price come on the bill. Barcode label printing for your own bottles is on Pro and Enterprise plans.",
+   "ur": "جی ہاں۔ USB بارکوڈ اسکینر یا اپنے فون کا کیمرہ استعمال کریں۔ آئٹم اور اس کی مقررہ قیمت بل پر آ جاتی ہے۔ آپ کی اپنی بوتلوں کے لیے بارکوڈ لیبل پرنٹ کرنا Pro اور Enterprise پلان میں ہے۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Can regular buyers and shops buy on udhaar?",
+   "ur": "کیا مستقل گاہک اور دکانیں ادھار پر خرید سکتی ہیں؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp.",
+   "ur": "جی ہاں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے۔ بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے، اور آپ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "How much does perfume shop POS software cost?",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one perfume shop, Pro suits a busy shop, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک پرفیوم شاپ کے لیے، Pro مصروف دکان کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u289",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u290",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u291",
+   "tag": "div",
+   "en": "[[a1]]Cosmetics & Beauty Store[[/a1]] [[a2]]Jewellery & Gold Shop[[/a2]] [[a3]]Watch Shop[[/a3]] [[a4]]Bags & Luggage[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کاسمیٹکس اور بیوٹی اسٹور[[/a1]] [[a2]]جیولری اور گولڈ شاپ[[/a2]] [[a3]]گھڑیوں کی دکان[[/a3]] [[a4]]بیگز اور سوٹ کیس[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u296",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your perfume shop for 7 days",
+   "ur": "اپنی پرفیوم شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Pick your products from the 300+ catalog today and make your first bill, or message us and we will set it up with you. Simple perfume shop POS software, made for Pakistani perfume and attar shops.",
+   "ur": "آج ہی 300+ پروڈکٹس کے کیٹلاگ سے اپنے پروڈکٹس چنیں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان پرفیوم شاپ POS سافٹ ویئر، پاکستان کی پرفیوم اور عطر کی دکانوں کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Perfume Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Perfume shop POS software for Pakistani perfume and attar shops: 300+ products loaded, every fragrance and bottle size, loose attar by ml, barcode billing.",
+   "ur": "پاکستان کی پرفیوم اور عطر کی دکانوں کے لیے پرفیوم شاپ POS سافٹ ویئر: 300+ پروڈکٹس موجود، ہر خوشبو اور بوتل کا سائز، ملی لیٹر میں کھلا عطر، بارکوڈ بلنگ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "perfume shop POS software, perfume shop software, attar shop billing software, perfume store POS Pakistan",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر, پرفیوم شاپ سافٹ ویئر, عطر کی دکان کا بلنگ سافٹ ویئر, پرفیوم اسٹور POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 300+ products loaded, Variant generator, Sell by the ml, Record as sample, Barcode billing, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 300+ پروڈکٹس پہلے سے موجود، ویریئنٹ جنریٹر، ملی لیٹر میں بیچیں، سیمپل کے طور پر درج کریں، بارکوڈ بلنگ، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Perfume shop highlights",
+   "ur": "پرفیوم شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Perfume shop POS software catalog with 300+ perfume and attar products: search a fragrance, tick the items and add them to your shop",
+   "ur": "پرفیوم شاپ POS سافٹ ویئر کا 300+ پرفیوم اور عطر پروڈکٹس والا کیٹلاگ: خوشبو تلاش کریں، آئٹم ٹک کریں اور اپنی دکان میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Perfume shop software variant generator making every fragrance and bottle size its own item, with stock and price",
+   "ur": "پرفیوم شاپ سافٹ ویئر کا ویریئنٹ جنریٹر ہر خوشبو اور بوتل کے ہر سائز کو الگ آئٹم بناتا ہے، اسٹاک اور قیمت کے ساتھ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Perfume shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "پرفیوم شاپ کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How perfume shop software works: pick products from the catalog, receive stock, record testers, bill the sale and close the day",
+   "ur": "پرفیوم شاپ سافٹ ویئر کیسے کام کرتا ہے: کیٹلاگ سے پروڈکٹس چنیں، اسٹاک وصول کریں، ٹیسٹر درج کریں، سیل کا بل بنائیں اور دن بند کریں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
