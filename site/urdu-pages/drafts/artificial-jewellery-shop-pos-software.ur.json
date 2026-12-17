@@ -1,0 +1,1866 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Artificial Jewellery Shop[[/s1]]",
+   "ur": "[[s1]]آرٹیفیشل جیولری شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Artificial jewellery shop",
+   "ur": "آرٹیفیشل جیولری شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Artificial jewellery shop POS software for every design, [[s1]]colour and small tag.[[/s1]]",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر، ہر ڈیزائن، [[s1]]رنگ اور چھوٹے ٹیگ کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is artificial jewellery shop POS software for imitation and fashion jewellery shops in Pakistan. Every design and colour is its own item with its own stock and price, a scan of the small tag puts it on the bill, and udhaar sits on a clean customer khata. Barcode labels for small items are on Pro and Enterprise. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں امیٹیشن اور فیشن جیولری کی دکانوں کے لیے آرٹیفیشل جیولری شاپ POS سافٹ ویئر ہے۔ ہر ڈیزائن اور ہر رنگ اپنے اسٹاک اور اپنی قیمت کے ساتھ الگ آئٹم ہے، چھوٹا ٹیگ اسکین کرتے ہی چیز بل پر آ جاتی ہے، اور ادھار گاہک کے صاف کھاتے پر رہتا ہے۔ چھوٹی چیزوں کے بارکوڈ لیبل Pro اور Enterprise پلان میں ہیں۔ انٹرنیٹ بند ہو تب بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free jewellery shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] جیولری شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Designs, colours, tags and udhaar · Demo in Urdu or English",
+   "ur": "ڈیزائن، رنگ، ٹیگ اور ادھار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Every design and colour in stock",
+   "ur": "ہر ڈیزائن اور رنگ اسٹاک میں"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Fast billing by scan or search",
+   "ur": "اسکین یا تلاش سے تیز بلنگ"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ادھار"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Design x colour",
+   "ur": "[[s1]][[s2]][[/s1]]ڈیزائن اور رنگ"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Own stock for each",
+   "ur": "[[s1]][[s2]][[/s1]]ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Fast billing",
+   "ur": "[[s1]][[s2]][[/s1]]تیز بلنگ"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Scan small tags",
+   "ur": "[[s1]][[s2]][[/s1]]چھوٹے ٹیگ اسکین کریں"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bill on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Designs and tags[[/a1]]",
+   "ur": "[[a1]]ڈیزائن اور ٹیگ[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems artificial jewellery shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر آرٹیفیشل جیولری شاپ کے مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "An artificial jewellery shop sells hundreds of small, low-price pieces. One jhumka comes in many designs and colours, girls pick five things at once, and the Eid and wedding rush brings a crowd to the counter. A copy and a calculator cannot keep up. Good artificial jewellery shop POS software fixes these problems first.",
+   "ur": "آرٹیفیشل جیولری شاپ میں سینکڑوں چھوٹی اور کم قیمت چیزیں بکتی ہیں۔ ایک جھمکا کئی ڈیزائن اور رنگوں میں آتا ہے، لڑکیاں ایک ساتھ پانچ چیزیں چنتی ہیں، اور عید اور شادیوں کے رش میں کاؤنٹر پر بھیڑ لگ جاتی ہے۔ کاپی اور کیلکولیٹر سے یہ کام نہیں سنبھلتا۔ اچھا آرٹیفیشل جیولری شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Which colour is in stock?",
+   "ur": "کون سا رنگ اسٹاک میں ہے؟"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "The same earring comes in gold tone, silver tone and red stone. A customer asks for the red one and your salesman opens every box to check.",
+   "ur": "ایک ہی بالی گولڈن، سلور اور لال نگ میں آتی ہے۔ گاہک لال والی مانگتا ہے اور آپ کا سیلز مین ہر ڈبا کھول کر دیکھتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Every design in every colour is its own item with its own stock. You see it on the screen in a second.",
+   "ur": "ہر ڈیزائن کا ہر رنگ اپنے اسٹاک کے ساتھ الگ آئٹم ہے۔ آپ اسے ایک سیکنڈ میں اسکرین پر دیکھ لیتے ہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Prices from memory",
+   "ur": "قیمتیں زبانی یاد"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Small pieces have no price written on them. Each salesman tells a different price, and you lose money on the busy days.",
+   "ur": "چھوٹی چیزوں پر قیمت نہیں لکھی ہوتی۔ ہر سیلز مین الگ قیمت بتاتا ہے، اور رش کے دنوں میں آپ کا نقصان ہوتا ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Each item has its own price in the system, and barcode labels with design and price on Pro and Enterprise.",
+   "ur": "سسٹم میں ہر آئٹم کی اپنی قیمت ہے، اور Pro اور Enterprise پلان میں ڈیزائن اور قیمت والے بارکوڈ لیبل بھی۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Slow bills in the rush",
+   "ur": "رش میں سست بل"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "On Chand Raat ten girls wait at the counter. Every bill is added on a calculator and written by hand, and the line gets longer.",
+   "ur": "چاند رات کو دس لڑکیاں کاؤنٹر پر انتظار کر رہی ہیں۔ ہر بل کیلکولیٹر پر جوڑا اور ہاتھ سے لکھا جاتا ہے، اور لائن لمبی ہوتی جاتی ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Scan the small tag or search by design or code, and the item is on the bill. Hold a bill and serve the next customer.",
+   "ur": "چھوٹا ٹیگ اسکین کریں یا ڈیزائن یا کوڈ سے تلاش کریں، اور چیز بل پر آ جاتی ہے۔ بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Udhaar on loose slips",
+   "ur": "کھلی پرچیوں پر ادھار"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "A regular customer takes a bridal set and pays part now. The rest is on a slip, and the slip is lost by next month.",
+   "ur": "ایک پرانا گاہک برائیڈل سیٹ لیتا ہے اور کچھ رقم ابھی دیتا ہے۔ باقی رقم پرچی پر لکھی ہے، اور اگلے مہینے تک پرچی گم ہو جاتی ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Udhaar on the customer ledger with every payment, and a statement on WhatsApp in one tap.",
+   "ur": "ادھار گاہک کے کھاتے پر ہر ادائیگی کے ساتھ، اور ایک ٹیپ میں واٹس ایپ پر اسٹیٹمنٹ۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Stock goes missing",
+   "ur": "اسٹاک غائب ہو جاتا ہے"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Small pieces are easy to lose, break or give as a sample. At the end of the month the stock never matches the copy.",
+   "ur": "چھوٹی چیزیں آسانی سے گم ہو جاتی ہیں، ٹوٹ جاتی ہیں یا سیمپل میں چلی جاتی ہیں۔ مہینے کے آخر میں اسٹاک کبھی کاپی سے نہیں ملتا۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Damage, sample and adjustment entries, plus a stock audit, so you know where every piece went.",
+   "ur": "نقصان، سیمپل اور ایڈجسٹمنٹ کی انٹریز، ساتھ اسٹاک آڈٹ، تاکہ آپ کو پتا ہو کہ ہر پیس کہاں گیا۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops sales",
+   "ur": "لوڈشیڈنگ سے سیل رک جاتی ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes on the busiest evening of the year. The computer is off and customers walk out.",
+   "ur": "سال کی سب سے مصروف شام کو بجلی چلی جاتی ہے۔ کمپیوٹر بند ہے اور گاہک واپس چلے جاتے ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Cash bills keep running on Windows and Android without internet and sync later.",
+   "ur": "نقد بل ونڈوز اور اینڈرائیڈ پر انٹرنیٹ کے بغیر چلتے رہتے ہیں اور بعد میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for artificial jewellery shops",
+   "ur": "آرٹیفیشل جیولری شاپس کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Designs, colours and small tags in one artificial jewellery shop POS software",
+   "ur": "ڈیزائن، رنگ اور چھوٹے ٹیگ، سب ایک آرٹیفیشل جیولری شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps think one item is one product. An artificial jewellery shop has the same piece in many designs and colours, tiny items with no space for a price, and a fast crowd at the counter. UpTrendPos handles all of it.",
+   "ur": "اکثر بلنگ ایپس سمجھتی ہیں کہ ایک آئٹم ایک ہی پروڈکٹ ہے۔ آرٹیفیشل جیولری شاپ میں ایک ہی چیز کئی ڈیزائن اور رنگوں میں ہوتی ہے، ننھی چیزوں پر قیمت لکھنے کی جگہ نہیں ہوتی، اور کاؤنٹر پر رش تیزی سے آتا ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Every design in every colour, with its own stock",
+   "ur": "ہر ڈیزائن کا ہر رنگ، اپنے اسٹاک کے ساتھ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Pick a piece, choose its designs and colours, and the variant generator makes every item at once: the jhumka in peacock gold tone, peacock red stone, bell silver tone, and so on. In our artificial jewellery shop POS software each item gets its own code, stock and price. Your shop starts with an empty list, so you add only the pieces you sell.",
+   "ur": "ایک چیز چنیں، اس کے ڈیزائن اور رنگ منتخب کریں، اور ویریئنٹ جنریٹر سارے آئٹم ایک ساتھ بنا دیتا ہے: مور والا جھمکا گولڈن رنگ میں، مور والا لال نگ میں، گھنٹی والا سلور رنگ میں، وغیرہ۔ ہمارے آرٹیفیشل جیولری شاپ POS سافٹ ویئر میں ہر آئٹم کو اپنا کوڈ، اسٹاک اور قیمت ملتی ہے۔ آپ کی دکان خالی لسٹ سے شروع ہوتی ہے، اس لیے آپ صرف وہی چیزیں شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Design x colour in one go",
+   "ur": "ڈیزائن x رنگ ایک ساتھ"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Own code, stock and price for each",
+   "ur": "ہر ایک کا اپنا کوڈ، اسٹاک اور قیمت"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Categories for earrings, sets, bangles and more",
+   "ur": "بالیوں، سیٹس، چوڑیوں اور مزید کے لیے کیٹیگریز"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Small tags for fast bills, then udhaar on the ledger",
+   "ur": "تیز بل کے لیے چھوٹے ٹیگ، پھر ادھار کھاتے پر"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "On Pro and Enterprise you print small barcode labels with the code, design, colour and price, so each piece carries its own price. At the counter, scan the tag and the item is on the bill. Print the bill or send it on WhatsApp as a picture or PDF. If the customer pays part now, the rest goes on the customer ledger as udhaar, and every later payment sits on the same ledger.",
+   "ur": "Pro اور Enterprise پلان میں آپ کوڈ، ڈیزائن، رنگ اور قیمت والے چھوٹے بارکوڈ لیبل پرنٹ کرتے ہیں، تاکہ ہر چیز پر اس کی اپنی قیمت ہو۔ کاؤنٹر پر ٹیگ اسکین کریں اور چیز بل پر آ جاتی ہے۔ بل پرنٹ کریں یا تصویر یا PDF کی صورت میں واٹس ایپ پر بھیجیں۔ اگر گاہک کچھ رقم ابھی دے تو باقی ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے، اور بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Barcode labels for small items [[e1]]Pro+[[/e1]]",
+   "ur": "چھوٹی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Scan with a USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کیمرے سے اسکین کریں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ادھار"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our artificial jewellery shop POS software",
+   "ur": "ہمارے آرٹیفیشل جیولری شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete artificial jewellery shop POS software for Pakistani imitation jewellery shops. Billing, designs, tags, udhaar, stock and accounts all work together.",
+   "ur": "UpTrendPos پاکستان کی امیٹیشن جیولری شاپس کے لیے مکمل آرٹیفیشل جیولری شاپ POS سافٹ ویئر ہے۔ بلنگ، ڈیزائن، ٹیگ، ادھار، اسٹاک اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Bill in seconds",
+   "ur": "سیکنڈوں میں بل"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Scan the tag or search",
+   "ur": "ٹیگ اسکین کریں یا تلاش کریں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Hold a bill in the rush",
+   "ur": "رش میں بل ہولڈ کریں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Print or WhatsApp",
+   "ur": "پرنٹ یا واٹس ایپ"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Track every design",
+   "ur": "ہر ڈیزائن پر نظر"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Design x colour",
+   "ur": "ڈیزائن اور رنگ"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Own code, stock and price",
+   "ur": "اپنا کوڈ، اسٹاک اور قیمت"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Tag small pieces",
+   "ur": "چھوٹی چیزوں پر ٹیگ لگائیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Barcode labels",
+   "ur": "بارکوڈ لیبل"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Design and price on the tag",
+   "ur": "ٹیگ پر ڈیزائن اور قیمت"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Pro and Enterprise",
+   "ur": "Pro اور Enterprise"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Run the khata",
+   "ur": "کھاتہ چلائیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Udhaar on the ledger",
+   "ur": "ادھار کھاتے پر"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Payments in parts",
+   "ur": "حصوں میں ادائیگی"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Control stock",
+   "ur": "اسٹاک قابو میں رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Damage and samples",
+   "ur": "نقصان اور سیمپل"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Stock audit",
+   "ur": "اسٹاک آڈٹ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Demand list",
+   "ur": "ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Artificial jewellery shop POS software features, in full detail",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything an artificial jewellery shop gets in UpTrendPos. Choose Artificial Jewellery Shop when you sign up and these tools open ready for you.",
+   "ur": "یہاں وہ سب کچھ ہے جو آرٹیفیشل جیولری شاپ کو UpTrendPos میں ملتا ہے۔ سائن اپ پر آرٹیفیشل جیولری شاپ منتخب کریں اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode with a USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کے کیمرے سے بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Search by design name, colour or code",
+   "ur": "ڈیزائن کے نام، رنگ یا کوڈ سے تلاش"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "A4 quotation for bridal and party sets",
+   "ur": "برائیڈل اور پارٹی سیٹس کی A4 کوٹیشن"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Designs and stock",
+   "ur": "ڈیزائن اور اسٹاک"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Variant generator: design x colour",
+   "ur": "ویریئنٹ جنریٹر: ڈیزائن اور رنگ"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Units: piece, pair, set or dozen on one bill",
+   "ur": "یونٹس: ایک ہی بل پر پیس، جوڑا، سیٹ یا درجن"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Categories and brands of your own",
+   "ur": "آپ کی اپنی کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Stock audit, damage, sample and adjustment entries",
+   "ur": "اسٹاک آڈٹ، نقصان، سیمپل اور ایڈجسٹمنٹ کی انٹریز"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Udhaar and payments on the customer ledger",
+   "ur": "ادھار اور ادائیگیاں گاہک کے کھاتے پر"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Qist with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ قسط [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Season sale offers [[e1]]Coming soon[[/e1]]",
+   "ur": "سیزن سیل آفرز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Loyalty points [[e1]]Coming soon[[/e1]]",
+   "ur": "لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses in your accounts",
+   "ur": "آپ کے حسابات میں اخراجات"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Barcode labels for small items [[e1]]Pro+[[/e1]]",
+   "ur": "چھوٹی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our artificial jewellery shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے آرٹیفیشل جیولری شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Artificial jewellery shop POS hardware you need",
+   "ur": "آرٹیفیشل جیولری شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly machines. Our artificial jewellery shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا آرٹیفیشل جیولری شاپ POS سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For a busy counter, A4 invoices and quotes for bridal sets.",
+   "ur": "مصروف کاؤنٹر، A4 انوائس اور برائیڈل سیٹس کی کوٹیشن کے لیے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small stall or shop, or for the owner to check sales from home.",
+   "ur": "چھوٹے اسٹال یا دکان کے لیے، یا مالک کے لیے کہ گھر سے سیل دیکھ سکے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "Scans the small tag on each piece for a fast bill. A phone camera also works.",
+   "ur": "ہر پیس کا چھوٹا ٹیگ اسکین کرتا ہے، تاکہ بل جلدی بنے۔ فون کا کیمرا بھی کام کرتا ہے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for bills and payment receipts. No ink needed.",
+   "ur": "بلوں اور ادائیگی کی رسیدوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Print small tags with code, design and price for each piece. [[e1]]Pro+[[/e1]]",
+   "ur": "ہر پیس کے لیے کوڈ، ڈیزائن اور قیمت والے چھوٹے ٹیگ پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our artificial jewellery shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا آرٹیفیشل جیولری شاپ POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a stall or a small shop",
+   "ur": "اسٹال یا چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Scan with the phone camera",
+   "ur": "فون کیمرے سے اسکین کریں"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Bills on WhatsApp, stock and udhaar",
+   "ur": "بل واٹس ایپ پر، اسٹاک اور ادھار"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper receipt for every bill",
+   "ur": "ہر بل کی کاغذی رسید"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For a busy shop in a big market",
+   "ur": "بڑی مارکیٹ کی مصروف دکان کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and label printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور لیبل پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How artificial jewellery shop POS software works, from design to profit",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر کیسے کام کرتا ہے، ڈیزائن سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is the full cycle of a shop in UpTrendPos artificial jewellery shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "یہ UpTrendPos آرٹیفیشل جیولری شاپ POS سافٹ ویئر میں دکان کا پورا چکر ہے۔ ہر قدم اگلے سے جڑا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بیلنس اور آپ کے حسابات خود بخود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Make designs[[/s1]][[s2]]Use the variant generator: every design in every colour, with its own price.[[/s2]]",
+   "ur": "[[s1]]ڈیزائن بنائیں[[/s1]][[s2]]ویریئنٹ جنریٹر استعمال کریں: ہر ڈیزائن ہر رنگ میں، اپنی قیمت کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier. Stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]اپنے سپلائر سے خریداری درج کریں۔ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Print tags[[/s1]][[s2]]Print small barcode labels with design and price, on Pro and Enterprise.[[/s2]]",
+   "ur": "[[s1]]ٹیگ پرنٹ کریں[[/s1]][[s2]]ڈیزائن اور قیمت والے چھوٹے بارکوڈ لیبل پرنٹ کریں، Pro اور Enterprise پلان میں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Fast bill[[/s1]][[s2]]Scan the tag or search, save the bill, print it or send it on WhatsApp. Udhaar goes on the ledger.[[/s2]]",
+   "ur": "[[s1]]تیز بل[[/s1]][[s2]]ٹیگ اسکین کریں یا تلاش کریں، بل محفوظ کریں، پرنٹ کریں یا واٹس ایپ پر بھیجیں۔ ادھار کھاتے میں جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your artificial jewellery shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی آرٹیفیشل جیولری شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "Chand Raat and wedding season do not wait for the internet. Our artificial jewellery shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "چاند رات اور شادیوں کا سیزن انٹرنیٹ کا انتظار نہیں کرتے۔ ہمارا آرٹیفیشل جیولری شاپ POS سافٹ ویئر آف لائن فرسٹ بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and balances from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور بیلنس دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسط) کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک ہی بقایا نظر آئے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your artificial jewellery shop",
+   "ur": "آپ کی آرٹیفیشل جیولری شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Artificial jewellery is many small pieces, many designs and a fast crowd. This is what shop owners get from artificial jewellery shop POS software made for the way they sell.",
+   "ur": "آرٹیفیشل جیولری کا مطلب ہے بہت سی چھوٹی چیزیں، بہت سے ڈیزائن اور تیز رش۔ یہ وہ فائدے ہیں جو دکان مالکان کو اپنے بیچنے کے طریقے کے مطابق بنے آرٹیفیشل جیولری شاپ POS سافٹ ویئر سے ملتے ہیں۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Right colour in stock[[/s1]][[s2]]Each design in each colour has its own stock.[[/s2]]",
+   "ur": "[[s1]]صحیح رنگ اسٹاک میں[[/s1]][[s2]]ہر ڈیزائن کے ہر رنگ کا اپنا اسٹاک ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]One price for all[[/s1]][[s2]]Every item has its own price, so every salesman bills the same.[[/s2]]",
+   "ur": "[[s1]]سب کے لیے ایک قیمت[[/s1]][[s2]]ہر آئٹم کی اپنی قیمت ہے، اس لیے ہر سیلز مین ایک جیسا بل بناتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Short lines[[/s1]][[s2]]Scan or search, hold a bill and serve the next girl in the rush.[[/s2]]",
+   "ur": "[[s1]]چھوٹی لائن[[/s1]][[s2]]اسکین یا تلاش کریں، بل ہولڈ کریں اور رش میں اگلی گاہک کو نمٹائیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]No udhaar disputes[[/s1]][[s2]]Every payment is on the customer ledger.[[/s2]]",
+   "ur": "[[s1]]ادھار پر کوئی جھگڑا نہیں[[/s1]][[s2]]ہر ادائیگی گاہک کے کھاتے پر ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Less loss[[/s1]][[s2]]Damage, samples and stock audits are on record.[[/s2]]",
+   "ur": "[[s1]]کم نقصان[[/s1]][[s2]]نقصان، سیمپل اور اسٹاک آڈٹ سب ریکارڈ پر ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports an artificial jewellery shop owner checks every day",
+   "ur": "وہ رپورٹس جو آرٹیفیشل جیولری شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our artificial jewellery shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا آرٹیفیشل جیولری شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Pieces sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والے پیس، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Balances to collect[[/s1]][[s2]]What each customer still owes as udhaar, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والے بیلنس[[/s1]][[s2]]ہر گاہک کے ذمے کتنا ادھار باقی ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Designs and colours in stock, and what to reorder before the season.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]اسٹاک میں موجود ڈیزائن اور رنگ، اور سیزن سے پہلے کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Many small pieces and many hands at the counter need tight control. Bigger shops may also need FBR invoices. Our artificial jewellery shop POS software handles both.",
+   "ur": "بہت سی چھوٹی چیزوں اور کاؤنٹر پر کئی لوگوں کے لیے سخت کنٹرول چاہیے۔ بڑی دکانوں کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا آرٹیفیشل جیولری شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Stock audits recorded",
+   "ur": "اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "FBR-ready bills for bigger shops",
+   "ur": "بڑی دکانوں کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Artificial jewellery shop POS software for every kind of shop",
+   "ur": "ہر قسم کی دکان کے لیے آرٹیفیشل جیولری شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "From a small stall in a bazaar to a big shop in a mall, UpTrendPos artificial jewellery shop POS software fits the way you sell.",
+   "ur": "بازار کے چھوٹے اسٹال سے لے کر شاپنگ مال کی بڑی دکان تک، UpTrendPos کا آرٹیفیشل جیولری شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Bazaar jewellery shop",
+   "ur": "بازار کی جیولری شاپ"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Earrings, rings and bangles with fast billing in the rush.",
+   "ur": "بالیاں، انگوٹھیاں اور چوڑیاں، رش میں تیز بلنگ کے ساتھ۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Bridal and party sets",
+   "ur": "برائیڈل اور پارٹی سیٹس"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Kundan and stone sets with an A4 quote, udhaar and balance on one ledger.",
+   "ur": "کندن اور نگ والے سیٹس A4 کوٹیشن کے ساتھ، ادھار اور بیلنس ایک ہی کھاتے پر۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Design-heavy shop",
+   "ur": "زیادہ ڈیزائن والی دکان"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "The same piece in many designs and colours, each with its own stock.",
+   "ur": "ایک ہی چیز کئی ڈیزائن اور رنگوں میں، ہر ایک کا اپنا اسٹاک۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Small items shop",
+   "ur": "چھوٹی چیزوں کی دکان"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Hair pins, rings and studs with small barcode tags, on Pro and Enterprise.",
+   "ur": "ہیئر پن، انگوٹھیاں اور ٹاپس، چھوٹے بارکوڈ ٹیگ کے ساتھ، Pro اور Enterprise پلان میں۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Family shop",
+   "ur": "فیملی شاپ"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Brothers at one counter, each with an own login and cash session.",
+   "ur": "ایک کاؤنٹر پر بھائی، ہر ایک کا اپنا لاگ اِن اور کیش سیشن۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Shops in two markets",
+   "ur": "دو مارکیٹوں میں دکانیں"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u252",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u253",
+   "tag": "h2",
+   "en": "Which plan fits your artificial jewellery shop?",
+   "ur": "آپ کی آرٹیفیشل جیولری شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Every plan includes the variant generator, fast billing, udhaar and offline cash bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ویریئنٹ جنریٹر، تیز بلنگ، ادھار اور آف لائن نقد بل شامل ہیں۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "One jewellery shop",
+   "ur": "ایک جیولری شاپ"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, designs, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، ڈیزائن، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A busy shop",
+   "ur": "ایک مصروف دکان"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں بارکوڈ لیبل، FBR انوائس، قسطیں، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A small chain",
+   "ur": "ایک چھوٹی چین"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "h2",
+   "en": "Artificial jewellery shop POS software questions",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر کے سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Which is the best artificial jewellery shop POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا آرٹیفیشل جیولری شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "The best artificial jewellery shop POS software is the one built for many small pieces in many designs. Check five things: designs and colours as separate items, fast billing by scan or search, small barcode tags, udhaar on a ledger, and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا آرٹیفیشل جیولری شاپ POS سافٹ ویئر وہ ہے جو بہت سے ڈیزائن والی بہت سی چھوٹی چیزوں کے لیے بنا ہو۔ پانچ باتیں دیکھیں: ڈیزائن اور رنگ الگ آئٹم ہوں، اسکین یا تلاش سے تیز بلنگ، چھوٹے بارکوڈ ٹیگ، کھاتے پر ادھار، اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Can I keep stock for each design and colour?",
+   "ur": "کیا میں ہر ڈیزائن اور رنگ کا الگ اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "Yes. In our artificial jewellery shop POS software, use the variant generator: pick the piece, its designs and its colours, and every item is made in one go with its own code, stock and price.",
+   "ur": "جی ہاں۔ ہمارے آرٹیفیشل جیولری شاپ POS سافٹ ویئر میں ویریئنٹ جنریٹر استعمال کریں: چیز، اس کے ڈیزائن اور رنگ چنیں، اور ہر آئٹم ایک ہی بار میں اپنے کوڈ، اسٹاک اور قیمت کے ساتھ بن جاتا ہے۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Can I print barcode labels for small pieces?",
+   "ur": "کیا میں چھوٹی چیزوں کے لیے بارکوڈ لیبل پرنٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes, on Pro and Enterprise plans. Print small labels with the code, design, colour and price, then scan them at the counter with a USB scanner or the phone camera.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ کوڈ، ڈیزائن، رنگ اور قیمت والے چھوٹے لیبل پرنٹ کریں، پھر کاؤنٹر پر USB اسکینر یا فون کے کیمرے سے اسکین کریں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "How fast is billing in the Eid rush?",
+   "ur": "عید کے رش میں بلنگ کتنی تیز ہے؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Scan the tag or search by design, colour or code and the item is on the bill. Hold a bill if a customer is still choosing and serve the next one. Print the bill or send it on WhatsApp.",
+   "ur": "ٹیگ اسکین کریں یا ڈیزائن، رنگ یا کوڈ سے تلاش کریں اور چیز بل پر آ جاتی ہے۔ اگر کوئی گاہک ابھی چیزیں چن رہا ہو تو بل ہولڈ کریں اور اگلے کو نمٹائیں۔ بل پرنٹ کریں یا واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Can customers pay later?",
+   "ur": "کیا گاہک بعد میں ادائیگی کر سکتے ہیں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes. The unpaid part goes on the customer ledger as udhaar. Every later payment sits on the same ledger, and you can send a statement as PDF, print or WhatsApp.",
+   "ur": "جی ہاں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے۔ بعد کی ہر ادائیگی اسی کھاتے پر رہتی ہے، اور آپ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Can I sell sets, pairs and single pieces?",
+   "ur": "کیا میں سیٹ، جوڑے اور اکیلے پیس بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Yes. Units like piece, pair, set and dozen can be on one bill, and stock is always kept in the selling unit.",
+   "ur": "جی ہاں۔ پیس، جوڑا، سیٹ اور درجن جیسے یونٹ ایک ہی بل پر ہو سکتے ہیں، اور اسٹاک ہمیشہ بیچنے والے یونٹ میں رہتا ہے۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Do you have a ready list of artificial jewellery?",
+   "ur": "کیا آپ کے پاس آرٹیفیشل جیولری کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "No. Your shop starts with an empty list, you add only what you sell. The variant generator makes every design and colour in one go, and you can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "نہیں۔ آپ کی دکان خالی لسٹ سے شروع ہوتی ہے اور آپ صرف وہی چیزیں شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر ہر ڈیزائن اور رنگ ایک ہی بار میں بنا دیتا ہے، اور آپ UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar (and qist) need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار (اور قسط) کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک ہی بقایا نظر آئے۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "I sell gold jewellery. Which page is for me?",
+   "ur": "میں سونے کے زیورات بیچتا ہوں۔ میرے لیے کون سا صفحہ ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "See our [[a1]]jewellery shop POS software[[/a1]] for gold shops. This page is for artificial and imitation jewellery.",
+   "ur": "گولڈ شاپس کے لیے ہمارا [[a1]]جیولری شاپ POS سافٹ ویئر[[/a1]] دیکھیں۔ یہ صفحہ آرٹیفیشل اور امیٹیشن جیولری کے لیے ہے۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "How much does artificial jewellery shop POS software cost?",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one shop, Pro suits a busy shop, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک دکان کے لیے، Pro مصروف دکان کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u289",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u290",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u291",
+   "tag": "div",
+   "en": "[[a1]]Jewellery & Gold Shop[[/a1]] [[a2]]Cosmetics & Beauty Store[[/a2]] [[a3]]Perfume & Attar Shop[[/a3]] [[a4]]Bags & Luggage[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]جیولری اور گولڈ شاپ[[/a1]] [[a2]]کاسمیٹکس اور بیوٹی اسٹور[[/a2]] [[a3]]پرفیوم اور عطر شاپ[[/a3]] [[a4]]بیگز اور سوٹ کیس[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u296",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your artificial jewellery shop for 7 days",
+   "ur": "اپنی آرٹیفیشل جیولری شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Add your first designs today and make your first bill, or message us and we will set it up with you. Simple artificial jewellery shop POS software, made for Pakistani imitation jewellery shops.",
+   "ur": "آج ہی اپنے پہلے ڈیزائن شامل کریں اور پہلا بل بنائیں، یا ہمیں پیغام بھیجیں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ آرٹیفیشل جیولری شاپ POS سافٹ ویئر، پاکستان کی امیٹیشن جیولری شاپس کے لیے بنا۔"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Artificial Jewellery Shop POS Software | UpTrendPos",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Artificial jewellery shop POS software for Pakistani shops: every design and colour with its own stock, fast billing, small barcode tags and udhaar.",
+   "ur": "پاکستانی دکانوں کے لیے آرٹیفیشل جیولری شاپ POS سافٹ ویئر: ہر ڈیزائن اور رنگ کا اپنا اسٹاک، تیز بلنگ، چھوٹے بارکوڈ ٹیگ اور ادھار کھاتہ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "artificial jewellery shop POS software, artificial jewellery shop software, imitation jewellery billing software, artificial jewellery POS Pakistan",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر, آرٹیفیشل جیولری شاپ سافٹ ویئر, امیٹیشن جیولری بلنگ سافٹ ویئر, آرٹیفیشل جیولری POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Design x colour, Price on every item, Scan or search, Customer ledger, Damage and samples, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: ڈیزائن اور رنگ، ہر آئٹم پر قیمت، اسکین یا تلاش، گاہک کا کھاتہ، نقصان اور سیمپل، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Artificial jewellery shop highlights",
+   "ur": "آرٹیفیشل جیولری شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Artificial jewellery shop software variant generator: one jhumka made in three designs and three colours, each with its own code, stock and price",
+   "ur": "آرٹیفیشل جیولری شاپ سافٹ ویئر کا ویریئنٹ جنریٹر: ایک جھمکا تین ڈیزائن اور تین رنگوں میں، ہر ایک کا اپنا کوڈ، اسٹاک اور قیمت"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Small barcode labels with design, colour and price, and a customer udhaar khata in artificial jewellery shop POS software",
+   "ur": "آرٹیفیشل جیولری شاپ POS سافٹ ویئر میں ڈیزائن، رنگ اور قیمت والے چھوٹے بارکوڈ لیبل، اور گاہک کا ادھار کھاتہ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Artificial jewellery shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "آرٹیفیشل جیولری شاپ POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How artificial jewellery shop software works: make designs, receive stock, print tags, bill fast and see profit",
+   "ur": "آرٹیفیشل جیولری شاپ سافٹ ویئر کیسے کام کرتا ہے: ڈیزائن بنائیں، اسٹاک وصول کریں، ٹیگ پرنٹ کریں، تیز بل بنائیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
