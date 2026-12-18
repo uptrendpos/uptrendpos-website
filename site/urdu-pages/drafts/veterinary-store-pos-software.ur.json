@@ -1,0 +1,1866 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Veterinary Store[[/s1]]",
+   "ur": "[[s1]]ویٹرنری میڈیکل اسٹور[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Animal medicine and livestock supply stores",
+   "ur": "جانوروں کی ادویات اور لائیو اسٹاک سامان کے اسٹور"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Veterinary store POS software for expiry, strips [[s1]]and farmer udhaar.[[/s1]]",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر، ایکسپائری، اسٹرپ [[s1]]اور کسانوں کے ادھار کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is veterinary store POS software for animal medicine and livestock supply stores in Pakistan. Sell a full box, a strip or a single piece, a bottle or a sachet, and feed supplements by the bag or kg, all on one bill. Every batch of animal medicine carries its expiry date, so you get an alert before stock goes bad. Dairy farmers and poultry farmers who pay later get a clean khata, and billing keeps running when the light goes.",
+   "ur": "UpTrendPos پاکستان میں جانوروں کی ادویات اور لائیو اسٹاک کا سامان بیچنے والے اسٹورز کے لیے ویٹرنری اسٹور POS سافٹ ویئر ہے۔ پورا ڈبہ، ایک اسٹرپ یا ایک پیس، بوتل یا ساشے، اور خوراک کے سپلیمنٹس بوری یا کلو کے حساب سے بیچیں، سب ایک ہی بل پر۔ جانوروں کی دوا کے ہر بیچ کے ساتھ ایکسپائری کی تاریخ ہوتی ہے، اس لیے مال خراب ہونے سے پہلے آپ کو الرٹ مل جاتا ہے۔ بعد میں ادائیگی کرنے والے ڈیری اور پولٹری فارمرز کا کھاتہ صاف رہتا ہے، اور بجلی جانے پر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free vet store demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] ویٹرنری اسٹور کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Expiry, strips and farmer udhaar · Demo in Urdu or English",
+   "ur": "ایکسپائری، اسٹرپ اور کسانوں کا ادھار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Box, strip and piece on one bill",
+   "ur": "ڈبہ، اسٹرپ اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Expiry alerts for animal medicines",
+   "ur": "جانوروں کی ادویات کے ایکسپائری الرٹس"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Udhaar for dairy and poultry farmers",
+   "ur": "ڈیری اور پولٹری فارمرز کا ادھار"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Box, strip or piece",
+   "ur": "[[s1]][[s2]][[/s1]]ڈبہ، اسٹرپ یا پیس"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bottles and sachets",
+   "ur": "[[s1]][[s2]][[/s1]]بوتلیں اور ساشے"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Supplements by the bag or kg",
+   "ur": "[[s1]][[s2]][[/s1]]سپلیمنٹس بوری یا کلو میں"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Batch and expiry on purchase",
+   "ur": "[[s1]][[s2]][[/s1]]خریداری پر بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Expiry alerts",
+   "ur": "[[s1]][[s2]][[/s1]]ایکسپائری الرٹس"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Farmer udhaar",
+   "ur": "[[s1]][[s2]][[/s1]]کسانوں کا ادھار"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Statements on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Units and expiry[[/a1]]",
+   "ur": "[[a1]]یونٹس اور ایکسپائری[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems vet stores face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر ویٹرنری اسٹورز کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A veterinary store keeps hundreds of small items with a date on them. One dewormer comes in a box of strips, one tonic in bottles of three sizes, and dairy farmers buy on udhaar and pay when the milk money comes. A register and a calculator cannot keep up. Good veterinary store POS software fixes these problems first.",
+   "ur": "ویٹرنری اسٹور میں سینکڑوں چھوٹے آئٹم ہوتے ہیں جن پر تاریخ لکھی ہوتی ہے۔ پیٹ کے کیڑوں کی ایک دوا اسٹرپس کے ڈبے میں آتی ہے، ایک ٹانک تین سائز کی بوتلوں میں، اور ڈیری فارمرز ادھار پر خریدتے ہیں اور دودھ کے پیسے آنے پر ادائیگی کرتے ہیں۔ رجسٹر اور کیلکولیٹر سے یہ سب نہیں سنبھلتا۔ اچھا ویٹرنری اسٹور POS سافٹ ویئر سب سے پہلے یہ مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Medicine expires on the shelf",
+   "ur": "دوا شیلف پر ہی ایکسپائر ہو جاتی ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A box of animal medicine sits behind newer stock. When you find it, the date has passed and the money is gone.",
+   "ur": "جانوروں کی دوا کا ایک ڈبہ نئے مال کے پیچھے پڑا رہتا ہے۔ جب ملتا ہے تو تاریخ گزر چکی ہوتی ہے اور پیسہ ڈوب چکا ہوتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Batch number and expiry date on every purchase. Expiring and expired alerts tell you what to sell first or return.",
+   "ur": "ہر خریداری پر بیچ نمبر اور ایکسپائری کی تاریخ۔ ایکسپائر ہونے والے اور ایکسپائر شدہ الرٹس بتاتے ہیں کہ کیا پہلے بیچنا ہے یا واپس کرنا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Strips and pieces mixed up",
+   "ur": "اسٹرپ اور پیس آپس میں گڈمڈ"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "You buy a box of 10 strips, but one farmer wants 2 strips and another wants 3 pieces. The stock count turns into a guess.",
+   "ur": "آپ 10 اسٹرپس کا ڈبہ خریدتے ہیں، مگر ایک کسان کو 2 اسٹرپس چاہئیں اور دوسرے کو 3 پیس۔ اسٹاک کی گنتی بس اندازہ بن جاتی ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Units: sell by the box, strip or piece, bottles and sachets too. Stock is always kept in the unit you sell.",
+   "ur": "یونٹس: ڈبے، اسٹرپ یا پیس کے حساب سے بیچیں، بوتلیں اور ساشے بھی۔ اسٹاک ہمیشہ اسی یونٹ میں رہتا ہے جس میں آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Farmer udhaar in a diary",
+   "ur": "کسانوں کا ادھار ڈائری میں"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Dairy farmers take medicine and supplements every week and pay at the end of the month. The diary has cuttings and the total never matches.",
+   "ur": "ڈیری فارمرز ہر ہفتے ادویات اور سپلیمنٹس لیتے ہیں اور مہینے کے آخر میں ادائیگی کرتے ہیں۔ ڈائری میں کاٹ پیٹ ہوتی ہے اور ٹوٹل کبھی نہیں ملتا۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Every sale on the customer ledger with every payment. Send a clear statement on WhatsApp when payment is due.",
+   "ur": "ہر سیل اور ہر ادائیگی گاہک کے کھاتے میں۔ ادائیگی کا وقت آنے پر واٹس ایپ پر صاف اسٹیٹمنٹ بھیجیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Same item, many sizes",
+   "ur": "ایک ہی آئٹم، کئی سائز"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "A tonic comes in 100 ml, 500 ml and 1 litre. A powder comes in 250 g and 1 kg. Each size has its own price and its own stock.",
+   "ur": "ایک ٹانک 100 ملی لیٹر، 500 ملی لیٹر اور 1 لیٹر میں آتا ہے۔ ایک پاؤڈر 250 گرام اور 1 کلو میں آتا ہے۔ ہر سائز کی اپنی قیمت اور اپنا اسٹاک ہوتا ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "The variant generator makes every size of one item in one go, each with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر ایک آئٹم کے تمام سائز ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Supplier balance unclear",
+   "ur": "سپلائر کا بقایا واضح نہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "You take stock from many distributors. Nobody knows what is still due to each one and which bill is old.",
+   "ur": "آپ کئی ڈسٹری بیوٹرز سے مال لیتے ہیں۔ کسی کو پتا نہیں کہ ہر ایک کا کتنا باقی ہے اور کون سا بل پرانا ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Purchase invoice, goods received (GRN) and a supplier ledger with the balance due and how old each bill is.",
+   "ur": "پرچیز انوائس، وصول شدہ مال (جی آر این) اور سپلائر کا کھاتہ، جس میں واجب الادا رقم اور ہر بل کی پرانی مدت نظر آتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes, the internet goes, and a farmer is waiting at the counter with cash in hand.",
+   "ur": "بجلی جاتی ہے، انٹرنیٹ چلا جاتا ہے، اور کاؤنٹر پر کسان ہاتھ میں نقد لیے انتظار کر رہا ہوتا ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our veterinary store POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا ویٹرنری اسٹور POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک کر دیتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for veterinary stores",
+   "ur": "ویٹرنری اسٹورز کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Strips, sizes and expiry in one veterinary store POS software",
+   "ur": "اسٹرپ، سائز اور ایکسپائری، ایک ویٹرنری اسٹور POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps only know a simple counter sale. A vet store sells one medicine by the box and by the strip, keeps every batch with an expiry date, and gives farmers time to pay. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس صرف کاؤنٹر کی سادہ سیل جانتی ہیں۔ ویٹرنری اسٹور ایک ہی دوا ڈبے میں بھی بیچتا ہے اور اسٹرپ میں بھی، ہر بیچ ایکسپائری کی تاریخ کے ساتھ رکھتا ہے، اور کسانوں کو ادائیگی کے لیے وقت دیتا ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Box, strip, piece, bottle and kg on one bill",
+   "ur": "ڈبہ، اسٹرپ، پیس، بوتل اور کلو ایک ہی بل پر"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set the units for each item once. A dewormer sells by the box, by the strip or by the piece. A tonic sells by the bottle or by the carton, and a mineral mix sells by the bag or by the kg. You pick the unit on the bill and stock drops in that unit, so the shelf and the screen agree. A starter list of 50+ veterinary items is ready to add; you add the rest of your stock yourself. The variant generator can make, for example, every bottle size of one tonic in one go, each with its own stock and price.",
+   "ur": "ہر آئٹم کے یونٹ ایک بار سیٹ کریں۔ پیٹ کے کیڑوں کی دوا ڈبے، اسٹرپ یا پیس کے حساب سے بکتی ہے۔ ٹانک بوتل یا کارٹن کے حساب سے بکتا ہے، اور منرل مکس بوری یا کلو کے حساب سے۔ آپ بل پر یونٹ چنتے ہیں اور اسٹاک اسی یونٹ میں کم ہوتا ہے، اس لیے شیلف اور اسکرین کی گنتی ایک رہتی ہے۔ 50+ ویٹرنری آئٹمز کی ابتدائی فہرست شامل کرنے کے لیے تیار ہے؛ باقی مال آپ خود شامل کرتے ہیں۔ ویریئنٹ جنریٹر مثال کے طور پر ایک ٹانک کی بوتل کے تمام سائز ایک ساتھ بنا سکتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Box, strip or piece",
+   "ur": "ڈبہ، اسٹرپ یا پیس"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Bottles, sachets and cartons",
+   "ur": "بوتلیں، ساشے اور کارٹن"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Supplements by the bag or kg",
+   "ur": "سپلیمنٹس بوری یا کلو میں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Expiry alerts and a clean farmer khata",
+   "ur": "ایکسپائری الرٹس اور کسانوں کا صاف کھاتہ"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Enter the batch number and expiry date when animal medicines come in. UpTrendPos shows what expires soon and what has expired, with a batch-wise stock and expiry report, so you sell the old stock first or return it to the supplier. Farmers who buy on udhaar get their own ledger. Every medicine, supplement and feed item sits in one place with every payment, and you send the statement on WhatsApp when the milk or flock money comes in.",
+   "ur": "جانوروں کی ادویات آنے پر بیچ نمبر اور ایکسپائری کی تاریخ درج کریں۔ UpTrendPos دکھاتا ہے کہ کیا جلد ایکسپائر ہونے والا ہے اور کیا ایکسپائر ہو چکا ہے، ساتھ میں بیچ وار اسٹاک اور ایکسپائری رپورٹ، تاکہ آپ پرانا مال پہلے بیچیں یا سپلائر کو واپس کر دیں۔ ادھار پر خریدنے والے کسانوں کا اپنا کھاتہ ہوتا ہے۔ ہر دوا، سپلیمنٹ اور خوراک کا آئٹم ہر ادائیگی کے ساتھ ایک جگہ رہتا ہے، اور دودھ یا مرغیوں کے پیسے آنے پر آپ واٹس ایپ پر اسٹیٹمنٹ بھیج دیتے ہیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Batch and expiry on purchase",
+   "ur": "خریداری پر بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Expiring and expired alerts",
+   "ur": "ایکسپائر ہونے والے اور ایکسپائر شدہ الرٹس"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ادھار"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our veterinary store POS software",
+   "ur": "ہمارے ویٹرنری اسٹور POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete veterinary store POS software for Pakistani animal medicine and livestock supply stores. Billing, stock, expiry, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں جانوروں کی ادویات اور لائیو اسٹاک سامان کے اسٹورز کے لیے مکمل ویٹرنری اسٹور POS سافٹ ویئر ہے۔ بلنگ، اسٹاک، ایکسپائری، ادھار اور حسابات سب ساتھ چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Bill fast at the counter",
+   "ur": "کاؤنٹر پر تیزی سے بل بنائیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Barcode or search by name",
+   "ur": "بارکوڈ یا نام سے تلاش"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Box, strip and bottle on one bill",
+   "ur": "ڈبہ، اسٹرپ اور بوتل ایک بل پر"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Bill on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Sell in any unit",
+   "ur": "کسی بھی یونٹ میں بیچیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Box, strip or piece",
+   "ur": "ڈبہ، اسٹرپ یا پیس"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Bottle, sachet or carton",
+   "ur": "بوتل، ساشے یا کارٹن"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Supplements by the bag or kg",
+   "ur": "سپلیمنٹس بوری یا کلو میں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Watch every expiry",
+   "ur": "ہر ایکسپائری پر نظر"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Batch and expiry on purchase",
+   "ur": "خریداری پر بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Expiring and expired alerts",
+   "ur": "ایکسپائر ہونے والے اور ایکسپائر شدہ الرٹس"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Batch-wise expiry report",
+   "ur": "بیچ وار ایکسپائری رپورٹ"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Run the farmer khata",
+   "ur": "کسانوں کا کھاتہ چلائیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Udhaar for dairy and poultry farmers",
+   "ur": "ڈیری اور پولٹری فارمرز کا ادھار"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Payments in parts",
+   "ur": "حصوں میں ادائیگی"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Buy from distributors",
+   "ur": "ڈسٹری بیوٹرز سے خریدیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Purchase order and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Returns for expired stock",
+   "ur": "ایکسپائر مال کی واپسی"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Veterinary store POS software features, in full detail",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything an animal medicine store gets in UpTrendPos. Choose Veterinary Store when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو جانوروں کی ادویات کے اسٹور کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت ویٹرنری میڈیکل اسٹور چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode or search by name",
+   "ur": "بارکوڈ اسکین کریں یا نام سے تلاش کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Boxes, strips, bottles and sachets on one bill",
+   "ur": "ڈبے، اسٹرپس، بوتلیں اور ساشے ایک ہی بل پر"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill and serve the next farmer",
+   "ur": "بل ہولڈ کریں اور اگلے کسان کو سنبھالیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "A4 quotation for dairy and poultry farms, sale in one tap",
+   "ur": "ڈیری اور پولٹری فارمز کے لیے A4 کوٹیشن، ایک ٹیپ میں سیل"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Season sale offers [[e1]]Coming soon[[/e1]]",
+   "ur": "سیزن سیل آفرز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Stock, batch and expiry",
+   "ur": "اسٹاک، بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Units: box, strip, piece, bottle, sachet, carton, kg, litre",
+   "ur": "یونٹس: ڈبہ، اسٹرپ، پیس، بوتل، ساشے، کارٹن، کلو، لیٹر"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Batch number and expiry date on purchase",
+   "ur": "خریداری پر بیچ نمبر اور ایکسپائری کی تاریخ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Expiring and expired alerts",
+   "ur": "ایکسپائر ہونے والے اور ایکسپائر شدہ الرٹس"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Batch-wise stock and expiry report",
+   "ur": "بیچ وار اسٹاک اور ایکسپائری رپورٹ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Farmers and udhaar",
+   "ur": "کسان اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ادھار"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Payments in parts at any time",
+   "ur": "کسی بھی وقت حصوں میں ادائیگی"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Qist plans with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ قسط پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Special prices for farm customers [[e1]]Coming soon[[/e1]]",
+   "ur": "فارم والے گاہکوں کے لیے خاص قیمتیں [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier for expired or damaged stock",
+   "ur": "ایکسپائر یا خراب مال کی سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses in your accounts",
+   "ur": "آپ کے حسابات میں اخراجات"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Barcode labels for loose items [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our veterinary store POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے ویٹرنری اسٹور POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Veterinary store POS hardware you need",
+   "ur": "ویٹرنری اسٹور POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly machines. Our veterinary store POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا ویٹرنری اسٹور POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the counter, A4 invoices and supplier records.",
+   "ur": "کاؤنٹر، A4 انوائسز اور سپلائر کے ریکارڈ کے لیے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small store, or for the owner to check sales and udhaar from home.",
+   "ur": "چھوٹے اسٹور کے لیے، یا مالک کے لیے کہ گھر سے سیل اور ادھار دیکھ سکے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "Scans the barcode on medicine boxes and bottles for a fast bill.",
+   "ur": "تیز بل کے لیے دوا کے ڈبوں اور بوتلوں کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for counter bills. No ink needed.",
+   "ur": "کاؤنٹر کے بلوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Print labels with code and price for loose items. [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی چیزوں کے لیے کوڈ اور قیمت والے لیبل پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our veterinary store POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا ویٹرنری اسٹور POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a small village vet store",
+   "ur": "گاؤں کے چھوٹے ویٹرنری اسٹور کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Bills and statements on WhatsApp",
+   "ur": "بل اور اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Stock, expiry and udhaar",
+   "ur": "اسٹاک، ایکسپائری اور ادھار"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a store that needs receipts",
+   "ur": "اس اسٹور کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper receipt for each customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For a busy town store",
+   "ur": "شہر کے مصروف اسٹور کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How veterinary store POS software works, from purchase to profit",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر کیسے کام کرتا ہے، خریداری سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is the full cycle of a vet store in UpTrendPos veterinary store POS software. Each step feeds the next: when you save a bill, the stock, the farmer balance and your accounts change on their own.",
+   "ur": "UpTrendPos ویٹرنری اسٹور POS سافٹ ویئر میں ویٹرنری اسٹور کا پورا چکر یہ ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے: بل محفوظ کرتے ہی اسٹاک، کسان کا بقایا اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your distributor. Boxes, cartons and bags go in with batch and expiry; stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]مال وصول کریں[[/s1]][[s2]]ڈسٹری بیوٹر سے خریداری درج کریں۔ ڈبے، کارٹن اور بوریاں بیچ اور ایکسپائری کے ساتھ درج ہوتی ہیں؛ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Bill the customer[[/s1]][[s2]]Scan or search, add boxes, strips and bottles, and print or send the bill.[[/s2]]",
+   "ur": "[[s1]]گاہک کا بل بنائیں[[/s1]][[s2]]اسکین یا تلاش کریں، ڈبے، اسٹرپس اور بوتلیں ڈالیں، اور بل پرنٹ کریں یا بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Keep the udhaar[[/s1]][[s2]]The unpaid part goes on the farmer ledger.[[/s2]]",
+   "ur": "[[s1]]ادھار رکھیں[[/s1]][[s2]]جو رقم باقی رہ جائے وہ کسان کے کھاتے میں چلی جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Check expiry[[/s1]][[s2]]See what expires soon and sell it first, or return it to the supplier.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری چیک کریں[[/s1]][[s2]]دیکھیں کیا جلد ایکسپائر ہونے والا ہے اور اسے پہلے بیچیں، یا سپلائر کو واپس کر دیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your vet store billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنے ویٹرنری اسٹور کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "A farmer at the counter cannot wait for the internet. Our veterinary store POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "کاؤنٹر پر کھڑا کسان انٹرنیٹ کا انتظار نہیں کر سکتا۔ ہمارا ویٹرنری اسٹور POS سافٹ ویئر آف لائن فرسٹ بنایا گیا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) work offline too, and every device shows the same balance once the internet is back.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسطیں) بھی آف لائن چلتے ہیں، اور انٹرنیٹ واپس آتے ہی ہر ڈیوائس پر ایک ہی بقایا نظر آتا ہے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your vet store",
+   "ur": "آپ کے ویٹرنری اسٹور کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "A vet store runs on many small items, dates on every box and steady farmer udhaar. This is what store owners get from veterinary store POS software made for the way they work.",
+   "ur": "ویٹرنری اسٹور بہت سے چھوٹے آئٹمز، ہر ڈبے پر لکھی تاریخ اور کسانوں کے مسلسل ادھار پر چلتا ہے۔ اپنے کام کے طریقے کے مطابق بنے ویٹرنری اسٹور POS سافٹ ویئر سے اسٹور مالکان کو یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Less expired stock[[/s1]][[s2]]Expiry alerts show what to sell first or send back.[[/s2]]",
+   "ur": "[[s1]]کم ایکسپائر مال[[/s1]][[s2]]ایکسپائری الرٹس دکھاتے ہیں کہ کیا پہلے بیچنا ہے یا واپس بھیجنا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]True stock[[/s1]][[s2]]Boxes, strips and pieces, bottles and sachets, bags and kg, all counted right.[[/s2]]",
+   "ur": "[[s1]]درست اسٹاک[[/s1]][[s2]]ڈبے، اسٹرپس اور پیس، بوتلیں اور ساشے، بوریاں اور کلو، سب کی گنتی درست۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Clean farmer khata[[/s1]][[s2]]Every sale and payment is on one ledger, so nobody argues.[[/s2]]",
+   "ur": "[[s1]]کسان کا صاف کھاتہ[[/s1]][[s2]]ہر سیل اور ادائیگی ایک ہی کھاتے میں ہوتی ہے، اس لیے کوئی جھگڑا نہیں ہوتا۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Faster counter[[/s1]][[s2]]Quick bills with barcode or name search, with less writing and fewer mistakes.[[/s2]]",
+   "ur": "[[s1]]کاؤنٹر پر تیزی[[/s1]][[s2]]بارکوڈ یا نام کی تلاش سے فوری بل، کم لکھائی اور کم غلطیاں۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Supplier control[[/s1]][[s2]]Purchases and returns in the veterinary store POS software keep every supplier balance right.[[/s2]]",
+   "ur": "[[s1]]سپلائر پر کنٹرول[[/s1]][[s2]]ویٹرنری اسٹور POS سافٹ ویئر میں خریداری اور واپسی سے ہر سپلائر کا بقایا درست رہتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a vet store owner checks every day",
+   "ur": "وہ رپورٹس جو ویٹرنری اسٹور کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our veterinary store POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا ویٹرنری اسٹور POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Medicines, supplements and feed items sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکی ہوئی ادویات، سپلیمنٹس اور خوراک کے آئٹم، منافع اور دراز میں موجود کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Farmer balances to collect[[/s1]][[s2]]What each farmer still owes and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]کسانوں سے وصولی کے بقایا[[/s1]][[s2]]ہر کسان کا کتنا باقی ہے اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Expiry and stock[[/s1]][[s2]]Batch-wise stock with expiry dates, what is low, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]ایکسپائری اور اسٹاک[[/s1]][[s2]]ایکسپائری کی تاریخوں کے ساتھ بیچ وار اسٹاک، کیا کم ہے، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each distributor and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کو واجب الادا[[/s1]][[s2]]ہر ڈسٹری بیوٹر کو آپ نے کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Batch and expiry",
+   "ur": "بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Farmer credit needs tight control. Bigger vet stores may also need FBR invoices. Our veterinary store POS software handles both.",
+   "ur": "کسانوں کے ادھار پر سخت کنٹرول چاہیے۔ بڑے ویٹرنری اسٹورز کو FBR انوائسز کی بھی ضرورت ہو سکتی ہے۔ ہمارا ویٹرنری اسٹور POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Stock audits recorded",
+   "ur": "اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "FBR-ready bills for bigger stores",
+   "ur": "بڑے اسٹورز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Veterinary store POS software for every kind of vet business",
+   "ur": "ہر طرح کے ویٹرنری کاروبار کے لیے ویٹرنری اسٹور POS سافٹ ویئر"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "From a small medicine counter in a village to a busy supply store near the cattle mandi, UpTrendPos veterinary store POS software fits the way you sell.",
+   "ur": "گاؤں میں ادویات کے چھوٹے کاؤنٹر سے لے کر مویشی منڈی کے قریب مصروف سپلائی اسٹور تک، UpTrendPos ویٹرنری اسٹور POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Village vet store",
+   "ur": "گاؤں کا ویٹرنری اسٹور"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Animal medicines and supplements on one counter, with farmer udhaar.",
+   "ur": "جانوروں کی ادویات اور سپلیمنٹس ایک ہی کاؤنٹر پر، کسانوں کے ادھار کے ساتھ۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Dairy farm supply",
+   "ur": "ڈیری فارم سپلائی"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Supplements by the bag or kg and medicines by the box, with monthly udhaar.",
+   "ur": "سپلیمنٹس بوری یا کلو میں اور ادویات ڈبے میں، ماہانہ ادھار کے ساتھ۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Poultry medicine shop",
+   "ur": "پولٹری ادویات کی دکان"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Sachets, bottles and cartons with batch and expiry alerts.",
+   "ur": "ساشے، بوتلیں اور کارٹن، بیچ اور ایکسپائری الرٹس کے ساتھ۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Pet supply counter",
+   "ur": "پالتو جانوروں کے سامان کا کاؤنٹر"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Pet care items with barcode billing and low stock alerts.",
+   "ur": "پالتو جانوروں کی دیکھ بھال کا سامان، بارکوڈ بلنگ اور کم اسٹاک الرٹس کے ساتھ۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Vet distributor",
+   "ur": "ویٹرنری ڈسٹری بیوٹر"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Purchase orders, GRN, A4 invoices for smaller stores and credit control.",
+   "ur": "پرچیز آرڈر، جی آر این، چھوٹے اسٹورز کے لیے A4 انوائسز اور ادھار پر کنٹرول۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Vet store chain",
+   "ur": "ویٹرنری اسٹورز کی چین"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u252",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u253",
+   "tag": "h2",
+   "en": "Which plan fits your vet store?",
+   "ur": "آپ کے ویٹرنری اسٹور کے لیے کون سا پلان مناسب ہے؟"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Every plan includes box, strip and piece units, batch and expiry alerts, farmer udhaar on the ledger, and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ڈبہ، اسٹرپ اور پیس کے یونٹس، بیچ اور ایکسپائری الرٹس، کھاتے میں کسانوں کا ادھار اور آف لائن بلنگ شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "One vet store",
+   "ur": "ایک ویٹرنری اسٹور"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, stock, expiry, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، اسٹاک، ایکسپائری، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A busy vet store",
+   "ur": "ایک مصروف ویٹرنری اسٹور"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائسز، ضامن کے ساتھ قسط، بارکوڈ لیبل، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A vet store chain",
+   "ur": "ویٹرنری اسٹورز کی چین"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "h2",
+   "en": "Veterinary store POS software questions",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Which is the best veterinary store POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا ویٹرنری اسٹور POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "The best veterinary store POS software is the one built for the way a vet store works. Check five things: box, strip and piece units, batch and expiry alerts for animal medicines, udhaar for farmers, supplier ledgers, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "سب سے اچھا ویٹرنری اسٹور POS سافٹ ویئر وہ ہے جو ویٹرنری اسٹور کے کام کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: ڈبہ، اسٹرپ اور پیس کے یونٹس، جانوروں کی ادویات کے بیچ اور ایکسپائری الرٹس، کسانوں کا ادھار، سپلائر کے کھاتے، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Can I sell a medicine by the box, strip and piece?",
+   "ur": "کیا میں دوا ڈبے، اسٹرپ اور پیس کے حساب سے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "Yes. Set the units for each item once. Sell a full box, a strip or a single piece, and stock always stays in the selling unit. Tonics can sell by the bottle or carton and supplements by the bag or kg, all on one bill.",
+   "ur": "جی ہاں۔ ہر آئٹم کے یونٹ ایک بار سیٹ کریں۔ پورا ڈبہ، ایک اسٹرپ یا ایک پیس بیچیں، اور اسٹاک ہمیشہ بیچنے والے یونٹ میں رہتا ہے۔ ٹانک بوتل یا کارٹن کے حساب سے اور سپلیمنٹس بوری یا کلو کے حساب سے بک سکتے ہیں، سب ایک ہی بل پر۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "How do expiry alerts work for animal medicines?",
+   "ur": "جانوروں کی ادویات کے ایکسپائری الرٹس کیسے کام کرتے ہیں؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Enter the batch number and expiry date when stock comes in. UpTrendPos shows expiring and expired batches, and the batch-wise stock and expiry report shows what to sell first or return to the supplier.",
+   "ur": "مال آنے پر بیچ نمبر اور ایکسپائری کی تاریخ درج کریں۔ UpTrendPos ایکسپائر ہونے والے اور ایکسپائر شدہ بیچ دکھاتا ہے، اور بیچ وار اسٹاک اور ایکسپائری رپورٹ بتاتی ہے کہ کیا پہلے بیچنا ہے یا سپلائر کو واپس کرنا ہے۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "Can dairy and poultry farmers buy on udhaar?",
+   "ur": "کیا ڈیری اور پولٹری فارمرز ادھار پر خرید سکتے ہیں؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Yes. Every unpaid sale goes on the farmer's customer ledger, and every payment sits on the same ledger. Send the statement as PDF, print or WhatsApp and collect the balance when it is due.",
+   "ur": "جی ہاں۔ ہر ادھار سیل کسان کے گاہک کھاتے میں جاتی ہے، اور ہر ادائیگی بھی اسی کھاتے میں ہوتی ہے۔ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیجیں اور وقت آنے پر بقایا وصول کریں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Can a farmer pay in parts?",
+   "ur": "کیا کسان حصوں میں ادائیگی کر سکتا ہے؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes. Receive any amount at any time on the customer ledger, and the balance updates on its own. On Pro and Enterprise plans you can also set qist plans with a guarantor.",
+   "ur": "جی ہاں۔ گاہک کے کھاتے میں کسی بھی وقت کوئی بھی رقم وصول کریں، اور بقایا خود اپڈیٹ ہو جاتا ہے۔ Pro اور Enterprise پلانز میں آپ ضامن کے ساتھ قسط پلان بھی بنا سکتے ہیں۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Do you have a ready list of veterinary items?",
+   "ur": "کیا آپ کے پاس ویٹرنری آئٹمز کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "A starter list of 50+ veterinary items is ready to add; you add the rest of your stock yourself. The variant generator makes, for example, every bottle size of one tonic in one go. You can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "50+ ویٹرنری آئٹمز کی ابتدائی فہرست شامل کرنے کے لیے تیار ہے؛ باقی مال آپ خود شامل کرتے ہیں۔ ویریئنٹ جنریٹر مثال کے طور پر ایک ٹانک کی بوتل کے تمام سائز ایک ساتھ بنا دیتا ہے۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے مکمل کیٹلاگ سے بھی نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Can I return expired or damaged stock to the supplier?",
+   "ur": "کیا میں ایکسپائر یا خراب مال سپلائر کو واپس کر سکتا ہوں؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Yes. Make a return to the supplier, and stock and the supplier balance update on their own. Stock that cannot go back is recorded as damage, so your stock stays true.",
+   "ur": "جی ہاں۔ سپلائر کو واپسی بنائیں، اسٹاک اور سپلائر کا بقایا خود اپڈیٹ ہو جاتے ہیں۔ جو مال واپس نہیں جا سکتا وہ خراب مال کے طور پر درج ہوتا ہے، اس لیے آپ کا اسٹاک درست رہتا ہے۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Does it give advice on which medicine or dose to give an animal?",
+   "ur": "کیا یہ بتاتا ہے کہ جانور کو کون سی دوا یا کتنی خوراک دینی ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "No. UpTrendPos is software for billing, stock, udhaar and accounts. It does not give treatment or dose advice. That stays with you and the vet.",
+   "ur": "نہیں۔ UpTrendPos بلنگ، اسٹاک، ادھار اور حسابات کا سافٹ ویئر ہے۔ یہ علاج یا دوا کی خوراک کے بارے میں مشورہ نہیں دیتا۔ یہ کام آپ کا اور جانوروں کے ڈاکٹر کا ہے۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist work offline too and sync to every device when the internet is back.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطیں بھی آف لائن چلتی ہیں اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "How much does veterinary store POS software cost?",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one vet store, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک ویٹرنری اسٹور کے لیے، Pro مصروف اسٹور کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہماری [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u289",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u290",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u291",
+   "tag": "div",
+   "en": "[[a1]]Agri Inputs (Seed, Fertilizer & Pesticides)[[/a1]] [[a2]]Pharmacy & Medical Store[[/a2]] [[a3]]Poultry, Meat & Seafood[[/a3]] [[a4]]Grocery & Kiryana[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]بیج، کھاد اور زرعی ادویات[[/a1]] [[a2]]فارمیسی اور میڈیکل اسٹور[[/a2]] [[a3]]پولٹری، گوشت اور سی فوڈ[[/a3]] [[a4]]کریانہ اسٹور اور مارٹ[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u296",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your vet store for 7 days",
+   "ur": "UpTrendPos کو اپنے ویٹرنری اسٹور میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Add your first animal medicines and supplements today and make your first bill, or message us and we will set it up with you. Simple veterinary store POS software, made for Pakistani vet stores.",
+   "ur": "آج ہی جانوروں کی اپنی پہلی ادویات اور سپلیمنٹس شامل کریں اور اپنا پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ ویٹرنری اسٹور POS سافٹ ویئر، پاکستانی ویٹرنری اسٹورز کے لیے بنا۔"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Veterinary Store POS Software in Pakistan | UpTrendPos",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Veterinary store POS software for Pakistani animal medicine stores: box, strip and piece units, expiry alerts and udhaar for dairy and poultry farmers.",
+   "ur": "پاکستان میں جانوروں کی ادویات کے اسٹورز کے لیے ویٹرنری اسٹور POS سافٹ ویئر: ڈبہ، اسٹرپ اور پیس کے یونٹس، ایکسپائری الرٹس، اور ڈیری اور پولٹری فارمرز کا ادھار۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "veterinary store POS software, veterinary store software, vet medicine shop billing software, veterinary shop POS Pakistan",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر, ویٹرنری اسٹور سافٹ ویئر, جانوروں کی ادویات کی دکان کا بلنگ سافٹ ویئر, ویٹرنری شاپ POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Batch and expiry, Box, strip, piece, Farmer ledger, Barcode billing, Supplier ledger, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: بیچ اور ایکسپائری، ڈبہ، اسٹرپ، پیس، کسان کا کھاتہ، بارکوڈ بلنگ، سپلائر کا کھاتہ، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Vet store highlights",
+   "ur": "ویٹرنری اسٹور کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Veterinary store software units screen: animal medicine by the box, strip or piece, tonics by the bottle and supplements by the bag or kg, each with its own stock",
+   "ur": "ویٹرنری اسٹور سافٹ ویئر کی یونٹس اسکرین: جانوروں کی دوا ڈبے، اسٹرپ یا پیس میں، ٹانک بوتل میں اور سپلیمنٹس بوری یا کلو میں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Animal medicine expiry alerts and a dairy farmer udhaar ledger in veterinary store POS software",
+   "ur": "ویٹرنری اسٹور POS سافٹ ویئر میں جانوروں کی ادویات کے ایکسپائری الرٹس اور ڈیری فارمر کا ادھار کھاتہ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Veterinary store POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "ویٹرنری اسٹور کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How veterinary store software works: receive stock with batch and expiry, bill the farmer, keep udhaar, check expiry and see profit",
+   "ur": "ویٹرنری اسٹور سافٹ ویئر کیسے کام کرتا ہے: بیچ اور ایکسپائری کے ساتھ مال وصول کریں، کسان کا بل بنائیں، ادھار رکھیں، ایکسپائری چیک کریں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
