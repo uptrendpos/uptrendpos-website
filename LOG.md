@@ -153,3 +153,11 @@
 - Abdul: udhaar, qist and FBR invoices all work offline (sync / FBR reporting when the internet is back). Replaced every "udhaar/qist/FBR need internet" line on live EN + UR pages, blog posts and Help Center (POST /utpk/v1/replace + 2 direct edits: help sync page 3893, blog 3038 table), the same in asset pages, build scripts and FACTS.md / SOCIAL_FACTS.md (new offline rule). Urdu font rebuilt (0 mismatches).
 - 14-day trial: no live published page has it; only two inactive drafts (old footer 124, WPCode snippet 2372) - updated to 7-day. Google's snippet is old cache; affected URLs pushed for re-crawl.
 - Abdul: no new English pages until the new verticals are tested. Daily industry-page task paused; DAILY_RUNBOOK.md has the PAUSED note. Urdu translation task keeps running.
+
+## 18 Dec 2026 - live website audit fixes (Site Kit 1.9.13)
+- Urdu Downloads buttons had no link: utp.js only matched id "utp-downloads"; Urdu page id is "utp-downloads-ur". Now matched by class utp-dl, with Urdu button/version text. Tested in browser (Android + Windows UA).
+- Sitemap: Rank Math sitemap cache was stale (56 + 3 of 150 URLs). Cache cleared -> 147 pages + 3 posts = all 150. utpk_purge_caches() now rebuilds the Rank Math sitemap cache on every API publish/replace.
+- Pricing: Enterprise "Talk to sales" WhatsApp text said "Custom plan" -> "Enterprise plan" (EN + UR). Tracking labels renamed: pricing_basic_trial, pricing_pro_trial, pricing_enterprise_whatsapp (old premium/enterprise/custom names). Urdu pricing Monthly/Yearly toggle showed English bill notes -> Urdu.
+- Demo form: Fluent Form 1 renamed "Demo request (English)": name + WhatsApp number required (tel, PK mobile check in inc/forms.php, saved as 03xxxxxxxxx), email/business type/message optional, button "Request free demo". New Form 3 "Demo request (Urdu)" on /ur/contact-us/. Old form 1 fields saved in option utpk_ff1_backup_20261218. Notification subject "Demo request: name (phone)" to sales@uptrendpos.com.
+- Site Kit 1.9.12 registry (Optical, Fruit & Vegetables) still NOT installed: 1.9.13 ships the 1.9.11 industries.json; pending registry kept in site/automation/industries_pending_1.9.12_optical_fruit.json. Icons included (harmless).
+- Not done (web app live.uptrendpos.com, out of scope): welcome poster phone number, trial signup flow.
