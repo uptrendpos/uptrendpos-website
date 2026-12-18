@@ -1,0 +1,56 @@
+/* Exact copy of Abdul's English "One-Time License. Easy Installments." flyer (1087x1600), for a 4K re-render */
+html,body{width:1087px;height:1600px}
+.top{height:424px}
+.logo{left:400px;top:51px;width:287px;height:76px;gap:10px}
+.logo .g{font-size:33px;padding:8px 12px 10px}
+.logo .p{font-size:36px}
+h1{white-space:nowrap;top:176px;font-size:var(--h1,66px);letter-spacing:-1.6px}
+.pill{top:265px;height:46px;font-size:18.5px;padding:0 26px;gap:12px}
+.pill svg{width:22px;height:22px}
+.c1{left:50px;top:362px;width:315px;padding:28px 22px 22px!important}
+.c3{left:722px;top:362px;width:315px;padding:28px 22px 22px!important}
+.c2{left:384px;top:331px;width:319px;padding:30px 22px 24px!important}
+.tab{left:58px;top:-23px;width:193px;height:42px;line-height:44px;font-size:15px;letter-spacing:2.6px;border-radius:8px 8px 0 0}
+.ico{width:52px;height:52px}
+.hd{gap:15px}
+.nm{font-size:33px}
+.sub{font-size:15px}
+.otl{margin-top:28px;font-size:15px}
+.c2 .otl{margin-top:28px}
+.price.ot{margin-top:0}
+.price .rs{font-size:20px}.price .big{font-size:58px}
+.qb{margin-top:8px}
+.qbi{height:32px;padding:0 14px;font-size:14.5px;gap:7px}
+.qbi svg{width:16px;height:16px}
+.qrows{margin-top:16px!important;gap:11px!important}
+.qrow{height:63px!important;padding:0 14px;gap:13px}
+.qn{width:32px;height:32px;font-size:16px;line-height:32px}
+.qlab{font-size:14.5px}
+.qa{font-size:22px}
+.qthen{margin-top:16px;height:61px;white-space:normal;text-align:center;line-height:1.5;font-size:16px;padding:0 20px}
+.chips{margin-top:16px;gap:10px}
+.chip{height:42px;font-size:16px}
+.inc{left:46px;top:1098px!important;width:995px;height:170px!important;padding:24px 27px!important}
+.inc .t{font-size:20.5px;gap:14px}
+.grid{grid-template-columns:235px 235px 235px 235px;margin-top:20px!important;row-gap:13px!important}
+.gi{font-size:17px;gap:13px}
+.gi .s{width:34px;height:34px}
+.strip{left:46px!important;top:1282px!important;width:995px!important;height:42px!important;font-size:15.5px!important;gap:12px!important}
+.note{left:20px;right:20px;top:1338px!important;font-size:13.5px}
+.cta{left:46px;top:1373px!important;width:995px;height:195px!important}
+.qr{width:133px;height:151px;padding-top:11px}
+.qr.ql{left:26px}.qr.qrr{right:26px}
+.qr img{width:107px;height:107px}
+.ready{font-size:31px}
+.phs{font-size:26px;gap:12px}
+.url{font-size:16.5px}
+.ctc{gap:13px}
+.bar{height:10px}
+.qbi{font-weight:700!important}
+.qthen{display:block!important;padding:6px 16px 0!important;line-height:24px!important}
+h1{letter-spacing:-2.4px!important}
+.price .big{font-size:61px!important;letter-spacing:-1.5px}
+.c2 .price .big{font-size:60px!important}
+.qa .qrs{font-size:15px;font-weight:700;margin-right:1px}
+.c2 .qthen{padding:6px 8px 0!important}
+.c2 .hd{margin-top:4px}
