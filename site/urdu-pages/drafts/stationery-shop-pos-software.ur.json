@@ -1,0 +1,1878 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Stationery & Book Shop[[/s1]]",
+   "ur": "[[s1]]اسٹیشنری اور بک شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Stationery and book shop",
+   "ur": "اسٹیشنری اور بک شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Stationery shop POS software with [[s1]]200+ products ready.[[/s1]]",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر، [[s1]]تیار 200+ پروڈکٹس کے ساتھ۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is stationery shop POS software for stationery and book shops in Pakistan. Start with 200+ stationery products already loaded: search, tick and add the ones you sell, then set your own stock and price. Sell pens, pencils and notebooks by the box, the dozen or the single piece, send A4 quotations to schools, and keep school and office udhaar on a clean ledger. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان میں اسٹیشنری اور کتابوں کی دکانوں کے لیے اسٹیشنری شاپ POS سافٹ ویئر ہے۔ پہلے سے موجود 200+ اسٹیشنری پروڈکٹس سے شروع کریں: تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کر کے شامل کریں، پھر اپنا اسٹاک اور قیمت لگائیں۔ پین، پنسل اور کاپیاں ڈبے، درجن یا ایک ایک پیس کے حساب سے بیچیں، اسکولوں کو A4 کوٹیشن بھیجیں، اور اسکولوں اور دفتروں کا ادھار صاف کھاتے پر رکھیں۔ انٹرنیٹ بند ہو جائے تب بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free stationery shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] اسٹیشنری شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Product catalog ready on day one · Demo in Urdu or English",
+   "ur": "پہلے دن سے پروڈکٹ کیٹلاگ تیار · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "200+ products loaded",
+   "ur": "200+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Box, dozen and piece",
+   "ur": "ڈبہ، درجن اور پیس"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "School and office orders",
+   "ur": "اسکول اور دفتر کے آرڈر"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]200+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]200+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Box, dozen and piece",
+   "ur": "[[s1]][[s2]][[/s1]]ڈبہ، درجن اور پیس"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]School quotations",
+   "ur": "[[s1]][[s2]][[/s1]]اسکول کی کوٹیشن"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar for offices",
+   "ur": "[[s1]][[s2]][[/s1]]دفتروں کا ادھار"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode billing",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ بلنگ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Fast school season billing",
+   "ur": "[[s1]][[s2]][[/s1]]اسکول سیزن میں تیز بلنگ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Catalog and units[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ اور یونٹس[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems stationery shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر اسٹیشنری شاپ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A stationery shop sells hundreds of small items: one pencil to a child, a full box of pens to an office, and 300 notebooks to a school on udhaar. Good stationery shop POS software fixes these problems first.",
+   "ur": "اسٹیشنری شاپ میں سینکڑوں چھوٹے آئٹم بکتے ہیں: بچے کو ایک پنسل، دفتر کو پین کا پورا ڈبہ، اور اسکول کو ادھار پر 300 کاپیاں۔ اچھا اسٹیشنری شاپ POS سافٹ ویئر سب سے پہلے یہ مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Hundreds of small items to type",
+   "ur": "سینکڑوں چھوٹے آئٹم لکھنا"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Pens, pencils, erasers, sharpeners, notebooks, registers, files, glue, colours and paper all need a name and a category. Typing them one by one takes days.",
+   "ur": "پین، پنسل، ربڑ، شارپنر، کاپیاں، رجسٹر، فائلیں، گوند، رنگ اور کاغذ، سب کا نام اور کیٹیگری چاہیے۔ ایک ایک کر کے لکھنے میں کئی دن لگ جاتے ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Pick from 200+ stationery products already loaded. Search, tick and add, then set your own stock and price.",
+   "ur": "پہلے سے موجود 200+ اسٹیشنری پروڈکٹس میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں، پھر اپنا اسٹاک اور قیمت لگائیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "A box sold as loose pieces",
+   "ur": "ڈبہ خریدا، کھلے پیس بیچے"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "You buy pens by the box and sell them one by one. After a month nobody knows how many boxes and how many loose pens are left.",
+   "ur": "آپ پین ڈبے کے حساب سے خریدتے ہیں اور ایک ایک کر کے بیچتے ہیں۔ ایک مہینے بعد کسی کو پتا نہیں ہوتا کہ کتنے ڈبے اور کتنے کھلے پین باقی ہیں۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Set units once: carton, box, dozen and piece. Sell one pen or a full box on the same bill, and stock stays right in the selling unit.",
+   "ur": "یونٹ ایک بار سیٹ کریں: کارٹن، ڈبہ، درجن اور پیس۔ ایک ہی بل پر ایک پین یا پورا ڈبہ بیچیں، اور اسٹاک بیچنے والے یونٹ میں درست رہتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "School season rush",
+   "ur": "اسکول سیزن کا رش"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "When the new session starts, parents with book lists fill the shop. The salesman checks every rate by hand and the line keeps growing.",
+   "ur": "نیا تعلیمی سال شروع ہوتے ہی والدین کتابوں کی فہرستیں لے کر آتے ہیں اور دکان بھر جاتی ہے۔ سیلز مین ہر ریٹ ہاتھ سے دیکھتا ہے اور لائن لمبی ہوتی جاتی ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Scan a barcode or search the name. The price comes on its own and the bill is ready in seconds.",
+   "ur": "بارکوڈ اسکین کریں یا نام تلاش کریں۔ قیمت خود آ جاتی ہے اور بل سیکنڈوں میں تیار ہو جاتا ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "School orders on a paper slip",
+   "ur": "اسکول کے آرڈر کاغذ کی پرچی پر"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "A school asks for notebooks and registers for the new session. You write rates on a slip, and a week later nobody remembers the price you gave.",
+   "ur": "ایک اسکول نئے تعلیمی سال کے لیے کاپیاں اور رجسٹر مانگتا ہے۔ آپ پرچی پر ریٹ لکھ دیتے ہیں، اور ایک ہفتے بعد کسی کو یاد نہیں ہوتا کہ کیا قیمت دی تھی۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Make an A4 quotation with your logo, send it on WhatsApp, and convert it to a sale in one tap when the order is confirmed.",
+   "ur": "اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں، اور آرڈر پکا ہونے پر ایک ٹیپ میں اسے سیل میں بدلیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Office udhaar in a diary",
+   "ur": "دفتر کا ادھار ڈائری میں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Offices take paper, files and pens every week and pay at the end of the month. The diary says one thing, the office clerk says another.",
+   "ur": "دفتر ہر ہفتے کاغذ، فائلیں اور پین لیتے ہیں اور مہینے کے آخر میں ادائیگی کرتے ہیں۔ ڈائری کچھ کہتی ہے، دفتر کا کلرک کچھ اور۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Every sale and payment goes on that office or school ledger. Send a clean statement on WhatsApp in one tap.",
+   "ur": "ہر سیل اور ہر ادائیگی اس دفتر یا اسکول کے کھاتے پر درج ہوتی ہے۔ ایک ٹیپ میں واٹس ایپ پر صاف اسٹیٹمنٹ بھیجیں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding in the busy hour",
+   "ur": "رش کے وقت لوڈشیڈنگ"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light and the internet go in the evening, right when students come in for tomorrow's project.",
+   "ur": "شام کو بجلی اور انٹرنیٹ چلے جاتے ہیں، عین اس وقت جب طلبہ کل کے پروجیکٹ کا سامان لینے آتے ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our stationery shop POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا اسٹیشنری شاپ POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for stationery and book shops",
+   "ur": "اسٹیشنری اور کتابوں کی دکانوں کے لیے بنایا گیا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Catalog, boxes and loose pieces in one stationery shop POS software",
+   "ur": "ایک ہی اسٹیشنری شاپ POS سافٹ ویئر میں کیٹلاگ، ڈبے اور کھلے پیس"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps treat every item as one piece. A stationery shop buys by the carton and the box, sells by the dozen and the single piece, and takes big orders from schools and offices. UpTrendPos keeps count of all of it.",
+   "ur": "اکثر بلنگ ایپس ہر آئٹم کو ایک پیس سمجھتی ہیں۔ اسٹیشنری شاپ کارٹن اور ڈبے کے حساب سے خریدتی ہے، درجن اور ایک ایک پیس کے حساب سے بیچتی ہے، اور اسکولوں اور دفتروں سے بڑے آرڈر لیتی ہے۔ UpTrendPos ان سب کی گنتی رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "200+ stationery products already loaded",
+   "ur": "200+ اسٹیشنری پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a word like notebook, ball pen or register, tick the products you sell and add them to your shop in one go. Then set your own stock and price. A new item not in the list? Add it in seconds. Your shop can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "کاپی، بال پین یا رجسٹر جیسا کوئی لفظ تلاش کریں، جو پروڈکٹس آپ بیچتے ہیں انہیں ٹک کریں اور ایک ساتھ اپنی دکان میں شامل کریں۔ پھر اپنا اسٹاک اور قیمت لگائیں۔ نیا آئٹم فہرست میں نہیں؟ سیکنڈوں میں شامل کریں۔ آپ کی دکان UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کر سکتی ہے۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "200+ products loaded",
+   "ur": "200+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Search, tick and add in one go",
+   "ur": "تلاش کریں، ٹک کریں اور ایک ساتھ شامل کریں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Your own stock and price on every item",
+   "ur": "ہر آئٹم پر آپ کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Add your own products any time",
+   "ur": "اپنے پروڈکٹس کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Box, dozen and piece from one stock",
+   "ur": "ایک ہی اسٹاک سے ڈبہ، درجن اور پیس"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Buy ball pens by the box of 10 and A4 paper by the carton. Sell a full box to an office, a dozen pencils to a parent or one eraser to a child. Each sale drops the right number of pieces from the same stock. Sort your items as categories, like school, office, art and books, so staff find them fast.",
+   "ur": "بال پین 10 پیس والے ڈبے میں اور A4 کاغذ کارٹن میں خریدیں۔ دفتر کو پورا ڈبہ، والدین کو ایک درجن پنسلیں یا بچے کو ایک ربڑ بیچیں۔ ہر سیل پر اسی اسٹاک سے اتنے ہی پیس کم ہوتے ہیں۔ اپنے آئٹم کیٹیگریز میں رکھیں، جیسے اسکول، دفتر، آرٹ اور کتابیں، تاکہ عملہ انہیں جلدی ڈھونڈ لے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Carton, box, dozen, ream and piece",
+   "ur": "کارٹن، ڈبہ، درجن، ریم اور پیس"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Categories for school, office and books",
+   "ur": "اسکول، دفتر اور کتابوں کی کیٹیگریز"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Variant generator for colours and sizes",
+   "ur": "رنگ اور سائز کے لیے ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our stationery shop POS software",
+   "ur": "ہمارے اسٹیشنری شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete stationery shop POS software for Pakistani stationery and book shops. Catalog, units, billing, quotes, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں اسٹیشنری اور کتابوں کی دکانوں کے لیے مکمل اسٹیشنری شاپ POS سافٹ ویئر ہے۔ کیٹلاگ، یونٹس، بلنگ، کوٹیشن، ادھار اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Start with a catalog",
+   "ur": "تیار کیٹلاگ سے شروع کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "200+ products loaded",
+   "ur": "200+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Search, tick and add",
+   "ur": "تلاش کریں، ٹک کریں، شامل کریں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Set your own price",
+   "ur": "اپنی قیمت خود لگائیں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Sell box or piece",
+   "ur": "ڈبہ بیچیں یا پیس"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Carton, box, dozen, piece",
+   "ur": "کارٹن، ڈبہ، درجن، پیس"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "One stock for every unit",
+   "ur": "ہر یونٹ کا ایک ہی اسٹاک"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Quote schools",
+   "ur": "اسکولوں کو کوٹیشن دیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "A4 quotation with logo",
+   "ur": "لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Sale in one tap",
+   "ur": "ایک ٹیپ میں سیل"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Bill fast in the season",
+   "ur": "سیزن میں تیز بل"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کا کیمرہ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Fixed price on every bill",
+   "ur": "ہر بل پر مقررہ قیمت"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Print or WhatsApp",
+   "ur": "پرنٹ یا واٹس ایپ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Keep office udhaar clean",
+   "ur": "دفتروں کا ادھار صاف رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Ledger for each school and office",
+   "ur": "ہر اسکول اور دفتر کا کھاتہ"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Payments on record",
+   "ur": "ادائیگیاں ریکارڈ پر"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Stationery shop POS software features, in full detail",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a stationery and book shop gets in UpTrendPos. Choose Stationery & Book Shop when you sign up, and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو اسٹیشنری اور کتابوں کی دکان کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت اسٹیشنری اور بک شاپ چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode with a USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کے کیمرے سے بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Search any item by name",
+   "ur": "کوئی بھی آئٹم نام سے تلاش کریں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill while the parent checks the book list",
+   "ur": "جب تک والدین کتابوں کی فہرست دیکھیں، بل ہولڈ پر رکھیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "A4 quotation for schools, offices and academies",
+   "ur": "اسکولوں، دفتروں اور اکیڈمیوں کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Products and stock",
+   "ur": "پروڈکٹس اور اسٹاک"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "200+ stationery products ready to add",
+   "ur": "200+ اسٹیشنری پروڈکٹس، شامل کرنے کے لیے تیار"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Units: carton, box, dozen, ream and piece on one bill",
+   "ur": "یونٹس: ایک ہی بل پر کارٹن، ڈبہ، درجن، ریم اور پیس"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Categories and brands for school, office, art and books",
+   "ur": "اسکول، دفتر، آرٹ اور کتابوں کی کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Variant generator for colours and sizes",
+   "ur": "رنگ اور سائز کے لیے ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Damage, sample, adjustment and stock audit",
+   "ur": "نقصان، سیمپل، ایڈجسٹمنٹ اور اسٹاک آڈٹ"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Udhaar for schools, offices and academies on the ledger",
+   "ur": "اسکولوں، دفتروں اور اکیڈمیوں کا ادھار کھاتے پر"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Customer installments (qist) with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ گاہکوں کی قسطیں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Special price lists for schools and offices [[e1]]Coming soon[[/e1]]",
+   "ur": "اسکولوں اور دفتروں کے لیے خاص پرائس لسٹ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Season sale offers [[e1]]Coming soon[[/e1]]",
+   "ur": "سیزن سیل آفرز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier, like a bundle with a printing fault",
+   "ur": "سپلائر کو واپسی، جیسے وہ بنڈل جس کی چھپائی خراب ہو"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses like rent and loading in your accounts",
+   "ur": "کرایہ اور لوڈنگ جیسے اخراجات آپ کے حسابات میں"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Barcode labels for items with no barcode [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والے آئٹمز کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Stock transfer between branches [[e1]]Coming soon[[/e1]]",
+   "ur": "برانچوں کے درمیان اسٹاک ٹرانسفر [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u144",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our stationery shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے اسٹیشنری شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u145",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "h2",
+   "en": "Stationery shop POS hardware you need",
+   "ur": "اسٹیشنری شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "You do not need costly machines. Our stationery shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا اسٹیشنری شاپ POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "For the counter, A4 invoices and quotations for schools and offices.",
+   "ur": "کاؤنٹر، A4 انوائس اور اسکولوں اور دفتروں کی کوٹیشن کے لیے۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and stock from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے جو گھر سے سیل اور اسٹاک دیکھنا چاہے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "Reads the barcode on the pack for a fast bill. A phone camera works too.",
+   "ur": "تیز بل کے لیے پیک پر لگا بارکوڈ پڑھتا ہے۔ فون کا کیمرہ بھی کام کرتا ہے۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "A thermal printer by USB for fast bills. No ink needed.",
+   "ur": "تیز بلوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u158",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Prints barcode labels for loose items and local goods that come with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "کھلے آئٹمز اور ان مقامی چیزوں کے لیے بارکوڈ لیبل پرنٹ کرتا ہے جن پر بارکوڈ نہیں ہوتا۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u161",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u162",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "Our stationery shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا اسٹیشنری شاپ POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u164",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u165",
+   "tag": "p",
+   "en": "For a small stationery shop",
+   "ur": "اسٹیشنری کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u169",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u170",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u171",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Paper bill for every sale",
+   "ur": "ہر سیل پر کاغذی بل"
+  },
+  {
+   "id": "u175",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "p",
+   "en": "For a busy book and stationery store with staff",
+   "ur": "عملے والے مصروف بک اور اسٹیشنری اسٹور کے لیے"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Barcode scanner, 80mm printer and A4 printer",
+   "ur": "بارکوڈ اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u181",
+   "tag": "h2",
+   "en": "How stationery shop POS software works, from catalog to profit",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر کیسے کام کرتا ہے، کیٹلاگ سے منافع تک"
+  },
+  {
+   "id": "u182",
+   "tag": "p",
+   "en": "This is the full journey of an item in UpTrendPos stationery shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "UpTrendPos اسٹیشنری شاپ POS سافٹ ویئر میں ایک آئٹم کا پورا سفر یہ ہے۔ ہر قدم اگلے قدم سے جڑا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بقایا اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Pick your products[[/s1]][[s2]]Search the 200+ product catalog, tick what you sell and set box, dozen and piece units.[[/s2]]",
+   "ur": "[[s1]]اپنے پروڈکٹس چنیں[[/s1]][[s2]]200+ پروڈکٹس کے کیٹلاگ میں تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور ڈبہ، درجن اور پیس کے یونٹ سیٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier. Stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]اپنے سپلائر سے خریداری درج کریں۔ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Quote the school[[/s1]][[s2]]Send an A4 quotation for notebooks and registers on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]اسکول کو کوٹیشن دیں[[/s1]][[s2]]کاپیوں اور رجسٹروں کی A4 کوٹیشن واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Bill the order[[/s1]][[s2]]Convert the quote to a sale in one tap. Cash, bank or udhaar on the ledger.[[/s2]]",
+   "ur": "[[s1]]آرڈر کا بل بنائیں[[/s1]][[s2]]ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں۔ نقد، بینک یا کھاتے پر ادھار۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "[[s1]]Close the day[[/s1]][[s2]]Close the cash session and check the day report: sales, cash, udhaar and profit.[[/s2]]",
+   "ur": "[[s1]]دن بند کریں[[/s1]][[s2]]کیش سیشن بند کریں اور دن کی رپورٹ دیکھیں: فروخت، کیش، ادھار اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u189",
+   "tag": "h2",
+   "en": "Keep your stationery shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی اسٹیشنری شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u190",
+   "tag": "p",
+   "en": "A student who needs a chart paper for tomorrow does not wait for the internet. Our stationery shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "جس طالب علم کو کل کے لیے چارٹ پیپر چاہیے، وہ انٹرنیٹ کا انتظار نہیں کرتا۔ ہمارا اسٹیشنری شاپ POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and stock from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور اسٹاک دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) work offline too, and every device shows the same balance once the internet is back.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسطیں) بھی آف لائن چلتے ہیں، اور انٹرنیٹ واپس آتے ہی ہر ڈیوائس پر ایک ہی بقایا نظر آتا ہے۔"
+  },
+  {
+   "id": "u195",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your stationery shop",
+   "ur": "آپ کی اسٹیشنری شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u197",
+   "tag": "p",
+   "en": "Small items leak money: an open box nobody counts, a school balance nobody agrees on. This is what shop owners get from stationery shop POS software made for the way they sell.",
+   "ur": "چھوٹے آئٹمز میں پیسہ ضائع ہوتا ہے: کھلا ڈبہ جسے کوئی نہیں گنتا، اسکول کا وہ بقایا جس پر کوئی متفق نہیں۔ اپنے بیچنے کے طریقے کے مطابق بنے اسٹیشنری شاپ POS سافٹ ویئر سے دکان کے مالکان کو یہ ملتا ہے۔"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]A running start[[/s1]][[s2]]Your shop is on the software in hours, not weeks, with 200+ products ready.[[/s2]]",
+   "ur": "[[s1]]تیز آغاز[[/s1]][[s2]]200+ تیار پروڈکٹس کے ساتھ آپ کی دکان ہفتوں میں نہیں، گھنٹوں میں سافٹ ویئر پر آ جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Stock you can trust[[/s1]][[s2]]Boxes and loose pieces count from one stock, so you reorder on time.[[/s2]]",
+   "ur": "[[s1]]بھروسے والا اسٹاک[[/s1]][[s2]]ڈبے اور کھلے پیس ایک ہی اسٹاک سے گنے جاتے ہیں، اس لیے آپ وقت پر دوبارہ منگواتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]More school orders[[/s1]][[s2]]A clean A4 quote on WhatsApp looks professional and turns into a sale in one tap.[[/s2]]",
+   "ur": "[[s1]]اسکولوں کے زیادہ آرڈر[[/s1]][[s2]]واٹس ایپ پر صاف A4 کوٹیشن پروفیشنل لگتی ہے اور ایک ٹیپ میں سیل بن جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Clean office khata[[/s1]][[s2]]Every school and office sees the same balance you see, with a statement on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]دفتر کا صاف کھاتہ[[/s1]][[s2]]ہر اسکول اور دفتر وہی بقایا دیکھتا ہے جو آپ دیکھتے ہیں، واٹس ایپ پر اسٹیٹمنٹ کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]A faster counter[[/s1]][[s2]]Barcode billing in the stationery shop POS software clears the school season rush in less time.[[/s2]]",
+   "ur": "[[s1]]تیز کاؤنٹر[[/s1]][[s2]]اسٹیشنری شاپ POS سافٹ ویئر کی بارکوڈ بلنگ اسکول سیزن کا رش کم وقت میں نمٹا دیتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts, damage and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، سیل، ڈسکاؤنٹ، نقصان اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ اصل کمائی کتنی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u205",
+   "tag": "h2",
+   "en": "Reports a stationery shop owner checks every day",
+   "ur": "رپورٹس جو اسٹیشنری شاپ مالک ہر روز دیکھتا ہے"
+  },
+  {
+   "id": "u206",
+   "tag": "p",
+   "en": "Our stationery shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا اسٹیشنری شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Items sold, sales, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والے آئٹم، سیل، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Stock and reorder list[[/s1]][[s2]]What is left in boxes and pieces, what is low and what to reorder before the new session.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور دوبارہ منگوانے کی فہرست[[/s1]][[s2]]ڈبوں اور پیس میں کیا باقی ہے، کیا کم ہے اور نئے تعلیمی سال سے پہلے کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Damage and samples[[/s1]][[s2]]A notebook with a torn cover recorded as damage and display pieces as samples, so the count stays right.[[/s2]]",
+   "ur": "[[s1]]نقصان اور سیمپل[[/s1]][[s2]]پھٹے کور والی کاپی نقصان میں اور ڈسپلے والے پیس سیمپل میں درج ہوتے ہیں، تاکہ گنتی درست رہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each school, office and academy still owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر اسکول، دفتر اور اکیڈمی نے ابھی کتنا دینا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Expenses",
+   "ur": "اخراجات"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u223",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u224",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u225",
+   "tag": "p",
+   "en": "Your stock and khata need to stay safe. Big book and stationery stores may also need FBR invoices. Our stationery shop POS software handles both.",
+   "ur": "آپ کا اسٹاک اور کھاتہ محفوظ رہنا چاہیے۔ بڑے بک اور اسٹیشنری اسٹورز کو FBR انوائس کی ضرورت بھی پڑ سکتی ہے۔ ہمارا اسٹیشنری شاپ POS سافٹ ویئر دونوں کام سنبھالتا ہے۔"
+  },
+  {
+   "id": "u226",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Damage, adjustments and stock audits recorded",
+   "ur": "نقصان، ایڈجسٹمنٹ اور اسٹاک آڈٹ ریکارڈ پر"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u232",
+   "tag": "h3",
+   "en": "FBR-ready bills for big shops",
+   "ur": "بڑی دکانوں کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u237",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u239",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u240",
+   "tag": "h2",
+   "en": "Stationery shop POS software for every kind of stationery business",
+   "ur": "ہر طرح کے اسٹیشنری کاروبار کے لیے اسٹیشنری شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "From a small shop outside a school gate to a big book and stationery store in a market, UpTrendPos stationery shop POS software fits the way you sell.",
+   "ur": "اسکول کے گیٹ کے باہر چھوٹی دکان سے لے کر مارکیٹ کے بڑے بک اور اسٹیشنری اسٹور تک، UpTrendPos اسٹیشنری شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "School gate shop",
+   "ur": "اسکول گیٹ کی دکان"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Pens, pencils and notebooks by the piece, with barcode billing for the morning rush.",
+   "ur": "پین، پنسل اور کاپیاں ایک ایک پیس کے حساب سے، صبح کے رش کے لیے بارکوڈ بلنگ کے ساتھ۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "Book and stationery store",
+   "ur": "بک اور اسٹیشنری اسٹور"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Books and stationery sorted by category, with fast billing in the new session.",
+   "ur": "کتابیں اور اسٹیشنری کیٹیگری کے حساب سے، نئے تعلیمی سال میں تیز بلنگ کے ساتھ۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "School supplier",
+   "ur": "اسکول سپلائر"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "A4 quotes for notebooks and registers, then a sale in one tap, with udhaar on the ledger.",
+   "ur": "کاپیوں اور رجسٹروں کے لیے A4 کوٹیشن، پھر ایک ٹیپ میں سیل، اور ادھار کھاتے پر۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Office supplies shop",
+   "ur": "دفتری سامان کی دکان"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Paper by the ream, files and pens by the box, and monthly udhaar for offices.",
+   "ur": "کاغذ ریم کے حساب سے، فائلیں اور پین ڈبے کے حساب سے، اور دفتروں کا ماہانہ ادھار۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Stationery wholesaler",
+   "ur": "اسٹیشنری ہول سیلر"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "Sell by the carton and box to shops, buy and sell in different units.",
+   "ur": "دکانوں کو کارٹن اور ڈبے کے حساب سے بیچیں، خریداری اور سیل الگ الگ یونٹ میں کریں۔"
+  },
+  {
+   "id": "u252",
+   "tag": "h3",
+   "en": "Two branch stationery store",
+   "ur": "دو برانچوں والا اسٹیشنری اسٹور"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of both.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک دونوں کو ایک ہی جگہ دیکھتا ہے۔"
+  },
+  {
+   "id": "u254",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u255",
+   "tag": "h2",
+   "en": "Which plan fits your stationery shop?",
+   "ur": "آپ کی اسٹیشنری شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Every plan includes the 200+ product catalog, box and piece units, A4 quotations, barcode billing and offline billing.",
+   "ur": "ہر پلان میں 200+ پروڈکٹس کا کیٹلاگ، ڈبہ اور پیس کے یونٹ، A4 کوٹیشن، بارکوڈ بلنگ اور آف لائن بلنگ شامل ہے۔"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "One stationery shop",
+   "ur": "ایک اسٹیشنری شاپ"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, units, billing, quotes, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، یونٹس، بلنگ، کوٹیشن، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u261",
+   "tag": "h3",
+   "en": "A busy book and stationery store",
+   "ur": "ایک مصروف بک اور اسٹیشنری اسٹور"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں بارکوڈ لیبل، FBR انوائس، قسطیں، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u264",
+   "tag": "h3",
+   "en": "A stationery store chain",
+   "ur": "اسٹیشنری اسٹورز کی چین"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u267",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u268",
+   "tag": "h2",
+   "en": "Stationery shop POS software questions",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Which is the best stationery shop POS software in Pakistan?",
+   "ur": "پاکستان میں سب سے اچھا اسٹیشنری شاپ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "The best stationery shop POS software is the one built for the way a stationery shop sells. Check five things: a ready product list, box and piece units, A4 quotes for schools, udhaar on a ledger, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین اسٹیشنری شاپ POS سافٹ ویئر وہ ہے جو اسٹیشنری شاپ کے بیچنے کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: پروڈکٹس کی تیار فہرست، ڈبہ اور پیس کے یونٹ، اسکولوں کے لیے A4 کوٹیشن، کھاتے پر ادھار، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Do I need to type all my items myself?",
+   "ur": "کیا مجھے اپنے سارے آئٹم خود لکھنے پڑیں گے؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "No. UpTrendPos has 200+ stationery products already loaded. Search, tick the ones you sell and add them to your shop. If a product is missing, add it yourself in seconds. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "نہیں۔ UpTrendPos میں 200+ اسٹیشنری پروڈکٹس پہلے سے موجود ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور اپنی دکان میں شامل کریں۔ کوئی پروڈکٹ نہ ملے تو سیکنڈوں میں خود شامل کریں۔ آپ UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی کوئی بھی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "Does the catalog come with prices and stock?",
+   "ur": "کیا کیٹلاگ کے ساتھ قیمتیں اور اسٹاک بھی آتے ہیں؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "No. The catalog gives you the product names and details. You set your own stock and price, so your rates are always your own.",
+   "ur": "نہیں۔ کیٹلاگ آپ کو پروڈکٹس کے نام اور تفصیل دیتا ہے۔ اسٹاک اور قیمت آپ خود لگاتے ہیں، اس لیے ریٹ ہمیشہ آپ کے اپنے ہوتے ہیں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Can I sell pens by the box and by the piece?",
+   "ur": "کیا میں پین ڈبے اور پیس دونوں کے حساب سے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes. Set units like carton, box, dozen, ream and piece. Sell one pen to a student and a full box to an office on the same bill, and stock stays right in the selling unit.",
+   "ur": "جی ہاں۔ کارٹن، ڈبہ، درجن، ریم اور پیس جیسے یونٹ سیٹ کریں۔ ایک ہی بل پر طالب علم کو ایک پین اور دفتر کو پورا ڈبہ بیچیں، اور اسٹاک بیچنے والے یونٹ میں درست رہتا ہے۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "How do I handle a school order for the new session?",
+   "ur": "نئے تعلیمی سال کے لیے اسکول کا آرڈر کیسے سنبھالوں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Make an A4 quotation with your logo and the items, quantities and rates, and send it on WhatsApp. When the school confirms, convert the quote to a sale in one tap. Nothing is typed twice.",
+   "ur": "اپنے لوگو، آئٹمز، تعداد اور ریٹ کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ جب اسکول آرڈر پکا کرے تو ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں۔ کچھ بھی دوبارہ نہیں لکھنا پڑتا۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Can a school or office pay later?",
+   "ur": "کیا اسکول یا دفتر بعد میں ادائیگی کر سکتا ہے؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Yes. Put the sale on udhaar. It goes on that school or office ledger with every payment they make. Send a statement as PDF or on WhatsApp whenever they ask.",
+   "ur": "جی ہاں۔ سیل ادھار پر ڈالیں۔ یہ اس اسکول یا دفتر کے کھاتے پر آ جاتی ہے، ان کی ہر ادائیگی کے ساتھ۔ وہ جب بھی مانگیں، اسٹیٹمنٹ PDF میں یا واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Can I sell books as well as stationery?",
+   "ur": "کیا میں اسٹیشنری کے ساتھ کتابیں بھی بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Yes. Add books as products and sort them by category, like class, subject or story books. Bill them with a barcode or by name, next to pens and notebooks on the same bill.",
+   "ur": "جی ہاں۔ کتابیں پروڈکٹ کے طور پر شامل کریں اور انہیں کیٹیگری میں رکھیں، جیسے کلاس، مضمون یا کہانیوں کی کتابیں۔ پین اور کاپیوں کے ساتھ، ایک ہی بل پر، بارکوڈ یا نام سے ان کا بل بنائیں۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "Can I print barcode labels for items with no barcode?",
+   "ur": "کیا میں بغیر بارکوڈ والے آئٹمز کے لیے بارکوڈ لیبل پرنٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Yes, on Pro and Enterprise plans. Print a label for each item and stick it on the item or the shelf, then scan it at the counter. On every plan you can scan a barcode that is already on the item, with a USB scanner or your phone camera.",
+   "ur": "جی ہاں، Pro اور Enterprise پلانز میں۔ ہر آئٹم کا لیبل پرنٹ کریں اور آئٹم یا شیلف پر لگائیں، پھر کاؤنٹر پر اسے اسکین کریں۔ آئٹم پر پہلے سے لگا بارکوڈ آپ ہر پلان میں USB اسکینر یا فون کے کیمرے سے اسکین کر سکتے ہیں۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar works offline too and syncs to every device when the internet is back.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار بھی آف لائن چلتا ہے اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "How much does stationery shop POS software cost?",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one stationery shop, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک اسٹیشنری شاپ کے لیے، Pro مصروف اسٹور کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u289",
+   "tag": "summary",
+   "en": "Can a parent return or exchange an item?",
+   "ur": "کیا گاہک کوئی آئٹم واپس یا تبدیل کر سکتا ہے؟"
+  },
+  {
+   "id": "u290",
+   "tag": "p",
+   "en": "Yes. Make the return or exchange on the same bill. The invoice number stays the same, the returned item goes back into stock, and the new item goes out.",
+   "ur": "جی ہاں۔ واپسی یا تبدیلی اسی بل پر کریں۔ انوائس نمبر وہی رہتا ہے، واپس آیا آئٹم دوبارہ اسٹاک میں چلا جاتا ہے، اور نیا آئٹم اسٹاک سے نکل جاتا ہے۔"
+  },
+  {
+   "id": "u291",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u292",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u293",
+   "tag": "div",
+   "en": "[[a1]]Toys & Gift Shop[[/a1]] [[a2]]Sports Goods[[/a2]] [[a3]]Crockery & Household[[/a3]] [[a4]]Grocery & Kiryana[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کھلونے اور گفٹ شاپ[[/a1]] [[a2]]اسپورٹس کا سامان[[/a2]] [[a3]]کراکری اور گھریلو سامان[[/a3]] [[a4]]کریانہ اسٹور اور مارٹ[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u294",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u297",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u298",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your stationery shop for 7 days",
+   "ur": "UpTrendPos کو اپنی اسٹیشنری شاپ میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u299",
+   "tag": "p",
+   "en": "Pick your products from the 200+ catalog today and make your first bill, or message us and we will set it up with you. Simple stationery shop POS software, made for Pakistani stationery and book shops.",
+   "ur": "آج ہی 200+ پروڈکٹس کے کیٹلاگ سے اپنے پروڈکٹس چنیں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان اسٹیشنری شاپ POS سافٹ ویئر، پاکستان میں اسٹیشنری اور کتابوں کی دکانوں کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u300",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u301",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Stationery Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر پاکستان | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Stationery shop POS software for Pakistani stationery and book shops: 200+ products loaded, box and piece units, A4 school quotes and office udhaar.",
+   "ur": "پاکستان کی اسٹیشنری اور بک شاپس کے لیے POS سافٹ ویئر: 200+ پروڈکٹس تیار، ڈبہ اور پیس کے یونٹ، اسکولوں کے لیے A4 کوٹیشن اور دفتروں کا ادھار کھاتہ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "stationery shop POS software, stationery shop software, book shop billing software, stationery shop POS Pakistan",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر, اسٹیشنری شاپ سافٹ ویئر, بک شاپ بلنگ سافٹ ویئر, اسٹیشنری شاپ POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 200+ products loaded, Box, dozen, piece, Barcode billing, A4 quotations, Office ledger, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 200+ پروڈکٹس پہلے سے موجود، ڈبہ، درجن اور پیس، بارکوڈ بلنگ، A4 کوٹیشن، دفتر کا کھاتہ، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Stationery shop highlights",
+   "ur": "اسٹیشنری شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Stationery shop POS software catalog with 200+ products: search a stationery item, tick the products and add them to your shop",
+   "ur": "اسٹیشنری شاپ POS سافٹ ویئر کا 200+ پروڈکٹس والا کیٹلاگ: اسٹیشنری کا آئٹم تلاش کریں، پروڈکٹس ٹک کریں اور اپنی دکان میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Stationery shop software units: buy pens and pencils by the box, sell by the box, dozen or piece from one stock",
+   "ur": "اسٹیشنری شاپ سافٹ ویئر کے یونٹس: پین اور پنسل ڈبے میں خریدیں، ایک ہی اسٹاک سے ڈبہ، درجن یا پیس کے حساب سے بیچیں"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Stationery shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "اسٹیشنری شاپ کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How stationery shop software works: pick products from the catalog, receive stock, quote a school, bill the order and close the day",
+   "ur": "اسٹیشنری شاپ سافٹ ویئر کیسے کام کرتا ہے: کیٹلاگ سے پروڈکٹس چنیں، اسٹاک وصول کریں، اسکول کو کوٹیشن دیں، آرڈر کا بل بنائیں اور دن بند کریں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
