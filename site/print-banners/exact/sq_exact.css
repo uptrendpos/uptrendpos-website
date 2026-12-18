@@ -1,0 +1,59 @@
+html,body{width:1254px;height:1600px}
+.setupqist .top{height:488px}
+.setupqist .logo{left:462px;top:59px;width:330px;height:87px;gap:11px;border-radius:14px}
+.setupqist .logo .g{font-size:38px;padding:9px 14px 11px}
+.setupqist .logo .p{font-size:41px}
+.setupqist h1{white-space:nowrap;top:200px;letter-spacing:-2px}
+.setupqist .pill{top:311px;height:54px;font-size:22px;padding:0 32px;gap:14px}
+.setupqist .pill svg{width:24px;height:24px}
+.setupqist .card{padding-top:30px;padding-left:25px;padding-right:25px}
+.setupqist .c1{left:58px;top:424px;width:363px;padding-bottom:28px}
+.setupqist .c3{left:833px;top:424px;width:363px;padding-bottom:28px}
+.setupqist .c2{left:444px;top:388px;width:366px;padding:30px 25px 32px}
+.setupqist .tab{left:66px;top:-24px;width:223px;height:48px;line-height:52px;font-size:17px;letter-spacing:3.2px;border-radius:9px 9px 0 0}
+.setupqist .ico{width:60px;height:60px;border-radius:13px}.setupqist .ico svg{width:31px;height:31px}
+.setupqist .hd{gap:18px}
+.setupqist .nm{font-size:38px}
+.setupqist .sub{font-size:17px}
+.setupqist .otl{margin-top:30px;font-size:18px}
+.setupqist .price.ot{margin-top:4px}
+.setupqist .price .rs{font-size:22px}.setupqist .price .big{font-size:66px;letter-spacing:-1.5px}
+.setupqist .qb{margin-top:12px}
+.setupqist .qbi{height:38px;padding:0 16px;font-size:16.5px;gap:8px;font-weight:700!important}
+.setupqist .qbi svg{width:18px;height:18px}
+.setupqist .qrows{margin-top:18px!important;gap:12px!important}
+.setupqist .qrow{height:72px!important;padding:0 18px;gap:16px}
+.setupqist .qn{width:36px;height:36px;font-size:18px;line-height:36px}
+.setupqist .qlab{font-size:17px}
+.setupqist .qa{font-size:26px}
+.setupqist .qa .qrs{font-size:17px;font-weight:700;margin-right:1px}
+.setupqist .qthen{margin-top:18px;height:52px;font-size:19px}
+.setupqist .chips{margin-top:18px;gap:13px}
+.setupqist .chip{height:48px;font-size:19px;gap:10px}.setupqist .chip svg{width:21px;height:21px}
+.setupqist .inc{left:53px;top:1085px;width:1148px;height:195px;padding:28px 31px}
+.setupqist .inc .t{font-size:25px;gap:16px}
+.setupqist .all{font-size:13.5px;padding:6px 15px}
+.setupqist .grid{grid-template-columns:272px 272px 272px 272px;margin-top:22px;row-gap:16px}
+.setupqist .gi{font-size:19.5px;gap:16px}
+.setupqist .gi .s{width:38px;height:38px}.setupqist .gi .s svg{width:21px;height:21px}
+.setupqist .note{left:20px;right:20px;top:1296px;font-size:15px}
+.setupqist .cta{left:53px;top:1337px;width:1148px;height:225px}
+.setupqist .qr{width:153px;height:175px;padding-top:13px}
+.setupqist .qr.ql{left:30px}.setupqist .qr.qrr{right:30px}
+.setupqist .qr img{width:125px;height:125px}
+.setupqist .qr .ql2{font-size:15px;margin-top:6px}
+.setupqist .ctc{left:200px;right:200px;gap:16px}
+.setupqist .ready{font-size:38px}
+.setupqist .phs{font-size:31px;gap:14px}
+.setupqist .phs .wa{width:48px;height:48px}.setupqist .phs .wa svg{width:28px;height:28px}.setupqist .phs .wa.ph svg{width:23px;height:23px}
+.setupqist .phs .sep{height:36px}
+.setupqist .url{font-size:19.5px}
+.setupqist .bar{height:12px}
+.setupqist h1{top:205px}
+.setupqist .pill{font-size:21.5px}
+.setupqist .qthen{display:block;line-height:52px;text-align:center}
+.setupqist .c1,.setupqist .c3{padding-top:38px}
+.setupqist .c1 .otl,.setupqist .c3 .otl{margin-top:26px}
+.setupqist .c2{padding-top:47px;padding-bottom:26px}
+.setupqist .c2 .otl{margin-top:24px}
+.setupqist .grid{margin-top:17px;row-gap:14px}
