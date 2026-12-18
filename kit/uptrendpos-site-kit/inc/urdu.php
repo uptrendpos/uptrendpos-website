@@ -327,3 +327,10 @@ function utpk_ur_tr( $html ) {
 	}
 	return strtr( $html, $map );
 }
+
+/* 1.9.13 Urdu text that is not in any page file, listed here so the Jameel Noori subset
+ * (site/urdu-pages/build_font.sh reads this file) has every letter shape it needs:
+ * Downloads page script: ورژن · اپ ڈیٹ · جلد آ رہا ہے · اینڈرائیڈ کے لیے ڈاؤن لوڈ کریں · ونڈوز کے لیے ڈاؤن لوڈ کریں · اینڈرائیڈ APK · ونڈوز 10 / 11 · 7 دن کی مفت آزمائش
+ * Urdu demo form (Fluent Forms "Demo request (Urdu)"): آپ کا نام · واٹس ایپ نمبر (03xx xxxxxxx) · ای میل (اختیاری) · کاروبار کی قسم (جیسے فارمیسی، کریانہ) · کوئی اور بات؟ (اختیاری) · مفت ڈیمو کی درخواست بھیجیں · شکریہ! ہم جلد آپ کو واٹس ایپ پر میسج کریں گے۔ · یہ خانہ ضروری ہے · درست موبائل نمبر لکھیں، جیسے 03001234567 · درست ای میل لکھیں
+ * Urdu pricing toggle: ہر مہینے بل۔ سال کے · پہلے سال کے · ایک ہی بار ادائیگی۔
+ */

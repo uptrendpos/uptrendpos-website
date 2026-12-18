@@ -438,20 +438,24 @@
     if (/Android/i.test(ua)) os = 'android';
     else if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) os = 'ios';
     else if (/Windows/i.test(ua)) os = 'windows';
-    var isDl = root.id === 'utp-downloads';
+    // 1.9.13: the Urdu twin has id "utp-downloads-ur", so match the page by its class too.
+    var isDl = root.id === 'utp-downloads' || root.classList.contains('utp-dl');
     var target = 'web';
     if (isDl) {
+      var UR = root.classList.contains('utp-urdu');
+      var T = UR ? { ver: 'ورژن ', upd: 'اپ ڈیٹ ', soon: 'جلد آ رہا ہے', and: 'اینڈرائیڈ کے لیے ڈاؤن لوڈ کریں', win: 'ونڈوز کے لیے ڈاؤن لوڈ کریں', apk: 'اینڈرائیڈ APK', w11: 'ونڈوز 10 / 11', trial: '7 دن کی مفت آزمائش' }
+                 : { ver: 'Version ', upd: 'Updated ', soon: 'Coming soon', and: 'Download for Android', win: 'Download for Windows', apk: 'Android APK', w11: 'Windows 10 / 11', trial: '7-day free trial' };
       var meta = function (v, s) {
         var p = [];
-        if (v) p.push('Version ' + v);
+        if (v) p.push(T.ver + v);
         if (s) p.push(s);
-        if (L.updated) p.push('Updated ' + L.updated);
+        if (L.updated) p.push(T.upd + L.updated);
         return p.join(' · ');
       };
       ['apk', 'exe'].forEach(function (key) {
         root.querySelectorAll('[data-dl="' + key + '"]').forEach(function (a) {
           if (L[key]) { a.setAttribute('href', L[key]); a.removeAttribute('aria-disabled'); }
-          else { a.setAttribute('href', '#utp-get'); a.setAttribute('aria-disabled', 'true'); a.textContent = 'Coming soon'; }
+          else { a.setAttribute('href', '#utp-get'); a.setAttribute('aria-disabled', 'true'); a.textContent = T.soon; }
         });
       });
       var mApk = root.querySelector('[data-meta="apk"]'), mExe = root.querySelector('[data-meta="exe"]');
@@ -463,8 +467,8 @@
       if (os === 'windows' && L.exe) target = 'exe';
       var smart = document.getElementById('utp-smart'), smartText = document.getElementById('utp-smart-text'), smartNote = document.getElementById('utp-smart-note');
       if (smart && smartText) {
-        if (target === 'apk') { smart.href = L.apk; smartText.textContent = 'Download for Android'; if (smartNote) smartNote.textContent = (meta(L.apkVersion, L.apkSize) || 'Android APK') + ' · 7-day free trial'; }
-        else if (target === 'exe') { smart.href = L.exe; smartText.textContent = 'Download for Windows'; if (smartNote) smartNote.textContent = (meta(L.exeVersion, L.exeSize) || 'Windows 10 / 11') + ' · 7-day free trial'; }
+        if (target === 'apk') { smart.href = L.apk; smartText.textContent = T.and; if (smartNote) smartNote.textContent = (meta(L.apkVersion, L.apkSize) || T.apk) + ' · ' + T.trial; }
+        else if (target === 'exe') { smart.href = L.exe; smartText.textContent = T.win; if (smartNote) smartNote.textContent = (meta(L.exeVersion, L.exeSize) || T.w11) + ' · ' + T.trial; }
       }
       if (os === 'ios') { var ios = document.getElementById('utp-ios'); if (ios) ios.classList.add('is-rec'); }
       else {

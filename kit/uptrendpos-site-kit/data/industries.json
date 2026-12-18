@@ -147,15 +147,6 @@
    "short": "Restaurant & Fast Food"
   },
   {
-   "slug": "fruit-shop-pos-software",
-   "name": "Fruit, Dry Fruit & Vegetables",
-   "audience": "Fruit, dry fruit and vegetable shop owners",
-   "group": "daily",
-   "icon": "fruit",
-   "line": "Sell by kg, daily weight book",
-   "short": "Fruit & Vegetables"
-  },
-  {
    "slug": "pharmacy-pos-software",
    "name": "Pharmacy & Medical Store",
    "audience": "Pharmacy and medical store owners",
@@ -190,14 +181,6 @@
    "icon": "drop",
    "line": "300+ products, bottle sizes",
    "short": "Perfume & Attar"
-  },
-  {
-   "slug": "optical-shop-pos-software",
-   "name": "Optical Shop",
-   "audience": "Optical shop and eyewear store owners",
-   "group": "health",
-   "icon": "glasses",
-   "line": "Frames, lenses and expiry"
   },
   {
    "slug": "clothing-store-pos-software",

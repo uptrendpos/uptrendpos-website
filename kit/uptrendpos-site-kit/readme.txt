@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.12
+Version: 1.9.13
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,7 +33,13 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
-= 1.9.12 (17 Dec 2026) =
+= 1.9.13 (18 Dec 2026) =
+* Urdu Downloads page: Android and Windows buttons now get their download links (the script only matched the English page id), with Urdu button and version text.
+* Sitemap: Rank Math sitemap cache is rebuilt whenever a page is published or changed through the API (91 pages were missing).
+* Demo forms: WhatsApp number check for Pakistani mobile numbers, saved as 03xxxxxxxxx.
+* Icons for Optical Shop and Fruit & Vegetables added; their registry entries stay pending (site/automation/industries_pending_1.9.12_optical_fruit.json).
+
+= 1.9.12 (17 Dec 2026, prepared, not installed) =
 * Two new business types: Optical Shop, and Fruit, Dry Fruit & Vegetables (registry + icons).
 
 = 1.9.11 (16 Dec 2026) =

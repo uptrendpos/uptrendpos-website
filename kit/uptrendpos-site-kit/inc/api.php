@@ -541,6 +541,11 @@ function utpk_api_replace( WP_REST_Request $r ) {
 
 /** Purge every page cache the site may run (LiteSpeed, WP-Optimize). */
 function utpk_purge_caches() {
+	// 1.9.13: Rank Math keeps a sitemap cache that pages published through this API did not
+	// refresh (live audit 18 Dec 2026: 91 of 150 pages were missing). Rebuild it every time.
+	if ( class_exists( '\\RankMath\\Sitemap\\Cache' ) ) {
+		\RankMath\Sitemap\Cache::invalidate_storage();
+	}
 	do_action( 'litespeed_purge_all' );
 	if ( function_exists( 'wpo_cache_flush' ) ) {
 		wpo_cache_flush();

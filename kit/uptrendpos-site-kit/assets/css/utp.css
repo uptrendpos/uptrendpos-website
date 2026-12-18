@@ -1972,3 +1972,7 @@ html[lang=ur-PK] .utp-igm .igm-copy p{text-align:right}
 .utp.utp-urdu .utp-lh-media figcaption{font-size:15px;line-height:1.9}
 .utp.utp-urdu .utp-lh-paper{transform:rotate(1.4deg)}
 .utp.utp-urdu .utp-lh-sheet::before{inset:16px 14px -14px -14px;transform:rotate(-3deg)}
+
+/* 1.9.13 Demo form: the WhatsApp number reads left to right, also on Urdu pages */
+.utp-form-slot input[type="tel"]{direction:ltr;text-align:left}
+html[lang="ur-PK"] .utp-form-slot input[type="tel"],.utp-urdu .utp-form-slot input[type="tel"]{text-align:right}
