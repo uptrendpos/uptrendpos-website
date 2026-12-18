@@ -1,0 +1,1872 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Vehicle Showroom[[/s1]]",
+   "ur": "[[s1]]وہیکل شوروم[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Bikes, cars and EV showrooms",
+   "ur": "بائیک، کار اور EV شوروم"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Vehicle showroom software for [[s1]]bikes, cars and EVs.[[/s1]]",
+   "ur": "وہیکل شوروم سافٹ ویئر، [[s1]]بائیک، کار اور EV کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is vehicle showroom software for motorcycle, electric bike, car and rickshaw dealers in Pakistan. Save the chassis number of every unit from purchase to sale, sell on cash or qist with a guarantor, check any unit's warranty in seconds, and print a clean A4 invoice.",
+   "ur": "UpTrendPos پاکستان میں موٹر سائیکل، الیکٹرک بائیک، کار اور رکشہ ڈیلرز کے لیے وہیکل شوروم سافٹ ویئر ہے۔ خریداری سے فروخت تک ہر یونٹ کا چیسس نمبر محفوظ کریں، نقد یا ضامن کے ساتھ قسطوں پر بیچیں، کسی بھی یونٹ کی وارنٹی سیکنڈوں میں چیک کریں، اور صاف ستھری A4 انوائس پرنٹ کریں۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free showroom demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] شوروم کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Bikes, EVs, cars and rickshaws · Demo in Urdu or English",
+   "ur": "بائیک، EV، کار اور رکشہ · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Chassis number on every unit",
+   "ur": "ہر یونٹ پر چیسس نمبر"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Qist with a guarantor",
+   "ur": "ضامن کے ساتھ قسط"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Warranty lookup",
+   "ur": "وارنٹی چیک"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Chassis number on every unit",
+   "ur": "[[s1]][[s2]][[/s1]]ہر یونٹ پر چیسس نمبر"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Qist with a guarantor",
+   "ur": "[[s1]][[s2]][[/s1]]ضامن کے ساتھ قسط"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Warranty lookup",
+   "ur": "[[s1]][[s2]][[/s1]]وارنٹی چیک"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Model year and colour",
+   "ur": "[[s1]][[s2]][[/s1]]ماڈل کا سال اور رنگ"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotations",
+   "ur": "[[s1]][[s2]][[/s1]]A4 کوٹیشن"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 sale invoice",
+   "ur": "[[s1]][[s2]][[/s1]]A4 سیل انوائس"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]FBR invoice and QR",
+   "ur": "[[s1]][[s2]][[/s1]]FBR انوائس اور QR"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Units and qist[[/a1]]",
+   "ur": "[[a1]]یونٹ اور قسطیں[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems showroom owners face without software",
+   "ur": "سافٹ ویئر کے بغیر شوروم مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A showroom sells costly units, often on qist, and every unit has its own chassis number and warranty. One mistake in a register can cost a full month's profit. Good vehicle showroom software fixes these problems first.",
+   "ur": "شوروم مہنگے یونٹ بیچتا ہے، اکثر قسطوں پر، اور ہر یونٹ کا اپنا چیسس نمبر اور اپنی وارنٹی ہوتی ہے۔ رجسٹر میں ایک غلطی پورے مہینے کا منافع لے جا سکتی ہے۔ اچھا وہیکل شوروم سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Which chassis did we sell him?",
+   "ur": "اسے کون سا چیسس بیچا تھا؟"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "A customer comes back for warranty or papers, and nobody can find which unit, which chassis or which bill it was.",
+   "ur": "گاہک وارنٹی یا کاغذات کے لیے واپس آتا ہے، اور کسی کو پتا نہیں چلتا کہ وہ کون سا یونٹ، کون سا چیسس یا کون سا بل تھا۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "The chassis number of every unit is saved from the supplier's delivery to the sale.",
+   "ur": "ہر یونٹ کا چیسس نمبر سپلائر سے مال آنے سے لے کر فروخت تک محفوظ رہتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Qist kept in a diary",
+   "ur": "قسطیں ڈائری میں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Down payments, monthly dues and guarantors are written by hand, and late payers are found too late.",
+   "ur": "ڈاؤن پیمنٹ، ماہانہ قسطیں اور ضامن ہاتھ سے لکھے جاتے ہیں، اور دیر سے ادائیگی کرنے والوں کا بہت دیر سے پتا چلتا ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Qist plans with advance, markup, monthly dues and guarantor details for every customer. [[e1]]Pro+[[/e1]]",
+   "ur": "ہر گاہک کے لیے ایڈوانس، مارک اپ، ماہانہ قسط اور ضامن کی تفصیل کے ساتھ قسطوں کا پلان۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Warranty claims without proof",
+   "ur": "ثبوت کے بغیر وارنٹی کلیم"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Customers ask for warranty on a unit you are not sure you sold, or sold long ago.",
+   "ur": "گاہک ایسے یونٹ پر وارنٹی مانگتے ہیں جس کے بارے میں آپ کو یقین نہیں کہ آپ نے بیچا تھا، یا بہت پہلے بیچا تھا۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Warranty lookup by chassis number shows the sale, the bill and the warranty date.",
+   "ur": "چیسس نمبر سے وارنٹی چیک کریں: فروخت، بل اور وارنٹی کی تاریخ سامنے آ جاتی ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Models and colours mixed up",
+   "ur": "ماڈل اور رنگ آپس میں گڈمڈ"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Same model, two years and four colours. Stock in the register never matches the floor.",
+   "ur": "ماڈل ایک ہی، سال دو اور رنگ چار۔ رجسٹر کا اسٹاک شوروم میں کھڑے یونٹس سے کبھی نہیں ملتا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "The variant generator makes every model year and colour as its own item with its own units.",
+   "ur": "ویریئنٹ جنریٹر ماڈل کے ہر سال اور ہر رنگ کو الگ آئٹم بناتا ہے، جس کے اپنے یونٹ ہوتے ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Quotes lost on paper",
+   "ur": "کاغذ پر لکھی کوٹیشن گم"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A buyer asks for a price with accessories, goes home to think, and the paper quote is gone.",
+   "ur": "خریدار ایکسیسریز سمیت قیمت پوچھتا ہے، سوچنے کے لیے گھر جاتا ہے، اور کاغذ والی کوٹیشن گم ہو جاتی ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "A4 quotation on WhatsApp that turns into a sale in one tap when the buyer comes back.",
+   "ur": "واٹس ایپ پر A4 کوٹیشن، جو خریدار کے واپس آنے پر ایک ٹیپ میں سیل بن جاتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Cash short after a big sale day",
+   "ur": "زیادہ سیل والے دن کے بعد کیش کم"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "Large cash amounts, many staff and one drawer. At night the cash does not match.",
+   "ur": "بڑی نقد رقمیں، عملہ زیادہ اور دراز ایک۔ رات کو کیش پورا نہیں ملتا۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Staff logins and cash sessions per shift show who sold what and who took cash.",
+   "ur": "عملے کے الگ لاگ اِن اور ہر شفٹ کا کیش سیشن دکھاتا ہے کہ کس نے کیا بیچا اور کس نے کیش لیا۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for showrooms",
+   "ur": "شورومز کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Chassis, warranty and qist in one vehicle showroom software",
+   "ur": "چیسس، وارنٹی اور قسطیں، ایک ہی وہیکل شوروم سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps treat a motorcycle like a box of soap. A vehicle has a model year, a colour, a chassis number, a warranty and often a qist plan. UpTrendPos keeps all of them on every sale.",
+   "ur": "زیادہ تر بلنگ ایپس موٹر سائیکل کو صابن کے ڈبے کی طرح سمجھتی ہیں۔ گاڑی کے ماڈل کا سال ہوتا ہے، رنگ ہوتا ہے، چیسس نمبر ہوتا ہے، وارنٹی ہوتی ہے اور اکثر قسطوں کا پلان بھی۔ UpTrendPos ہر فروخت پر یہ سب ساتھ رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Every model year and colour, made in one go",
+   "ur": "ماڈل کا ہر سال اور ہر رنگ، ایک ساتھ تیار"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Add a model once, pick its model years and colours, and the variant generator makes every item for you. Turn on only the groups you sell: motorcycles, electric bikes and scooters, cars and SUVs, or rickshaws and loaders. Each group has its own fields, such as engine cc, start type, battery type, range, trim and transmission.",
+   "ur": "ماڈل ایک بار شامل کریں، اس کے سال اور رنگ چنیں، اور ویریئنٹ جنریٹر ہر آئٹم خود بنا دیتا ہے۔ صرف وہی گروپ آن کریں جو آپ بیچتے ہیں: موٹر سائیکل، الیکٹرک بائیک اور اسکوٹر، کاریں اور ایس یو وی، یا رکشہ اور لوڈر۔ ہر گروپ کی اپنی فیلڈز ہیں، جیسے انجن سی سی، اسٹارٹ کی قسم، بیٹری کی قسم، رینج، ٹرم اور ٹرانسمیشن۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Model year x colour items in one go",
+   "ur": "ماڈل کے سال اور رنگ کے آئٹم، ایک ہی بار میں"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Groups for bikes, EVs, cars and rickshaws",
+   "ur": "بائیک، EV، کار اور رکشہ کے الگ گروپ"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Fields like cc, battery, range, trim and fuel",
+   "ur": "سی سی، بیٹری، رینج، ٹرم اور فیول جیسی فیلڈز"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "New, used and reconditioned units",
+   "ur": "نئے، استعمال شدہ اور ری کنڈیشنڈ یونٹ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Chassis, warranty and qist on every unit",
+   "ur": "ہر یونٹ پر چیسس، وارنٹی اور قسط"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Scan or type the chassis number when units come in, and again when you sell. Later, type the chassis number to see the sale, the bill, the customer and the warranty. Sell on qist with an advance, a markup, monthly dues and a guarantor.",
+   "ur": "یونٹ آتے وقت چیسس نمبر اسکین کریں یا لکھیں، اور بیچتے وقت دوبارہ۔ بعد میں چیسس نمبر لکھیں اور فروخت، بل، گاہک اور وارنٹی دیکھ لیں۔ ایڈوانس، مارک اپ، ماہانہ قسط اور ضامن کے ساتھ قسطوں پر بیچیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Chassis number saved from purchase to sale",
+   "ur": "خریداری سے فروخت تک چیسس نمبر محفوظ"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Warranty lookup for any sold unit",
+   "ur": "ہر بیچے گئے یونٹ کی وارنٹی چیک"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Qist with advance, markup and guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور ضامن کے ساتھ قسط [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "A4 invoice or thermal receipt, and WhatsApp share",
+   "ur": "A4 انوائس یا تھرمل رسید، اور واٹس ایپ پر شیئر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our vehicle showroom software",
+   "ur": "ہمارے وہیکل شوروم سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete vehicle showroom software for Pakistani dealers. Units, chassis numbers, qist, accessories and accounts all work together.",
+   "ur": "UpTrendPos پاکستانی ڈیلرز کے لیے مکمل وہیکل شوروم سافٹ ویئر ہے۔ یونٹ، چیسس نمبر، قسطیں، ایکسیسریز اور حسابات سب ایک ساتھ کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Add models fast",
+   "ur": "ماڈل جلدی شامل کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Variant generator",
+   "ur": "ویریئنٹ جنریٹر"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Model year x colour",
+   "ur": "ماڈل کا سال اور رنگ"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Groups for every vehicle",
+   "ur": "ہر گاڑی کے لیے گروپ"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Track every unit",
+   "ur": "ہر یونٹ کا ریکارڈ"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Chassis number on purchase",
+   "ur": "خریداری پر چیسس نمبر"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Same number on the sale",
+   "ur": "سیل پر وہی نمبر"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Find any unit later",
+   "ur": "بعد میں کوئی بھی یونٹ تلاش کریں"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Check warranty",
+   "ur": "وارنٹی چیک کریں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Warranty lookup module",
+   "ur": "وارنٹی چیک ماڈیول"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "See the bill and customer",
+   "ur": "بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Settle claims with proof",
+   "ur": "ثبوت کے ساتھ کلیم نمٹائیں"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Sell on qist",
+   "ur": "قسطوں پر بیچیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Advance and monthly plan [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس اور ماہانہ پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Guarantor details",
+   "ur": "ضامن کی تفصیل"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Qist age report",
+   "ur": "قسطوں کی مدت کی رپورٹ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Quote and invoice",
+   "ur": "کوٹیشن اور انوائس"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "A4 quotation on WhatsApp",
+   "ur": "واٹس ایپ پر A4 کوٹیشن"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Convert quote to sale",
+   "ur": "کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "A4 sale invoice",
+   "ur": "A4 سیل انوائس"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Vehicle showroom software features, in full detail",
+   "ur": "وہیکل شوروم سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a vehicle showroom gets in UpTrendPos. Choose Vehicle Showroom (Bikes, Cars, EVs) when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو وہیکل شوروم کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت وہیکل شوروم (بائیک، کار، EV) چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Models and units",
+   "ur": "ماڈل اور یونٹ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Variant generator: model year x colour (and trim, start type, brakes)",
+   "ur": "ویریئنٹ جنریٹر: ماڈل کا سال اور رنگ (اور ٹرم، اسٹارٹ کی قسم، بریک)"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Groups: motorcycles, EVs, cars, rickshaws and loaders",
+   "ur": "گروپ: موٹر سائیکل، EV، کار، رکشہ اور لوڈر"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Fields: company, model year, colour, condition, warranty months",
+   "ur": "فیلڈز: کمپنی، ماڈل کا سال، رنگ، حالت، وارنٹی کے مہینے"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Fields per group: cc, battery type, range, motor power, trim, transmission, fuel, payload",
+   "ur": "ہر گروپ کی فیلڈز: سی سی، بیٹری کی قسم، رینج، موٹر پاور، ٹرم، ٹرانسمیشن، فیول، وزن اٹھانے کی گنجائش"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Helmets, oil and accessories as normal items",
+   "ur": "ہیلمٹ، آئل اور ایکسیسریز عام آئٹم کے طور پر"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Stock value at cost and at sale price",
+   "ur": "اسٹاک کی مالیت، لاگت پر اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Chassis and warranty",
+   "ur": "چیسس اور وارنٹی"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Chassis number saved on purchase (GRN)",
+   "ur": "خریداری (جی آر این) پر چیسس نمبر محفوظ"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "The same number is picked on the sale",
+   "ur": "سیل پر وہی نمبر منتخب ہوتا ہے"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Search any unit by chassis number",
+   "ur": "چیسس نمبر سے کوئی بھی یونٹ تلاش کریں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Warranty lookup for sold units",
+   "ur": "بیچے گئے یونٹس کی وارنٹی چیک"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "See the supplier, the bill and the customer of each unit",
+   "ur": "ہر یونٹ کا سپلائر، بل اور گاہک دیکھیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Second number per unit (engine or battery serial) [[e1]]Coming soon[[/e1]]",
+   "ur": "ہر یونٹ کا دوسرا نمبر (انجن یا بیٹری سیریل) [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "Registration and documents tracking [[e1]]Coming soon[[/e1]]",
+   "ur": "رجسٹریشن اور کاغذات کا ریکارڈ [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u115",
+   "tag": "h3",
+   "en": "Qist and udhaar",
+   "ur": "قسطیں اور ادھار"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Qist plan with advance, markup and months [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور مہینوں کے ساتھ قسطوں کا پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Guarantor name, CNIC and phone on the plan [[e1]]Pro+[[/e1]]",
+   "ur": "پلان پر ضامن کا نام، شناختی کارڈ اور فون [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Monthly due dates and part payments",
+   "ur": "ماہانہ تاریخیں اور جزوی ادائیگیاں"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Markup income: earned and not yet earned",
+   "ur": "مارک اپ کی آمدنی: کمائی ہوئی اور ابھی باقی"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Qist age report [[e1]]Pro+[[/e1]]",
+   "ur": "قسطوں کی مدت کی رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u122",
+   "tag": "h3",
+   "en": "Quotes and invoices",
+   "ur": "کوٹیشن اور انوائس"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Send the quote on WhatsApp",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "A4 sale invoice or thermal receipt",
+   "ur": "A4 سیل انوائس یا تھرمل رسید"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Cash, bank, udhaar or qist",
+   "ur": "نقد، بینک، ادھار یا قسط"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u129",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Demand list of what to reorder",
+   "ur": "دوبارہ منگوانے کی ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Print purchase orders and GRN on A4",
+   "ur": "پرچیز آرڈر اور جی آر این A4 پر پرنٹ کریں"
+  },
+  {
+   "id": "u136",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Own login and access for each salesman",
+   "ur": "ہر سیلزمین کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Profit dashboard and profit and loss [[e1]]Pro+[[/e1]]",
+   "ur": "منافع ڈیش بورڈ اور نفع و نقصان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "More branches with their own stock",
+   "ur": "مزید برانچیں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u144",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our vehicle showroom software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے وہیکل شوروم سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u145",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "h2",
+   "en": "Vehicle showroom hardware you need",
+   "ur": "وہیکل شوروم کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "You do not need costly machines. Our vehicle showroom software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا وہیکل شوروم سافٹ ویئر عام ڈیوائسز پر چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "For the sales desk, quotations and A4 invoices.",
+   "ur": "سیلز ڈیسک، کوٹیشن اور A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "A4 printer",
+   "ur": "A4 پرنٹر"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "Any normal A4 printer for quotations and sale invoices.",
+   "ur": "کوٹیشن اور سیل انوائس کے لیے کوئی بھی عام A4 پرنٹر۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "For the owner to check sales, stock and qist from home.",
+   "ur": "مالک کے لیے، تاکہ گھر بیٹھے فروخت، اسٹاک اور قسطیں دیکھ سکے۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Scans the chassis barcode or accessory labels, so there are no typing mistakes.",
+   "ur": "چیسس کا بارکوڈ یا ایکسیسریز کے لیبل اسکین کرتا ہے، اس لیے لکھنے کی غلطی نہیں ہوتی۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "For quick accessory sales and qist payment receipts.",
+   "ur": "ایکسیسریز کی فوری فروخت اور قسط کی ادائیگی کی رسیدوں کے لیے۔"
+  },
+  {
+   "id": "u158",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Print stickers for helmets and accessories. [[e1]]Pro+[[/e1]]",
+   "ur": "ہیلمٹ اور ایکسیسریز کے اسٹیکر پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u161",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u162",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "Our vehicle showroom software works on a phone, a laptop at the sales desk, or many counters in a big dealership. All use the same account.",
+   "ur": "ہمارا وہیکل شوروم سافٹ ویئر فون پر، سیلز ڈیسک کے لیپ ٹاپ پر، یا بڑی ڈیلرشپ کے کئی کاؤنٹرز پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u164",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u165",
+   "tag": "p",
+   "en": "For a small bike dealer",
+   "ur": "چھوٹے بائیک ڈیلر کے لیے"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Stock, sales and qist dues",
+   "ur": "اسٹاک، سیل اور واجب قسطیں"
+  },
+  {
+   "id": "u169",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u170",
+   "tag": "h3",
+   "en": "Sales desk",
+   "ur": "سیلز ڈیسک"
+  },
+  {
+   "id": "u171",
+   "tag": "p",
+   "en": "For a showroom with A4 invoices",
+   "ur": "A4 انوائس والے شوروم کے لیے"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Windows PC or laptop with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "A4 printer for quotes and invoices",
+   "ur": "کوٹیشن اور انوائس کے لیے A4 پرنٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u175",
+   "tag": "h3",
+   "en": "Dealership",
+   "ur": "ڈیلرشپ"
+  },
+  {
+   "id": "u176",
+   "tag": "p",
+   "en": "For big showrooms and branches",
+   "ur": "بڑے شورومز اور برانچوں کے لیے"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Several counters with their own staff logins",
+   "ur": "کئی کاؤنٹر، عملے کے اپنے اپنے لاگ اِن کے ساتھ"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Scanner, A4 and receipt printers",
+   "ur": "اسکینر، A4 اور رسید پرنٹر"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "Each branch with its own units",
+   "ur": "ہر برانچ کے اپنے یونٹ"
+  },
+  {
+   "id": "u180",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u181",
+   "tag": "h2",
+   "en": "How vehicle showroom software works, from quote to profit",
+   "ur": "وہیکل شوروم سافٹ ویئر کیسے کام کرتا ہے، کوٹیشن سے منافع تک"
+  },
+  {
+   "id": "u182",
+   "tag": "p",
+   "en": "This is the full cycle of a showroom in UpTrendPos vehicle showroom software. Each step feeds the next: when you sell a unit, its chassis number, your stock, the qist plan and your accounts change on their own.",
+   "ur": "یہ UpTrendPos وہیکل شوروم سافٹ ویئر میں شوروم کا پورا سلسلہ ہے۔ ہر قدم اگلے قدم سے جڑا ہے: جب آپ یونٹ بیچتے ہیں تو اس کا چیسس نمبر، آپ کا اسٹاک، قسطوں کا پلان اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Send a quote[[/s1]][[s2]]Make an A4 quotation with the unit and accessories, and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن بھیجیں[[/s1]][[s2]]یونٹ اور ایکسیسریز کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Receive units[[/s1]][[s2]]Save the GRN from your supplier and the chassis number of every unit.[[/s2]]",
+   "ur": "[[s1]]یونٹ وصول کریں[[/s1]][[s2]]سپلائر کی جی آر این اور ہر یونٹ کا چیسس نمبر محفوظ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Sell on cash or qist[[/s1]][[s2]]Convert the quote to a sale. Take the advance, set the months and add the guarantor.[[/s2]]",
+   "ur": "[[s1]]نقد یا قسط پر بیچیں[[/s1]][[s2]]کوٹیشن کو سیل میں بدلیں۔ ایڈوانس لیں، مہینے سیٹ کریں اور ضامن شامل کریں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Check warranty[[/s1]][[s2]]When a customer comes back, type the chassis number to see the sale, bill and warranty.[[/s2]]",
+   "ur": "[[s1]]وارنٹی چیک کریں[[/s1]][[s2]]گاہک واپس آئے تو چیسس نمبر لکھیں، فروخت، بل اور وارنٹی سامنے آ جائے گی۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost, qist and expenses go into your accounts on their own. Check the reports at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت، قسطیں اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو رپورٹس دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u189",
+   "tag": "h2",
+   "en": "Keep your showroom billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنے شوروم کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u190",
+   "tag": "p",
+   "en": "Light and internet can go at any time, even in the middle of a big sale. Our vehicle showroom software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.",
+   "ur": "بجلی اور انٹرنیٹ کسی بھی وقت جا سکتے ہیں، بڑی سیل کے بیچ میں بھی۔ ہمارا وہیکل شوروم سافٹ ویئر آف لائن فرسٹ بنا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Sales desk[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]سیلز ڈیسک[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and qist from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر بیٹھے فروخت اور قسطیں دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar and qist need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے، تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u195",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your showroom",
+   "ur": "آپ کے شوروم کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u197",
+   "tag": "p",
+   "en": "Costly units need tight control. This is what dealers get from vehicle showroom software made for the way they sell.",
+   "ur": "مہنگے یونٹس پر سخت کنٹرول ضروری ہے۔ ڈیلرز کو ان کے بیچنے کے طریقے کے مطابق بنے وہیکل شوروم سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Every unit traced[[/s1]][[s2]]Each chassis number is linked to its supplier, its bill and its customer.[[/s2]]",
+   "ur": "[[s1]]ہر یونٹ کا سراغ[[/s1]][[s2]]ہر چیسس نمبر اپنے سپلائر، اپنے بل اور اپنے گاہک سے جڑا ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Fewer warranty fights[[/s1]][[s2]]Warranty lookup gives you proof in seconds, not a search through old files.[[/s2]]",
+   "ur": "[[s1]]وارنٹی پر کم جھگڑے[[/s1]][[s2]]وارنٹی چیک سیکنڈوں میں ثبوت دیتا ہے، پرانی فائلیں ڈھونڈنے کی ضرورت نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]More sales on qist[[/s1]][[s2]]Offer monthly plans with a guarantor, and see every due date.[[/s2]]",
+   "ur": "[[s1]]قسطوں پر زیادہ فروخت[[/s1]][[s2]]ضامن کے ساتھ ماہانہ پلان پیش کریں، اور ہر قسط کی تاریخ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Quotes that close[[/s1]][[s2]]A4 quotes on WhatsApp turn into sales in one tap.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن جو سیل بنے[[/s1]][[s2]]واٹس ایپ پر بھیجی گئی A4 کوٹیشن ایک ٹیپ میں سیل بن جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Cash that matches[[/s1]][[s2]]Each shift has its own cash session, so shortages show the same day.[[/s2]]",
+   "ur": "[[s1]]کیش جو پورا ملے[[/s1]][[s2]]ہر شفٹ کا اپنا کیش سیشن ہوتا ہے، اس لیے کمی اسی دن سامنے آ جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, markup and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، مارک اپ اور اخراجات ایک جگہ آتے ہیں، اس لیے آپ جانتے ہیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u205",
+   "tag": "h2",
+   "en": "Reports a showroom owner checks every day",
+   "ur": "رپورٹس جو شوروم کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u206",
+   "tag": "p",
+   "en": "Our vehicle showroom software keeps these reports ready. Check them from the sales desk or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا وہیکل شوروم سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں سیلز ڈیسک سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit[[/s1]][[s2]]Units and accessories sold, profit and cash, today, this week and this month.[[/s2]]",
+   "ur": "[[s1]]سیل اور منافع[[/s1]][[s2]]بیچے گئے یونٹ اور ایکسیسریز، منافع اور کیش، آج، اس ہفتے اور اس مہینے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Qist to collect[[/s1]][[s2]]Every qist customer, what is due this month and how old each due is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی قسطیں[[/s1]][[s2]]قسطوں والا ہر گاہک، اس مہینے کیا واجب ہے اور ہر قسط کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Units in stock[[/s1]][[s2]]Every model, year and colour in stock, with its chassis numbers.[[/s2]]",
+   "ur": "[[s1]]اسٹاک میں یونٹ[[/s1]][[s2]]اسٹاک میں موجود ہر ماڈل، سال اور رنگ، اپنے چیسس نمبروں کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier or distributor and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کو واجب الادا[[/s1]][[s2]]ہر سپلائر یا ڈسٹری بیوٹر کو آپ نے کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Markup income",
+   "ur": "مارک اپ کی آمدنی"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Installment aging",
+   "ur": "قسطوں کی مدت"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Customer khata",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Expenses by category",
+   "ur": "کیٹیگری کے حساب سے اخراجات"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u222",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u223",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u224",
+   "tag": "p",
+   "en": "Large amounts and customer documents must stay safe. Big dealerships may also need FBR invoices. Our vehicle showroom software handles both.",
+   "ur": "بڑی رقمیں اور گاہکوں کے کاغذات محفوظ رہنے چاہئیں۔ بڑی ڈیلرشپس کو FBR انوائس کی بھی ضرورت ہو سکتی ہے۔ ہمارا وہیکل شوروم سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u225",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Each showroom's data is kept separate from every other shop",
+   "ur": "ہر شوروم کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Chassis history kept from purchase to sale",
+   "ur": "خریداری سے فروخت تک چیسس کی ہسٹری محفوظ"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u231",
+   "tag": "h3",
+   "en": "FBR-ready bills for big dealerships",
+   "ur": "بڑی ڈیلرشپس کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u238",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u239",
+   "tag": "h2",
+   "en": "Vehicle showroom software for every kind of dealer",
+   "ur": "ہر قسم کے ڈیلر کے لیے وہیکل شوروم سافٹ ویئر"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "From a small bike dealer in a market town to a car dealership with branches, UpTrendPos vehicle showroom software fits the way you sell.",
+   "ur": "قصبے کے چھوٹے بائیک ڈیلر سے لے کر برانچوں والی کار ڈیلرشپ تک، UpTrendPos وہیکل شوروم سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Motorcycle showroom",
+   "ur": "موٹر سائیکل شوروم"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "70cc to 150cc bikes by model year and colour, sold on cash or qist.",
+   "ur": "70cc سے 150cc تک کی بائیکس، ماڈل کے سال اور رنگ کے حساب سے، نقد یا قسطوں پر۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Electric bike and scooter showroom",
+   "ur": "الیکٹرک بائیک اور اسکوٹر شوروم"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "EV bikes with battery type, range and motor power on every model.",
+   "ur": "EV بائیکس، ہر ماڈل پر بیٹری کی قسم، رینج اور موٹر پاور کے ساتھ۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Car showroom",
+   "ur": "کار شوروم"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "New and used cars by trim, transmission and fuel, with A4 invoices.",
+   "ur": "نئی اور استعمال شدہ کاریں، ٹرم، ٹرانسمیشن اور فیول کے حساب سے، A4 انوائس کے ساتھ۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Rickshaw and loader dealer",
+   "ur": "رکشہ اور لوڈر ڈیلر"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Passenger and loader rickshaws with engine cc and payload.",
+   "ur": "سواری اور لوڈر رکشے، انجن سی سی اور وزن اٹھانے کی گنجائش کے ساتھ۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Qist bike dealer",
+   "ur": "قسطوں پر بائیک بیچنے والا ڈیلر"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Bikes on monthly plans with advance, markup and a guarantor. [[e1]]Pro+[[/e1]]",
+   "ur": "ایڈوانس، مارک اپ اور ضامن کے ساتھ ماہانہ پلان پر بائیک۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Dealer with branches",
+   "ur": "برانچوں والا ڈیلر"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Each branch with its own units and chassis numbers, and one owner view.",
+   "ur": "ہر برانچ کے اپنے یونٹ اور چیسس نمبر، اور مالک کے لیے ایک ہی ویو۔"
+  },
+  {
+   "id": "u253",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u254",
+   "tag": "h2",
+   "en": "Which plan fits your showroom?",
+   "ur": "آپ کے شوروم کے لیے کون سا پلان؟"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Every plan includes chassis tracking, warranty lookup, quotations and unlimited bills. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں چیسس ٹریکنگ، وارنٹی چیک، کوٹیشن اور لامحدود بل شامل ہیں۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u257",
+   "tag": "h3",
+   "en": "A small dealer",
+   "ur": "چھوٹا ڈیلر"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Models, chassis numbers, warranty lookup, quotes, billing, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ ماڈل، چیسس نمبر، وارنٹی چیک، کوٹیشن، بلنگ، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "A busy showroom on qist",
+   "ur": "قسطوں والا مصروف شوروم"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds qist plans with guarantor, FBR invoices, barcode labels, profit reports and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ اس میں ضامن کے ساتھ قسطوں کے پلان، FBR انوائس، بارکوڈ لیبل، منافع کی رپورٹس اور آڈٹ ٹریل بھی شامل ہیں۔"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u263",
+   "tag": "h3",
+   "en": "A dealer with branches",
+   "ur": "برانچوں والا ڈیلر"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u266",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "h2",
+   "en": "Vehicle showroom software questions",
+   "ur": "وہیکل شوروم سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Which is the best vehicle showroom software in Pakistan?",
+   "ur": "پاکستان میں بہترین وہیکل شوروم سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "The best vehicle showroom software is the one built for units, not groceries. Check five things: chassis number tracking, warranty lookup, qist with a guarantor, A4 quotes and invoices, and offline billing. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین وہیکل شوروم سافٹ ویئر وہ ہے جو یونٹس کے لیے بنا ہو، کریانہ کے لیے نہیں۔ پانچ چیزیں دیکھیں: چیسس نمبر کا ریکارڈ، وارنٹی چیک، ضامن کے ساتھ قسط، A4 کوٹیشن اور انوائس، اور آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Is this motorcycle showroom software too?",
+   "ur": "کیا یہ موٹر سائیکل شوروم سافٹ ویئر بھی ہے؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. Turn on the Motorcycles group and add each model with its engine cc, start type, wheels and brakes. Model years and colours become separate items, each with its own units and chassis numbers.",
+   "ur": "جی ہاں۔ موٹر سائیکل گروپ آن کریں اور ہر ماڈل اس کے انجن سی سی، اسٹارٹ کی قسم، پہیوں اور بریک کے ساتھ شامل کریں۔ ماڈل کے سال اور رنگ الگ الگ آئٹم بنتے ہیں، ہر ایک کے اپنے یونٹ اور چیسس نمبر ہوتے ہیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Can I sell electric bikes and scooters?",
+   "ur": "کیا الیکٹرک بائیک اور اسکوٹر بھی بیچ سکتے ہیں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. The Electric Bikes and Scooters group has fields for battery type, battery capacity, range per charge, motor power, charging time and battery warranty.",
+   "ur": "جی ہاں۔ الیکٹرک بائیک اور اسکوٹر گروپ میں بیٹری کی قسم، بیٹری کی گنجائش، ایک چارج پر رینج، موٹر پاور، چارجنگ کا وقت اور بیٹری وارنٹی کی فیلڈز ہیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Does it work for a car showroom?",
+   "ur": "کیا یہ کار شوروم کے لیے بھی چلتا ہے؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes. The Cars and SUVs group has fields for trim, transmission, fuel type, engine cc, seats and local or imported. You can sell new, used and reconditioned cars.",
+   "ur": "جی ہاں۔ کاروں اور ایس یو وی کے گروپ میں ٹرم، ٹرانسمیشن، فیول کی قسم، انجن سی سی، سیٹیں اور لوکل یا امپورٹڈ کی فیلڈز ہیں۔ آپ نئی، استعمال شدہ اور ری کنڈیشنڈ کاریں بیچ سکتے ہیں۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Does it save the chassis number of every unit?",
+   "ur": "کیا یہ ہر یونٹ کا چیسس نمبر محفوظ کرتا ہے؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Yes. Save the chassis number when the unit comes in on the GRN, and the same number is picked when you sell it. Today one number is saved per unit. A second number, such as the engine or battery serial, is coming soon.",
+   "ur": "جی ہاں۔ یونٹ آئے تو جی آر این پر چیسس نمبر محفوظ کریں، اور بیچتے وقت وہی نمبر منتخب ہوتا ہے۔ فی الحال ہر یونٹ کا ایک نمبر محفوظ ہوتا ہے۔ دوسرا نمبر، جیسے انجن یا بیٹری سیریل، جلد آ رہا ہے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can I sell on qist with a guarantor?",
+   "ur": "کیا ضامن کے ساتھ قسطوں پر بیچ سکتے ہیں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. Set the advance, the markup and the number of months, and add the guarantor's name, CNIC and phone. The plan shows every monthly due, and markup income is kept apart until it is earned.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ ایڈوانس، مارک اپ اور مہینوں کی تعداد سیٹ کریں، اور ضامن کا نام، شناختی کارڈ اور فون شامل کریں۔ پلان ہر ماہانہ قسط دکھاتا ہے، اور مارک اپ کی آمدنی کمائی ہونے تک الگ رکھی جاتی ہے۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Can I give a buyer a quotation first?",
+   "ur": "کیا خریدار کو پہلے کوٹیشن دے سکتے ہیں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with the unit and accessories and send it on WhatsApp. When the buyer comes back, convert it to a sale in one tap.",
+   "ur": "جی ہاں۔ یونٹ اور ایکسیسریز کی A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ خریدار واپس آئے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Does it track registration and documents?",
+   "ur": "کیا یہ رجسٹریشن اور کاغذات کا ریکارڈ رکھتا ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Not yet. Registration status and document hand-over tracking are coming soon. Today you can run units, chassis numbers, qist, warranty, purchases and full accounts in one place.",
+   "ur": "ابھی نہیں۔ رجسٹریشن کی صورتحال اور کاغذات حوالے کرنے کا ریکارڈ جلد آ رہا ہے۔ آج آپ یونٹ، چیسس نمبر، قسطیں، وارنٹی، خریداری اور مکمل حسابات ایک ہی جگہ چلا سکتے ہیں۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist need internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطوں کے لیے انٹرنیٹ ضروری ہے تاکہ ہر ڈیوائس پر ایک ہی بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "How much does vehicle showroom software cost?",
+   "ur": "وہیکل شوروم سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits a small dealer, Pro suits a showroom that sells on qist, and Enterprise suits a dealer with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic چھوٹے ڈیلر کے لیے، Pro قسطوں پر بیچنے والے شوروم کے لیے، اور Enterprise دو برانچوں والے ڈیلر کے لیے ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u288",
+   "tag": "summary",
+   "en": "Do you have a ready list of bike and car models?",
+   "ur": "کیا آپ کے پاس بائیک اور کار کے ماڈلز کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "No. Your showroom starts with an empty list and you add the models you sell. The variant generator makes every model year and colour in one go, so setup is fast.",
+   "ur": "نہیں۔ آپ کا شوروم خالی فہرست سے شروع ہوتا ہے اور آپ وہ ماڈل شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر ماڈل کا ہر سال اور رنگ ایک ساتھ بنا دیتا ہے، اس لیے سیٹ اپ جلدی ہو جاتا ہے۔"
+  },
+  {
+   "id": "u290",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u291",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u292",
+   "tag": "div",
+   "en": "[[a1]]Auto Spare Parts[[/a1]] [[a2]]Tyre Shop[[/a2]] [[a3]]Battery Shop[[/a3]] [[a4]]Solar Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]آٹو اسپیئر پارٹس[[/a1]] [[a2]]ٹائر شاپ[[/a2]] [[a3]]بیٹری شاپ[[/a3]] [[a4]]سولر شاپ[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u297",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your showroom for 7 days",
+   "ur": "اپنے شوروم میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u298",
+   "tag": "p",
+   "en": "Add your first model in every year and colour today and make your first quote, or message us and we will set it up with you. Simple vehicle showroom software, made for Pakistani dealers.",
+   "ur": "آج ہی اپنا پہلا ماڈل ہر سال اور رنگ میں شامل کریں اور پہلی کوٹیشن بنائیں، یا ہمیں پیغام بھیجیں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ سادہ وہیکل شوروم سافٹ ویئر، پاکستانی ڈیلرز کے لیے بنا۔"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u300",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Vehicle Showroom Software for Bikes, Cars & EVs | UpTrendPos",
+   "ur": "وہیکل شوروم سافٹ ویئر: بائیک، کار اور EV | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Vehicle showroom software for bike, EV and car dealers in Pakistan: chassis number on every unit, warranty lookup, qist with guarantor and A4 quotes.",
+   "ur": "پاکستان کے بائیک، EV اور کار ڈیلرز کے لیے وہیکل شوروم سافٹ ویئر: ہر یونٹ پر چیسس نمبر، وارنٹی چیک، ضامن کے ساتھ قسطیں اور A4 کوٹیشن۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "vehicle showroom software, motorcycle showroom software, car showroom software, bike showroom software, electric bike showroom software",
+   "ur": "وہیکل شوروم سافٹ ویئر, موٹر سائیکل شوروم سافٹ ویئر, کار شوروم سافٹ ویئر, الیکٹرک بائیک شوروم سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Chassis on every unit, Qist with a guarantor, Warranty lookup, Model year x colour, A4 quotations, Cash sessions.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: ہر یونٹ پر چیسس، ضامن کے ساتھ قسط، وارنٹی چیک، ماڈل کا سال اور رنگ، A4 کوٹیشن، کیش سیشن۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Vehicle showroom highlights",
+   "ur": "وہیکل شوروم کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Variant generator in motorcycle showroom software: one 125cc model in 2 model years and 3 colours makes 6 items, each with its own units",
+   "ur": "موٹر سائیکل شوروم سافٹ ویئر کا ویریئنٹ جنریٹر: ایک 125cc ماڈل، 2 سال اور 3 رنگوں میں، 6 آئٹم بناتا ہے، ہر ایک کے اپنے یونٹ"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Warranty lookup by chassis number and a 12-month qist plan with advance and guarantor in vehicle showroom software",
+   "ur": "وہیکل شوروم سافٹ ویئر میں چیسس نمبر سے وارنٹی چیک، اور ایڈوانس اور ضامن کے ساتھ 12 مہینے کا قسطوں کا پلان"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Vehicle showroom hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "وہیکل شوروم ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How motorcycle showroom software works: send a quote, receive units with chassis, sell on cash or qist, check warranty and see profit",
+   "ur": "موٹر سائیکل شوروم سافٹ ویئر کیسے کام کرتا ہے: کوٹیشن بھیجیں، چیسس کے ساتھ یونٹ وصول کریں، نقد یا قسط پر بیچیں، وارنٹی چیک کریں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
