@@ -1,0 +1,1884 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Toys & Gift Shop[[/s1]]",
+   "ur": "[[s1]]کھلونے اور گفٹ شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Toys and gift shop",
+   "ur": "کھلونے اور گفٹ شاپ"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Toy shop POS software with [[s1]]1,000+ products ready.[[/s1]]",
+   "ur": "کھلونوں کی دکان کا POS سافٹ ویئر، [[s1]]تیار 1,000+ پروڈکٹس کے ساتھ۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is toy shop POS software for toy and gift shops in Pakistan. Start with 1,000+ toy products already loaded: search, tick and add the ones you sell, then set your own stock and price. Sort toys by age group, keep every model and colour on its own stock, sell gift sets like any other item, and bill fast in the Eid rush. It keeps billing when the internet goes off.",
+   "ur": "UpTrendPos پاکستان کی کھلونوں اور گفٹ کی دکانوں کے لیے کھلونوں کی دکان کا POS سافٹ ویئر ہے۔ پہلے سے موجود 1,000+ کھلونوں کے پروڈکٹس سے شروع کریں: تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کر کے شامل کریں، پھر اپنا اسٹاک اور قیمت لگائیں۔ کھلونے عمر کے حساب سے ترتیب دیں، ہر ماڈل اور رنگ کا الگ اسٹاک رکھیں، گفٹ سیٹ کسی بھی دوسرے آئٹم کی طرح بیچیں، اور عید کے رش میں تیز بل بنائیں۔ انٹرنیٹ بند ہو جائے تب بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free toy shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] کھلونوں کی دکان کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Product catalog ready on day one · Demo in Urdu or English",
+   "ur": "پہلے دن سے پروڈکٹ کیٹلاگ تیار · اردو یا انگریزی میں ڈیمو"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "1,000+ products loaded",
+   "ur": "1,000+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Age groups as categories",
+   "ur": "عمر کے گروپ بطور کیٹیگری"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Fast billing in the rush",
+   "ur": "رش میں تیز بلنگ"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]1,000+ products loaded",
+   "ur": "[[s1]][[s2]][[/s1]]1,000+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Age groups as categories",
+   "ur": "[[s1]][[s2]][[/s1]]عمر کے گروپ بطور کیٹیگری"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Model x colour",
+   "ur": "[[s1]][[s2]][[/s1]]ماڈل اور رنگ"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Gift sets as items",
+   "ur": "[[s1]][[s2]][[/s1]]گفٹ سیٹ بطور آئٹم"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode billing",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ بلنگ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar khata",
+   "ur": "[[s1]][[s2]][[/s1]]ادھار کھاتہ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Catalog and variants[[/a1]]",
+   "ur": "[[a1]]کیٹلاگ اور ویریئنٹس[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems toy shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر کھلونوں کی دکان والوں کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A toy shop has hundreds of small items, the same car in four colours, and a counter full of parents two days before Eid. Good toy shop POS software fixes these problems first.",
+   "ur": "کھلونوں کی دکان میں سینکڑوں چھوٹے آئٹم ہوتے ہیں، ایک ہی گاڑی چار رنگوں میں، اور عید سے دو دن پہلے کاؤنٹر پر والدین کا رش۔ کھلونوں کی دکان کا اچھا POS سافٹ ویئر سب سے پہلے یہ مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Days of typing toy names",
+   "ur": "کھلونوں کے نام لکھنے میں کئی دن"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Remote cars, dolls, puzzles, blocks, soft toys, board games and gift items all need a name and a category. Typing them one by one takes days away from selling.",
+   "ur": "ریموٹ کاریں، گڑیاں، پزل، بلاکس، نرم کھلونے، بورڈ گیمز اور گفٹ آئٹم، سب کا نام اور کیٹیگری چاہیے۔ ایک ایک کر کے لکھنے میں وہ دن نکل جاتے ہیں جو بیچنے کے ہوتے ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Pick from 1,000+ toy products already loaded. Search, tick and add, then set your own stock and price.",
+   "ur": "پہلے سے موجود 1,000+ کھلونوں کے پروڈکٹس میں سے چنیں۔ تلاش کریں، ٹک کریں اور شامل کریں، پھر اپنا اسٹاک اور قیمت لگائیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "A long queue in the Eid rush",
+   "ur": "عید کے رش میں لمبی قطار"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Before Eid and in the birthday season, parents stand in a line while the salesman looks for a price and adds it on a calculator. Some leave without buying.",
+   "ur": "عید سے پہلے اور سالگرہ کے سیزن میں والدین قطار میں کھڑے رہتے ہیں جبکہ سیلز مین قیمت ڈھونڈتا ہے اور کیلکولیٹر پر جوڑتا ہے۔ کچھ لوگ خریدے بغیر چلے جاتے ہیں۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Scan a barcode or search the name. The price comes on its own and the bill is ready in seconds.",
+   "ur": "بارکوڈ اسکین کریں یا نام تلاش کریں۔ قیمت خود آ جاتی ہے اور بل سیکنڈوں میں تیار ہو جاتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Same toy, many colours",
+   "ur": "ایک ہی کھلونا، کئی رنگ"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "The red car sold out but the blue one is still on the shelf, and you only find out when a buyer asks. Stock of each colour is a guess.",
+   "ur": "لال گاڑی ختم ہو چکی ہے مگر نیلی ابھی شیلف پر ہے، اور آپ کو تب پتا چلتا ہے جب گاہک پوچھتا ہے۔ ہر رنگ کا اسٹاک بس اندازہ ہوتا ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "The variant generator makes every model and colour in one go, each with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر ہر ماڈل اور ہر رنگ ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "No barcode on many toys",
+   "ur": "کئی کھلونوں پر بارکوڈ نہیں"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Many toys and gift sets come from the wholesale market with no barcode. Staff type the name and pick the wrong item.",
+   "ur": "بہت سے کھلونے اور گفٹ سیٹ ہول سیل مارکیٹ سے بغیر بارکوڈ کے آتے ہیں۔ عملہ نام لکھتا ہے اور غلط آئٹم چن لیتا ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Print your own barcode labels and stick them on the box. [[e1]]Pro+[[/e1]]",
+   "ur": "اپنے بارکوڈ لیبل پرنٹ کریں اور ڈبے پر لگا دیں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Parents ask for the right age",
+   "ur": "والدین عمر کے مطابق کھلونا مانگتے ہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A buyer wants a gift for a 5 year old. Staff walk around the shop because the stock is not sorted in any useful way.",
+   "ur": "گاہک کو 5 سال کے بچے کے لیے تحفہ چاہیے۔ عملہ پوری دکان میں گھومتا ہے کیونکہ مال کسی کام کی ترتیب سے نہیں رکھا۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Make age groups your categories, like 0-2, 3-5, 6-8 and 9-12 years. Search one age group and see what is in stock.",
+   "ur": "عمر کے گروپ کو اپنی کیٹیگری بنائیں، جیسے 0-2, 3-5, 6-8 اور 9-12 سال۔ عمر کا ایک گروپ تلاش کریں اور دیکھیں کہ اسٹاک میں کیا ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding in the busy hour",
+   "ur": "رش کے وقت لوڈشیڈنگ"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light and the internet go right in the evening rush, and the counter stops while buyers wait.",
+   "ur": "شام کے رش میں عین وقت پر بجلی اور انٹرنیٹ چلے جاتے ہیں، اور گاہک انتظار کرتے ہیں جبکہ کاؤنٹر رکا ہوتا ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our toy shop POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا کھلونوں کی دکان کا POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for toy and gift shops",
+   "ur": "کھلونوں اور گفٹ کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Catalog, age groups and colours in one toy shop POS software",
+   "ur": "کھلونوں کی دکان کے ایک ہی POS سافٹ ویئر میں کیٹلاگ، عمر کے گروپ اور رنگ"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps treat every item like a grocery packet. A toy shop sells the same model in many colours, sorts stock by age, and sells gift sets that need one price. UpTrendPos keeps count of all of it.",
+   "ur": "زیادہ تر بلنگ ایپس ہر آئٹم کو کریانے کے پیکٹ کی طرح سمجھتی ہیں۔ کھلونوں کی دکان ایک ہی ماڈل کئی رنگوں میں بیچتی ہے، مال عمر کے حساب سے رکھتی ہے، اور ایسے گفٹ سیٹ بیچتی ہے جن کی ایک قیمت ہوتی ہے۔ UpTrendPos ان سب کا حساب رکھتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "1,000+ toy products already loaded",
+   "ur": "1,000+ کھلونوں کے پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Search a word like remote car, doll or puzzle, tick the products you sell and add them to your shop in one go. Then set your own stock and price. New stock not in the list? Add it in seconds. Your shop can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "ریموٹ کار، گڑیا یا پزل جیسا کوئی لفظ تلاش کریں، جو پروڈکٹس آپ بیچتے ہیں انہیں ٹک کریں اور ایک ساتھ اپنی دکان میں شامل کریں۔ پھر اپنا اسٹاک اور قیمت لگائیں۔ نیا مال فہرست میں نہیں؟ سیکنڈوں میں شامل کریں۔ آپ کی دکان UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کر سکتی ہے۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "1,000+ products loaded",
+   "ur": "1,000+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Search, tick and add in one go",
+   "ur": "تلاش کریں، ٹک کریں اور ایک ساتھ شامل کریں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Your own stock and price on every item",
+   "ur": "ہر آئٹم پر آپ کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Add your own products any time",
+   "ur": "اپنے پروڈکٹس کسی بھی وقت شامل کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Every model and colour on its own stock",
+   "ur": "ہر ماڈل اور رنگ کا اپنا اسٹاک"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Pick the models and colours of a toy, like Racing, Jeep and Truck in red, blue and yellow. The variant generator makes all 9 items in one go, each with its own code, stock and price. Sort every toy by age group as its category, and keep a gift set as one normal item with one price, so it scans and bills like anything else.",
+   "ur": "کھلونے کے ماڈل اور رنگ چنیں، جیسے ریسنگ، جیپ اور ٹرک، لال، نیلے اور پیلے رنگ میں۔ ویریئنٹ جنریٹر تمام 9 آئٹم ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا کوڈ، اسٹاک اور قیمت۔ ہر کھلونے کو اس کی عمر کے گروپ والی کیٹیگری میں رکھیں، اور گفٹ سیٹ کو ایک قیمت والا ایک عام آئٹم بنائیں، تاکہ وہ باقی ہر چیز کی طرح اسکین ہو اور بل میں آئے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Model x colour in one go",
+   "ur": "ماڈل کے ساتھ رنگ، ایک ہی بار میں"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Age groups as categories",
+   "ur": "عمر کے گروپ بطور کیٹیگری"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Gift sets as normal items",
+   "ur": "گفٹ سیٹ بطور عام آئٹم"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our toy shop POS software",
+   "ur": "ہمارے کھلونوں کی دکان کے POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete toy shop POS software for Pakistani toy and gift shops. Catalog, variants, billing, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان کی کھلونوں اور گفٹ کی دکانوں کے لیے مکمل POS سافٹ ویئر ہے۔ کیٹلاگ، ویریئنٹس، بلنگ، ادھار اور حسابات سب مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Start with a catalog",
+   "ur": "تیار کیٹلاگ سے شروع کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "1,000+ products loaded",
+   "ur": "1,000+ پروڈکٹس پہلے سے موجود"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Search, tick and add",
+   "ur": "تلاش کریں، ٹک کریں، شامل کریں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Set your own price",
+   "ur": "اپنی قیمت خود لگائیں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Count every colour",
+   "ur": "ہر رنگ کی گنتی رکھیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Model x colour",
+   "ur": "ماڈل اور رنگ"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Own stock per item",
+   "ur": "ہر آئٹم کا اپنا اسٹاک"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Low stock alerts",
+   "ur": "کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Sort by age group",
+   "ur": "عمر کے حساب سے ترتیب دیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Age groups as categories",
+   "ur": "عمر کے گروپ بطور کیٹیگری"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Search one age group",
+   "ur": "عمر کا ایک گروپ تلاش کریں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Brands too",
+   "ur": "برانڈز بھی"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Bill fast in the rush",
+   "ur": "رش میں تیز بل"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کا کیمرہ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Fixed price on every bill",
+   "ur": "ہر بل پر مقررہ قیمت"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Print or WhatsApp",
+   "ur": "پرنٹ یا واٹس ایپ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Keep udhaar clean",
+   "ur": "ادھار صاف رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Payments on record",
+   "ur": "ادائیگیاں ریکارڈ پر"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Statements on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Toy shop POS software features, in full detail",
+   "ur": "کھلونوں کی دکان کے POS سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a toy and gift shop gets in UpTrendPos. Choose Toys and Gift when you sign up, and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو کھلونوں اور گفٹ کی دکان کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت کھلونے اور گفٹ چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode with a USB scanner or phone camera",
+   "ur": "USB اسکینر یا فون کے کیمرے سے بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Search any toy by name",
+   "ur": "کوئی بھی کھلونا نام سے تلاش کریں"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill while the buyer picks one more toy",
+   "ur": "جب تک گاہک ایک اور کھلونا چنے، بل ہولڈ پر رکھیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Returns and exchanges keep the same invoice number",
+   "ur": "واپسی اور تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "A4 quotation for schools, offices and party orders",
+   "ur": "اسکولوں، دفاتر اور پارٹی آرڈرز کے لیے A4 کوٹیشن"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Products and stock",
+   "ur": "پروڈکٹس اور اسٹاک"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "1,000+ toy products ready to add",
+   "ur": "1,000+ کھلونوں کے پروڈکٹس، شامل کرنے کے لیے تیار"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Variant generator: model x colour or size x colour",
+   "ur": "ویریئنٹ جنریٹر: ماڈل x رنگ یا سائز x رنگ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Age groups as categories, plus brands",
+   "ur": "عمر کے گروپ بطور کیٹیگری، ساتھ میں برانڈز"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Gift sets as normal items with one price",
+   "ur": "گفٹ سیٹ بطور عام آئٹم، ایک قیمت کے ساتھ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Units: piece, pack, box and dozen on one bill",
+   "ur": "یونٹس: ایک ہی بل پر پیس، پیک، ڈبہ اور درجن"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Damage, sample, adjustment and stock audit",
+   "ur": "نقصان، سیمپل، ایڈجسٹمنٹ اور اسٹاک آڈٹ"
+  },
+  {
+   "id": "u122",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Udhaar and payments on the customer ledger",
+   "ur": "ادھار اور ادائیگیاں گاہک کے کھاتے پر"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Customer installments (qist) with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ گاہکوں کی قسطیں [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Loyalty points [[e1]]Coming soon[[/e1]]",
+   "ur": "لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "Season sale offers [[e1]]Coming soon[[/e1]]",
+   "ur": "سیزن سیل آفرز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u129",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Returns to the supplier, like a toy that came broken",
+   "ur": "سپلائر کو واپسی، جیسے وہ کھلونا جو ٹوٹا ہوا آیا"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Expenses like rent and loading in your accounts",
+   "ur": "کرایہ اور لوڈنگ جیسے اخراجات آپ کے حسابات میں"
+  },
+  {
+   "id": "u136",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Barcode labels for toys with no barcode [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والے کھلونوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Stock transfer between branches [[e1]]Coming soon[[/e1]]",
+   "ur": "برانچوں کے درمیان اسٹاک ٹرانسفر [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our toy shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے کھلونوں کی دکان کے POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u146",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u147",
+   "tag": "h2",
+   "en": "Toy shop POS hardware you need",
+   "ur": "کھلونوں کی دکان کے POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "You do not need costly machines. Our toy shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا کھلونوں کی دکان کا POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For the counter, A4 invoices and quotes for schools and party orders.",
+   "ur": "کاؤنٹر، A4 انوائس اور اسکولوں اور پارٹی آرڈرز کی کوٹیشن کے لیے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to check sales and stock from home.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے جو گھر سے سیل اور اسٹاک دیکھنا چاہے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "Reads the barcode on the box for a fast bill in the rush. A phone camera works too.",
+   "ur": "رش میں تیز بل کے لیے ڈبے پر لگا بارکوڈ پڑھتا ہے۔ فون کا کیمرہ بھی کام کرتا ہے۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "A thermal printer by USB for fast bills. No ink needed.",
+   "ur": "تیز بلوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u159",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u160",
+   "tag": "p",
+   "en": "Prints barcode labels for toys and gift sets that come with no barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "ان کھلونوں اور گفٹ سیٹ کے لیے بارکوڈ لیبل پرنٹ کرتا ہے جن پر بارکوڈ نہیں ہوتا۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u162",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u163",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "Our toy shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا کھلونوں کی دکان کا POS سافٹ ویئر فون پر، فون اور چھوٹے پرنٹر پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u165",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u166",
+   "tag": "p",
+   "en": "For a small toy and gift shop",
+   "ur": "کھلونوں اور گفٹ کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u169",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u170",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u171",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Paper bill for every sale",
+   "ur": "ہر سیل پر کاغذی بل"
+  },
+  {
+   "id": "u176",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "p",
+   "en": "For a busy toy store with staff",
+   "ur": "عملے والے مصروف ٹوائے اسٹور کے لیے"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "Barcode scanner, 80mm printer and A4 printer",
+   "ur": "بارکوڈ اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u181",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u182",
+   "tag": "h2",
+   "en": "How toy shop POS software works, from catalog to profit",
+   "ur": "کھلونوں کی دکان کا POS سافٹ ویئر کیسے کام کرتا ہے، کیٹلاگ سے منافع تک"
+  },
+  {
+   "id": "u183",
+   "tag": "p",
+   "en": "This is the full journey of a toy in UpTrendPos toy shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "UpTrendPos کے کھلونوں کی دکان کے POS سافٹ ویئر میں ایک کھلونے کا پورا سفر یہ ہے۔ ہر قدم اگلے قدم سے جڑا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بقایا اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Pick your products[[/s1]][[s2]]Search the 1,000+ product catalog, tick what you sell and set the age group.[[/s2]]",
+   "ur": "[[s1]]اپنے پروڈکٹس چنیں[[/s1]][[s2]]1,000+ پروڈکٹس کے کیٹلاگ میں تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور عمر کا گروپ سیٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier. Stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]اپنے سپلائر سے خریداری درج کریں۔ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Bill the sale[[/s1]][[s2]]Scan or search, pick the colour. Cash, bank or udhaar.[[/s2]]",
+   "ur": "[[s1]]سیل کا بل بنائیں[[/s1]][[s2]]اسکین یا تلاش کریں اور رنگ چنیں۔ نقد، بینک یا ادھار۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "[[s1]]Exchange[[/s1]][[s2]]Wrong colour for the birthday? Exchange it. The invoice number stays the same.[[/s2]]",
+   "ur": "[[s1]]تبدیلی[[/s1]][[s2]]سالگرہ کے لیے غلط رنگ آ گیا؟ بدل دیں۔ انوائس نمبر وہی رہتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "[[s1]]Close the day[[/s1]][[s2]]Close the cash session and check the day report: sales, cash, udhaar and profit.[[/s2]]",
+   "ur": "[[s1]]دن بند کریں[[/s1]][[s2]]کیش سیشن بند کریں اور دن کی رپورٹ دیکھیں: فروخت، کیش، ادھار اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u189",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u190",
+   "tag": "h2",
+   "en": "Keep your toy shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی کھلونوں کی دکان کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u191",
+   "tag": "p",
+   "en": "A father buying an Eid gift at 10 pm does not wait for the internet. Our toy shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "رات 10 بجے عید کا تحفہ خریدنے والا باپ انٹرنیٹ کا انتظار نہیں کرتا۔ ہمارا کھلونوں کی دکان کا POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u194",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and stock from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور اسٹاک دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) need internet, so every device shows the same balance.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسط) کے لیے انٹرنیٹ چاہیے، تاکہ ہر ڈیوائس پر ایک ہی بقایا نظر آئے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u197",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your toy shop",
+   "ur": "آپ کی کھلونوں کی دکان کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u198",
+   "tag": "p",
+   "en": "A slow counter in the Eid rush or a colour that runs out without notice costs a toy shop real money. This is what shop owners get from toy shop POS software made for the way they sell.",
+   "ur": "عید کے رش میں سست کاؤنٹر یا اچانک ختم ہو جانے والے رنگ سے کھلونوں کی دکان کا اصل پیسہ ضائع ہوتا ہے۔ اپنے بیچنے کے طریقے کے مطابق بنے کھلونوں کی دکان کے POS سافٹ ویئر سے دکان کے مالکان کو یہ ملتا ہے۔"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]A running start[[/s1]][[s2]]Your shop is on the software in hours, not weeks, with 1,000+ products ready.[[/s2]]",
+   "ur": "[[s1]]تیز آغاز[[/s1]][[s2]]1,000+ تیار پروڈکٹس کے ساتھ آپ کی دکان ہفتوں میں نہیں، گھنٹوں میں سافٹ ویئر پر آ جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]A faster counter[[/s1]][[s2]]Barcode billing clears the Eid and birthday rush in less time.[[/s2]]",
+   "ur": "[[s1]]تیز کاؤنٹر[[/s1]][[s2]]بارکوڈ بلنگ عید اور سالگرہ کا رش کم وقت میں نمٹا دیتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Stock you can trust[[/s1]][[s2]]Every model and colour counts on its own, so you reorder the right one.[[/s2]]",
+   "ur": "[[s1]]بھروسے والا اسٹاک[[/s1]][[s2]]ہر ماڈل اور رنگ کی الگ گنتی ہوتی ہے، اس لیے آپ صحیح والا ہی دوبارہ منگواتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Easy to find[[/s1]][[s2]]Age groups in the toy shop POS software help staff show the right toy for the right age.[[/s2]]",
+   "ur": "[[s1]]ڈھونڈنا آسان[[/s1]][[s2]]کھلونوں کی دکان کے POS سافٹ ویئر میں عمر کے گروپ عملے کی مدد کرتے ہیں کہ صحیح عمر کے لیے صحیح کھلونا دکھائے۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "li",
+   "en": "[[s1]]One price for every buyer[[/s1]][[s2]]The barcode brings the same price, whoever is on the counter.[[/s2]]",
+   "ur": "[[s1]]ہر گاہک کے لیے ایک قیمت[[/s1]][[s2]]کاؤنٹر پر کوئی بھی ہو، بارکوڈ وہی قیمت لاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u204",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts, damage and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، سیل، ڈسکاؤنٹ، نقصان اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ اصل کمائی کتنی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u205",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u206",
+   "tag": "h2",
+   "en": "Reports a toy shop owner checks every day",
+   "ur": "وہ رپورٹس جو کھلونوں کی دکان کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u207",
+   "tag": "p",
+   "en": "Our toy shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا کھلونوں کی دکان کا POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Items sold, sales, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والے آئٹم، سیل، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Stock by colour and age group[[/s1]][[s2]]What is left of each model and colour, what is low and what to reorder before Eid.[[/s2]]",
+   "ur": "[[s1]]رنگ اور عمر کے حساب سے اسٹاک[[/s1]][[s2]]ہر ماڈل اور رنگ میں کیا باقی ہے، کیا کم ہے اور عید سے پہلے کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "[[s1]]Damage and samples[[/s1]][[s2]]Broken boxes recorded as damage and display pieces as samples, so the count stays right.[[/s2]]",
+   "ur": "[[s1]]نقصان اور سیمپل[[/s1]][[s2]]ٹوٹے ڈبے نقصان میں اور ڈسپلے والے پیس سیمپل میں درج ہوتے ہیں، تاکہ گنتی درست رہے۔[[/s2]]"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "[[s1]]Udhaar to collect[[/s1]][[s2]]What each customer, school or office still owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والا ادھار[[/s1]][[s2]]ہر گاہک، اسکول یا دفتر سے ابھی کتنا لینا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u212",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Expenses",
+   "ur": "اخراجات"
+  },
+  {
+   "id": "u222",
+   "tag": "li",
+   "en": "Trial balance",
+   "ur": "ٹرائل بیلنس"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u224",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u225",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u226",
+   "tag": "p",
+   "en": "Your stock and khata need to stay safe. Big toy stores may also need FBR invoices. Our toy shop POS software handles both.",
+   "ur": "آپ کا اسٹاک اور کھاتہ محفوظ رہنا چاہیے۔ بڑے ٹوائے اسٹورز کو FBR انوائس کی ضرورت بھی پڑ سکتی ہے۔ ہمارا کھلونوں کی دکان کا POS سافٹ ویئر دونوں کام سنبھالتا ہے۔"
+  },
+  {
+   "id": "u227",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Damage, adjustments and stock audits recorded",
+   "ur": "نقصان، ایڈجسٹمنٹ اور اسٹاک آڈٹ ریکارڈ پر"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u233",
+   "tag": "h3",
+   "en": "FBR-ready bills for big shops",
+   "ur": "بڑی دکانوں کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u237",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u238",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u240",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u241",
+   "tag": "h2",
+   "en": "Toy shop POS software for every kind of toy and gift business",
+   "ur": "کھلونوں اور گفٹ کے ہر طرح کے کاروبار کے لیے کھلونوں کی دکان کا POS سافٹ ویئر"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "From a small toy shop in a bazaar to a large toy store in a shopping mall, UpTrendPos toy shop POS software fits the way you sell.",
+   "ur": "بازار کی چھوٹی کھلونوں کی دکان سے لے کر شاپنگ مال کے بڑے ٹوائے اسٹور تک، UpTrendPos کا کھلونوں کی دکان کا POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Toy shop",
+   "ur": "کھلونوں کی دکان"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Remote cars, dolls, puzzles and blocks with barcode billing and stock by colour.",
+   "ur": "ریموٹ کاریں، گڑیاں، پزل اور بلاکس، بارکوڈ بلنگ اور رنگ کے حساب سے اسٹاک کے ساتھ۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Gift shop",
+   "ur": "گفٹ شاپ"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Gift sets, soft toys and gift boxes, each sold as one item with one price.",
+   "ur": "گفٹ سیٹ، نرم کھلونے اور گفٹ باکس، ہر ایک، ایک قیمت والے ایک آئٹم کے طور پر بکتا ہے۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Toy store in a mall",
+   "ur": "شاپنگ مال میں ٹوائے اسٹور"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Many counters and staff in the rush, each with its own login and cash session.",
+   "ur": "رش میں کئی کاؤنٹر اور عملہ، ہر ایک کا اپنا لاگ اِن اور کیش سیشن۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Party and birthday supplier",
+   "ur": "پارٹی اور سالگرہ کا سامان"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Party orders on A4 quotes, then a sale in one tap, with udhaar on the ledger.",
+   "ur": "پارٹی کے آرڈر A4 کوٹیشن پر، پھر ایک ٹیپ میں سیل، اور ادھار کھاتے پر۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Toy wholesaler",
+   "ur": "کھلونوں کا ہول سیلر"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Sell by the dozen or the carton to shops, buy and sell in different units.",
+   "ur": "دکانوں کو درجن یا کارٹن کے حساب سے بیچیں، خریداری اور سیل الگ الگ یونٹ میں کریں۔"
+  },
+  {
+   "id": "u253",
+   "tag": "h3",
+   "en": "Two branch toy store",
+   "ur": "دو برانچوں والا ٹوائے اسٹور"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of both.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک دونوں کو ایک ہی جگہ دیکھتا ہے۔"
+  },
+  {
+   "id": "u255",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u256",
+   "tag": "h2",
+   "en": "Which plan fits your toy shop?",
+   "ur": "آپ کی کھلونوں کی دکان کے لیے کون سا پلان ٹھیک ہے؟"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Every plan includes the 1,000+ product catalog, age groups, model and colour variants, barcode billing and offline billing.",
+   "ur": "ہر پلان میں 1,000+ پروڈکٹس کا کیٹلاگ، عمر کے گروپ، ماڈل اور رنگ کے ویریئنٹس، بارکوڈ بلنگ اور آف لائن بلنگ شامل ہے۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "One toy shop",
+   "ur": "کھلونوں کی ایک دکان"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Catalog, variants, billing, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کیٹلاگ، ویریئنٹس، بلنگ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A busy toy store",
+   "ur": "ایک مصروف ٹوائے اسٹور"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds barcode labels, FBR invoices, qist, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں بارکوڈ لیبل، FBR انوائس، قسطیں، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u265",
+   "tag": "h3",
+   "en": "A toy store chain",
+   "ur": "ٹوائے اسٹورز کی چین"
+  },
+  {
+   "id": "u266",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u268",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u269",
+   "tag": "h2",
+   "en": "Toy shop POS software questions",
+   "ur": "کھلونوں کی دکان کے POS سافٹ ویئر کے سوال و جواب"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Which is the best toy shop POS software in Pakistan?",
+   "ur": "پاکستان میں کھلونوں کی دکان کا بہترین POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "The best toy shop POS software is the one built for the way a toy shop sells. Check five things: a ready product list, stock for each model and colour, fast barcode billing for the Eid rush, udhaar on a ledger, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "کھلونوں کی دکان کا بہترین POS سافٹ ویئر وہ ہے جو کھلونوں کی دکان کے بیچنے کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: پروڈکٹس کی تیار فہرست، ہر ماڈل اور رنگ کا اسٹاک، عید کے رش کے لیے تیز بارکوڈ بلنگ، کھاتے پر ادھار، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Do I need to type all my toys myself?",
+   "ur": "کیا مجھے اپنے سارے کھلونے خود لکھنے پڑیں گے؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "No. UpTrendPos has 1,000+ toy products already loaded. Search, tick the ones you sell and add them to your shop. If a product is missing, add it yourself in seconds. You can also add any product from the full UpTrendPos catalog of 38,000+ products, by name or category.",
+   "ur": "نہیں۔ UpTrendPos میں 1,000+ کھلونوں کے پروڈکٹس پہلے سے موجود ہیں۔ تلاش کریں، جو آپ بیچتے ہیں انہیں ٹک کریں اور اپنی دکان میں شامل کریں۔ کوئی پروڈکٹ نہ ملے تو سیکنڈوں میں خود شامل کریں۔ آپ UpTrendPos کے 38,000+ پروڈکٹس والے پورے کیٹلاگ سے بھی کوئی بھی پروڈکٹ نام یا کیٹیگری سے شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Does the catalog come with prices and stock?",
+   "ur": "کیا کیٹلاگ کے ساتھ قیمتیں اور اسٹاک بھی آتے ہیں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "No. The catalog gives you the product names and details. You set your own stock and price, so your rates are always your own.",
+   "ur": "نہیں۔ کیٹلاگ آپ کو پروڈکٹس کے نام اور تفصیل دیتا ہے۔ اسٹاک اور قیمت آپ خود لگاتے ہیں، اس لیے ریٹ ہمیشہ آپ کے اپنے ہوتے ہیں۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Can I sort toys by age group?",
+   "ur": "کیا میں کھلونے عمر کے حساب سے ترتیب دے سکتا ہوں؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Yes. Make age groups your categories, like 0-2, 3-5, 6-8 and 9-12 years, and put each toy in one. When a parent asks for a gift for a certain age, search that category and see what is in stock.",
+   "ur": "جی ہاں۔ عمر کے گروپ کو اپنی کیٹیگری بنائیں، جیسے 0-2, 3-5, 6-8 اور 9-12 سال، اور ہر کھلونا کسی ایک میں رکھیں۔ جب والدین کسی خاص عمر کے لیے تحفہ مانگیں تو وہ کیٹیگری تلاش کریں اور دیکھیں کہ اسٹاک میں کیا ہے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can I keep stock for each model and colour?",
+   "ur": "کیا میں ہر ماڈل اور رنگ کا الگ اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. The variant generator takes your models and colours and makes every item in one go. Each item has its own stock and price, so the red car and the blue car never mix.",
+   "ur": "جی ہاں۔ ویریئنٹ جنریٹر آپ کے ماڈل اور رنگ لے کر ہر آئٹم ایک ساتھ بنا دیتا ہے۔ ہر آئٹم کا اپنا اسٹاک اور قیمت ہوتی ہے، اس لیے لال گاڑی اور نیلی گاڑی کا حساب کبھی آپس میں نہیں ملتا۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "How do I sell a gift set?",
+   "ur": "میں گفٹ سیٹ کیسے بیچوں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Add the gift set as one normal item with its own name, barcode and price. It scans and bills like any other toy, and its stock goes down by one with each sale.",
+   "ur": "گفٹ سیٹ کو ایک عام آئٹم کے طور پر شامل کریں، اس کے اپنے نام، بارکوڈ اور قیمت کے ساتھ۔ یہ کسی بھی دوسرے کھلونے کی طرح اسکین ہوتا اور بل میں آتا ہے، اور ہر سیل پر اس کا اسٹاک ایک کم ہو جاتا ہے۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Can I print barcode labels for toys with no barcode?",
+   "ur": "کیا میں بغیر بارکوڈ والے کھلونوں کے لیے بارکوڈ لیبل پرنٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Yes, on Pro and Enterprise plans. Print a label for each item and stick it on the box, then scan it at the counter. On every plan you can scan a barcode that is already on the box, with a USB scanner or your phone camera.",
+   "ur": "جی ہاں، Pro اور Enterprise پلانز میں۔ ہر آئٹم کا لیبل پرنٹ کریں اور ڈبے پر لگائیں، پھر کاؤنٹر پر اسے اسکین کریں۔ ڈبے پر پہلے سے لگا بارکوڈ آپ ہر پلان میں USB اسکینر یا فون کے کیمرے سے اسکین کر سکتے ہیں۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "Will it keep up with the Eid and birthday rush?",
+   "ur": "کیا یہ عید اور سالگرہ کے رش میں ساتھ دے گا؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Yes. Scan or search, and the price comes on its own. Hold a bill while one buyer picks one more toy and bill the next buyer.",
+   "ur": "جی ہاں۔ اسکین یا تلاش کریں، قیمت خود آ جاتی ہے۔ جب تک ایک گاہک ایک اور کھلونا چنے، اس کا بل ہولڈ پر رکھیں اور اگلے گاہک کا بل بنائیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar needs internet so every device shows the same balance.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسا بیلنس نظر آئے۔"
+  },
+  {
+   "id": "u288",
+   "tag": "summary",
+   "en": "How much does toy shop POS software cost?",
+   "ur": "کھلونوں کی دکان کے POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one toy shop, Pro suits a busy store, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic کھلونوں کی ایک دکان کے لیے، Pro مصروف اسٹور کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u290",
+   "tag": "summary",
+   "en": "Can a buyer exchange a toy for another colour?",
+   "ur": "کیا گاہک کھلونا دوسرے رنگ سے تبدیل کر سکتا ہے؟"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Yes. Make the exchange on the same bill. The invoice number stays the same, the returned toy goes back into stock, and the new one goes out.",
+   "ur": "جی ہاں۔ تبدیلی اسی بل پر کریں۔ انوائس نمبر وہی رہتا ہے، واپس آیا کھلونا دوبارہ اسٹاک میں چلا جاتا ہے، اور نیا کھلونا اسٹاک سے نکل جاتا ہے۔"
+  },
+  {
+   "id": "u292",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u293",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u294",
+   "tag": "div",
+   "en": "[[a1]]Baby & Diaper[[/a1]] [[a2]]Stationery & Books[[/a2]] [[a3]]Sports Goods[[/a3]] [[a4]]Crockery & Household[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]بے بی شاپ اور ڈائپر اسٹور[[/a1]] [[a2]]اسٹیشنری اور بک شاپ[[/a2]] [[a3]]اسپورٹس کا سامان[[/a3]] [[a4]]کراکری اور گھریلو سامان[[/a4]] [[a5]]30+ کاروبار کی تمام اقسام[[/a5]]"
+  },
+  {
+   "id": "u295",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u297",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u298",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u299",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your toy shop for 7 days",
+   "ur": "اپنی کھلونوں کی دکان میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u300",
+   "tag": "p",
+   "en": "Pick your products from the 1,000+ catalog today and make your first bill, or message us and we will set it up with you. Simple toy shop POS software, made for Pakistani toy and gift shops.",
+   "ur": "آج ہی 1,000+ پروڈکٹس کے کیٹلاگ سے اپنے پروڈکٹس چنیں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان POS سافٹ ویئر، پاکستان کی کھلونوں اور گفٹ کی دکانوں کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u301",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u302",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Toy Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "کھلونوں کی دکان کا POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Toy shop POS software for Pakistani toy and gift shops: 1,000+ products loaded, age groups, model and colour stock, fast barcode billing in the Eid rush.",
+   "ur": "پاکستان کی کھلونوں اور گفٹ کی دکانوں کے لیے POS سافٹ ویئر: 1,000+ پروڈکٹس تیار، عمر کے گروپ، ماڈل اور رنگ کا اسٹاک، عید کے رش میں تیز بارکوڈ بلنگ۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "toy shop POS software, toy shop software, gift shop billing software, toy shop POS Pakistan",
+   "ur": "کھلونوں کی دکان کا POS سافٹ ویئر, کھلونوں کی دکان کا سافٹ ویئر, گفٹ شاپ بلنگ سافٹ ویئر, ٹوائے شاپ POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 1,000+ products loaded, Barcode billing, Model x colour, Age groups, Customer ledger, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: 1,000+ پروڈکٹس پہلے سے موجود، بارکوڈ بلنگ، ماڈل اور رنگ، عمر کے گروپ، گاہک کا کھاتہ، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Toy shop highlights",
+   "ur": "کھلونوں کی دکان کے سافٹ ویئر کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Toy shop POS software catalog with 1,000+ products: search a toy, tick the items and add them to your shop",
+   "ur": "کھلونوں کی دکان کے POS سافٹ ویئر کا 1,000+ پروڈکٹس والا کیٹلاگ: کھلونا تلاش کریں، آئٹم ٹک کریں اور اپنی دکان میں شامل کریں"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Toy shop software variant generator: 3 remote car models x 3 colours make 9 items, each with its own stock and price",
+   "ur": "کھلونوں کی دکان کے سافٹ ویئر کا ویریئنٹ جنریٹر: ریموٹ کار کے 3 ماڈل اور 3 رنگ مل کر 9 آئٹم بناتے ہیں، ہر ایک کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Toy shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "کھلونوں کی دکان کا POS ہارڈویئر: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How toy shop software works: pick products from the catalog, receive stock, bill the sale, exchange on the same bill and close the day",
+   "ur": "کھلونوں کی دکان کا سافٹ ویئر کیسے کام کرتا ہے: کیٹلاگ سے پروڈکٹس چنیں، اسٹاک وصول کریں، سیل کا بل بنائیں، اسی بل پر تبدیلی کریں اور دن بند کریں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
