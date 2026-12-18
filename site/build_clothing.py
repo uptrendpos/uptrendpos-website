@@ -99,7 +99,7 @@ c = dict(
     offline=('Keep your clothing shop billing in the Eid rush and load-shedding',
              'The busiest night of the year is often the night the light goes. Our clothing store POS software is built offline-first: bills save on your PC or phone and sync to your account when the internet is back.',
              [('Your counter', 'Bills and stock save on the device, even offline'), ('Your account', 'Sales sync when the internet is back'), ('Owner\'s phone', 'Check sales from home')],
-             'Cash bills work offline. Udhaar needs internet, so every device shows the same balance.'),
+             'Cash bills work offline. Udhaar works offline too, and every device shows the same balance once the internet is back.'),
     benefits=('Top benefits of UpTrendPos for your clothing shop',
               'Garment stock is many small pieces of many sizes. This is what shop owners get from clothing store POS software made for the way they sell.',
               [('No lost sales on sizes', 'You see in seconds if a size or colour is in stock, here or in another branch.'),

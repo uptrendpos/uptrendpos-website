@@ -1003,7 +1003,7 @@ ARTS.update({
     ('Lock the app when idle', 'Set [[Auto-lock when idle]] to 5 or 15 minutes. Unlock with your password (works offline) or the counter PIN; the open screen and the cart stay as they were.', 'Auto-lock and how logins are protected.'),
     ('Free up space', '[[Storage & Permissions]] clears cached product photos and temporary files, and checks or rebuilds the local figures that make offline dashboards fast.', 'Storage on this device and local figures.'),
    ],
-   tips=['Cash bills work offline. Settings changes and udhaar balances need the internet so every device shows the same figure.', 'After 5 wrong passwords a device pauses logins for 15 minutes.', 'Use [[Full re-sync]] only when support asks; it downloads all shop data again.'],
+   tips=['Cash bills work offline. Udhaar works offline too and syncs when the internet is back. Settings changes need the internet so every device has the same settings.', 'After 5 wrong passwords a device pauses logins for 15 minutes.', 'Use [[Full re-sync]] only when support asks; it downloads all shop data again.'],
    can=['Works offline, syncs on its own', 'Sync now any time', 'Backup file and restore', 'Daily backup on the PC', 'Log out other devices', '2-step login and auto-lock']),
   ur=dict(
    h1='دکان کا ڈیٹا کیسے سنک کریں، بیک اپ لیں اور محفوظ رکھیں',
@@ -1020,7 +1020,7 @@ ARTS.update({
     ('فارغ ہونے پر ایپ لاک کریں', '[[Auto-lock when idle]] کو 5 یا 15 منٹ پر رکھیں۔ پاس ورڈ (آف لائن بھی) یا کاؤنٹر PIN سے کھولیں؛ کھلی اسکرین اور کارٹ ویسے ہی رہتے ہیں۔', 'آٹو لاک اور لاگ اِن کیسے محفوظ ہیں۔'),
     ('جگہ خالی کریں', '[[Storage & Permissions]] پروڈکٹ کی محفوظ تصویریں اور عارضی فائلیں صاف کرتا ہے، اور وہ مقامی اعداد چیک یا دوبارہ بناتا ہے جن سے آف لائن ڈیش بورڈ تیز کھلتے ہیں۔', 'اس ڈیوائس کی جگہ اور مقامی اعداد۔'),
    ],
-   tips=['کیش بل آف لائن چلتے ہیں۔ سیٹنگز کی تبدیلی اور ادھار بیلنس کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس ایک ہی رقم دکھائے۔', '5 غلط پاس ورڈ پر ڈیوائس 15 منٹ کے لیے لاگ اِن روک دیتی ہے۔', '[[Full re-sync]] صرف تب کریں جب سپورٹ کہے؛ یہ دکان کا سارا ڈیٹا دوبارہ ڈاؤن لوڈ کرتا ہے۔'],
+   tips=['کیش بل آف لائن چلتے ہیں۔ ادھار بھی انٹرنیٹ کے بغیر چلتا ہے اور انٹرنیٹ آنے پر سنک ہو جاتا ہے۔ سیٹنگز کی تبدیلی کے لیے انٹرنیٹ چاہیے تاکہ ہر ڈیوائس پر ایک جیسی سیٹنگ رہے۔', '5 غلط پاس ورڈ پر ڈیوائس 15 منٹ کے لیے لاگ اِن روک دیتی ہے۔', '[[Full re-sync]] صرف تب کریں جب سپورٹ کہے؛ یہ دکان کا سارا ڈیٹا دوبارہ ڈاؤن لوڈ کرتا ہے۔'],
    can=['آف لائن چلتا ہے، خود سنک ہوتا ہے', 'کسی بھی وقت ابھی سنک', 'بیک اپ فائل اور ریسٹور', 'PC پر روز کا بیک اپ', 'باقی ڈیوائسز لاگ آؤٹ', '2 مرحلہ لاگ اِن اور آٹو لاک'])),
 
  'how-to-update-the-app-and-get-help': dict(

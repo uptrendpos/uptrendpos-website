@@ -203,7 +203,7 @@ offline = section(' utp-alt', '', 'utp-off-title',
         <span class="utp-arrow" aria-hidden="true"></span>
         <div class="utp-node"><strong>Owner's phone</strong><span>Check sales and expiry from home</span></div>
       </div>
-      <p class="utp-sync-note">Cash bills work offline. Udhaar sales need internet, so the khata stays the same on every device.</p>
+      <p class="utp-sync-note">Cash bills work offline. Udhaar sales work offline too, and the khata syncs to every device when the internet is back.</p>
 ''')
 
 bens = [('Faster counter', 'Salt search and strength chips cut the time to find the right medicine.'),
@@ -283,7 +283,7 @@ faqs = [
     ('How does this medical store software track expiry?', 'Enter the batch and expiry date when stock comes in. The dashboard shows expiring and expired items, and the batch-wise report lists every batch with its date. The oldest batch sells first, and you can return expired stock to the distributor.'),
     ('Can I sell by box, strip and single tablet?', 'Yes. Set the packing when you buy, for example 1 box = 10 strips and 1 strip = 10 tablets. At the counter, sell a box, a strip or loose tablets. The bill and your stock both use the right unit, so the stock count stays correct.'),
     ('How are prescription and controlled medicines handled?', 'Prescription medicines show a red Rx badge on search and on the bill. Controlled medicines need the cashier to tick "prescription checked" before the bill can be saved. This keeps the counter fast while making sure the check is never skipped.'),
-    ('Does it work during load-shedding?', 'Yes. Our pharmacy POS software keeps cash billing running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later, with no double entries. Udhaar sales need internet so every device shows the same khata.'),
+    ('Does it work during load-shedding?', 'Yes. Our pharmacy POS software keeps cash billing running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later, with no double entries. Udhaar sales work offline too and the khata syncs to every device when the internet is back.'),
     ('Does UpTrendPos support FBR invoices for pharmacies?', 'Yes, on the Pro and Enterprise plans. If your pharmacy is a Tier-1 retailer, add your FBR details once. Each bill then prints an FBR invoice number, QR code and the Re 1 POS fee. Pharmacies not on FBR POS can keep it off.'),
     ('How much does pharmacy POS software cost?', 'It depends on your plan. Basic suits one medical store, Pro suits a busy pharmacy and Enterprise suits a shop with two branches. Every plan includes the medicine catalog. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
     ('Can I run more than one counter or branch?', 'Yes. UpTrendPos pharmacy POS software lets you add counters with separate staff logins, and each branch keeps its own stock, batches and prices. The owner sees every branch from one account. Branch and user limits depend on your plan, and we can quote for more.'),

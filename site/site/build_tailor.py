@@ -96,7 +96,7 @@ c = dict(
     offline=('Keep your tailor shop working during load-shedding',
              'Light and internet can go at any time, most of all in the Eid rush. Our tailor shop POS software is built offline-first: your work saves on your PC or phone and syncs to your account when the internet is back.',
              [('Your counter', 'Work saves on the device, even offline'), ('Your account', 'Syncs when the internet is back'), ('Owner\'s phone', 'Check orders and dues from home')],
-             'Cash bills work offline. Udhaar needs internet, so the khata stays the same on every device.'),
+             'Cash bills work offline. Udhaar works offline too, and the khata syncs to every device when the internet is back.'),
     benefits=('Top benefits of UpTrendPos for your tailor shop',
               'Small changes at the counter save time and arguments every day. This is what tailors get from tailor shop POS software made for the way they work.',
               [('No more lost sizes', 'Every size is saved on the customer, safe in your account, not in a register.'),

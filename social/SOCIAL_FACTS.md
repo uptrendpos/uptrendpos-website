@@ -69,7 +69,7 @@ The catalogs hold no prices or stock. The owner sets stock and price.
 - Real brand names in mockups, for example Panadol or Pampers. Use generic names such as "Paracetamol 500 mg" or "Baby Diapers Size 4".
 - Health claims.
 - Fake buttons or "Swipe" UI, except an in-app phone button that is part of the mockup.
-- Offline wording: say "cash bills work offline". Udhaar and qist need internet.
+- Offline wording (18 Dec 2026): cash bills, udhaar and qist all work offline and sync when the internet is back; FBR invoices work offline and are reported to FBR when the internet is back.
 
 ## Design (the approved 30 Oct 2026 light post style; the same palette may be reused for ads)
 - 4:5. The master is 2160x2700 (4K). The upload copy is 1640x2048, with a 1 px edge pad and no stretch. This is the Meta rule, and LinkedIn takes the same file.

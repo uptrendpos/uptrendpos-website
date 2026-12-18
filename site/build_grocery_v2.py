@@ -237,7 +237,7 @@ faqs = [
     ('I have no printer. How does my customer get a bill?',
      'Send the bill on WhatsApp. After the sale, tap Send and the bill goes to the customer as a picture or a PDF. You can also send khata statements to udhaar customers and share your day report from the same phone, with no printer at all.'),
     ('Does it work during load-shedding or without internet?',
-     'Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later, with no double entries. Udhaar sales need internet so that every device shows the same khata.'),
+     'Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later, with no double entries. Udhaar sales work offline too and the khata syncs to every device when the internet is back.'),
     ('Can I sell atta by bag and sugar by kg?',
      'Yes. Set the units for each item once, such as carton, pack, piece or kg. At the counter, pick the unit and type the quantity, like 2.5 kg. The bill and your stock both use the right unit, so the stock count stays correct.'),
     ('How does this kiryana store software keep udhaar?',

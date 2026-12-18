@@ -19,7 +19,7 @@ Write ONLY what is on this list or in the queue entry's `specials`. If a feature
 - Customers: list with phone, udhaar khata, payments on the ledger, statements as PDF / print / WhatsApp.
 - Staff: own login and access per staff member; cash sessions (open/close drawer per shift); cashier records.
 - Accounts: double-entry accounts and reports, expenses, profit and loss, trial balance, day book, monthly closing, stock valuation, AR aging.
-- Offline-first: Windows and Android keep billing without internet and sync later. Say: "Cash bills work offline. Udhaar (and qist) need internet, so every device shows the same balance."
+- Offline-first (Abdul, 18 Dec 2026): Windows and Android keep billing without internet and sync later. Cash bills, udhaar (khata) and qist ALL work offline and sync to every device when the internet is back. FBR invoices work offline too and are reported to FBR when the internet is back. Never write that udhaar, qist or FBR "need internet". Say: "Cash bills, udhaar and qist work offline and sync when the internet is back." Only the first login, settings changes, adding users or branches, password resets and plan changes need internet.
 - Backup and restore; each shop's data kept separate.
 - Windows, Android and web (live.uptrendpos.com). 7-day free trial.
 - Free trial (Abdul, 27 Nov 2026): 7 days, no fee. In the trial the shop can pick any of the 3 plans (Basic, Pro or Enterprise) and it runs free for 7 days. After 7 days the shop buys a plan to keep using UpTrendPos (the plan it tried or any other, monthly or yearly). The trial itself has no fee.
