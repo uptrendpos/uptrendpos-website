@@ -1,0 +1,1860 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Coal Yard[[/s1]]",
+   "ur": "[[s1]]کوئلہ ڈپو (کول یارڈ)[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Coal yards, coal depots and coal traders",
+   "ur": "کول یارڈ، کوئلہ ڈپو اور کوئلے کے تاجر"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Coal yard software for ton and maund bills, [[s1]]lab values and kiln udhaar.[[/s1]]",
+   "ur": "کول یارڈ سافٹ ویئر، ٹن اور من کے بل، [[s1]]لیب ویلیوز اور بھٹوں کے ادھار کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is coal yard software for coal depots, coal traders and brick kiln suppliers in Pakistan. Sell the same coal by the ton, maund, kg or bag, while the stock stays in ton. Keep the lab values on each coal item (GCV, ash, moisture and sulphur), the lot and shipment details of imported coal, and udhaar for kilns and factories on a clean ledger. The Daily Weight Book shows how much you bought, sold and lost today, and billing keeps running when the light or the internet goes.",
+   "ur": "UpTrendPos پاکستان کے کوئلہ ڈپو، کوئلے کے تاجروں اور اینٹوں کے بھٹوں کے سپلائرز کے لیے کول یارڈ سافٹ ویئر ہے۔ ایک ہی کوئلہ ٹن، من، کلو یا بوری کے حساب سے بیچیں، اور اسٹاک ٹن میں ہی رہتا ہے۔ ہر کوئلے کے ساتھ اس کی لیب ویلیوز (GCV، راکھ، نمی اور سلفر)، درآمد شدہ کوئلے کے لاٹ اور شپمنٹ کی تفصیل، اور بھٹوں اور فیکٹریوں کا ادھار صاف کھاتے میں رکھیں۔ روزانہ وزن کھاتہ دکھاتا ہے کہ آج کتنا خریدا، بیچا اور ضائع ہوا، اور بجلی یا انٹرنیٹ جانے پر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free coal yard demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] کول یارڈ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Ton and maund bills, lab values and udhaar · Demo in Urdu or English",
+   "ur": "ٹن اور من کے بل، لیب ویلیوز اور ادھار · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Bill by ton, maund, kg or bag",
+   "ur": "ٹن، من، کلو یا بوری کے حساب سے بل"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "GCV, ash and moisture on every coal item",
+   "ur": "ہر کوئلے پر GCV، راکھ اور نمی"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Kiln and factory udhaar on record",
+   "ur": "بھٹوں اور فیکٹریوں کا ادھار ریکارڈ پر"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Ton, maund, kg and bag",
+   "ur": "[[s1]][[s2]][[/s1]]ٹن، من، کلو اور بوری"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Stock shown in ton",
+   "ur": "[[s1]][[s2]][[/s1]]اسٹاک ٹن میں"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]GCV, ash, moisture, sulphur",
+   "ur": "[[s1]][[s2]][[/s1]]GCV، راکھ، نمی، سلفر"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Lot and shipment no",
+   "ur": "[[s1]][[s2]][[/s1]]لاٹ اور شپمنٹ نمبر"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Daily Weight Book",
+   "ur": "[[s1]][[s2]][[/s1]]روزانہ وزن کھاتہ"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Udhaar for brick kilns",
+   "ur": "[[s1]][[s2]][[/s1]]اینٹوں کے بھٹوں کا ادھار"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 invoice and quotation",
+   "ur": "[[s1]][[s2]][[/s1]]A4 انوائس اور کوٹیشن"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Weight and quality[[/a1]]",
+   "ur": "[[a1]]وزن اور کوالٹی[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems coal yard owners face without software",
+   "ur": "سافٹ ویئر کے بغیر کول یارڈ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A coal yard deals in big weights and big amounts. One truck can be worth lakhs, kilns buy on udhaar for weeks, and every lot of coal is different. A register and a calculator cannot keep up with tons, maunds, lab reports and long credit. Good coal yard software fixes these problems first.",
+   "ur": "کول یارڈ میں وزن بھی بڑا ہوتا ہے اور رقم بھی۔ ایک ٹرک لاکھوں کا ہو سکتا ہے، بھٹے ہفتوں ادھار پر مال لیتے ہیں، اور کوئلے کا ہر لاٹ الگ ہوتا ہے۔ رجسٹر اور کیلکولیٹر سے ٹن، من، لیب رپورٹس اور لمبے ادھار کا حساب نہیں سنبھلتا۔ اچھا کول یارڈ سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Ton, maund and bag mixed up",
+   "ur": "ٹن، من اور بوری گڈمڈ"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "The kiln asks in maunds, the importer bills in tons and the small buyer wants bags. The munshi converts on a calculator and makes mistakes.",
+   "ur": "بھٹے والا من میں پوچھتا ہے، امپورٹر ٹن میں بل بناتا ہے اور چھوٹا خریدار بوریاں مانگتا ہے۔ منشی کیلکولیٹر پر حساب بدلتا ہے اور غلطیاں ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "One coal item sells by ton, maund, kg or bag on the same bill. Stock stays by weight and shows in ton.",
+   "ur": "ایک ہی کوئلہ ایک ہی بل پر ٹن، من، کلو یا بوری میں بکتا ہے۔ اسٹاک وزن کے حساب سے رہتا ہے اور ٹن میں نظر آتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Nobody knows the stock left",
+   "ur": "باقی اسٹاک کا کسی کو پتا نہیں"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Trucks come in and go out all day. By evening nobody can say how many tons are left in the yard, or how much went in dust and spill.",
+   "ur": "سارا دن ٹرک آتے جاتے رہتے ہیں۔ شام تک کوئی نہیں بتا سکتا کہ یارڈ میں کتنے ٹن باقی ہیں، یا گرد اور گرنے سے کتنا ضائع ہوا۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "The Daily Weight Book shows the weight bought, sold, left and lost today, with the day's profit.",
+   "ur": "روزانہ وزن کھاتہ آج کا خریدا، بیچا، باقی اور ضائع وزن دکھاتا ہے، ساتھ میں دن کا منافع۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Lab reports lost in a file",
+   "ur": "لیب رپورٹس فائلوں میں گم"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "The buyer asks for the GCV and ash of the coal he got last month. The report is in a file somewhere, or on an old phone.",
+   "ur": "خریدار پچھلے مہینے لیے ہوئے کوئلے کی GCV اور راکھ پوچھتا ہے۔ رپورٹ کہیں کسی فائل میں پڑی ہے، یا کسی پرانے فون میں۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Keep GCV, ash, moisture, sulphur and the lab report number on each coal item. It is there whenever you need it.",
+   "ur": "ہر کوئلے کے ساتھ GCV، راکھ، نمی، سلفر اور لیب رپورٹ نمبر رکھیں۔ جب بھی ضرورت ہو، سامنے موجود۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Lots and shipments mixed",
+   "ur": "لاٹ اور شپمنٹس گڈمڈ"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Two vessels of imported coal and a truck of local coal sit in the same yard. Nobody knows which lot a buyer got.",
+   "ur": "دو جہازوں کا درآمد شدہ کوئلہ اور ایک ٹرک مقامی کوئلہ ایک ہی یارڈ میں پڑا ہے۔ کسی کو نہیں معلوم کہ کس خریدار کو کون سا لاٹ ملا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Lot or shipment number, vessel, mine or source, port or route and the GD number stay on each coal item.",
+   "ur": "لاٹ یا شپمنٹ نمبر، جہاز، کان یا ذریعہ، بندرگاہ یا روٹ اور GD نمبر ہر کوئلے کے ساتھ رہتے ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Kiln udhaar runs for months",
+   "ur": "بھٹوں کا ادھار مہینوں چلتا ہے"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Brick kilns and factories pay in parts over the season. The khata fills with cuttings and nobody agrees on the balance.",
+   "ur": "اینٹوں کے بھٹے اور فیکٹریاں پورے سیزن میں تھوڑی تھوڑی رقم دیتی ہیں۔ کھاتہ کاٹ چھانٹ سے بھر جاتا ہے اور بقایا رقم پر کوئی متفق نہیں ہوتا۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Udhaar on the customer ledger with every payment. Send a statement or a payment reminder on WhatsApp.",
+   "ur": "ادھار گاہک کے کھاتے میں، ہر ادائیگی کے ساتھ۔ واٹس ایپ پر اسٹیٹمنٹ یا ادائیگی کی یاد دہانی بھیجیں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the office",
+   "ur": "لوڈشیڈنگ سے دفتر کا کام رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes, the internet goes, and three trucks are waiting for their bills at the gate.",
+   "ur": "بجلی جاتی ہے، انٹرنیٹ بھی چلا جاتا ہے، اور تین ٹرک گیٹ پر اپنے بل کا انتظار کر رہے ہوتے ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our coal yard software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا کول یارڈ سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for coal yards",
+   "ur": "کول یارڈز کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Tons, maunds and lab values in one coal yard software",
+   "ur": "ٹن، من اور لیب ویلیوز، سب ایک کول یارڈ سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps think every item is a box sold by the piece. A coal yard sells by weight, in many units, and every lot of coal has its own quality. UpTrendPos gives you the units, the quality fields and the weight book a coal business needs.",
+   "ur": "زیادہ تر بلنگ ایپس سمجھتی ہیں کہ ہر آئٹم ایک ڈبہ ہے جو پیس کے حساب سے بکتا ہے۔ کول یارڈ وزن سے، کئی یونٹس میں بیچتا ہے، اور کوئلے کے ہر لاٹ کی اپنی کوالٹی ہوتی ہے۔ UpTrendPos آپ کو وہ یونٹس، کوالٹی کے خانے اور وزن کھاتہ دیتا ہے جو کوئلے کے کاروبار کو چاہیے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Sell by ton, maund, kg or bag, with stock in ton",
+   "ur": "ٹن، من، کلو یا بوری میں بیچیں، اسٹاک ٹن میں"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Add each coal you sell once: lump coal, steam coal, coal fines or bagged coal. Choose how it is sold: ton, maund, kg, gram, bag, truck or trolley. The stock is kept by weight and shown in ton, so a sale of 40 maund or 20 bags takes the right weight out of the yard. Type the net weight from the kanda slip on the purchase and on the bill. The Daily Weight Book then shows the weight bought, sold, left and lost today, with the profit of the day. Your yard starts with an empty list, so you add only the coal you sell.",
+   "ur": "اپنا ہر کوئلہ ایک بار شامل کریں: ڈلی والا کوئلہ، اسٹیم کول، کوئلے کا چورا یا بوری بند کوئلہ۔ چنیں کہ یہ کیسے بکتا ہے: ٹن، من، کلو، گرام، بوری، ٹرک یا ٹرالی۔ اسٹاک وزن کے حساب سے رہتا ہے اور ٹن میں نظر آتا ہے، اس لیے 40 من یا 20 بوری کی سیل یارڈ سے درست وزن کم کرتی ہے۔ خریداری اور بل پر کنڈے کی پرچی والا خالص وزن لکھیں۔ پھر روزانہ وزن کھاتہ آج کا خریدا، بیچا، باقی اور ضائع وزن دکھاتا ہے، دن کے منافع کے ساتھ۔ آپ کا یارڈ خالی لسٹ سے شروع ہوتا ہے، اس لیے آپ صرف وہی کوئلہ شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Ton, maund, kg, gram, bag, truck and trolley",
+   "ur": "ٹن، من، کلو، گرام، بوری، ٹرک اور ٹرالی"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Stock by weight, shown in ton",
+   "ur": "اسٹاک وزن سے، ٹن میں نظر آتا ہے"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Net weight typed from the kanda slip",
+   "ur": "کنڈے کی پرچی سے خالص وزن لکھیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Daily Weight Book: bought, sold, left and lost",
+   "ur": "روزانہ وزن کھاتہ: خریدا، بیچا، باقی اور ضائع"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Lab values on every coal item, and udhaar for kilns",
+   "ur": "ہر کوئلے پر لیب ویلیوز، اور بھٹوں کے لیے ادھار"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Each coal item carries its own details: coal rank, origin, size and what it is best for, like a brick kiln, a factory boiler or home use. Add the lab values: GCV in kcal/kg with its basis, ash, total moisture, sulphur, volatile matter, fixed carbon and the lab report number. For imported coal, keep the lot or shipment number, vessel name, port or route and the GD or import document number. Kilns and factories buy on udhaar, so the unpaid part goes on the customer ledger and every payment sits on the same ledger.",
+   "ur": "ہر کوئلے کی اپنی تفصیل ہوتی ہے: کوئلے کی قسم (رینک)، کہاں کا ہے، سائز اور کس کام کے لیے بہتر ہے، جیسے اینٹوں کا بھٹہ، فیکٹری کا بوائلر یا گھریلو استعمال۔ لیب ویلیوز شامل کریں: kcal/kg میں GCV اور اس کی بنیاد، راکھ، کل نمی، سلفر، وولاٹائل میٹر، فکسڈ کاربن اور لیب رپورٹ نمبر۔ درآمد شدہ کوئلے کے لیے لاٹ یا شپمنٹ نمبر، جہاز کا نام، بندرگاہ یا روٹ اور GD یا امپورٹ دستاویز کا نمبر رکھیں۔ بھٹے اور فیکٹریاں ادھار پر خریدتی ہیں، اس لیے باقی رقم گاہک کے کھاتے میں جاتی ہے اور ہر ادائیگی بھی اسی کھاتے میں رہتی ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "GCV, ash, moisture and sulphur on the item",
+   "ur": "آئٹم پر GCV، راکھ، نمی اور سلفر"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Lot, vessel, mine and GD number",
+   "ur": "لاٹ، جہاز، کان اور GD نمبر"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Udhaar ledger for kilns and factories",
+   "ur": "بھٹوں اور فیکٹریوں کا ادھار کھاتہ"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Statements and reminders on WhatsApp",
+   "ur": "واٹس ایپ پر اسٹیٹمنٹ اور یاد دہانی"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our coal yard software",
+   "ur": "ہمارے کول یارڈ سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete coal yard software for Pakistani coal depots and traders. Weight, quality, stock, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان کے کوئلہ ڈپو اور تاجروں کے لیے مکمل کول یارڈ سافٹ ویئر ہے۔ وزن، کوالٹی، اسٹاک، ادھار اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Bill by weight",
+   "ur": "وزن سے بل بنائیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Ton, maund, kg or bag",
+   "ur": "ٹن، من، کلو یا بوری"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Rate per ton",
+   "ur": "فی ٹن ریٹ"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "A4 or 80mm bill",
+   "ur": "A4 یا 80mm بل"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Watch the yard daily",
+   "ur": "یارڈ پر روز نظر رکھیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Weight bought and sold",
+   "ur": "خریدا اور بیچا ہوا وزن"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Weight left and lost",
+   "ur": "باقی اور ضائع وزن"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Profit of the day",
+   "ur": "دن کا منافع"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Keep lab values",
+   "ur": "لیب ویلیوز محفوظ رکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "GCV and its basis",
+   "ur": "GCV اور اس کی بنیاد"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Ash, moisture, sulphur",
+   "ur": "راکھ، نمی، سلفر"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Lab report number",
+   "ur": "لیب رپورٹ نمبر"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Track lots and supply",
+   "ur": "لاٹ اور سپلائی کا حساب رکھیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Lot and shipment no",
+   "ur": "لاٹ اور شپمنٹ نمبر"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Vessel, mine, route",
+   "ur": "جہاز، کان، روٹ"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "GD import doc no",
+   "ur": "GD امپورٹ دستاویز نمبر"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Control udhaar",
+   "ur": "ادھار پر کنٹرول رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Brick kilns and factories",
+   "ur": "اینٹوں کے بھٹے اور فیکٹریاں"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Part payments",
+   "ur": "تھوڑی تھوڑی ادائیگیاں"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "WhatsApp reminders",
+   "ur": "واٹس ایپ پر یاد دہانی"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Average cost per ton",
+   "ur": "فی ٹن اوسط لاگت"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Expenses like labour and rent",
+   "ur": "مزدوری اور کرائے جیسے اخراجات"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Coal yard software features, in full detail",
+   "ur": "کول یارڈ سافٹ ویئر کے فیچرز، پوری تفصیل سے"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a coal yard, coal depot or coal trader gets in UpTrendPos. Choose Coal Yard when you sign up and these fields open ready for you. We are building more coal tools step by step; they are marked Coming soon until they are live.",
+   "ur": "یہاں وہ سب کچھ ہے جو کول یارڈ، کوئلہ ڈپو یا کوئلے کے تاجر کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت کوئلہ ڈپو (کول یارڈ) چنیں اور یہ خانے آپ کے لیے تیار کھلتے ہیں۔ ہم کوئلے کے مزید ٹولز قدم بہ قدم بنا رہے ہیں؛ لائیو ہونے تک ان پر جلد آ رہا ہے لکھا ہوتا ہے۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing and units",
+   "ur": "بلنگ اور یونٹس"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Units: ton, maund, kg, gram, bag, truck, trolley and piece",
+   "ur": "یونٹس: ٹن، من، کلو، گرام، بوری، ٹرک، ٹرالی اور پیس"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Stock kept by weight and shown in ton",
+   "ur": "اسٹاک وزن کے حساب سے، ٹن میں نظر آتا ہے"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Net weight typed from the kanda slip",
+   "ur": "کنڈے کی پرچی سے خالص وزن لکھیں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Weighbridge ticket per truck (gross, tare, net) [[e1]]Coming soon[[/e1]]",
+   "ur": "ہر ٹرک کی کنڈا پرچی (کل، خالی اور خالص وزن) [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Coal item and quality",
+   "ur": "کوئلہ اور اس کی کوالٹی"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Item type, coal rank, origin and size",
+   "ur": "آئٹم کی قسم، کوئلے کا رینک، کہاں کا ہے اور سائز"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "GCV in kcal/kg with its basis",
+   "ur": "kcal/kg میں GCV اور اس کی بنیاد"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Ash, total moisture and sulphur",
+   "ur": "راکھ، کل نمی اور سلفر"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Volatile matter and fixed carbon",
+   "ur": "وولاٹائل میٹر اور فکسڈ کاربن"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Lab report number",
+   "ur": "لیب رپورٹ نمبر"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Best for: brick kiln, industry or home",
+   "ur": "کس کے لیے بہتر: اینٹوں کا بھٹہ، فیکٹری یا گھر"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Supply, lots and imports",
+   "ur": "سپلائی، لاٹ اور امپورٹ"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Lot or shipment number",
+   "ur": "لاٹ یا شپمنٹ نمبر"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Vessel or ship name",
+   "ur": "بحری جہاز کا نام"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Mine or source, port or route",
+   "ur": "کان یا ذریعہ، بندرگاہ یا روٹ"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "GD or import document number",
+   "ur": "GD یا امپورٹ دستاویز کا نمبر"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Supplier and importer ledger with balance due",
+   "ur": "سپلائر اور امپورٹر کا کھاتہ، واجب الادا رقم کے ساتھ"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Freight on each truck [[e1]]Coming soon[[/e1]]",
+   "ur": "ہر ٹرک کا کرایہ (فریٹ) [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Daily Weight Book and stock",
+   "ur": "روزانہ وزن کھاتہ اور اسٹاک"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Weight bought, sold, left and lost each day",
+   "ur": "ہر دن کا خریدا، بیچا، باقی اور ضائع وزن"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Profit of the day on the same screen",
+   "ur": "دن کا منافع اسی اسکرین پر"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Stock in, sell and close the day from one screen",
+   "ur": "مال اندر، سیل اور دن بند کرنا، سب ایک اسکرین سے"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Bag weight and packing on bagged coal",
+   "ur": "بوری بند کوئلے پر بوری کا وزن اور پیکنگ"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Damage and stock audit entries",
+   "ur": "نقصان اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Moisture deduction on purchase [[e1]]Coming soon[[/e1]]",
+   "ur": "خریداری پر نمی کی کٹوتی [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Bulk buyers and udhaar",
+   "ur": "بڑے خریدار اور ادھار"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "A4 quotation with your logo, sent on WhatsApp",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن، واٹس ایپ پر"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Quotation converted to a sale in one tap",
+   "ur": "کوٹیشن ایک ٹیپ میں سیل میں تبدیل"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "A4 invoice for kilns and factories",
+   "ur": "بھٹوں اور فیکٹریوں کے لیے A4 انوائس"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ادھار"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Statements as PDF or on WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF میں یا واٹس ایپ پر"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "FBR invoice number and QR code [[e1]]Pro+[[/e1]]",
+   "ur": "FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each munshi and manager",
+   "ur": "ہر منشی اور مینیجر کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Salesman on each sale [[e1]]Enterprise[[/e1]]",
+   "ur": "ہر سیل پر سیلز مین [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u142",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our coal yard software. [[a3]]See all features[[/a3]] or [[a4]]what each plan includes[[/a4]].",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے کول یارڈ سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]تمام فیچرز دیکھیں[[/a3]] یا [[a4]]دیکھیں ہر پلان میں کیا شامل ہے[[/a4]]۔"
+  },
+  {
+   "id": "u143",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u144",
+   "tag": "h2",
+   "en": "Coal yard hardware you need",
+   "ur": "کول یارڈ کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "You do not need costly machines in the yard office. Our coal yard software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "یارڈ کے دفتر میں مہنگی مشینوں کی ضرورت نہیں۔ ہمارا کول یارڈ سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں۔"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "For the yard office: bills, quotations, ledgers and reports.",
+   "ur": "یارڈ کے دفتر کے لیے: بل، کوٹیشن، کھاتے اور رپورٹس۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Android phone or tablet",
+   "ur": "اینڈرائیڈ فون یا ٹیبلیٹ"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "For the munshi at the gate, or for the owner to check the yard from home.",
+   "ur": "گیٹ پر منشی کے لیے، یا مالک کے لیے کہ گھر سے یارڈ دیکھ سکے۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "A4 printer",
+   "ur": "A4 پرنٹر"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "For invoices, quotations and statements for kilns and factories.",
+   "ur": "بھٹوں اور فیکٹریوں کی انوائس، کوٹیشن اور اسٹیٹمنٹ کے لیے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "For quick bills to small buyers. Thermal paper, no ink needed.",
+   "ur": "چھوٹے خریداروں کے فوری بل کے لیے۔ تھرمل پیپر، سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print a bill at the gate.",
+   "ur": "گیٹ پر بل پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Optional. Scans bagged coal that carries your own barcode label.",
+   "ur": "اختیاری۔ وہ بوری بند کوئلہ اسکین کرتا ہے جس پر آپ کا اپنا بارکوڈ لیبل لگا ہو۔"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u159",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u160",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Our coal yard software works on a phone, a phone with a small printer, or a full office PC. All use the same account.",
+   "ur": "ہمارا کول یارڈ سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا دفتر کے پورے کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u162",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "For a small coal dealer",
+   "ur": "کوئلے کے چھوٹے ڈیلر کے لیے"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Stock, udhaar and cash",
+   "ur": "اسٹاک، ادھار اور کیش"
+  },
+  {
+   "id": "u167",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u168",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u169",
+   "tag": "p",
+   "en": "For a bag depot or the yard gate",
+   "ur": "بوری والے ڈپو یا یارڈ کے گیٹ کے لیے"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Paper bill for every truck",
+   "ur": "ہر ٹرک کے لیے کاغذی بل"
+  },
+  {
+   "id": "u173",
+   "tag": "h3",
+   "en": "Office PC",
+   "ur": "دفتر کا کمپیوٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "p",
+   "en": "For a busy coal yard or importer",
+   "ur": "مصروف کول یارڈ یا امپورٹر کے لیے"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "A4 invoices and quotations",
+   "ur": "A4 انوائس اور کوٹیشن"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Owner checks the yard on the phone",
+   "ur": "مالک فون پر یارڈ دیکھتا ہے"
+  },
+  {
+   "id": "u178",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "h2",
+   "en": "How coal yard software works, from truck to profit",
+   "ur": "کول یارڈ سافٹ ویئر کیسے کام کرتا ہے، ٹرک سے منافع تک"
+  },
+  {
+   "id": "u180",
+   "tag": "p",
+   "en": "This is one day in a coal yard using UpTrendPos coal yard software. Each step feeds the next: when you save a bill, the stock, the weight book, the udhaar ledger and your accounts change on their own.",
+   "ur": "یہ UpTrendPos کول یارڈ سافٹ ویئر استعمال کرنے والے کول یارڈ کا ایک دن ہے۔ ہر قدم اگلے قدم سے جڑا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، وزن کھاتہ، ادھار کھاتہ اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Stock in[[/s1]][[s2]]A truck arrives. Enter the purchase with the net weight from the kanda slip and the lot number.[[/s2]]",
+   "ur": "[[s1]]مال اندر[[/s1]][[s2]]ٹرک آتا ہے۔ کنڈے کی پرچی والے خالص وزن اور لاٹ نمبر کے ساتھ خریداری درج کریں۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Quality on the item[[/s1]][[s2]]Add the GCV, ash, moisture, sulphur and the lab report number to the coal item.[[/s2]]",
+   "ur": "[[s1]]آئٹم پر کوالٹی[[/s1]][[s2]]کوئلے کے ساتھ GCV، راکھ، نمی، سلفر اور لیب رپورٹ نمبر لکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Quote and bill[[/s1]][[s2]]Send the kiln an A4 quotation on WhatsApp, then turn it into a bill by ton or maund.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن اور بل[[/s1]][[s2]]بھٹے کو واٹس ایپ پر A4 کوٹیشن بھیجیں، پھر اسے ٹن یا من کے بل میں بدل دیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Udhaar and payment[[/s1]][[s2]]Take part payment by cash or bank. The rest goes on the kiln's ledger.[[/s2]]",
+   "ur": "[[s1]]ادھار اور ادائیگی[[/s1]][[s2]]کچھ رقم نقد یا بینک سے لیں۔ باقی بھٹے کے کھاتے میں چلی جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Close the day[[/s1]][[s2]]The Daily Weight Book shows weight bought, sold, left and lost, with the day's profit.[[/s2]]",
+   "ur": "[[s1]]دن بند کریں[[/s1]][[s2]]روزانہ وزن کھاتہ خریدا، بیچا، باقی اور ضائع وزن دکھاتا ہے، دن کے منافع کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u187",
+   "tag": "h2",
+   "en": "Keep your coal yard billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنے کول یارڈ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u188",
+   "tag": "p",
+   "en": "Trucks do not wait for the internet. Our coal yard software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "ٹرک انٹرنیٹ کا انتظار نہیں کرتے۔ ہمارا کول یارڈ سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Yard office[[/s1]][[s2]]Bills and purchases save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]یارڈ کا دفتر[[/s1]][[s2]]بل اور خریداری ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check the yard and cash from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر بیٹھے یارڈ اور کیش دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) work offline too, and every device shows the same balance once the internet is back.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسطیں) بھی آف لائن چلتے ہیں، اور انٹرنیٹ واپس آتے ہی ہر ڈیوائس پر ایک ہی بقایا نظر آتا ہے۔"
+  },
+  {
+   "id": "u193",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u194",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your coal yard",
+   "ur": "آپ کے کول یارڈ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Coal moves in large weights on thin margins. This is what owners get from coal yard software made for the way they sell.",
+   "ur": "کوئلہ بڑے وزن میں اور کم منافع پر بکتا ہے۔ مالکان کو ان کے بیچنے کے طریقے کے مطابق بنے کول یارڈ سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]Right weight on every bill[[/s1]][[s2]]Ton, maund, kg or bag, the weight and the amount always match.[[/s2]]",
+   "ur": "[[s1]]ہر بل پر درست وزن[[/s1]][[s2]]ٹن، من، کلو یا بوری، وزن اور رقم ہمیشہ ملتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Stock you can trust[[/s1]][[s2]]The yard stock is kept by weight and shown in ton, after every truck.[[/s2]]",
+   "ur": "[[s1]]بھروسے والا اسٹاک[[/s1]][[s2]]یارڈ کا اسٹاک وزن کے حساب سے رہتا ہے اور ہر ٹرک کے بعد ٹن میں نظر آتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Loss you can see[[/s1]][[s2]]The Daily Weight Book shows what was lost to dust and spill each day.[[/s2]]",
+   "ur": "[[s1]]نقصان جو نظر آئے[[/s1]][[s2]]روزانہ وزن کھاتہ دکھاتا ہے کہ ہر دن گرد اور گرنے سے کتنا ضائع ہوا۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Quality on record[[/s1]][[s2]]GCV, ash and moisture stay with the coal item and its lot.[[/s2]]",
+   "ur": "[[s1]]کوالٹی ریکارڈ پر[[/s1]][[s2]]GCV، راکھ اور نمی کوئلے اور اس کے لاٹ کے ساتھ رہتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Udhaar under control[[/s1]][[s2]]Every kiln and factory has a clean ledger and a statement on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]ادھار قابو میں[[/s1]][[s2]]ہر بھٹے اور فیکٹری کا صاف کھاتہ اور واٹس ایپ پر اسٹیٹمنٹ۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Average cost per ton, labour, rent and other expenses come together in the coal yard software.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]فی ٹن اوسط لاگت، مزدوری، کرایہ اور باقی اخراجات کول یارڈ سافٹ ویئر میں ایک جگہ آ جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u203",
+   "tag": "h2",
+   "en": "Reports a coal yard owner checks every day",
+   "ur": "رپورٹس جو کول یارڈ مالک ہر روز دیکھتا ہے"
+  },
+  {
+   "id": "u204",
+   "tag": "p",
+   "en": "Our coal yard software keeps these reports ready. Check them from the yard office or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا کول یارڈ سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں یارڈ کے دفتر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Daily Weight Book[[/s1]][[s2]]Weight bought, sold, left and lost today, with the profit of the day.[[/s2]]",
+   "ur": "[[s1]]روزانہ وزن کھاتہ[[/s1]][[s2]]آج کا خریدا، بیچا، باقی اور ضائع وزن، دن کے منافع کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit[[/s1]][[s2]]Sales, bills, discounts and profit for today, this week and this month.[[/s2]]",
+   "ur": "[[s1]]سیل اور منافع[[/s1]][[s2]]آج، اس ہفتے اور اس مہینے کی سیل، بل، ڈسکاؤنٹ اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Udhaar and aging[[/s1]][[s2]]Who owes how much, from when, and which kiln has not paid this month.[[/s2]]",
+   "ur": "[[s1]]ادھار اور ایجنگ[[/s1]][[s2]]کس نے کتنا دینا ہے، کب سے، اور کس بھٹے نے اس مہینے ادائیگی نہیں کی۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Supplier balances[[/s1]][[s2]]What you owe each supplier or importer, and what you paid them.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کا بقایا[[/s1]][[s2]]ہر سپلائر یا امپورٹر کو آپ نے کتنا دینا ہے، اور کتنا دے چکے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Expenses",
+   "ur": "اخراجات"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u220",
+   "tag": "span",
+   "en": "Safety and tax",
+   "ur": "حفاظت اور ٹیکس"
+  },
+  {
+   "id": "u221",
+   "tag": "h2",
+   "en": "Safe records and proper computer bills",
+   "ur": "محفوظ ریکارڈ اور باقاعدہ کمپیوٹر بل"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "Large amounts, long udhaar and a few staff in the office need tight control. Our coal yard software keeps every bill and change on record.",
+   "ur": "بڑی رقم، لمبا ادھار اور دفتر میں تھوڑا عملہ، اس لیے سخت کنٹرول ضروری ہے۔ ہمارا کول یارڈ سافٹ ویئر ہر بل اور ہر تبدیلی کا ریکارڈ رکھتا ہے۔"
+  },
+  {
+   "id": "u223",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Each yard's data is kept separate from every other business",
+   "ur": "ہر یارڈ کا ڈیٹا باقی ہر کاروبار سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Every bill saved with its own number",
+   "ur": "ہر بل اپنے نمبر کے ساتھ محفوظ"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Backup and restore for your yard data",
+   "ur": "آپ کے یارڈ کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u229",
+   "tag": "h3",
+   "en": "Proper computer bills",
+   "ur": "باقاعدہ کمپیوٹر بل"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "A4 invoice with your yard name, logo, address and bill number",
+   "ur": "A4 انوائس پر آپ کے یارڈ کا نام، لوگو، پتہ اور بل نمبر"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Each counter with its own FBR details [[e1]]Pro+[[/e1]]",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Ask us which tax rule applies to your business",
+   "ur": "ہم سے پوچھیں کہ آپ کے کاروبار پر کون سا ٹیکس اصول لاگو ہوتا ہے"
+  },
+  {
+   "id": "u235",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u236",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u237",
+   "tag": "h2",
+   "en": "Coal yard software for every kind of coal business",
+   "ur": "کوئلے کے ہر طرح کے کاروبار کے لیے کول یارڈ سافٹ ویئر"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "From a city coal depot to an importer with ships at the port, UpTrendPos coal yard software fits the way you sell.",
+   "ur": "شہر کے کوئلہ ڈپو سے لے کر اس امپورٹر تک جس کے جہاز بندرگاہ پر کھڑے ہیں، UpTrendPos کول یارڈ سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق ہے۔"
+  },
+  {
+   "id": "u239",
+   "tag": "h3",
+   "en": "City coal depot",
+   "ur": "شہر کا کوئلہ ڈپو"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Bills by ton and maund, stock in ton, and cash and udhaar at the same counter.",
+   "ur": "ٹن اور من کے بل، اسٹاک ٹن میں، اور نقد اور ادھار ایک ہی کاؤنٹر پر۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Brick kiln supplier",
+   "ur": "اینٹوں کے بھٹوں کا سپلائر"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Truck loads to kilns on udhaar, with part payments and statements all season.",
+   "ur": "بھٹوں کو ادھار پر ٹرک بھر کر مال، پورے سیزن تھوڑی تھوڑی ادائیگی اور اسٹیٹمنٹ کے ساتھ۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Importer and trader",
+   "ur": "امپورٹر اور تاجر"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Lot, vessel, port and GD number on each shipment of imported coal.",
+   "ur": "درآمد شدہ کوئلے کی ہر شپمنٹ پر لاٹ، جہاز، بندرگاہ اور GD نمبر۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Factory supply",
+   "ur": "فیکٹریوں کو سپلائی"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "A4 quotations and invoices with GCV, ash and moisture for boiler coal.",
+   "ur": "بوائلر کے کوئلے کے لیے GCV، راکھ اور نمی کے ساتھ A4 کوٹیشن اور انوائس۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Bagged coal seller",
+   "ur": "بوری بند کوئلے کا دکاندار"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Bag weight and packing on the item, sold by the bag while stock stays in ton.",
+   "ur": "آئٹم پر بوری کا وزن اور پیکنگ، فروخت بوری کے حساب سے اور اسٹاک ٹن میں۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Local mine coal dealer",
+   "ur": "مقامی کان کے کوئلے کا ڈیلر"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Mine or source on each coal item, and trolley and truck loads on the bill.",
+   "ur": "ہر کوئلے پر کان یا ذریعہ، اور بل پر ٹرالی اور ٹرک کے لوڈ۔"
+  },
+  {
+   "id": "u251",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u252",
+   "tag": "h2",
+   "en": "Which plan fits your coal yard?",
+   "ur": "آپ کے کول یارڈ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Every plan includes ton and maund billing, the coal fields, the Daily Weight Book, udhaar and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ٹن اور من کی بلنگ، کوئلے کے خانے، روزانہ وزن کھاتہ، ادھار اور آف لائن بلنگ شامل ہیں۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u255",
+   "tag": "h3",
+   "en": "One coal depot",
+   "ur": "ایک کوئلہ ڈپو"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, coal fields, weight book, purchases, udhaar and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، کوئلے کے خانے، وزن کھاتہ، خریداری، ادھار اور حسابات۔"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "A busy coal yard",
+   "ur": "ایک مصروف کول یارڈ"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u261",
+   "tag": "h3",
+   "en": "A coal business with two yards",
+   "ur": "دو یارڈز والا کوئلے کا کاروبار"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including salesman on each sale and staff salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول ہر سیل پر سیلز مین اور عملے کی تنخواہ۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u264",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u265",
+   "tag": "h2",
+   "en": "Coal yard software questions",
+   "ur": "کول یارڈ سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "summary",
+   "en": "Which is the best coal yard software in Pakistan?",
+   "ur": "پاکستان میں بہترین کول یارڈ سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "The best coal yard software is the one built for the way a Pakistani coal yard works. Check five things: bills by ton, maund and bag, stock shown in ton, lab values on each coal item, udhaar for kilns, and billing that keeps running in load-shedding. UpTrendPos does all of these, and you can test it free for 7 days.",
+   "ur": "بہترین کول یارڈ سافٹ ویئر وہ ہے جو پاکستانی کول یارڈ کے کام کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: ٹن، من اور بوری کے بل، ٹن میں نظر آنے والا اسٹاک، ہر کوئلے پر لیب ویلیوز، بھٹوں کے لیے ادھار، اور لوڈشیڈنگ میں چلتی رہنے والی بلنگ۔ UpTrendPos یہ سب کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Can I sell the same coal by ton, maund, kg and bag?",
+   "ur": "کیا میں ایک ہی کوئلہ ٹن، من، کلو اور بوری میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Yes. One coal item can be sold by ton, maund, kg, gram, bag, truck or trolley. The stock is kept by weight and shown in ton, so every sale takes the right weight out of the yard.",
+   "ur": "جی ہاں۔ ایک ہی کوئلہ ٹن، من، کلو، گرام، بوری، ٹرک یا ٹرالی کے حساب سے بک سکتا ہے۔ اسٹاک وزن کے حساب سے رہتا ہے اور ٹن میں نظر آتا ہے، اس لیے ہر سیل یارڈ سے درست وزن کم کرتی ہے۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "What is the Daily Weight Book?",
+   "ur": "روزانہ وزن کھاتہ کیا ہے؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "It is one screen for each day that shows the weight you bought, sold, have left and lost, with the profit of the day. From the same screen you can stock in, sell and close the day. It works for any coal item sold by weight.",
+   "ur": "یہ ہر دن کی ایک اسکرین ہے جو آپ کا خریدا، بیچا، باقی اور ضائع وزن دکھاتی ہے، دن کے منافع کے ساتھ۔ اسی اسکرین سے آپ مال اندر لے سکتے ہیں، بیچ سکتے ہیں اور دن بند کر سکتے ہیں۔ یہ وزن سے بکنے والے ہر کوئلے کے لیے چلتی ہے۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Can I keep GCV, ash and moisture for each coal?",
+   "ur": "کیا میں ہر کوئلے کی GCV، راکھ اور نمی رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. Each coal item has quality fields: GCV in kcal/kg with its basis, ash, total moisture, sulphur, volatile matter, fixed carbon and the lab report number. Coal rank, origin, size and best use sit on the item too.",
+   "ur": "جی ہاں۔ ہر کوئلے کے کوالٹی کے خانے ہیں: kcal/kg میں GCV اور اس کی بنیاد، راکھ، کل نمی، سلفر، وولاٹائل میٹر، فکسڈ کاربن اور لیب رپورٹ نمبر۔ کوئلے کا رینک، کہاں کا ہے، سائز اور بہترین استعمال بھی آئٹم پر ہی رہتے ہیں۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Can I track imported coal by lot and vessel?",
+   "ur": "کیا میں درآمد شدہ کوئلے کا لاٹ اور جہاز کے حساب سے ریکارڈ رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Yes. Keep the lot or shipment number, vessel or ship name, mine or source, port or route and the GD or import document number on each coal item, with the supplier or importer on its own ledger.",
+   "ur": "جی ہاں۔ ہر کوئلے کے ساتھ لاٹ یا شپمنٹ نمبر، بحری جہاز کا نام، کان یا ذریعہ، بندرگاہ یا روٹ اور GD یا امپورٹ دستاویز کا نمبر رکھیں، اور سپلائر یا امپورٹر کا اپنا الگ کھاتہ ہوتا ہے۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Does it print a weighbridge ticket?",
+   "ur": "کیا یہ کنڈا پرچی (ویٹ برج ٹکٹ) پرنٹ کرتا ہے؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Not yet. A weighbridge ticket per truck with gross, tare and net weight is coming soon. Today you type the net weight from the kanda slip on the purchase and on the bill. Moisture deduction and freight on each truck are coming soon too.",
+   "ur": "ابھی نہیں۔ ہر ٹرک کی کنڈا پرچی، کل، خالی اور خالص وزن کے ساتھ، جلد آ رہی ہے۔ آج آپ خریداری اور بل پر کنڈے کی پرچی والا خالص وزن خود لکھتے ہیں۔ نمی کی کٹوتی اور ہر ٹرک کا کرایہ (فریٹ) بھی جلد آ رہے ہیں۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can brick kilns and factories buy on udhaar?",
+   "ur": "کیا اینٹوں کے بھٹے اور فیکٹریاں ادھار پر خرید سکتی ہیں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. The unpaid part of each bill goes on the customer ledger, and every part payment by cash or bank sits on the same ledger. Send a statement as PDF or on WhatsApp, or a WhatsApp payment reminder.",
+   "ur": "جی ہاں۔ ہر بل کی باقی رقم گاہک کے کھاتے میں جاتی ہے، اور نقد یا بینک سے آنے والی ہر ادائیگی بھی اسی کھاتے میں رہتی ہے۔ اسٹیٹمنٹ PDF میں یا واٹس ایپ پر بھیجیں، یا واٹس ایپ پر ادائیگی کی یاد دہانی۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Can I send a quotation to a kiln or factory?",
+   "ur": "کیا میں بھٹے یا فیکٹری کو کوٹیشن بھیج سکتا ہوں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo, send it on WhatsApp, and when the buyer agrees, turn it into a sale in one tap. The invoice prints on A4 with your yard name and bill number.",
+   "ur": "جی ہاں۔ اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں، واٹس ایپ پر بھیجیں، اور خریدار مان جائے تو ایک ٹیپ میں اسے سیل میں بدل دیں۔ انوائس A4 پر آپ کے یارڈ کے نام اور بل نمبر کے ساتھ پرنٹ ہوتی ہے۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar works offline too and syncs to every device when the internet is back.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار بھی آف لائن چلتا ہے اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "How much does coal yard software cost?",
+   "ur": "کول یارڈ سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one coal depot, Pro suits a busy coal yard, and Enterprise suits a coal business with two yards. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک کوئلہ ڈپو کے لیے، Pro مصروف کول یارڈ کے لیے اور Enterprise دو یارڈز والے کوئلے کے کاروبار کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Can I run two yards from one account?",
+   "ur": "کیا میں ایک اکاؤنٹ سے دو یارڈ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Yes. Each yard runs as its own branch with its own stock, sales and staff logins, and the owner sees both from one account. Two branches come with the Enterprise plan.",
+   "ur": "جی ہاں۔ ہر یارڈ اپنی الگ برانچ کے طور پر چلتا ہے، اپنے اسٹاک، سیل اور عملے کے لاگ اِن کے ساتھ، اور مالک ایک اکاؤنٹ سے دونوں دیکھتا ہے۔ دو برانچیں Enterprise پلان میں ملتی ہیں۔"
+  },
+  {
+   "id": "u288",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u289",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u290",
+   "tag": "div",
+   "en": "[[a1]]Hardware, Sanitary & Building Material[[/a1]] [[a2]]Agri Inputs (Seed, Fertilizer & Pesticides)[[/a2]] [[a3]]Glass & Aluminium Shop[[/a3]] [[a4]]Tyre Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]ہارڈویئر، سینیٹری اور بلڈنگ میٹریل[[/a1]] [[a2]]بیج، کھاد اور زرعی ادویات[[/a2]] [[a3]]گلاس اور ایلومینیم شاپ[[/a3]] [[a4]]ٹائر شاپ[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u295",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your coal yard for 7 days",
+   "ur": "UpTrendPos کو اپنے کول یارڈ میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Add your coal items today and print your first bill by the ton, or message us and we will set it up with you. Simple coal yard software, made for Pakistani coal depots, traders and kiln suppliers.",
+   "ur": "آج ہی اپنا کوئلہ شامل کریں اور ٹن کے حساب سے پہلا بل پرنٹ کریں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان کول یارڈ سافٹ ویئر، پاکستان کے کوئلہ ڈپو، تاجروں اور بھٹوں کے سپلائرز کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u297",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Coal Yard Software in Pakistan | UpTrendPos",
+   "ur": "کول یارڈ سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Coal yard software for Pakistani coal depots and traders: bill by ton, maund or bag, GCV and ash on each coal, lot details and udhaar for brick kilns.",
+   "ur": "پاکستان کے کوئلہ ڈپو اور تاجروں کے لیے کول یارڈ سافٹ ویئر: ٹن، من یا بوری کے بل، ہر کوئلے پر GCV اور راکھ، لاٹ کی تفصیل اور بھٹوں کا ادھار۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "coal yard software, coal depot software, coal business software Pakistan, coal stock software",
+   "ur": "کول یارڈ سافٹ ویئر, کوئلہ ڈپو سافٹ ویئر, کوئلے کے کاروبار کا سافٹ ویئر, کوئلہ اسٹاک سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Units on one bill, Daily Weight Book, Quality on the item, Lot and shipment, Udhaar ledger, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: ایک بل پر کئی یونٹس، روزانہ وزن کھاتہ، آئٹم پر کوالٹی، لاٹ اور شپمنٹ، ادھار کھاتہ، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Coal yard highlights",
+   "ur": "کول یارڈ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Coal yard software units screen: Afghan, imported and local coal sold by ton, maund, kg or bag, with stock in ton and a rate per ton",
+   "ur": "کول یارڈ سافٹ ویئر کی یونٹس اسکرین: افغان، درآمد شدہ اور مقامی کوئلہ ٹن، من، کلو یا بوری میں، اسٹاک ٹن میں اور فی ٹن ریٹ کے ساتھ"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Coal item with GCV, ash, moisture, sulphur, lot and vessel in coal yard software, next to a brick kiln udhaar ledger",
+   "ur": "کول یارڈ سافٹ ویئر میں کوئلے کا آئٹم، GCV، راکھ، نمی، سلفر، لاٹ اور جہاز کے ساتھ، اور برابر میں اینٹوں کے بھٹے کا ادھار کھاتہ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Coal yard hardware: Windows PC in the yard office, receipt printer, barcode scanner, owner phone with the Daily Weight Book and a small Type-C printer",
+   "ur": "کول یارڈ کا ہارڈویئر: یارڈ کے دفتر میں ونڈوز کمپیوٹر، رسید پرنٹر، بارکوڈ اسکینر، روزانہ وزن کھاتے والا مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How coal yard software works: stock in by truck, quality on the item, quote and bill by ton, udhaar for the kiln, close the day in the weight book",
+   "ur": "کول یارڈ سافٹ ویئر کیسے کام کرتا ہے: ٹرک سے مال اندر، آئٹم پر کوالٹی، ٹن کے حساب سے کوٹیشن اور بل، بھٹے کا ادھار، وزن کھاتے میں دن بند"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
