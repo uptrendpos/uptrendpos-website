@@ -1,0 +1,1860 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Vape & Pan Shop[[/s1]]",
+   "ur": "[[s1]]ویپ اور پان شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Vape shops and pan shops",
+   "ur": "ویپ شاپس اور پان شاپس"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Vape shop POS software for flavours, packs [[s1]]and a tight cash drawer.[[/s1]]",
+   "ur": "ویپ شاپ POS سافٹ ویئر، فلیورز، پیک [[s1]]اور کیش دراز کے پورے حساب کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is vape shop POS software for vape shops and pan shops in Pakistan. Make every flavour and bottle size of one item in one go, sell coils and pods by the pack or by the piece, and bill a busy evening counter in seconds. Each shift opens and closes its own cash session, so the owner knows what should be in the drawer, and billing keeps running when the light goes.",
+   "ur": "UpTrendPos پاکستان کی ویپ شاپس اور پان شاپس کے لیے ویپ شاپ POS سافٹ ویئر ہے۔ ایک آئٹم کے تمام فلیور اور بوتل کے تمام سائز ایک ساتھ بنائیں، کوائل اور پوڈ پیک یا پیس کے حساب سے بیچیں، اور شام کے رش میں سیکنڈوں میں بل بنائیں۔ ہر شفٹ اپنا کیش سیشن خود کھولتی اور بند کرتی ہے، اس لیے مالک کو معلوم ہوتا ہے کہ دراز میں کتنا کیش ہونا چاہیے، اور بجلی جانے پر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free vape shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] ویپ شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Flavours, packs and cash sessions · Demo in Urdu or English",
+   "ur": "فلیورز، پیک اور کیش سیشن · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Flavours and sizes as variants",
+   "ur": "فلیورز اور سائز بطور ویریئنٹس"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Pack and piece on one bill",
+   "ur": "پیک اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Cash session for every shift",
+   "ur": "ہر شفٹ کا اپنا کیش سیشن"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Flavours and sizes as variants",
+   "ur": "[[s1]][[s2]][[/s1]]فلیورز اور سائز بطور ویریئنٹس"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Pack or piece",
+   "ur": "[[s1]][[s2]][[/s1]]پیک یا پیس"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Box or piece",
+   "ur": "[[s1]][[s2]][[/s1]]ڈبہ یا پیس"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Barcode billing",
+   "ur": "[[s1]][[s2]][[/s1]]بارکوڈ بلنگ"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Cash session per shift",
+   "ur": "[[s1]][[s2]][[/s1]]ہر شفٹ کا کیش سیشن"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Low stock alerts",
+   "ur": "[[s1]][[s2]][[/s1]]کم اسٹاک الرٹس"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Supplier ledger",
+   "ur": "[[s1]][[s2]][[/s1]]سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Variants and units[[/a1]]",
+   "ur": "[[a1]]ویریئنٹس اور یونٹس[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems vape and pan shops face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر ویپ اور پان شاپس کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A vape or pan shop sells many small items at speed. One e-liquid comes in many flavours and bottle sizes, coils come in packs of five, and the evening rush brings ten customers at once. A diary and a calculator cannot keep up. Good vape shop POS software fixes these problems first.",
+   "ur": "ویپ یا پان شاپ میں بہت سی چھوٹی چیزیں تیزی سے بکتی ہیں۔ ایک ای لیکویڈ کئی فلیورز اور بوتل کے کئی سائز میں آتا ہے، کوائل پانچ کے پیک میں آتے ہیں، اور شام کے رش میں دس گاہک ایک ساتھ آ جاتے ہیں۔ ڈائری اور کیلکولیٹر سے یہ نہیں سنبھلتا۔ اچھا ویپ شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Too many flavours to count",
+   "ur": "اتنے فلیور کہ گننا مشکل"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "One e-liquid comes in eight flavours and three bottle sizes. You do not know which flavour is finished until a customer asks for it.",
+   "ur": "ایک ای لیکویڈ آٹھ فلیورز اور بوتل کے تین سائز میں آتا ہے۔ کون سا فلیور ختم ہو چکا ہے، یہ تب پتا چلتا ہے جب گاہک مانگتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "The variant generator makes every flavour and size in one go, each with its own stock and price, and low stock alerts warn you early.",
+   "ur": "ویریئنٹ جنریٹر ہر فلیور اور ہر سائز ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت، اور کم اسٹاک الرٹس آپ کو پہلے ہی خبردار کر دیتے ہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Packs and pieces mixed up",
+   "ur": "پیک اور پیس آپس میں گڈمڈ"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "You buy coils in a pack of five, but one customer wants one coil and another wants two packs. The stock count turns into a guess.",
+   "ur": "آپ پانچ کوائل کا پیک خریدتے ہیں، مگر ایک گاہک کو ایک کوائل چاہیے اور دوسرے کو دو پیک۔ اسٹاک کی گنتی بس اندازہ بن جاتی ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Units: sell by the pack or by the piece, box or piece. Stock is always kept in the unit you sell.",
+   "ur": "یونٹس: پیک یا پیس، ڈبے یا پیس کے حساب سے بیچیں۔ اسٹاک ہمیشہ اسی یونٹ میں رہتا ہے جس میں آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Cash short at closing",
+   "ur": "دکان بند کرتے وقت کیش کم"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Two staff work the counter in the evening. At night the drawer is short and nobody knows which shift it was.",
+   "ur": "شام کو کاؤنٹر پر دو ملازم ہوتے ہیں۔ رات کو دراز میں کیش کم نکلتا ہے اور کسی کو معلوم نہیں ہوتا کہ کمی کس شفٹ میں ہوئی۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Cash sessions: each shift opens and closes its own drawer, with staff logins and cashier records.",
+   "ur": "کیش سیشن: ہر شفٹ اپنی دراز خود کھولتی اور بند کرتی ہے، عملے کے لاگ اِن اور کیشیئر کے ریکارڈ کے ساتھ۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Slow bills in the rush",
+   "ur": "رش میں سست بل"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Customers wait while you look for the price of a pod or a pack of supari. Some walk away.",
+   "ur": "آپ پوڈ یا سپاری کے پیک کی قیمت ڈھونڈتے ہیں اور گاہک انتظار کرتے رہتے ہیں۔ کچھ واپس چلے جاتے ہیں۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Scan the barcode or search by name. Quick bill, hold a bill, and serve the next customer.",
+   "ur": "بارکوڈ اسکین کریں یا نام سے تلاش کریں۔ فوری بل بنائیں، بل ہولڈ کریں، اور اگلے گاہک کو نمٹائیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Supplier balance unclear",
+   "ur": "سپلائر کا بقایا واضح نہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "You take stock from many suppliers. Nobody knows what is still due to each one and which bill is old.",
+   "ur": "آپ کئی سپلائرز سے مال لیتے ہیں۔ کسی کو پتا نہیں کہ ہر ایک کا کتنا باقی ہے اور کون سا بل پرانا ہے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Purchase invoice, goods received (GRN) and a supplier ledger with the balance due and how old each bill is.",
+   "ur": "پرچیز انوائس، وصول شدہ مال (جی آر این) اور سپلائر کا کھاتہ، جس میں واجب الادا رقم اور ہر بل کی پرانی مدت نظر آتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes, the internet goes, and customers are waiting at the counter with cash in hand.",
+   "ur": "بجلی جاتی ہے، انٹرنیٹ چلا جاتا ہے، اور گاہک ہاتھ میں نقد لیے کاؤنٹر پر انتظار کر رہے ہوتے ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our vape shop POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا ویپ شاپ POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for vape and pan shops",
+   "ur": "ویپ اور پان شاپس کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Flavours, packs and cash in one vape shop POS software",
+   "ur": "فلیورز، پیک اور کیش، سب ایک ویپ شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps only know a simple counter sale. A vape shop sells one e-liquid in many flavours and sizes, sells coils by the pack and by the piece, and needs every shift to close its own cash. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس صرف کاؤنٹر کی سادہ سیل جانتی ہیں۔ ویپ شاپ ایک ہی ای لیکویڈ کئی فلیورز اور سائز میں بیچتی ہے، کوائل پیک میں بھی بیچتی ہے اور پیس میں بھی، اور اسے چاہیے کہ ہر شفٹ اپنا کیش خود بند کرے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Pack, piece, box and bottle on one bill",
+   "ur": "پیک، پیس، ڈبہ اور بوتل ایک ہی بل پر"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set the units for each item once. Coils sell by the pack or by the piece. Pods sell by the pack or one at a time. Supari and mouth fresheners sell by the box or by the piece, and cold drinks by the crate or the bottle. You pick the unit on the bill and stock drops in that unit, so the shelf and the screen agree. A starter list of 50+ vape and pan shop items is ready to add; you add the rest of your stock yourself.",
+   "ur": "ہر آئٹم کے یونٹ ایک بار سیٹ کریں۔ کوائل پیک یا پیس کے حساب سے بکتے ہیں۔ پوڈ پورا پیک یا ایک ایک کر کے بکتے ہیں۔ سپاری اور ماؤتھ فریشنر ڈبے یا پیس کے حساب سے، اور کولڈ ڈرنکس کریٹ یا بوتل کے حساب سے بکتی ہیں۔ آپ بل پر یونٹ چنتے ہیں اور اسٹاک اسی یونٹ میں کم ہوتا ہے، اس لیے شیلف اور اسکرین کا حساب ایک رہتا ہے۔ 50+ ویپ اور پان شاپ آئٹمز کی ابتدائی فہرست شامل کرنے کے لیے تیار ہے؛ باقی مال آپ خود شامل کرتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Pack or piece",
+   "ur": "پیک یا پیس"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Box or piece",
+   "ur": "ڈبہ یا پیس"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Crate or bottle",
+   "ur": "کریٹ یا بوتل"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Every flavour and size in one go",
+   "ur": "ہر فلیور اور ہر سائز ایک ساتھ"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Pick the flavours and the bottle sizes of one e-liquid, for example four flavours and three sizes, and the variant generator makes all twelve items in one go. Each item has its own code, stock and price, so you know which flavour sells and which one sits on the shelf. Devices work the same way with model and colour. When a flavour runs low, it shows on the low stock alert and on the demand list, so you reorder before a customer is turned away.",
+   "ur": "ایک ای لیکویڈ کے فلیور اور بوتل کے سائز چنیں، مثلاً چار فلیور اور تین سائز، اور ویریئنٹ جنریٹر تمام بارہ آئٹمز ایک ساتھ بنا دیتا ہے۔ ہر آئٹم کا اپنا کوڈ، اسٹاک اور قیمت ہوتی ہے، اس لیے آپ جانتے ہیں کہ کون سا فلیور بکتا ہے اور کون سا شیلف پر پڑا رہتا ہے۔ ڈیوائسز بھی اسی طرح ماڈل اور رنگ کے ساتھ بنتی ہیں۔ جب کوئی فلیور کم ہونے لگے تو وہ کم اسٹاک الرٹ اور ڈیمانڈ لسٹ میں آ جاتا ہے، یوں آپ گاہک کو خالی ہاتھ لوٹانے سے پہلے ہی مال دوبارہ منگوا لیتے ہیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Flavour x bottle size",
+   "ur": "فلیور اور بوتل کا سائز"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Model x colour",
+   "ur": "ماڈل اور رنگ"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Own stock and price for each",
+   "ur": "ہر ایک کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Demand list for reorder",
+   "ur": "دوبارہ منگوانے کے لیے ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our vape shop POS software",
+   "ur": "ہمارے ویپ شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete vape shop POS software for Pakistani vape shops and pan shops. Billing, stock, cash sessions, suppliers and accounts all work together.",
+   "ur": "UpTrendPos پاکستان کی ویپ شاپس اور پان شاپس کے لیے مکمل ویپ شاپ POS سافٹ ویئر ہے۔ بلنگ، اسٹاک، کیش سیشن، سپلائرز اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Bill fast at the counter",
+   "ur": "کاؤنٹر پر تیزی سے بل بنائیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Barcode or search by name",
+   "ur": "بارکوڈ یا نام سے تلاش"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Pack and piece on one bill",
+   "ur": "پیک اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Bill on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Make every variant",
+   "ur": "ہر ویریئنٹ بنائیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Flavour x bottle size",
+   "ur": "فلیور اور بوتل کا سائز"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Model x colour",
+   "ur": "ماڈل اور رنگ"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Own stock and price",
+   "ur": "اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Sell in any unit",
+   "ur": "کسی بھی یونٹ میں بیچیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Pack or piece",
+   "ur": "پیک یا پیس"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Box or piece",
+   "ur": "ڈبہ یا پیس"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Crate or bottle",
+   "ur": "کریٹ یا بوتل"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Control the cash",
+   "ur": "کیش پر کنٹرول رکھیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Cash session per shift",
+   "ur": "ہر شفٹ کا کیش سیشن"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Staff logins",
+   "ur": "عملے کے لاگ اِن"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Cashier records",
+   "ur": "کیشیئر کا ریکارڈ"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Buy from suppliers",
+   "ur": "سپلائرز سے خریدیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Purchase order and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Returns to supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Vape shop POS software features, in full detail",
+   "ur": "ویپ شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a vape or pan shop gets in UpTrendPos. Choose Vape & Pan Shop when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو ویپ یا پان شاپ کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت ویپ اور پان شاپ چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode or search by name",
+   "ur": "بارکوڈ اسکین کریں یا نام سے تلاش کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Packs, pieces and bottles on one bill",
+   "ur": "پیک، پیس اور بوتلیں ایک ہی بل پر"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Bills and quotes",
+   "ur": "بل اور کوٹیشن"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "A4 quotation for shop and office orders, sale in one tap",
+   "ur": "دکانوں اور دفتروں کے آرڈرز کے لیے A4 کوٹیشن، ایک ٹیپ میں سیل"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Season sale offers [[e1]]Coming soon[[/e1]]",
+   "ur": "سیزن سیل آفرز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Stock and variants",
+   "ur": "اسٹاک اور ویریئنٹس"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Variant generator: flavour x size, model x colour",
+   "ur": "ویریئنٹ جنریٹر: فلیور اور سائز، ماڈل اور رنگ"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Units: pack, piece, box, carton, crate, bottle",
+   "ur": "یونٹس: پیک، پیس، ڈبہ، کارٹن، کریٹ، بوتل"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Batch number and expiry date on purchase",
+   "ur": "خریداری پر بیچ نمبر اور ایکسپائری کی تاریخ"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Damage, sample and stock audit entries",
+   "ur": "خراب مال، سیمپل اور اسٹاک آڈٹ کی انٹریاں"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Categories and brands for your own items",
+   "ur": "آپ کے اپنے آئٹمز کے لیے کیٹیگریز اور برانڈز"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Cash and staff",
+   "ur": "کیش اور عملہ"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Cashier records for every bill",
+   "ur": "ہر بل کے لیے کیشیئر کا ریکارڈ"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Staff attendance and salary [[e1]]Enterprise[[/e1]]",
+   "ur": "عملے کی حاضری اور تنخواہ [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier for damaged stock",
+   "ur": "خراب مال کی سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses in your accounts",
+   "ur": "آپ کے حسابات میں اخراجات"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Customers and accounts",
+   "ur": "گاہک اور حسابات"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Udhaar on the customer ledger for regular buyers",
+   "ur": "مستقل گاہکوں کا ادھار، گاہک کے کھاتے میں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Barcode labels for loose items [[e1]]Pro+[[/e1]]",
+   "ur": "کھلی چیزوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Loyalty points [[e1]]Coming soon[[/e1]]",
+   "ur": "لائلٹی پوائنٹس [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our vape shop POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]جلد آ رہا ہے[[/e2]] والے فیچرز ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے ویپ شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u143",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u144",
+   "tag": "h2",
+   "en": "Vape shop POS hardware you need",
+   "ur": "ویپ شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "p",
+   "en": "You do not need costly machines. Our vape shop POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا ویپ شاپ POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u146",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "For the counter, A4 invoices and supplier records.",
+   "ur": "کاؤنٹر، A4 انوائسز اور سپلائر کے ریکارڈ کے لیے۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u149",
+   "tag": "p",
+   "en": "For a small kiosk, or for the owner to check sales and cash from home.",
+   "ur": "چھوٹے کیوسک کے لیے، یا مالک کے لیے جو گھر سے سیل اور کیش دیکھنا چاہے۔"
+  },
+  {
+   "id": "u150",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u151",
+   "tag": "p",
+   "en": "Scans the barcode on boxes, packs and bottles for a fast bill.",
+   "ur": "تیز بل کے لیے ڈبوں، پیک اور بوتلوں کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u152",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u153",
+   "tag": "p",
+   "en": "A thermal printer by USB for counter bills. No ink needed.",
+   "ur": "کاؤنٹر کے بلوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u154",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u155",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u156",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "Print labels with code and price for items without a barcode. [[e1]]Pro+[[/e1]]",
+   "ur": "بغیر بارکوڈ والے آئٹمز کے لیے کوڈ اور قیمت والے لیبل پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u159",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u160",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Our vape shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا ویپ شاپ POS سافٹ ویئر صرف فون پر، چھوٹے پرنٹر والے فون پر، یا کاؤنٹر کے مکمل کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u162",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u163",
+   "tag": "p",
+   "en": "For a small pan kiosk",
+   "ur": "پان کے چھوٹے کیوسک کے لیے"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Stock, variants and cash",
+   "ur": "اسٹاک، ویریئنٹس اور کیش"
+  },
+  {
+   "id": "u167",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u168",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u169",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Paper receipt for each customer",
+   "ur": "ہر گاہک کے لیے کاغذی رسید"
+  },
+  {
+   "id": "u173",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u174",
+   "tag": "p",
+   "en": "For a busy mall or market shop",
+   "ur": "مال یا مارکیٹ کی مصروف دکان کے لیے"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u178",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "h2",
+   "en": "How vape shop POS software works, from purchase to profit",
+   "ur": "ویپ شاپ POS سافٹ ویئر کیسے کام کرتا ہے، خریداری سے منافع تک"
+  },
+  {
+   "id": "u180",
+   "tag": "p",
+   "en": "This is the full cycle of a vape or pan shop in UpTrendPos vape shop POS software. Each step feeds the next: when you save a bill, the stock, the cash in the drawer and your accounts change on their own.",
+   "ur": "یہ UpTrendPos ویپ شاپ POS سافٹ ویئر میں ویپ یا پان شاپ کا پورا سلسلہ ہے۔ ہر قدم اگلے قدم کو چلاتا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، دراز کا کیش اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the purchase from your supplier. Packs, boxes and bottles go in; stock and average cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]اپنے سپلائر سے خریداری درج کریں۔ پیک، ڈبے اور بوتلیں اسٹاک میں آتی ہیں؛ اسٹاک اور اوسط لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Open the shift[[/s1]][[s2]]The cashier logs in and opens a cash session with the opening cash in the drawer.[[/s2]]",
+   "ur": "[[s1]]شفٹ کھولیں[[/s1]][[s2]]کیشیئر لاگ اِن کرتا ہے اور دراز میں موجود ابتدائی کیش کے ساتھ کیش سیشن کھولتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Bill the customer[[/s1]][[s2]]Scan or search, add packs, pieces and bottles, and print or send the bill.[[/s2]]",
+   "ur": "[[s1]]گاہک کا بل بنائیں[[/s1]][[s2]]اسکین یا تلاش کریں، پیک، پیس اور بوتلیں ڈالیں، اور بل پرنٹ کریں یا بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Close the shift[[/s1]][[s2]]Count the drawer and close the session. Any short or extra cash shows at once.[[/s2]]",
+   "ur": "[[s1]]شفٹ بند کریں[[/s1]][[s2]]دراز کا کیش گنیں اور سیشن بند کریں۔ کیش کم ہو یا زیادہ، فوراً نظر آ جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u187",
+   "tag": "h2",
+   "en": "Keep your vape shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی ویپ شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u188",
+   "tag": "p",
+   "en": "Customers at the counter cannot wait for the internet. Our vape shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "کاؤنٹر پر کھڑے گاہک انٹرنیٹ کا انتظار نہیں کر سکتے۔ ہمارا ویپ شاپ POS سافٹ ویئر آف لائن فرسٹ بنایا گیا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u189",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and cash from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر بیٹھے فروخت اور کیش دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) work offline too, and every device shows the same balance once the internet is back.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسطیں) بھی آف لائن چلتے ہیں، اور انٹرنیٹ واپس آتے ہی ہر ڈیوائس پر ایک ہی بقایا نظر آتا ہے۔"
+  },
+  {
+   "id": "u193",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u194",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your vape or pan shop",
+   "ur": "آپ کی ویپ یا پان شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "A vape or pan shop runs on many small items, fast sales and cash in the drawer. This is what shop owners get from vape shop POS software made for the way they work.",
+   "ur": "ویپ یا پان شاپ بہت سے چھوٹے آئٹمز، تیز فروخت اور دراز کے کیش پر چلتی ہے۔ اپنے کام کے طریقے کے مطابق بنے ویپ شاپ POS سافٹ ویئر سے دکان مالکان کو یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u196",
+   "tag": "li",
+   "en": "[[s1]]No missing flavours[[/s1]][[s2]]Every flavour and size has its own stock, and low stock alerts warn you early.[[/s2]]",
+   "ur": "[[s1]]کوئی فلیور غائب نہیں[[/s1]][[s2]]ہر فلیور اور سائز کا اپنا اسٹاک ہے، اور کم اسٹاک الرٹس پہلے ہی خبردار کر دیتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]True stock[[/s1]][[s2]]Packs and pieces, boxes and bottles, all counted right.[[/s2]]",
+   "ur": "[[s1]]درست اسٹاک[[/s1]][[s2]]پیک اور پیس، ڈبے اور بوتلیں، سب کی گنتی درست۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Cash that matches[[/s1]][[s2]]Each shift closes its own drawer, so you know where a short came from.[[/s2]]",
+   "ur": "[[s1]]کیش جو پورا ملے[[/s1]][[s2]]ہر شفٹ اپنی دراز خود بند کرتی ہے، اس لیے آپ جانتے ہیں کہ کمی کہاں سے آئی۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Faster counter[[/s1]][[s2]]Quick bills with barcode or name search, with less writing and fewer mistakes.[[/s2]]",
+   "ur": "[[s1]]کاؤنٹر پر تیزی[[/s1]][[s2]]بارکوڈ یا نام کی تلاش سے فوری بل، کم لکھائی اور کم غلطیاں۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Supplier control[[/s1]][[s2]]Purchases and returns in the vape shop POS software keep every supplier balance right.[[/s2]]",
+   "ur": "[[s1]]سپلائر پر کنٹرول[[/s1]][[s2]]ویپ شاپ POS سافٹ ویئر میں خریداری اور واپسی سے ہر سپلائر کا بقایا درست رہتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u203",
+   "tag": "h2",
+   "en": "Reports a vape shop owner checks every day",
+   "ur": "وہ رپورٹس جو ویپ شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u204",
+   "tag": "p",
+   "en": "Our vape shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا ویپ شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u205",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]What sold, profit and cash in the drawer, with this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی فروخت اور منافع[[/s1]][[s2]]کیا بکا، منافع اور دراز میں کیش، اس ہفتے اور اس مہینے کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Cash sessions[[/s1]][[s2]]Opening cash, cash sales, expenses and what was counted at the close of each shift.[[/s2]]",
+   "ur": "[[s1]]کیش سیشن[[/s1]][[s2]]ابتدائی کیش، نقد فروخت، اخراجات اور ہر شفٹ بند ہونے پر گنا گیا کیش۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Stock and reorder[[/s1]][[s2]]Stock by flavour and size, what is low, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور دوبارہ آرڈر[[/s1]][[s2]]فلیور اور سائز کے حساب سے اسٹاک، کیا کم ہے اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u210",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Expenses",
+   "ur": "اخراجات"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u220",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u221",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "A cash business needs tight control. Bigger shops may also need FBR invoices. Our vape shop POS software handles both.",
+   "ur": "نقد کے کاروبار پر سخت کنٹرول چاہیے۔ بڑی دکانوں کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا ویپ شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u223",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Cash sessions and stock audits recorded",
+   "ur": "کیش سیشن اور اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u229",
+   "tag": "h3",
+   "en": "FBR-ready bills for bigger shops",
+   "ur": "بڑی دکانوں کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u235",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u236",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u237",
+   "tag": "h2",
+   "en": "Vape shop POS software for every kind of shop",
+   "ur": "ہر قسم کی دکان کے لیے ویپ شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u238",
+   "tag": "p",
+   "en": "From a small pan kiosk on the corner to a vape shop in a mall, UpTrendPos vape shop POS software fits the way you sell.",
+   "ur": "نکڑ پر پان کے چھوٹے کیوسک سے لے کر مال کی ویپ شاپ تک، UpTrendPos ویپ شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u239",
+   "tag": "h3",
+   "en": "Pan shop",
+   "ur": "پان شاپ"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Pan, supari, mouth fresheners and cold drinks, by the box or piece.",
+   "ur": "پان، سپاری، ماؤتھ فریشنر اور کولڈ ڈرنکس، ڈبے یا پیس کے حساب سے۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Vape shop",
+   "ur": "ویپ شاپ"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "E-liquids by flavour and size, coils and pods by the pack or piece.",
+   "ur": "ای لیکویڈ فلیور اور سائز کے حساب سے، کوائل اور پوڈ پیک یا پیس کے حساب سے۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Late-night kiosk",
+   "ur": "رات دیر تک کھلا کیوسک"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Fast billing and a cash session for each shift.",
+   "ur": "تیز بلنگ اور ہر شفٹ کا اپنا کیش سیشن۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Mall counter",
+   "ur": "مال کا کاؤنٹر"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Barcode billing, a receipt printer and staff logins.",
+   "ur": "بارکوڈ بلنگ، رسید پرنٹر اور عملے کے لاگ اِن۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Supplier and wholesaler",
+   "ur": "سپلائر اور ہول سیلر"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Purchase orders, GRN, A4 invoices for smaller shops and supplier ledgers.",
+   "ur": "پرچیز آرڈر، جی آر این، چھوٹی دکانوں کے لیے A4 انوائسز اور سپلائر کے کھاتے۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Small chain",
+   "ur": "چھوٹی چین"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u251",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u252",
+   "tag": "h2",
+   "en": "Which plan fits your shop?",
+   "ur": "آپ کی دکان کے لیے کون سا پلان ٹھیک ہے؟"
+  },
+  {
+   "id": "u253",
+   "tag": "p",
+   "en": "Every plan includes the variant generator, pack and piece units, cash sessions, supplier ledgers and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ویریئنٹ جنریٹر، پیک اور پیس کے یونٹ، کیش سیشن، سپلائر کے کھاتے اور آف لائن بلنگ شامل ہیں۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u255",
+   "tag": "h3",
+   "en": "One shop",
+   "ur": "ایک دکان"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, variants, stock, cash sessions, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، ویریئنٹس، اسٹاک، کیش سیشن، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u258",
+   "tag": "h3",
+   "en": "A busy shop",
+   "ur": "ایک مصروف دکان"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u261",
+   "tag": "h3",
+   "en": "A small chain",
+   "ur": "ایک چھوٹی چین"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u264",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u265",
+   "tag": "h2",
+   "en": "Vape shop POS software questions",
+   "ur": "ویپ شاپ POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u266",
+   "tag": "summary",
+   "en": "Which is the best vape shop POS software in Pakistan?",
+   "ur": "پاکستان میں ویپ شاپ کا بہترین POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u267",
+   "tag": "p",
+   "en": "The best vape shop POS software is the one built for the way your shop works. Check five things: flavours and sizes as variants, pack and piece units, fast barcode billing, cash sessions for each shift, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین ویپ شاپ POS سافٹ ویئر وہ ہے جو آپ کی دکان کے کام کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: فلیورز اور سائز بطور ویریئنٹس، پیک اور پیس کے یونٹ، بارکوڈ سے تیز بلنگ، ہر شفٹ کا کیش سیشن، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Can I make every flavour and bottle size of one e-liquid?",
+   "ur": "کیا میں ایک ای لیکویڈ کے تمام فلیور اور بوتل کے تمام سائز بنا سکتا ہوں؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "Yes. The variant generator takes two lists, for example flavours and bottle sizes, and makes every item in one go. Each item has its own code, stock and price. Devices can use model and colour the same way.",
+   "ur": "جی ہاں۔ ویریئنٹ جنریٹر دو فہرستیں لیتا ہے، مثلاً فلیور اور بوتل کے سائز، اور تمام آئٹمز ایک ساتھ بنا دیتا ہے۔ ہر آئٹم کا اپنا کوڈ، اسٹاک اور قیمت ہوتی ہے۔ ڈیوائسز کے لیے اسی طرح ماڈل اور رنگ استعمال کیے جا سکتے ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Can I sell coils and pods by the pack and by the piece?",
+   "ur": "کیا میں کوائل اور پوڈ پیک میں بھی اور پیس میں بھی بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. Set the units for each item once. Sell a full pack or a single piece, and stock always stays in the selling unit. Supari and mouth fresheners can sell by the box or piece, and cold drinks by the crate or bottle.",
+   "ur": "جی ہاں۔ ہر آئٹم کے یونٹ ایک بار سیٹ کریں۔ پورا پیک بیچیں یا ایک پیس، اسٹاک ہمیشہ بیچنے والے یونٹ میں رہتا ہے۔ سپاری اور ماؤتھ فریشنر ڈبے یا پیس کے حساب سے، اور کولڈ ڈرنکس کریٹ یا بوتل کے حساب سے بیچی جا سکتی ہیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "How do cash sessions work?",
+   "ur": "کیش سیشن کیسے کام کرتے ہیں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Each cashier logs in and opens a cash session with the opening cash. Every bill is recorded against that cashier. At the end of the shift, count the drawer and close the session; any short or extra cash shows at once.",
+   "ur": "ہر کیشیئر لاگ اِن کر کے ابتدائی کیش کے ساتھ اپنا کیش سیشن کھولتا ہے۔ ہر بل اسی کیشیئر کے نام پر درج ہوتا ہے۔ شفٹ کے آخر میں دراز کا کیش گنیں اور سیشن بند کریں؛ کیش کم ہو یا زیادہ، فوراً نظر آ جاتا ہے۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Does UpTrendPos check a customer's age?",
+   "ur": "کیا UpTrendPos گاہک کی عمر چیک کرتا ہے؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "No. UpTrendPos does not check age. If your shop sells some items only to adults (18+), that is your shop's own policy, and your staff follow it at the counter.",
+   "ur": "جی نہیں۔ UpTrendPos عمر چیک نہیں کرتا۔ اگر آپ کی دکان کچھ آئٹمز صرف بالغوں (18+) کو بیچتی ہے تو یہ آپ کی دکان کا اپنا اصول ہے، اور آپ کا عملہ کاؤنٹر پر اس پر عمل کرتا ہے۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Do you have a ready list of vape and pan shop items?",
+   "ur": "کیا آپ کے پاس ویپ اور پان شاپ کے آئٹمز کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "A starter list of 50+ vape and pan shop items is ready to add; you add the rest of your stock yourself. You can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "50+ ویپ اور پان شاپ آئٹمز کی ابتدائی فہرست شامل کرنے کے لیے تیار ہے؛ باقی مال آپ خود شامل کرتے ہیں۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے مکمل کیٹلاگ سے بھی نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can I print barcode labels for items without a barcode?",
+   "ur": "کیا میں بغیر بارکوڈ والے آئٹمز کے لیے بارکوڈ لیبل پرنٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes, on Pro and Enterprise plans. Print labels with code and price, then scan them at the counter like any other item.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان میں۔ کوڈ اور قیمت والے لیبل پرنٹ کریں، پھر کاؤنٹر پر انہیں کسی بھی دوسرے آئٹم کی طرح اسکین کریں۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Can regular customers buy on udhaar?",
+   "ur": "کیا مستقل گاہک ادھار پر خرید سکتے ہیں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Yes. An unpaid sale goes on the customer ledger with every payment. Send the statement as PDF, print or WhatsApp. Udhaar works offline too and syncs to every device when the internet is back.",
+   "ur": "جی ہاں۔ جس سیل کی ادائیگی باقی ہو وہ ہر وصولی کے ساتھ گاہک کے کھاتے میں درج ہوتی ہے۔ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیجیں۔ ادھار آف لائن بھی چلتا ہے اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "How much does vape shop POS software cost?",
+   "ur": "ویپ شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one shop, Pro suits a busy shop, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک دکان کے لیے، Pro مصروف دکان کے لیے اور Enterprise دو برانچوں والی دکان کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشنز کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ کا اپنا اسٹاک رہتا ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u288",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u289",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u290",
+   "tag": "div",
+   "en": "[[a1]]Grocery & Kiryana[[/a1]] [[a2]]Perfume & Attar Shop[[/a2]] [[a3]]Toys & Gift Shop[[/a3]] [[a4]]Crockery & Household Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]کریانہ اسٹور اور مارٹ[[/a1]] [[a2]]پرفیوم اور عطر شاپ[[/a2]] [[a3]]کھلونے اور گفٹ شاپ[[/a3]] [[a4]]کراکری اور گھریلو سامان[[/a4]] [[a5]]30+ کاروبار کی تمام اقسام[[/a5]]"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u292",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u295",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your vape or pan shop for 7 days",
+   "ur": "اپنی ویپ یا پان شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u296",
+   "tag": "p",
+   "en": "Add your first items today and make your first bill, or message us and we will set it up with you. Simple vape shop POS software, made for Pakistani vape and pan shops.",
+   "ur": "آج ہی اپنے پہلے آئٹمز شامل کریں اور پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان ویپ شاپ POS سافٹ ویئر، پاکستان کی ویپ اور پان شاپس کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u297",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Vape Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "ویپ شاپ POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Vape shop POS software for Pakistani vape and pan shops: flavours and sizes as variants, pack and piece billing, and a cash session for every shift.",
+   "ur": "پاکستان کی ویپ اور پان شاپس کے لیے ویپ شاپ POS سافٹ ویئر: فلیورز اور سائز بطور ویریئنٹس، پیک اور پیس کی بلنگ، اور ہر شفٹ کا اپنا کیش سیشن۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "vape shop POS software, vape shop software, pan shop billing software, vape shop POS Pakistan",
+   "ur": "ویپ شاپ POS سافٹ ویئر, ویپ شاپ سافٹ ویئر, پان شاپ بلنگ سافٹ ویئر, ویپ شاپ POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Variant generator, Pack or piece, Cash session, Barcode billing, Supplier ledger, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: ویریئنٹ جنریٹر، پیک یا پیس، کیش سیشن، بارکوڈ بلنگ، سپلائر کا کھاتہ، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Vape and pan shop highlights",
+   "ur": "ویپ اور پان شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Vape shop software units screen: coils and pods by the pack or piece, e-liquids by the bottle and pan shop items by the box or piece, each with its own stock",
+   "ur": "ویپ شاپ سافٹ ویئر کی یونٹس اسکرین: کوائل اور پوڈ پیک یا پیس میں، ای لیکویڈ بوتل میں اور پان شاپ کے آئٹمز ڈبے یا پیس میں، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Variant generator in vape shop POS software making every flavour and bottle size of one e-liquid, each with its own stock and price",
+   "ur": "ویپ شاپ POS سافٹ ویئر کا ویریئنٹ جنریٹر ایک ای لیکویڈ کے تمام فلیور اور بوتل کے تمام سائز بنا رہا ہے، ہر ایک کا اپنا اسٹاک اور قیمت"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Vape shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "ویپ شاپ کے POS آلات: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How vape shop software works: receive stock, open the cash session, bill the customer, close the shift and see profit",
+   "ur": "ویپ شاپ سافٹ ویئر کیسے کام کرتا ہے: اسٹاک وصول کریں، کیش سیشن کھولیں، گاہک کا بل بنائیں، شفٹ بند کریں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
