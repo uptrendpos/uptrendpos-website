@@ -335,8 +335,10 @@
   "order": 42,
   "slug": "restaurant-pos-software",
   "kind": "type",
-  "status": "queued",
-  "note": "added 1 Dec 2026 (new business type)"
+  "status": "published",
+  "note": "added 1 Dec 2026 (new business type)",
+  "published": "2026-12-20",
+  "url": "https://uptrendpos.com/ur/industries/restaurant-pos-software/"
  },
  {
   "order": 43,

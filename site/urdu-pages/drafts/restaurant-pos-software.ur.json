@@ -1,0 +1,1866 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Restaurant, Fast Food & Bakery[[/s1]]",
+   "ur": "[[s1]]ریسٹورنٹ، فاسٹ فوڈ اور بیکری[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Restaurants, fast food, cafes and bakeries",
+   "ur": "ریسٹورنٹ، فاسٹ فوڈ، کیفے اور بیکری"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Restaurant POS software for table orders, [[s1]]kitchen slips and fast bills.[[/s1]]",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر، ٹیبل آرڈرز، [[s1]]کچن سلپ اور تیز بلنگ کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is restaurant POS software for dhabas, fast food shops, BBQ and karahi points, pizza and burger shops, cafes and bakeries in Pakistan. Put a table number on every dine-in order, print a kitchen slip for the cook, and print or WhatsApp the bill when the table is done. Your menu, deals, drinks and raw stock all sit in one place, every shift closes its own cash drawer, and billing keeps running when the light or the internet goes.",
+   "ur": "UpTrendPos پاکستان کے ڈھابوں، فاسٹ فوڈ شاپس، باربی کیو اور کڑاہی پوائنٹس، پیزا اور برگر شاپس، کیفے اور بیکریوں کے لیے ریسٹورنٹ POS سافٹ ویئر ہے۔ ہر ڈائن اِن آرڈر پر ٹیبل نمبر لگائیں، باورچی کے لیے کچن سلپ پرنٹ کریں، اور ٹیبل فارغ ہونے پر بل پرنٹ کریں یا واٹس ایپ پر بھیجیں۔ آپ کا مینو، ڈیلز، مشروبات اور کچا مال سب ایک جگہ رہتے ہیں، ہر شفٹ اپنی کیش دراز خود بند کرتی ہے، اور بجلی یا انٹرنیٹ جانے پر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free restaurant demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] ریسٹورنٹ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Table orders, kitchen slips and fast bills · Demo in Urdu or English",
+   "ur": "ٹیبل آرڈرز، کچن سلپ اور تیز بل · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Table number on every order",
+   "ur": "ہر آرڈر پر ٹیبل نمبر"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Kitchen slip printed for the cook",
+   "ur": "باورچی کے لیے پرنٹ شدہ کچن سلپ"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Cash drawer closed every shift",
+   "ur": "کیش دراز ہر شفٹ پر بند"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Table number on the order",
+   "ur": "[[s1]][[s2]][[/s1]]آرڈر پر ٹیبل نمبر"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Kitchen slip (KOT)",
+   "ur": "[[s1]][[s2]][[/s1]]کچن سلپ (KOT)"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Menu sizes and choices",
+   "ur": "[[s1]][[s2]][[/s1]]مینو کے سائز اور چوائسز"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Deals and combos",
+   "ur": "[[s1]][[s2]][[/s1]]ڈیلز اور کومبوز"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Raw stock by kg and litre",
+   "ur": "[[s1]][[s2]][[/s1]]کچا مال کلو اور لیٹر میں"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Cash session per shift",
+   "ur": "[[s1]][[s2]][[/s1]]ہر شفٹ کا کیش سیشن"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Bills on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]بل واٹس ایپ پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Tables and kitchen[[/a1]]",
+   "ur": "[[a1]]ٹیبل اور کچن[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems restaurant owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر ریسٹورنٹ مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A restaurant runs on speed. Orders come from tables, the counter and the phone at the same time, the cook needs the right order, and the cash must match at closing. A pad, a calculator and handwritten slips break down in the dinner rush. Good restaurant POS software fixes these problems first.",
+   "ur": "ریسٹورنٹ رفتار پر چلتا ہے۔ آرڈر ٹیبل، کاؤنٹر اور فون سے ایک ساتھ آتے ہیں، باورچی کو درست آرڈر چاہیے، اور بند کرتے وقت کیش پورا ہونا چاہیے۔ رات کے کھانے کے رش میں کاپی، کیلکولیٹر اور ہاتھ سے لکھی پرچیاں ساتھ نہیں دیتیں۔ اچھا ریسٹورنٹ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Wrong order reaches the kitchen",
+   "ur": "کچن میں غلط آرڈر پہنچتا ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "The waiter shouts the order or writes it on a scrap of paper. The cook makes the wrong size, or forgets the extra drink.",
+   "ur": "ویٹر آواز لگا کر آرڈر بتاتا ہے یا کاغذ کے ٹکڑے پر لکھ دیتا ہے۔ باورچی غلط سائز بنا دیتا ہے، یا اضافی ڈرنک بھول جاتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Take the order once with the table number. A clear kitchen slip prints for the cook with every item, size and note.",
+   "ur": "ٹیبل نمبر کے ساتھ آرڈر ایک ہی بار لیں۔ باورچی کے لیے صاف کچن سلپ پرنٹ ہوتی ہے، جس پر ہر آئٹم، سائز اور نوٹ لکھا ہوتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Tables mixed up at billing",
+   "ur": "بل بناتے وقت ٹیبل گڈمڈ"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "Table 4 asks for the bill and gets the bill of table 7. The customer argues and the waiter loses time.",
+   "ur": "ٹیبل 4 بل مانگتی ہے اور اسے ٹیبل 7 کا بل مل جاتا ہے۔ گاہک بحث کرتا ہے اور ویٹر کا وقت ضائع ہوتا ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Every dine-in order carries its table number, so the right bill goes to the right table.",
+   "ur": "ہر ڈائن اِن آرڈر پر اس کا ٹیبل نمبر ہوتا ہے، اس لیے درست بل درست ٹیبل پر جاتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Menu prices on the wall only",
+   "ur": "مینو کی قیمتیں صرف دیوار پر"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "Pizza has three sizes, burgers have extra cheese, deals change every month. Staff guess the price and the bill is never the same twice.",
+   "ur": "پیزا کے تین سائز ہیں، برگر میں اضافی چیز ڈلتی ہے، ڈیلز ہر مہینے بدلتی ہیں۔ عملہ اندازے سے قیمت لگاتا ہے اور بل ہر بار مختلف بنتا ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Every menu item, size and deal has its own fixed price in the restaurant POS software. Change it once and every new bill uses it.",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر میں مینو کے ہر آئٹم، سائز اور ڈیل کی اپنی مقررہ قیمت ہوتی ہے۔ ایک بار بدلیں اور ہر نیا بل اسی قیمت پر بنتا ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Cash short at night",
+   "ur": "رات کو کیش کم"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Two shifts, three cashiers and a busy weekend. At closing the drawer is short and nobody knows when it happened.",
+   "ur": "دو شفٹیں، تین کیشیئر اور ویک اینڈ کا رش۔ بند کرتے وقت دراز میں کیش کم نکلتا ہے اور کسی کو معلوم نہیں ہوتا کہ کمی کب ہوئی۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Cash sessions: each shift opens and closes its own drawer, so the cash is checked against the bills of that shift.",
+   "ur": "کیش سیشن: ہر شفٹ اپنی دراز خود کھولتی اور بند کرتی ہے، اس لیے کیش اسی شفٹ کے بلوں سے ملا کر چیک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Raw stock and wastage unknown",
+   "ur": "کچے مال اور ضیاع کا پتا نہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "Chicken, oil, flour and cold drinks come in every day. Some spoils, some goes missing, and the owner only sees the bills from suppliers.",
+   "ur": "چکن، تیل، آٹا اور کولڈ ڈرنکس روز آتے ہیں۔ کچھ خراب ہو جاتا ہے، کچھ غائب ہو جاتا ہے، اور مالک کو صرف سپلائرز کے بل نظر آتے ہیں۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Buy raw stock by kg, litre or carton on a purchase entry. Spoiled stock goes in as damage, so stock and loss are both on record.",
+   "ur": "خریداری کی انٹری پر کچا مال کلو، لیٹر یا کارٹن کے حساب سے خریدیں۔ خراب مال نقصان میں درج ہوتا ہے، اس لیے اسٹاک اور نقصان دونوں ریکارڈ پر رہتے ہیں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes on a Friday night, the internet goes with it, and the queue at the counter keeps growing.",
+   "ur": "جمعے کی رات بجلی جاتی ہے، ساتھ ہی انٹرنیٹ بھی چلا جاتا ہے، اور کاؤنٹر پر قطار لمبی ہوتی جاتی ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our restaurant POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا ریسٹورنٹ POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for restaurants",
+   "ur": "ریسٹورنٹس کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Table orders, kitchen slips and a real menu in one restaurant POS software",
+   "ur": "ٹیبل آرڈرز، کچن سلپ اور پورا مینو، سب ایک ریسٹورنٹ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps were made for shops that sell boxes off a shelf. A restaurant sells made-to-order food, in sizes and deals, to tables and to the counter. UpTrendPos gives you the menu tools and the order flow a restaurant needs.",
+   "ur": "زیادہ تر بلنگ ایپس ان دکانوں کے لیے بنی ہیں جو شیلف سے ڈبے بیچتی ہیں۔ ریسٹورنٹ آرڈر پر تازہ کھانا بیچتا ہے، مختلف سائز اور ڈیلز میں، ٹیبل پر بھی اور کاؤنٹر پر بھی۔ UpTrendPos آپ کو مینو کے وہ ٹولز اور آرڈر کا وہ طریقہ دیتا ہے جو ریسٹورنٹ کو چاہیے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Your full menu, with sizes, choices and deals",
+   "ur": "آپ کا پورا مینو، سائز، چوائسز اور ڈیلز کے ساتھ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Add every menu item once: burgers, pizza, BBQ, karahi and handi, pasta, cakes, desserts, coffee and cold drinks. Each item can carry the details your staff need, like spice level, veg or non-veg, serving size, prep time and halal. Make sizes and choices in one go with the variant generator, like pizza size x crust, so each one has its own price and code. Deals and combos are menu items too, with the items in the deal and how many people it serves. Your restaurant starts with an empty menu, so you add only what you sell.",
+   "ur": "مینو کا ہر آئٹم ایک بار شامل کریں: برگر، پیزا، باربی کیو، کڑاہی اور ہانڈی، پاستا، کیک، میٹھا، کافی اور کولڈ ڈرنکس۔ ہر آئٹم کے ساتھ وہ تفصیل رہ سکتی ہے جو آپ کے عملے کو چاہیے، جیسے مرچ کا لیول، ویج یا نان ویج، سرونگ سائز، تیاری کا وقت اور حلال۔ ویریئنٹ جنریٹر سے سائز اور چوائسز ایک ساتھ بنائیں، جیسے پیزا کا سائز اور کرسٹ، یوں ہر ایک کی اپنی قیمت اور اپنا کوڈ ہوتا ہے۔ ڈیلز اور کومبوز بھی مینو کے آئٹم ہیں، اور ان کے ساتھ لکھا ہوتا ہے کہ ڈیل میں کیا کیا ہے اور یہ کتنے افراد کے لیے ہے۔ آپ کا ریسٹورنٹ خالی مینو سے شروع ہوتا ہے، اس لیے آپ صرف وہی شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Menu groups: pizza, burgers, BBQ, bakery, cafe, drinks",
+   "ur": "مینو کے گروپ: پیزا، برگر، باربی کیو، بیکری، کیفے، مشروبات"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Sizes and choices with the variant generator",
+   "ur": "ویریئنٹ جنریٹر سے سائز اور چوائسز"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Deals and combos as their own items",
+   "ur": "ڈیلز اور کومبوز الگ آئٹم کے طور پر"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Spice level, veg / non-veg, halal and allergens on each item",
+   "ur": "ہر آئٹم پر مرچ کا لیول، ویج / نان ویج، حلال اور الرجی والے اجزا"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Table number on the order, and a slip for the cook",
+   "ur": "آرڈر پر ٹیبل نمبر، اور باورچی کے لیے سلپ"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "For a dine-in order, pick the table number and add the items. A kitchen order slip (KOT) prints for the cook with each item, its size or choice and any note, like no mayo or extra spicy. When the table is done, the bill for that table prints on the 80mm printer or goes on WhatsApp as a picture or PDF. Takeaway and counter orders bill straight away. Every bill is saved with its number, so nothing is lost when the shift changes.",
+   "ur": "ڈائن اِن آرڈر کے لیے ٹیبل نمبر چنیں اور آئٹمز شامل کریں۔ باورچی کے لیے کچن کی آرڈر سلپ (KOT) پرنٹ ہوتی ہے، جس پر ہر آئٹم، اس کا سائز یا چوائس اور نوٹ ہوتا ہے، جیسے مایونیز نہیں یا مرچ زیادہ۔ ٹیبل فارغ ہو جائے تو اسی ٹیبل کا بل 80mm پرنٹر پر پرنٹ ہوتا ہے یا تصویر یا PDF کی صورت میں واٹس ایپ پر جاتا ہے۔ ٹیک اوے اور کاؤنٹر کے آرڈرز کا بل فوراً بن جاتا ہے۔ ہر بل اپنے نمبر کے ساتھ محفوظ ہوتا ہے، اس لیے شفٹ بدلنے پر کچھ گم نہیں ہوتا۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Table number on every dine-in order",
+   "ur": "ہر ڈائن اِن آرڈر پر ٹیبل نمبر"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Kitchen slip with sizes and notes",
+   "ur": "سائز اور نوٹس والی کچن سلپ"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Bill for the right table, printed or on WhatsApp",
+   "ur": "درست ٹیبل کا بل، پرنٹ شدہ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Takeaway and counter bills in seconds",
+   "ur": "ٹیک اوے اور کاؤنٹر کے بل سیکنڈوں میں"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our restaurant POS software",
+   "ur": "ہمارے ریسٹورنٹ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete restaurant POS software for Pakistani food businesses. Orders, the kitchen, the menu, raw stock, cash and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں کھانے کے کاروبار کے لیے مکمل ریسٹورنٹ POS سافٹ ویئر ہے۔ آرڈرز، کچن، مینو، کچا مال، کیش اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Take orders fast",
+   "ur": "تیزی سے آرڈر لیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Table number for dine-in",
+   "ur": "ڈائن اِن کے لیے ٹیبل نمبر"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Takeaway at the counter",
+   "ur": "کاؤنٹر پر ٹیک اوے"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Print or WhatsApp the bill",
+   "ur": "بل پرنٹ یا واٹس ایپ کریں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Send orders to the kitchen",
+   "ur": "آرڈر کچن تک بھیجیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Kitchen slip (KOT)",
+   "ur": "کچن سلپ (KOT)"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Sizes and choices on it",
+   "ur": "سلپ پر سائز اور چوائسز"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Notes for the cook",
+   "ur": "باورچی کے لیے نوٹس"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Run a real menu",
+   "ur": "پورا مینو چلائیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Sizes and crusts",
+   "ur": "سائز اور کرسٹ"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Deals and combos",
+   "ur": "ڈیلز اور کومبوز"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Spice level and halal",
+   "ur": "مرچ کا لیول اور حلال"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Control raw stock",
+   "ur": "کچا مال قابو میں رکھیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Chicken, oil and flour by kg or litre",
+   "ur": "چکن، تیل اور آٹا کلو یا لیٹر میں"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Batch and expiry",
+   "ur": "بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Damage for wastage",
+   "ur": "ضیاع کے لیے نقصان کی انٹری"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Close every shift",
+   "ur": "ہر شفٹ بند کریں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Opening cash",
+   "ur": "ابتدائی کیش"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Closing count",
+   "ur": "بند کرتے وقت گنتی"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Cashier records",
+   "ur": "کیشیئر کا ریکارڈ"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales by item and day",
+   "ur": "آئٹم اور دن کے حساب سے سیل"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Expenses like gas and rent",
+   "ur": "گیس اور کرائے جیسے اخراجات"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Restaurant POS software features, in full detail",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a restaurant, fast food shop, cafe or bakery gets in UpTrendPos. Choose Restaurants, Fast Food and Bakery when you sign up and these tools open ready for you. We are building more restaurant tools step by step; they are marked Coming soon until they are live.",
+   "ur": "یہ وہ سب کچھ ہے جو ریسٹورنٹ، فاسٹ فوڈ شاپ، کیفے یا بیکری کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت ریسٹورنٹ، فاسٹ فوڈ اور بیکری چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔ ہم ریسٹورنٹ کے مزید ٹولز ایک ایک کر کے بنا رہے ہیں؛ جب تک وہ لائیو نہ ہوں، ان پر \"جلد آ رہا ہے\" لکھا ہے۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Orders and billing",
+   "ur": "آرڈرز اور بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Table number on dine-in orders",
+   "ur": "ڈائن اِن آرڈرز پر ٹیبل نمبر"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Takeaway and counter bills",
+   "ur": "ٹیک اوے اور کاؤنٹر کے بل"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Search the menu by name or scan packed drinks",
+   "ur": "مینو میں نام سے تلاش کریں یا پیک ڈرنکس اسکین کریں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Kitchen and bills",
+   "ur": "کچن اور بل"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "Kitchen order slip (KOT) for the cook",
+   "ur": "باورچی کے لیے کچن کی آرڈر سلپ (KOT)"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Sizes, choices and notes on the slip",
+   "ur": "سلپ پر سائز، چوائسز اور نوٹس"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "80mm thermal bill by default, A4 if you want",
+   "ur": "عام طور پر 80mm تھرمل بل، چاہیں تو A4"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Bill on WhatsApp as a picture or PDF",
+   "ur": "واٹس ایپ پر بل، تصویر یا PDF کی صورت میں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same bill number",
+   "ur": "واپسی اور بل میں تبدیلی پر بل نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Kitchen display screen [[e1]]Coming soon[[/e1]]",
+   "ur": "کچن ڈسپلے اسکرین [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Menu and deals",
+   "ur": "مینو اور ڈیلز"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Menu groups: pizza, burgers, BBQ, karahi, pasta, bakery, desserts, cafe, drinks",
+   "ur": "مینو کے گروپ: پیزا، برگر، باربی کیو، کڑاہی، پاستا، بیکری، میٹھا، کیفے، مشروبات"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Variant generator: size x crust, cup size x milk",
+   "ur": "ویریئنٹ جنریٹر: سائز اور کرسٹ، کپ کا سائز اور دودھ"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Deals and combos with the items inside",
+   "ur": "ڈیلز اور کومبوز، اندر شامل آئٹمز کے ساتھ"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Spice level, veg / non-veg, serving size, prep time",
+   "ur": "مرچ کا لیول، ویج / نان ویج، سرونگ سائز، تیاری کا وقت"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Halal and allergen notes",
+   "ur": "حلال اور الرجی کے نوٹس"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Cake weight, flavour and egg-free for bakeries",
+   "ur": "بیکری کے لیے کیک کا وزن، فلیور اور انڈے کے بغیر"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Raw stock and kitchen store",
+   "ur": "کچا مال اور کچن اسٹور"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Raw material items: chicken, oil, flour, rice, cold drinks",
+   "ur": "کچے مال کے آئٹمز: چکن، تیل، آٹا، چاول، کولڈ ڈرنکس"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Units: kg, litre, carton, pack and piece on one entry",
+   "ur": "یونٹس: ایک ہی انٹری پر کلو، لیٹر، کارٹن، پیک اور پیس"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Batch number and expiry date on purchase",
+   "ur": "خریداری پر بیچ نمبر اور ایکسپائری کی تاریخ"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Damage entries for spoiled or wasted food",
+   "ur": "خراب یا ضائع ہونے والے کھانے کے لیے نقصان کی انٹریز"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Raw stock used by recipe on every sale [[e1]]Coming soon[[/e1]]",
+   "ur": "ہر سیل پر ترکیب کے حساب سے کچے مال کا کم ہونا [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and expenses",
+   "ur": "سپلائرز اور اخراجات"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Expenses like gas, rent, staff meals and bills",
+   "ur": "گیس، کرایہ، عملے کے کھانے اور بلوں جیسے اخراجات"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Catering and party quotations on A4, converted to a sale in one tap",
+   "ur": "کیٹرنگ اور پارٹی کی کوٹیشن A4, ایک ٹیپ میں سیل میں تبدیل"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Phone delivery orders with riders [[e1]]Coming soon[[/e1]]",
+   "ur": "رائیڈرز کے ساتھ فون پر ڈیلیوری آرڈرز [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each cashier and manager",
+   "ur": "ہر کیشیئر اور مینیجر کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Staff commission rules and report [[e1]]Pro+[[/e1]]",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff attendance and salary [[e1]]Enterprise[[/e1]]",
+   "ur": "عملے کی حاضری اور تنخواہ [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our restaurant POS software. [[a3]]See what each plan includes[[/a3]]",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والی چیزیں ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے ریسٹورنٹ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Restaurant POS hardware you need",
+   "ur": "ریسٹورنٹ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly restaurant machines. Our restaurant POS software works with common devices you can buy in any computer market in Pakistan.",
+   "ur": "آپ کو ریسٹورنٹ کی مہنگی مشینوں کی ضرورت نہیں۔ ہمارا ریسٹورنٹ POS سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the main counter, table orders, A4 quotations for parties and reports.",
+   "ur": "مین کاؤنٹر، ٹیبل آرڈرز، پارٹیوں کی A4 کوٹیشن اور رپورٹس کے لیے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone or tablet",
+   "ur": "اینڈرائیڈ فون یا ٹیبلیٹ"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small fast food point, or for the owner to check sales from home.",
+   "ur": "چھوٹے فاسٹ فوڈ پوائنٹ کے لیے، یا مالک کے لیے کہ گھر سے سیل دیکھ سکے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "For kitchen slips and customer bills. Thermal paper, no ink needed.",
+   "ur": "کچن سلپ اور گاہک کے بل کے لیے۔ تھرمل پیپر، سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print bills at a small stall.",
+   "ur": "چھوٹے اسٹال پر بل پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Scans packed drinks, water and snacks for a fast bill.",
+   "ur": "تیز بل کے لیے پیک ڈرنکس، پانی اور اسنیکس اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Cash drawer",
+   "ur": "کیش دراز"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Keeps each shift's cash in one place for the cash session count.",
+   "ur": "ہر شفٹ کا کیش ایک جگہ رکھتی ہے تاکہ کیش سیشن کی گنتی آسان ہو۔"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our restaurant POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا ریسٹورنٹ POS سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a small fast food stall",
+   "ur": "فاسٹ فوڈ کے چھوٹے اسٹال کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Menu, sales and cash",
+   "ur": "مینو، سیل اور کیش"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a takeaway or tea point",
+   "ur": "ٹیک اوے یا چائے کے پوائنٹ کے لیے"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper bill for every order",
+   "ur": "ہر آرڈر کا کاغذی بل"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For a dine-in restaurant or bakery",
+   "ur": "ڈائن اِن ریسٹورنٹ یا بیکری کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "80mm printer for slips and bills",
+   "ur": "سلپ اور بل کے لیے 80mm پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How restaurant POS software works, from order to profit",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر کیسے کام کرتا ہے، آرڈر سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is one evening in a restaurant using UpTrendPos restaurant POS software. Each step feeds the next: when you save a bill, the sales, the cash session and your accounts change on their own.",
+   "ur": "یہ UpTrendPos کا ریسٹورنٹ POS سافٹ ویئر استعمال کرنے والے ایک ریسٹورنٹ کی ایک شام ہے۔ ہر قدم اگلے قدم کو آگے بڑھاتا ہے: جب آپ بل محفوظ کرتے ہیں تو سیل، کیش سیشن اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Take the order[[/s1]][[s2]]Pick the table number for dine-in, or bill takeaway at the counter. Add items, sizes and notes.[[/s2]]",
+   "ur": "[[s1]]آرڈر لیں[[/s1]][[s2]]ڈائن اِن کے لیے ٹیبل نمبر چنیں، یا کاؤنٹر پر ٹیک اوے کا بل بنائیں۔ آئٹمز، سائز اور نوٹس شامل کریں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Kitchen slip[[/s1]][[s2]]A kitchen order slip prints for the cook with every item, choice and note.[[/s2]]",
+   "ur": "[[s1]]کچن سلپ[[/s1]][[s2]]باورچی کے لیے کچن کی آرڈر سلپ پرنٹ ہوتی ہے، جس پر ہر آئٹم، چوائس اور نوٹ ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Serve and bill[[/s1]][[s2]]When the table is done, print the bill on 80mm or send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]کھانا دیں اور بل بنائیں[[/s1]][[s2]]ٹیبل فارغ ہو جائے تو 80mm پر بل پرنٹ کریں یا واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Get paid[[/s1]][[s2]]Cash, bank transfer or udhaar for a regular customer. The cash session updates on its own.[[/s2]]",
+   "ur": "[[s1]]رقم وصول کریں[[/s1]][[s2]]نقد، بینک ٹرانسفر، یا مستقل گاہک کے لیے ادھار۔ کیش سیشن خود اپڈیٹ ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Close the day[[/s1]][[s2]]Close the cash session and check the day report: sales, cash, expenses and profit.[[/s2]]",
+   "ur": "[[s1]]دن بند کریں[[/s1]][[s2]]کیش سیشن بند کریں اور دن کی رپورٹ دیکھیں: سیل، کیش، اخراجات اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your restaurant billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنے ریسٹورنٹ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "The Friday night and Eid rush does not wait for the internet. Our restaurant POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "جمعے کی رات اور عید کا رش انٹرنیٹ کا انتظار نہیں کرتا۔ ہمارا ریسٹورنٹ POS سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Orders, slips and bills save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]آرڈر، سلپ اور بل ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and cash from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر بیٹھے فروخت اور کیش دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) work offline too, and every device shows the same balance once the internet is back.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسطیں) بھی آف لائن چلتے ہیں، اور انٹرنیٹ واپس آتے ہی ہر ڈیوائس پر ایک ہی بقایا نظر آتا ہے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your restaurant",
+   "ur": "آپ کے ریسٹورنٹ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Restaurants live on speed and small margins. This is what owners get from restaurant POS software made for the way they sell.",
+   "ur": "ریسٹورنٹ رفتار اور تھوڑے منافع پر چلتا ہے۔ اپنے بیچنے کے طریقے کے مطابق بنے ریسٹورنٹ POS سافٹ ویئر سے مالکان کو یہ ملتا ہے۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Right order in the kitchen[[/s1]][[s2]]A clear slip with sizes and notes, not a shouted order.[[/s2]]",
+   "ur": "[[s1]]کچن میں درست آرڈر[[/s1]][[s2]]سائز اور نوٹس والی صاف سلپ، آواز لگا کر بتایا گیا آرڈر نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Right bill for every table[[/s1]][[s2]]The table number stays on the order until it is paid.[[/s2]]",
+   "ur": "[[s1]]ہر ٹیبل کا درست بل[[/s1]][[s2]]ادائیگی ہونے تک ٹیبل نمبر آرڈر پر رہتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Same price every time[[/s1]][[s2]]Every menu item, size and deal has a fixed price.[[/s2]]",
+   "ur": "[[s1]]ہر بار ایک ہی قیمت[[/s1]][[s2]]مینو کے ہر آئٹم، سائز اور ڈیل کی قیمت مقرر ہے۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Cash checked per shift[[/s1]][[s2]]Cash sessions show what each shift sold and collected.[[/s2]]",
+   "ur": "[[s1]]ہر شفٹ کا کیش چیک[[/s1]][[s2]]کیش سیشن دکھاتے ہیں کہ ہر شفٹ نے کتنا بیچا اور کتنا وصول کیا۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Wastage on record[[/s1]][[s2]]Damage entries in the restaurant POS software show spoiled stock and its cost.[[/s2]]",
+   "ur": "[[s1]]ضیاع ریکارڈ پر[[/s1]][[s2]]ریسٹورنٹ POS سافٹ ویئر میں نقصان کی انٹریز خراب مال اور اس کی لاگت دکھاتی ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Sales, raw stock cost, gas, rent and salaries come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]سیل، کچے مال کی لاگت، گیس، کرایہ اور تنخواہیں ایک جگہ آتی ہیں، اس لیے آپ جانتے ہیں کہ آپ کتنا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a restaurant owner checks every day",
+   "ur": "وہ رپورٹس جو ریسٹورنٹ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our restaurant POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا ریسٹورنٹ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Sales, bills, discounts and profit for today, this week and this month.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]آج، اس ہفتے اور اس مہینے کی سیل، بل، ڈسکاؤنٹ اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Best-selling items[[/s1]][[s2]]Which burgers, pizzas, deals and drinks sell most, so you plan stock and offers.[[/s2]]",
+   "ur": "[[s1]]سب سے زیادہ بکنے والے آئٹمز[[/s1]][[s2]]کون سے برگر، پیزا، ڈیلز اور مشروبات سب سے زیادہ بکتے ہیں، تاکہ آپ اسٹاک اور آفرز کی منصوبہ بندی کر سکیں۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Raw stock and wastage[[/s1]][[s2]]Stock left in kg and litres, and what was spoiled or wasted this week.[[/s2]]",
+   "ur": "[[s1]]کچا مال اور ضیاع[[/s1]][[s2]]کلو اور لیٹر میں بچا ہوا اسٹاک، اور اس ہفتے کیا خراب یا ضائع ہوا۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Cash sessions[[/s1]][[s2]]Opening cash, sales, expenses and closing count for every shift and cashier.[[/s2]]",
+   "ur": "[[s1]]کیش سیشن[[/s1]][[s2]]ہر شفٹ اور کیشیئر کا ابتدائی کیش، سیل، اخراجات اور بند کرتے وقت کی گنتی۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Supplier ledger",
+   "ur": "سپلائر کا کھاتہ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Expenses",
+   "ur": "اخراجات"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u221",
+   "tag": "span",
+   "en": "Safety and tax",
+   "ur": "حفاظت اور ٹیکس"
+  },
+  {
+   "id": "u222",
+   "tag": "h2",
+   "en": "Safe records and proper computer bills",
+   "ur": "محفوظ ریکارڈ اور باقاعدہ کمپیوٹر بل"
+  },
+  {
+   "id": "u223",
+   "tag": "p",
+   "en": "Cash all day, many staff and tax rules for restaurants need tight control. Our restaurant POS software keeps every bill and change on record.",
+   "ur": "سارا دن نقد رقم، زیادہ عملہ اور ریسٹورنٹس کے ٹیکس اصول، ان سب کے لیے سخت کنٹرول چاہیے۔ ہمارا ریسٹورنٹ POS سافٹ ویئر ہر بل اور ہر تبدیلی کا ریکارڈ رکھتا ہے۔"
+  },
+  {
+   "id": "u224",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Each restaurant's data is kept separate from every other shop",
+   "ur": "ہر ریسٹورنٹ کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Every bill saved with its own number",
+   "ur": "ہر بل اپنے نمبر کے ساتھ محفوظ"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Backup and restore for your restaurant data",
+   "ur": "آپ کے ریسٹورنٹ کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u230",
+   "tag": "h3",
+   "en": "Proper computer bills",
+   "ur": "باقاعدہ کمپیوٹر بل"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "Printed bill with your restaurant name, address and bill number",
+   "ur": "پرنٹ شدہ بل پر آپ کے ریسٹورنٹ کا نام، پتہ اور بل نمبر"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "Kitchen slips stay kitchen slips, the customer gets a real bill",
+   "ur": "کچن سلپ صرف کچن کے لیے، گاہک کو اصل بل ملتا ہے"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "PRA and SRB restaurant links [[e1]]Coming soon[[/e1]]",
+   "ur": "ریسٹورنٹس کے لیے PRA اور SRB سے لنک [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Ask us which tax rule applies to your city",
+   "ur": "ہم سے پوچھیں کہ آپ کے شہر میں کون سا ٹیکس اصول لاگو ہوتا ہے"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u237",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u238",
+   "tag": "h2",
+   "en": "Restaurant POS software for every kind of food business",
+   "ur": "کھانے کے ہر قسم کے کاروبار کے لیے ریسٹورنٹ POS سافٹ ویئر"
+  },
+  {
+   "id": "u239",
+   "tag": "p",
+   "en": "From a roadside dhaba to a busy pizza shop and a neighbourhood bakery, UpTrendPos restaurant POS software fits the way you sell.",
+   "ur": "سڑک کنارے ڈھابے سے لے کر مصروف پیزا شاپ اور محلے کی بیکری تک، UpTrendPos کا ریسٹورنٹ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u240",
+   "tag": "h3",
+   "en": "Dhaba and family restaurant",
+   "ur": "ڈھابہ اور فیملی ریسٹورنٹ"
+  },
+  {
+   "id": "u241",
+   "tag": "p",
+   "en": "Table numbers, karahi and handi by size, and fast bills in the dinner rush.",
+   "ur": "ٹیبل نمبر، سائز کے حساب سے کڑاہی اور ہانڈی، اور رات کے رش میں تیز بل۔"
+  },
+  {
+   "id": "u242",
+   "tag": "h3",
+   "en": "Fast food shop",
+   "ur": "فاسٹ فوڈ شاپ"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Burgers, pizza, shawarma and deals with sizes and choices, billed in seconds.",
+   "ur": "برگر، پیزا، شوارما اور ڈیلز، سائز اور چوائسز کے ساتھ، بل سیکنڈوں میں۔"
+  },
+  {
+   "id": "u244",
+   "tag": "h3",
+   "en": "BBQ and karahi point",
+   "ur": "باربی کیو اور کڑاہی پوائنٹ"
+  },
+  {
+   "id": "u245",
+   "tag": "p",
+   "en": "Portions by quarter, half and full, with spice level on the kitchen slip.",
+   "ur": "کوارٹر، ہاف اور فل پورشن، اور کچن سلپ پر مرچ کا لیول۔"
+  },
+  {
+   "id": "u246",
+   "tag": "h3",
+   "en": "Bakery and sweets",
+   "ur": "بیکری اور مٹھائی"
+  },
+  {
+   "id": "u247",
+   "tag": "p",
+   "en": "Cakes by weight and flavour, egg-free items, and batch and expiry on packed goods.",
+   "ur": "وزن اور فلیور کے حساب سے کیک، انڈے کے بغیر آئٹمز، اور پیک مال پر بیچ اور ایکسپائری۔"
+  },
+  {
+   "id": "u248",
+   "tag": "h3",
+   "en": "Cafe and juice bar",
+   "ur": "کیفے اور جوس بار"
+  },
+  {
+   "id": "u249",
+   "tag": "p",
+   "en": "Cup size, milk and flavour as choices, each drink with its own price.",
+   "ur": "کپ کا سائز، دودھ اور فلیور بطور چوائس، ہر ڈرنک کی اپنی قیمت۔"
+  },
+  {
+   "id": "u250",
+   "tag": "h3",
+   "en": "Catering and party orders",
+   "ur": "کیٹرنگ اور پارٹی آرڈرز"
+  },
+  {
+   "id": "u251",
+   "tag": "p",
+   "en": "A4 quotations for events, converted to a sale in one tap.",
+   "ur": "تقریبات کے لیے A4 کوٹیشن، ایک ٹیپ میں سیل میں تبدیل۔"
+  },
+  {
+   "id": "u252",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u253",
+   "tag": "h2",
+   "en": "Which plan fits your restaurant?",
+   "ur": "آپ کے ریسٹورنٹ کے لیے کون سا پلان مناسب ہے؟"
+  },
+  {
+   "id": "u254",
+   "tag": "p",
+   "en": "Every plan includes table orders, kitchen slips, the menu tools, cash sessions and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہر پلان میں ٹیبل آرڈرز، کچن سلپ، مینو کے ٹولز، کیش سیشن اور آف لائن بلنگ شامل ہیں۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u256",
+   "tag": "h3",
+   "en": "One small restaurant",
+   "ur": "ایک چھوٹا ریسٹورنٹ"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Orders, kitchen slips, menu, raw stock, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ آرڈرز، کچن سلپ، مینو، کچا مال، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u259",
+   "tag": "h3",
+   "en": "A busy restaurant",
+   "ur": "ایک مصروف ریسٹورنٹ"
+  },
+  {
+   "id": "u260",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u262",
+   "tag": "h3",
+   "en": "A restaurant with two branches",
+   "ur": "دو برانچوں والا ریسٹورنٹ"
+  },
+  {
+   "id": "u263",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u265",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u266",
+   "tag": "h2",
+   "en": "Restaurant POS software questions",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر کے بارے میں سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "summary",
+   "en": "Which is the best restaurant POS software in Pakistan?",
+   "ur": "پاکستان میں بہترین ریسٹورنٹ POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u268",
+   "tag": "p",
+   "en": "The best restaurant POS software is the one built for the way a Pakistani restaurant works. Check five things: table numbers on orders, a kitchen slip for the cook, menu sizes and deals, cash sessions per shift, and billing that keeps running in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین ریسٹورنٹ POS سافٹ ویئر وہ ہے جو پاکستانی ریسٹورنٹ کے کام کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: آرڈر پر ٹیبل نمبر، باورچی کے لیے کچن سلپ، مینو کے سائز اور ڈیلز، ہر شفٹ کا کیش سیشن، اور لوڈشیڈنگ میں چلتی رہنے والی بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u269",
+   "tag": "summary",
+   "en": "Can I put a table number on each order?",
+   "ur": "کیا میں ہر آرڈر پر ٹیبل نمبر لگا سکتا ہوں؟"
+  },
+  {
+   "id": "u270",
+   "tag": "p",
+   "en": "Yes. For a dine-in order, pick the table number and add the items. The table number stays on the order, so the right bill goes to the right table when the guests are done.",
+   "ur": "جی ہاں۔ ڈائن اِن آرڈر کے لیے ٹیبل نمبر چنیں اور آئٹمز شامل کریں۔ ٹیبل نمبر آرڈر پر رہتا ہے، اس لیے مہمان فارغ ہوں تو درست بل درست ٹیبل پر جاتا ہے۔"
+  },
+  {
+   "id": "u271",
+   "tag": "summary",
+   "en": "Does it print a kitchen slip for the cook?",
+   "ur": "کیا یہ باورچی کے لیے کچن سلپ پرنٹ کرتا ہے؟"
+  },
+  {
+   "id": "u272",
+   "tag": "p",
+   "en": "Yes. A kitchen order slip (KOT) prints with every item, its size or choice and any note, like no mayo or extra spicy. The cook works from the slip and the customer later gets the real bill.",
+   "ur": "جی ہاں۔ کچن کی آرڈر سلپ (KOT) پر ہر آئٹم، اس کا سائز یا چوائس اور نوٹ پرنٹ ہوتا ہے، جیسے مایونیز نہیں یا مرچ زیادہ۔ باورچی سلپ دیکھ کر کام کرتا ہے اور گاہک کو بعد میں اصل بل ملتا ہے۔"
+  },
+  {
+   "id": "u273",
+   "tag": "summary",
+   "en": "Can I make pizza sizes, crusts and deals?",
+   "ur": "کیا میں پیزا کے سائز، کرسٹ اور ڈیلز بنا سکتا ہوں؟"
+  },
+  {
+   "id": "u274",
+   "tag": "p",
+   "en": "Yes. The variant generator makes sizes and choices in one go, like small, medium and large with thin or pan crust, each with its own price. Deals and combos are menu items with the items inside and how many people they serve.",
+   "ur": "جی ہاں۔ ویریئنٹ جنریٹر سائز اور چوائسز ایک ساتھ بناتا ہے، جیسے چھوٹا، درمیانہ اور بڑا، پتلے یا پین کرسٹ کے ساتھ، ہر ایک کی اپنی قیمت۔ ڈیلز اور کومبوز مینو کے آئٹم ہیں، جن کے ساتھ لکھا ہوتا ہے کہ اندر کیا کیا ہے اور یہ کتنے افراد کے لیے ہیں۔"
+  },
+  {
+   "id": "u275",
+   "tag": "summary",
+   "en": "Does it work for a bakery?",
+   "ur": "کیا یہ بیکری کے لیے بھی چلتا ہے؟"
+  },
+  {
+   "id": "u276",
+   "tag": "p",
+   "en": "Yes. Bakery items can carry cake weight, flavour and egg-free details, and packed goods can have a batch number and expiry date on purchase. Raw items like flour, sugar and oil are bought by kg or litre.",
+   "ur": "جی ہاں۔ بیکری کے آئٹمز پر کیک کا وزن، فلیور اور انڈے کے بغیر ہونے کی تفصیل رہ سکتی ہے، اور پیک مال پر خریداری کے وقت بیچ نمبر اور ایکسپائری کی تاریخ لکھی جا سکتی ہے۔ میدہ، چینی اور تیل جیسا کچا مال کلو یا لیٹر کے حساب سے خریدا جاتا ہے۔"
+  },
+  {
+   "id": "u277",
+   "tag": "summary",
+   "en": "Can I track raw stock like chicken, oil and flour?",
+   "ur": "کیا میں چکن، تیل اور آٹے جیسے کچے مال کا حساب رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u278",
+   "tag": "p",
+   "en": "Yes. Add raw material items and buy them by kg, litre or carton on a purchase entry. Stock and average cost update on their own. Spoiled or wasted food goes in as damage. Raw stock that comes down by recipe on every sale is coming soon.",
+   "ur": "جی ہاں۔ کچے مال کے آئٹمز شامل کریں اور خریداری کی انٹری پر انہیں کلو، لیٹر یا کارٹن کے حساب سے خریدیں۔ اسٹاک اور اوسط لاگت خود اپڈیٹ ہوتے ہیں۔ خراب یا ضائع ہونے والا کھانا نقصان میں درج ہوتا ہے۔ ہر سیل پر ترکیب کے حساب سے کچے مال کا خود کم ہونا جلد آ رہا ہے۔"
+  },
+  {
+   "id": "u279",
+   "tag": "summary",
+   "en": "Do you have a kitchen screen, floor plan or delivery riders?",
+   "ur": "کیا آپ کے پاس کچن اسکرین، فلور پلان یا ڈیلیوری رائیڈرز ہیں؟"
+  },
+  {
+   "id": "u280",
+   "tag": "p",
+   "en": "Not yet. A kitchen display screen, a table floor plan, phone delivery orders with riders and online order apps are coming soon. Today the kitchen works from printed slips and dine-in orders carry the table number.",
+   "ur": "ابھی نہیں۔ کچن ڈسپلے اسکرین، ٹیبلز کا فلور پلان، رائیڈرز کے ساتھ فون پر ڈیلیوری آرڈرز اور آن لائن آرڈر ایپس جلد آ رہے ہیں۔ آج کچن پرنٹ شدہ سلپ سے کام کرتا ہے اور ڈائن اِن آرڈرز پر ٹیبل نمبر ہوتا ہے۔"
+  },
+  {
+   "id": "u281",
+   "tag": "summary",
+   "en": "Is UpTrendPos linked with PRA e-IMS or SRB?",
+   "ur": "کیا PRA e-IMS یا SRB کے ساتھ UpTrendPos منسلک ہے؟"
+  },
+  {
+   "id": "u282",
+   "tag": "p",
+   "en": "Not yet. UpTrendPos prints a proper computer bill with your restaurant name, address and bill number, and FBR invoices are on Pro and Enterprise. If your restaurant must be linked with PRA or SRB, message us first and we will tell you what is ready for your city.",
+   "ur": "ابھی نہیں۔ UpTrendPos باقاعدہ کمپیوٹر بل پرنٹ کرتا ہے جس پر آپ کے ریسٹورنٹ کا نام، پتہ اور بل نمبر ہوتا ہے، اور FBR انوائس Pro اور Enterprise پلان میں ہے۔ اگر آپ کے ریسٹورنٹ کا PRA یا SRB سے منسلک ہونا لازمی ہے تو پہلے ہمیں میسج کریں، ہم بتائیں گے کہ آپ کے شہر کے لیے کیا تیار ہے۔"
+  },
+  {
+   "id": "u283",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar works offline too and syncs to every device when the internet is back.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار بھی آف لائن چلتا ہے اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u285",
+   "tag": "summary",
+   "en": "How much does restaurant POS software cost?",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u286",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one small restaurant, Pro suits a busy restaurant, and Enterprise suits a restaurant with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک چھوٹے ریسٹورنٹ کے لیے، Pro مصروف ریسٹورنٹ کے لیے اور Enterprise دو برانچوں والے ریسٹورنٹ کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u287",
+   "tag": "summary",
+   "en": "Can I run more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u288",
+   "tag": "p",
+   "en": "Yes. Add counters with separate staff logins and cash sessions, and each branch keeps its own stock and sales. The owner sees every branch from one account. Limits depend on your plan.",
+   "ur": "جی ہاں۔ الگ عملے کے لاگ اِن اور کیش سیشن کے ساتھ کاؤنٹر شامل کریں، اور ہر برانچ اپنا اسٹاک اور اپنی سیل الگ رکھتی ہے۔ مالک ایک اکاؤنٹ سے ہر برانچ دیکھتا ہے۔ حدیں آپ کے پلان پر منحصر ہیں۔"
+  },
+  {
+   "id": "u289",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u290",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u291",
+   "tag": "div",
+   "en": "[[a1]]Poultry, Meat & Seafood[[/a1]] [[a2]]Grocery & Kiryana Store[[/a2]] [[a3]]Crockery & Household Shop[[/a3]] [[a4]]Vape & Pan Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]پولٹری، گوشت اور سی فوڈ[[/a1]] [[a2]]کریانہ اسٹور اور مارٹ[[/a2]] [[a3]]کراکری اور گھریلو سامان[[/a3]] [[a4]]ویپ اور پان شاپ[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u292",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u293",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u296",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your restaurant for 7 days",
+   "ur": "UpTrendPos کو اپنے ریسٹورنٹ میں 7 دن آزمائیں"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Add your menu today and print your first kitchen slip, or message us and we will set it up with you. Simple restaurant POS software, made for Pakistani restaurants, fast food shops, cafes and bakeries.",
+   "ur": "آج ہی اپنا مینو شامل کریں اور پہلی کچن سلپ پرنٹ کریں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ آسان ریسٹورنٹ POS سافٹ ویئر، پاکستان کے ریسٹورنٹس، فاسٹ فوڈ شاپس، کیفے اور بیکریوں کے لیے بنایا گیا۔"
+  },
+  {
+   "id": "u298",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Restaurant POS Software in Pakistan | UpTrendPos",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Restaurant POS software for Pakistani restaurants, fast food and bakeries: table number on orders, kitchen slips, menu sizes and deals, and fast bills.",
+   "ur": "پاکستان کے ریسٹورنٹ، فاسٹ فوڈ اور بیکری کے لیے ریسٹورنٹ POS سافٹ ویئر: آرڈر پر ٹیبل نمبر، کچن سلپ، مینو کے سائز اور ڈیلز، اور تیز بل۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "restaurant POS software, restaurant billing software, fast food POS software, restaurant software Pakistan",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر, ریسٹورنٹ بلنگ سافٹ ویئر, فاسٹ فوڈ POS سافٹ ویئر, ریسٹورنٹ سافٹ ویئر پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Kitchen slip, Table number, Menu with sizes, Cash session, Raw stock, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: کچن سلپ، ٹیبل نمبر، سائز والا مینو، کیش سیشن، کچا مال، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Restaurant highlights",
+   "ur": "ریسٹورنٹ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Restaurant POS software making a pizza in small, medium and large with thin or pan crust as six menu items, each with its own price and code",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر میں پیزا چھوٹے، درمیانے اور بڑے سائز اور پتلے یا پین کرسٹ کے ساتھ مینو کے چھ آئٹمز بن رہا ہے، ہر ایک کی اپنی قیمت اور کوڈ"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Restaurant POS software dine-in order for table 7 and the kitchen slip printed for the cook with quantity, size, spice level and a note",
+   "ur": "ریسٹورنٹ POS سافٹ ویئر میں ٹیبل 7 کا ڈائن اِن آرڈر اور باورچی کے لیے پرنٹ شدہ کچن سلپ، جس پر تعداد، سائز، مرچ کا لیول اور نوٹ ہے"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Restaurant POS hardware: Windows PC at the counter, 80mm receipt printer, barcode scanner, owner phone and small Type-C printer",
+   "ur": "ریسٹورنٹ کے POS آلات: کاؤنٹر پر ونڈوز کمپیوٹر، 80mm رسید پرنٹر، بارکوڈ اسکینر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How restaurant software works: take the order with a table number, print the kitchen slip, bill the table, take payment and close the day",
+   "ur": "ریسٹورنٹ سافٹ ویئر کیسے کام کرتا ہے: ٹیبل نمبر کے ساتھ آرڈر لیں، کچن سلپ پرنٹ کریں، ٹیبل کا بل بنائیں، رقم وصول کریں اور دن بند کریں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
