@@ -1,0 +1,1872 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Carpet, Rug & Flooring[[/s1]]",
+   "ur": "[[s1]]قالین، رگ اور فلورنگ شاپ[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Carpet, rug and flooring shop",
+   "ur": "قالین، رگ اور فلورنگ کی دکان"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Carpet shop POS software for square feet, rugs [[s1]]and room quotes.[[/s1]]",
+   "ur": "کارپٹ شاپ POS سافٹ ویئر، مربع فٹ، رگز [[s1]]اور کمرے کی کوٹیشن کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is carpet shop POS software for carpet, rug and flooring shops in Pakistan. Sell wall-to-wall carpet and vinyl by the square foot, runner from the roll by the metre, and rugs by the piece, all on one bill. Measure the room, send an A4 quotation on WhatsApp, take the advance, and turn the quote into the final bill in one tap with the fitting charge as its own line. Udhaar sits on a clean khata, and billing keeps running when the light goes.",
+   "ur": "UpTrendPos پاکستان میں قالین، رگ اور فلورنگ کی دکانوں کے لیے کارپٹ شاپ POS سافٹ ویئر ہے۔ وال ٹو وال قالین اور وینائل مربع فٹ میں، رول سے رنر میٹر میں، اور رگز پیس میں بیچیں، سب ایک ہی بل پر۔ کمرے کی پیمائش کریں، واٹس ایپ پر A4 کوٹیشن بھیجیں، ایڈوانس لیں، اور ایک ٹیپ میں کوٹیشن کو فائنل بل بنا دیں، جس میں فٹنگ چارج الگ لائن میں ہو۔ ادھار صاف کھاتے میں رہتا ہے، اور بجلی جانے پر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free carpet shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] کارپٹ شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Square feet, rugs and room quotes · Demo in Urdu or English",
+   "ur": "مربع فٹ، رگز اور کمرے کی کوٹیشن · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Sq ft, metre and piece on one bill",
+   "ur": "مربع فٹ، میٹر اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Quote first, then the bill",
+   "ur": "پہلے کوٹیشن، پھر بل"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Fitting charge as its own line",
+   "ur": "فٹنگ چارج اپنی الگ لائن میں"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Carpet by the sq ft",
+   "ur": "[[s1]][[s2]][[/s1]]قالین مربع فٹ میں"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Runner by the metre",
+   "ur": "[[s1]][[s2]][[/s1]]رنر میٹر کے حساب سے"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Rugs by the piece",
+   "ur": "[[s1]][[s2]][[/s1]]رگز پیس میں"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Rug sizes as variants",
+   "ur": "[[s1]][[s2]][[/s1]]رگز کے سائز بطور ویریئنٹس"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 room quotation",
+   "ur": "[[s1]][[s2]][[/s1]]کمرے کی A4 کوٹیشن"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Quote to sale in one tap",
+   "ur": "[[s1]][[s2]][[/s1]]ایک ٹیپ میں کوٹیشن سے سیل"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Fitting charge on the bill",
+   "ur": "[[s1]][[s2]][[/s1]]فٹنگ چارج بل پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Units and quotes[[/a1]]",
+   "ur": "[[a1]]یونٹ اور کوٹیشن[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems carpet shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر کارپٹ شاپ کے مالکان کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A carpet shop does not sell like a kiryana store. Rolls are bought big and cut small, rates are given after measuring, and the fitter goes to the house next week. A register loses track of all this. Good carpet shop POS software fixes these problems first.",
+   "ur": "قالین کی دکان کریانہ اسٹور کی طرح نہیں چلتی۔ رول بڑے خریدے جاتے ہیں اور چھوٹے ٹکڑوں میں کاٹے جاتے ہیں، ریٹ پیمائش کے بعد دیا جاتا ہے، اور فٹنگ والا اگلے ہفتے گھر جاتا ہے۔ رجسٹر میں یہ سب یاد نہیں رہتا۔ اچھا کارپٹ شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Roll stock is a guess",
+   "ur": "رول کا اسٹاک صرف اندازہ ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "You buy carpet by the roll and sell it by the square foot. After a few cuts nobody knows how much is left.",
+   "ur": "آپ قالین رول میں خریدتے ہیں اور مربع فٹ میں بیچتے ہیں۔ چند بار کٹنے کے بعد کسی کو پتا نہیں ہوتا کہ کتنا باقی ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "Units: buy by the roll, sell by the sq ft or metre. Stock drops by what you cut, so the screen and the roll agree.",
+   "ur": "یونٹس: رول میں خریدیں، مربع فٹ یا میٹر میں بیچیں۔ جتنا کاٹیں اتنا ہی اسٹاک کم ہوتا ہے، اس لیے اسکرین اور رول کا حساب ایک رہتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Room rates on a rough slip",
+   "ur": "کمرے کا ریٹ کچی پرچی پر"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "You measure a drawing room and write a rate on paper. A week later nobody remembers the rate.",
+   "ur": "آپ ڈرائنگ روم کی پیمائش کر کے کاغذ پر ریٹ لکھ دیتے ہیں۔ ایک ہفتے بعد ریٹ کسی کو یاد نہیں رہتا۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "An A4 quotation with your logo, sent on WhatsApp and saved. Turn it into a sale in one tap when the customer says yes.",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن، جو واٹس ایپ پر بھیجی جاتی ہے اور محفوظ رہتی ہے۔ گاہک ہاں کرے تو ایک ٹیپ میں اسے سیل میں بدلیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "Rug sizes and colours mixed",
+   "ur": "رگز کے سائز اور رنگ گڈمڈ"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "One rug design comes in four sizes and three colours, but on paper it is one line.",
+   "ur": "رگ کا ایک ڈیزائن چار سائز اور تین رنگوں میں آتا ہے، لیکن کاغذ پر وہ ایک ہی لائن ہوتی ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "The variant generator makes every size and colour as its own item, with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر ہر سائز اور رنگ کو الگ آئٹم بناتا ہے، جس کا اپنا اسٹاک اور اپنی قیمت ہوتی ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Fitting charge forgotten",
+   "ur": "فٹنگ چارج لکھنا بھول گئے"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "The fitter goes to the house, but the fitting charge was never written on the bill.",
+   "ur": "فٹنگ والا گھر چلا گیا، لیکن فٹنگ چارج بل پر لکھا ہی نہیں گیا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Add the fitting charge as a service line on the quote and the bill, so it is never missed.",
+   "ur": "فٹنگ چارج کو کوٹیشن اور بل پر سروس لائن کے طور پر شامل کریں، تاکہ یہ کبھی نہ رہ جائے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Advance and udhaar in a diary",
+   "ur": "ایڈوانس اور ادھار ڈائری میں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A customer paid an advance, and a decorator takes rolls on credit every month. Nobody agrees on the balance.",
+   "ur": "ایک گاہک ایڈوانس دے گیا، اور ایک ڈیکوریٹر ہر مہینے رول ادھار لے جاتا ہے۔ باقی رقم پر کوئی متفق نہیں ہوتا۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Advance and udhaar on the customer ledger with every payment, and a statement on WhatsApp in one tap.",
+   "ur": "ایڈوانس اور ادھار گاہک کے کھاتے پر ہر ادائیگی کے ساتھ، اور ایک ٹیپ میں واٹس ایپ پر اسٹیٹمنٹ۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes, and a family that came to pick a rug is waiting at your counter.",
+   "ur": "بجلی چلی جاتی ہے، اور رگ پسند کرنے آئی فیملی آپ کے کاؤنٹر پر انتظار کر رہی ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our carpet shop POS software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا کارپٹ شاپ POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for carpet, rug and flooring shops",
+   "ur": "قالین، رگ اور فلورنگ کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Square feet, rug sizes and room quotes in one carpet shop POS software",
+   "ur": "مربع فٹ، رگز کے سائز اور کمرے کی کوٹیشن، ایک ہی کارپٹ شاپ POS سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps only know a quick counter sale. A carpet shop cuts rolls, sells rugs in many sizes, quotes a room first and adds a fitting charge. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس صرف کاؤنٹر کی فوری سیل جانتی ہیں۔ قالین کی دکان رول کاٹتی ہے، کئی سائز کے رگز بیچتی ہے، پہلے کمرے کی کوٹیشن دیتی ہے اور فٹنگ چارج لگاتی ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "Square feet, metres and pieces on one bill",
+   "ur": "مربع فٹ، میٹر اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Set the unit for each item once. Wall-to-wall carpet, vinyl and laminate flooring sell by the square foot, runner carpet sells by the metre from the roll, edge strips sell by the foot, and rugs and mats sell by the piece. You type the square feet or metres on the bill and stock drops in that unit, so the roll and the screen agree. For rugs, the variant generator makes every size in every colour in one go, for example 4x6, 5x8 and 6x9 in red, navy and beige: nine items, each with its own stock and price. Your shop starts with an empty list, so you add only what you sell in your carpet shop POS software.",
+   "ur": "ہر آئٹم کا یونٹ ایک بار سیٹ کریں۔ وال ٹو وال قالین، وینائل اور لیمینیٹ فلورنگ مربع فٹ میں بکتے ہیں، رنر قالین رول سے میٹر میں، کنارے کی پٹیاں فٹ میں، اور رگز اور میٹ پیس میں۔ آپ بل پر مربع فٹ یا میٹر لکھتے ہیں اور اسٹاک اسی یونٹ میں کم ہوتا ہے، اس لیے رول اور اسکرین کا حساب ایک رہتا ہے۔ رگز کے لیے ویریئنٹ جنریٹر ہر سائز ہر رنگ میں ایک ہی بار میں بنا دیتا ہے، مثلاً 4x6, 5x8 اور 6x9 سرخ، نیوی اور بیج رنگ میں: نو آئٹمز، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے، اس لیے آپ اپنے کارپٹ شاپ POS سافٹ ویئر میں صرف وہی شامل کرتے ہیں جو آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Carpet and vinyl by the square foot",
+   "ur": "قالین اور وینائل مربع فٹ میں"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Runner by the metre, strips by the foot",
+   "ur": "رنر میٹر میں، پٹیاں فٹ میں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Rug sizes and colours as variants",
+   "ur": "رگز کے سائز اور رنگ بطور ویریئنٹس"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Measure, quote, take the advance, then the final bill",
+   "ur": "پیمائش، کوٹیشن، ایڈوانس، پھر فائنل بل"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Measure the room, then make an A4 quotation with your logo: carpet and underlay in square feet, edge strip in feet, and the fitting charge as its own service line. Send it on WhatsApp. When the customer pays an advance, record it on the customer ledger. When the fitter is done, convert the quote to a sale in one tap, and the ledger shows what is left to pay. Decorators who buy every month get udhaar on the same ledger.",
+   "ur": "کمرے کی پیمائش کریں، پھر اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں: قالین اور انڈر لے مربع فٹ میں، کنارے کی پٹی فٹ میں، اور فٹنگ چارج اپنی الگ سروس لائن میں۔ اسے واٹس ایپ پر بھیجیں۔ گاہک ایڈوانس دے تو اسے گاہک کے کھاتے میں درج کریں۔ فٹنگ ہو جائے تو ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں، اور کھاتہ دکھاتا ہے کہ کتنی رقم باقی ہے۔ ہر مہینے خریدنے والے ڈیکوریٹرز کا ادھار بھی اسی کھاتے میں رہتا ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "A4 quotation with logo",
+   "ur": "لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Fitting charge as a service line",
+   "ur": "فٹنگ چارج بطور سروس لائن"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Quote to sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن سے سیل"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Advance and udhaar on the ledger",
+   "ur": "کھاتے میں ایڈوانس اور ادھار"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our carpet shop POS software",
+   "ur": "ہمارے کارپٹ شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete carpet shop POS software for Pakistani carpet, rug and flooring shops. Quotes, billing, stock, udhaar and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں قالین، رگ اور فلورنگ کی دکانوں کے لیے مکمل کارپٹ شاپ POS سافٹ ویئر ہے۔ کوٹیشن، بلنگ، اسٹاک، ادھار اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Sell in any unit",
+   "ur": "کسی بھی یونٹ میں بیچیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Carpet by the sq ft",
+   "ur": "قالین مربع فٹ میں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Runner by the metre",
+   "ur": "رنر میٹر کے حساب سے"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Rugs by the piece",
+   "ur": "رگز پیس میں"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Make rug variants",
+   "ur": "رگز کے ویریئنٹس بنائیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Size x colour",
+   "ur": "سائز اور رنگ"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Own stock for each",
+   "ur": "ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Own price for each",
+   "ur": "ہر ایک کی اپنی قیمت"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Quote the room",
+   "ur": "کمرے کی کوٹیشن دیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "A4 quotation with logo",
+   "ur": "لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Send on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Sale in one tap",
+   "ur": "ایک ٹیپ میں سیل"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Run the khata",
+   "ur": "کھاتہ چلائیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Advance on the ledger",
+   "ur": "کھاتے میں ایڈوانس"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Udhaar for decorators",
+   "ur": "ڈیکوریٹرز کے لیے ادھار"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Bill the fitting",
+   "ur": "فٹنگ کا بل بنائیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Fitting charge as a line",
+   "ur": "فٹنگ چارج الگ لائن میں"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "On the quote and the bill",
+   "ur": "کوٹیشن پر اور بل پر"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Never missed again",
+   "ur": "اب کبھی نہیں رہتا"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Carpet shop POS software features, in full detail",
+   "ur": "کارپٹ شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a carpet, rug and flooring shop gets in UpTrendPos. Choose Carpet, Rug & Flooring when you sign up and these tools open ready for you.",
+   "ur": "یہ وہ سب کچھ ہے جو قالین، رگ اور فلورنگ کی دکان کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت قالین، رگ اور فلورنگ شاپ چنیں، اور یہ ٹولز آپ کے لیے تیار کھل جاتے ہیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Scan a barcode or search by name",
+   "ur": "بارکوڈ اسکین کریں یا نام سے تلاش کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Square feet, metres and pieces on one bill",
+   "ur": "مربع فٹ، میٹر اور پیس ایک ہی بل پر"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Quotes and bills",
+   "ur": "کوٹیشن اور بل"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "A4 quotation with your logo, sent on WhatsApp",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن، واٹس ایپ پر"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Convert a quote to a sale in one tap",
+   "ur": "ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Fitting charge as a service line",
+   "ur": "فٹنگ چارج بطور سروس لائن"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Thermal receipt or A4 invoice with your logo",
+   "ur": "تھرمل رسید یا آپ کے لوگو کے ساتھ A4 انوائس"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same invoice number",
+   "ur": "واپسی اور بل میں تبدیلی پر انوائس نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Carpet, rugs and stock",
+   "ur": "قالین، رگز اور اسٹاک"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Units: sq ft, metre, foot, piece, roll, box",
+   "ur": "یونٹس: مربع فٹ، میٹر، فٹ، پیس، رول، ڈبہ"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Variant generator: rug size x colour or design",
+   "ur": "ویریئنٹ جنریٹر: رگ کا سائز اور رنگ یا ڈیزائن"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Categories for carpet, rugs, vinyl, laminate and mats",
+   "ur": "قالین، رگز، وینائل، لیمینیٹ اور میٹ کی کیٹیگریز"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Damage entries for torn or stained pieces",
+   "ur": "پھٹے یا داغ لگے ٹکڑوں کے لیے ڈیمیج انٹریز"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Stock audit and adjustment entries",
+   "ur": "اسٹاک آڈٹ اور ایڈجسٹمنٹ کی انٹریز"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Customers, advance and udhaar",
+   "ur": "گاہک، ایڈوانس اور ادھار"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Advance payments on the customer ledger",
+   "ur": "گاہک کے کھاتے میں ایڈوانس ادائیگیاں"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Udhaar for decorators and builders",
+   "ur": "ڈیکوریٹرز اور بلڈرز کے لیے ادھار"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Qist plans with guarantor [[e1]]Pro+[[/e1]]",
+   "ur": "ضامن کے ساتھ قسط پلان [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Special prices for decorators [[e1]]Coming soon[[/e1]]",
+   "ur": "ڈیکوریٹرز کے لیے خاص قیمتیں [[e1]]جلد آ رہا ہے[[/e1]]"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Returns to the supplier for faulty rolls",
+   "ur": "خراب رولز کی سپلائر کو واپسی"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "A4 print of PO and GRN",
+   "ur": "پرچیز آرڈر اور جی آر این کا A4 پرنٹ"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Expenses in your accounts",
+   "ur": "آپ کے حسابات میں اخراجات"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Barcode labels for rugs and boxes [[e1]]Pro+[[/e1]]",
+   "ur": "رگز اور ڈبوں کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff commission rules and report",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Coming soon[[/e2]] items are not live yet. Everything else is in every plan of our carpet shop POS software. [[a3]]See what each plan includes[[/a3]] or [[a4]]see all features[[/a4]].",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب Pro اور Enterprise پلان ہے۔ [[e2]]جلد آ رہا ہے[[/e2]] والی چیزیں ابھی لائیو نہیں ہیں۔ باقی سب کچھ ہمارے کارپٹ شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]دیکھیں ہر پلان میں کیا شامل ہے[[/a3]] یا [[a4]]تمام فیچرز دیکھیں[[/a4]]۔"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Carpet shop POS hardware you need",
+   "ur": "کارپٹ شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need costly machines. Our carpet shop POS software works with common devices from any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا کارپٹ شاپ POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the counter, A4 room quotations and A4 invoices for big orders.",
+   "ur": "کاؤنٹر، کمرے کی A4 کوٹیشن اور بڑے آرڈرز کی A4 انوائس کے لیے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone",
+   "ur": "اینڈرائیڈ فون"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small shop, or for the owner to measure a room and send the quote from the house.",
+   "ur": "چھوٹی دکان کے لیے، یا مالک کے لیے جو کمرے کی پیمائش کر کے گاہک کے گھر سے ہی کوٹیشن بھیجے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "Scans the barcode on rugs and boxed flooring for a fast bill.",
+   "ur": "تیز بل کے لیے رگز اور ڈبے والی فلورنگ کا بارکوڈ اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "A thermal printer by USB for counter bills and advance receipts. No ink needed.",
+   "ur": "کاؤنٹر کے بلوں اور ایڈوانس کی رسیدوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Print labels with code, size and price for rugs. [[e1]]Pro+[[/e1]]",
+   "ur": "رگز کے لیے کوڈ، سائز اور قیمت والے لیبل پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our carpet shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا کارپٹ شاپ POS سافٹ ویئر صرف فون پر، چھوٹے پرنٹر والے فون پر، یا کاؤنٹر کے مکمل کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a small rug shop",
+   "ur": "رگز کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Quotes and bills on WhatsApp",
+   "ur": "کوٹیشن اور بل واٹس ایپ پر"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper receipt for each advance",
+   "ur": "ہر ایڈوانس کی کاغذی رسید"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For big carpet and flooring dealers",
+   "ur": "قالین اور فلورنگ کے بڑے ڈیلرز کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How carpet shop POS software works, from roll to profit",
+   "ur": "کارپٹ شاپ POS سافٹ ویئر کیسے کام کرتا ہے، رول سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is the full cycle of a carpet shop in UpTrendPos carpet shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "یہ UpTrendPos کارپٹ شاپ POS سافٹ ویئر میں قالین کی دکان کا پورا سلسلہ ہے۔ ہر قدم اگلے قدم کو چلاتا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بیلنس اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Receive stock[[/s1]][[s2]]Enter the supplier purchase. Rolls go in as square feet or metres, rugs as pieces; stock and cost update.[[/s2]]",
+   "ur": "[[s1]]اسٹاک وصول کریں[[/s1]][[s2]]سپلائر سے خریداری درج کریں۔ رول مربع فٹ یا میٹر میں اور رگز پیس میں درج ہوتے ہیں؛ اسٹاک اور لاگت اپڈیٹ ہو جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Send the quote[[/s1]][[s2]]Measure the room, make an A4 quotation with the fitting charge, and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن بھیجیں[[/s1]][[s2]]کمرے کی پیمائش کریں، فٹنگ چارج کے ساتھ A4 کوٹیشن بنائیں، اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Take the advance[[/s1]][[s2]]Record the advance on the customer ledger and print or send a receipt.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس لیں[[/s1]][[s2]]ایڈوانس گاہک کے کھاتے میں درج کریں اور رسید پرنٹ کریں یا بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Make the final bill[[/s1]][[s2]]Convert the quote to a sale in one tap. The ledger shows the advance and what is left.[[/s2]]",
+   "ur": "[[s1]]فائنل بل بنائیں[[/s1]][[s2]]ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں۔ کھاتہ ایڈوانس اور باقی رقم دکھاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Sales, cost and expenses go into your accounts on their own. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]فروخت، لاگت اور اخراجات خود آپ کے حسابات میں چلے جاتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your carpet shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی کارپٹ شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "A family at the counter cannot wait for the internet. Our carpet shop POS software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "کاؤنٹر پر کھڑی فیملی انٹرنیٹ کا انتظار نہیں کر سکتی۔ ہمارا کارپٹ شاپ POS سافٹ ویئر آف لائن فرسٹ بنایا گیا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) work offline too, and every device shows the same balance once the internet is back.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسطیں) بھی آف لائن چلتے ہیں، اور انٹرنیٹ واپس آتے ہی ہر ڈیوائس پر ایک ہی بقایا نظر آتا ہے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your carpet shop",
+   "ur": "آپ کی کارپٹ شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Carpet orders start with a measurement, run on advances and often end on credit. This is what owners get from carpet shop POS software made for that.",
+   "ur": "قالین کا آرڈر پیمائش سے شروع ہوتا ہے، ایڈوانس پر چلتا ہے اور اکثر ادھار پر ختم ہوتا ہے۔ اسی کام کے لیے بنے کارپٹ شاپ POS سافٹ ویئر سے مالکان کو یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]True roll stock[[/s1]][[s2]]Carpet in square feet, runner in metres and rugs in pieces.[[/s2]]",
+   "ur": "[[s1]]رول کا درست اسٹاک[[/s1]][[s2]]قالین مربع فٹ میں، رنر میٹر میں اور رگز پیس میں۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]Every rug counted[[/s1]][[s2]]Each size and colour has its own stock, so you reorder the right one.[[/s2]]",
+   "ur": "[[s1]]ہر رگ کی گنتی[[/s1]][[s2]]ہر سائز اور رنگ کا اپنا اسٹاک ہے، اس لیے آپ صحیح والا ہی دوبارہ منگواتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Quotes on record[[/s1]][[s2]]Every room quotation is saved with its rates, so no one argues later.[[/s2]]",
+   "ur": "[[s1]]کوٹیشن ریکارڈ پر[[/s1]][[s2]]کمرے کی ہر کوٹیشن اپنے ریٹ کے ساتھ محفوظ رہتی ہے، اس لیے بعد میں کوئی بحث نہیں ہوتی۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]Fitting never missed[[/s1]][[s2]]The fitting charge sits on the quote and the bill as its own line.[[/s2]]",
+   "ur": "[[s1]]فٹنگ چارج کبھی نہیں رہتا[[/s1]][[s2]]فٹنگ چارج کوٹیشن اور بل پر اپنی الگ لائن میں ہوتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Advance never lost[[/s1]][[s2]]The advance and every udhaar payment sit on the customer ledger.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس کبھی گم نہیں[[/s1]][[s2]]ایڈوانس اور ادھار کی ہر ادائیگی گاہک کے کھاتے میں رہتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Cost, sales, discounts and expenses come together in the carpet shop POS software, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]لاگت، فروخت، ڈسکاؤنٹ اور اخراجات کارپٹ شاپ POS سافٹ ویئر میں ایک جگہ آتے ہیں، تاکہ آپ جانیں کہ آپ کیا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a carpet shop owner checks every day",
+   "ur": "وہ رپورٹس جو کارپٹ شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our carpet shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا کارپٹ شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Carpet, rugs and flooring sold, fitting charges, profit and cash in the drawer.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والے قالین، رگز اور فلورنگ، فٹنگ چارج، منافع اور دراز میں کیش۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Balances to collect[[/s1]][[s2]]What each customer and decorator still owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی رقم[[/s1]][[s2]]ہر گاہک اور ڈیکوریٹر پر کتنی رقم باقی ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Square feet left on each roll, rugs by size and colour, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]ہر رول پر باقی مربع فٹ، سائز اور رنگ کے حساب سے رگز، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each carpet and flooring supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے قالین اور فلورنگ کے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Damage report",
+   "ur": "نقصان کی رپورٹ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Dead stock",
+   "ur": "ڈیڈ اسٹاک"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u222",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u223",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u224",
+   "tag": "p",
+   "en": "Advances and credit sales need tight control. Big carpet and flooring dealers may also need FBR invoices. Our carpet shop POS software handles both.",
+   "ur": "ایڈوانس اور ادھار فروخت پر سخت کنٹرول چاہیے۔ قالین اور فلورنگ کے بڑے ڈیلرز کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا کارپٹ شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u225",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Stock audits recorded",
+   "ur": "اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u231",
+   "tag": "h3",
+   "en": "FBR-ready bills for big dealers",
+   "ur": "بڑے ڈیلرز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u238",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u239",
+   "tag": "h2",
+   "en": "Carpet shop POS software for every kind of carpet business",
+   "ur": "قالین کے ہر طرح کے کاروبار کے لیے کارپٹ شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "From a small rug shop in the bazaar to a big flooring dealer on the main road, UpTrendPos carpet shop POS software fits the way you sell.",
+   "ur": "بازار کی چھوٹی رگ شاپ سے مین روڈ کے بڑے فلورنگ ڈیلر تک، UpTrendPos کارپٹ شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Rug and mat shop",
+   "ur": "رگ اور میٹ شاپ"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Rugs and mats by the piece, each size and colour with its own stock.",
+   "ur": "رگز اور میٹ پیس میں، ہر سائز اور رنگ کا اپنا اسٹاک۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Wall-to-wall carpet shop",
+   "ur": "وال ٹو وال قالین کی دکان"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Carpet from the roll by the square foot, with room quotes and fitting charges.",
+   "ur": "رول سے قالین مربع فٹ میں، کمرے کی کوٹیشن اور فٹنگ چارج کے ساتھ۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Vinyl and laminate flooring",
+   "ur": "وینائل اور لیمینیٹ فلورنگ"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Flooring by the square foot or by the box, with edge strips by the foot.",
+   "ur": "فلورنگ مربع فٹ یا ڈبے کے حساب سے، اور کنارے کی پٹیاں فٹ میں۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Supplier to decorators",
+   "ur": "ڈیکوریٹرز کو سپلائی کرنے والے"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Interior decorators and builders on udhaar, each with a clean ledger.",
+   "ur": "انٹیریئر ڈیکوریٹرز اور بلڈرز کو ادھار، ہر ایک کا اپنا صاف کھاتہ۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Carpet wholesaler",
+   "ur": "قالین کے ہول سیلر"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Purchase orders, GRN, supplier ledger and returns for faulty rolls.",
+   "ur": "پرچیز آرڈر، جی آر این، سپلائر کا کھاتہ اور خراب رولز کی واپسی۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Carpet shop chain",
+   "ur": "کارپٹ شاپس کی چین"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of all of them.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک کے لیے سب کا ایک ہی منظر۔"
+  },
+  {
+   "id": "u253",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u254",
+   "tag": "h2",
+   "en": "Which plan fits your carpet shop?",
+   "ur": "آپ کی کارپٹ شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Every plan of our carpet shop POS software includes A4 quotations, square feet and metre units, the variant generator, advance and udhaar, and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہمارے کارپٹ شاپ POS سافٹ ویئر کے ہر پلان میں A4 کوٹیشن، مربع فٹ اور میٹر کے یونٹس، ویریئنٹ جنریٹر، ایڈوانس اور ادھار، اور آف لائن بلنگ شامل ہے۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u257",
+   "tag": "h3",
+   "en": "One carpet shop",
+   "ur": "ایک کارپٹ شاپ"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Quotes, billing, stock, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ کوٹیشن، بلنگ، اسٹاک، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "A busy flooring dealer",
+   "ur": "مصروف فلورنگ ڈیلر"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, qist with guarantor, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائسز، ضامن کے ساتھ قسط، بارکوڈ لیبل، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u263",
+   "tag": "h3",
+   "en": "A carpet shop chain",
+   "ur": "کارپٹ شاپس کی چین"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u266",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "h2",
+   "en": "Carpet shop POS software questions",
+   "ur": "کارپٹ شاپ POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Which is the best carpet shop POS software in Pakistan?",
+   "ur": "پاکستان میں کارپٹ شاپ کا بہترین POS سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "The best carpet shop POS software is built for the way a carpet shop works. Check five things: square feet and metre units, rug sizes and colours as variants, A4 quotations that turn into a sale, the fitting charge on the bill, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین کارپٹ شاپ POS سافٹ ویئر وہ ہے جو قالین کی دکان کے کام کے طریقے کے مطابق بنا ہو۔ پانچ چیزیں دیکھیں: مربع فٹ اور میٹر کے یونٹس، رگز کے سائز اور رنگ بطور ویریئنٹس، سیل میں بدلنے والی A4 کوٹیشن، بل پر فٹنگ چارج، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Can I sell carpet by the square foot and runner by the metre?",
+   "ur": "کیا میں قالین مربع فٹ میں اور رنر میٹر میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. Use square feet for carpet, vinyl and laminate, metres for runner, feet for edge strips and pieces for rugs. All can be on one bill, and stock drops in the unit you sell.",
+   "ur": "جی ہاں۔ قالین، وینائل اور لیمینیٹ کے لیے مربع فٹ، رنر کے لیے میٹر، کنارے کی پٹیوں کے لیے فٹ اور رگز کے لیے پیس کا یونٹ رکھیں۔ یہ سب ایک ہی بل پر آ سکتے ہیں، اور اسٹاک اسی یونٹ میں کم ہوتا ہے جس میں آپ بیچتے ہیں۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Does it work out square feet from the room size?",
+   "ur": "کیا یہ کمرے کے سائز سے مربع فٹ خود نکالتا ہے؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "No. You measure the room and type the square feet on the quote or bill yourself. UpTrendPos does not calculate room sizes or plan cuts from a roll.",
+   "ur": "نہیں۔ کمرے کی پیمائش آپ کرتے ہیں اور کوٹیشن یا بل پر مربع فٹ خود لکھتے ہیں۔ UpTrendPos کمرے کے سائز کا حساب نہیں لگاتا اور نہ ہی رول سے کٹائی کا پلان بناتا ہے۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "How do I keep rug sizes and colours apart?",
+   "ur": "رگز کے سائز اور رنگ الگ الگ کیسے رکھوں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Use the variant generator. Pick the sizes and the colours or designs, and it makes every item in one go, each with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر استعمال کریں۔ سائز اور رنگ یا ڈیزائن چنیں، اور یہ ہر آئٹم ایک ہی بار میں بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Can I send a quotation before the final bill?",
+   "ur": "کیا میں فائنل بل سے پہلے کوٹیشن بھیج سکتا ہوں؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo and send it on WhatsApp. When the customer agrees, convert it to a sale in one tap, so you do not type the items again.",
+   "ur": "جی ہاں۔ اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ گاہک راضی ہو جائے تو ایک ٹیپ میں اسے سیل میں بدلیں، تاکہ آئٹمز دوبارہ نہ لکھنے پڑیں۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "How do I add the fitting charge?",
+   "ur": "میں فٹنگ چارج کیسے شامل کروں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Add the fitting charge as a service line on the quote or the bill. It shows to the customer as its own line, so it is never missed and never argued about later.",
+   "ur": "فٹنگ چارج کو کوٹیشن یا بل پر سروس لائن کے طور پر شامل کریں۔ گاہک کو یہ اپنی الگ لائن میں نظر آتا ہے، اس لیے نہ یہ کبھی رہتا ہے اور نہ بعد میں اس پر بحث ہوتی ہے۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "How do I record an advance payment?",
+   "ur": "میں ایڈوانس ادائیگی کیسے درج کروں؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "Record the advance on the customer ledger. When you make the final bill, the ledger shows the balance still due. Send the statement on WhatsApp.",
+   "ur": "ایڈوانس گاہک کے کھاتے میں درج کریں۔ جب آپ فائنل بل بناتے ہیں تو کھاتہ باقی واجب رقم دکھاتا ہے۔ اسٹیٹمنٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Can decorators and builders buy on udhaar?",
+   "ur": "کیا ڈیکوریٹرز اور بلڈرز ادھار پر خرید سکتے ہیں؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "Yes. The unpaid part goes on the customer ledger as udhaar, with every later payment. Send a statement as PDF, print or WhatsApp.",
+   "ur": "جی ہاں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے، بعد کی ہر ادائیگی کے ساتھ۔ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "Do you have a ready list of carpets and rugs?",
+   "ur": "کیا آپ کے پاس قالین اور رگز کی تیار فہرست ہے؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "No. Your shop starts with an empty list and you add only what you sell. The variant generator makes every rug size in every colour in one go. You can also add products from the full UpTrendPos catalog of 38,000+ products by name or category.",
+   "ur": "نہیں۔ آپ کی دکان خالی فہرست سے شروع ہوتی ہے اور آپ صرف وہی شامل کرتے ہیں جو آپ بیچتے ہیں۔ ویریئنٹ جنریٹر رگز کا ہر سائز ہر رنگ میں ایک ہی بار میں بنا دیتا ہے۔ آپ UpTrendPos کے 38,000+ پروڈکٹس کے مکمل کیٹلاگ سے نام یا کیٹیگری کے ذریعے بھی پروڈکٹس شامل کر سکتے ہیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar and qist work offline too and sync to every device when the internet is back.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار اور قسطیں بھی آف لائن چلتی ہیں اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u288",
+   "tag": "summary",
+   "en": "How much does carpet shop POS software cost?",
+   "ur": "کارپٹ شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one carpet shop, Pro suits a busy dealer, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک کارپٹ شاپ کے لیے، Pro مصروف ڈیلر کے لیے، اور Enterprise دو برانچوں والی دکان کے لیے ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u290",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u291",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u292",
+   "tag": "div",
+   "en": "[[a1]]Furniture Shop[[/a1]] [[a2]]Hardware & Sanitary[[/a2]] [[a3]]Paint Store[[/a3]] [[a4]]Glass & Aluminium[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]فرنیچر شاپ[[/a1]] [[a2]]ہارڈویئر اور سینیٹری[[/a2]] [[a3]]پینٹ اسٹور[[/a3]] [[a4]]گلاس اور ایلومینیم[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u297",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your carpet shop for 7 days",
+   "ur": "اپنی کارپٹ شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u298",
+   "tag": "p",
+   "en": "Add your first carpets and rugs today and send your first room quote, or message us and we will set it up with you. Simple carpet shop POS software for Pakistani carpet, rug and flooring shops.",
+   "ur": "آج ہی اپنے پہلے قالین اور رگز شامل کریں اور کمرے کی پہلی کوٹیشن بھیجیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ پاکستان میں قالین، رگ اور فلورنگ کی دکانوں کے لیے آسان کارپٹ شاپ POS سافٹ ویئر۔"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u300",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Carpet Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "کارپٹ اور قالین شاپ کا POS سافٹ ویئر | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Carpet shop POS software for Pakistani carpet, rug and flooring shops: sell by sq ft or metre, rug sizes as variants, room quotes and fitting charge.",
+   "ur": "پاکستان میں قالین، رگ اور فلورنگ کی دکانوں کے لیے کارپٹ شاپ POS سافٹ ویئر: مربع فٹ یا میٹر میں بیچیں، رگز کے سائز بطور ویریئنٹس، کمرے کی کوٹیشن اور فٹنگ چارج۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "carpet shop POS software, carpet shop software, rug shop billing software, flooring shop POS Pakistan",
+   "ur": "کارپٹ شاپ POS سافٹ ویئر, قالین کی دکان کا سافٹ ویئر, رگ شاپ بلنگ سافٹ ویئر, فلورنگ شاپ POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Sq ft and metre units, Size x colour variants, A4 room quotations, Fitting charge line, Advance on the ledger, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: مربع فٹ اور میٹر کے یونٹس، سائز اور رنگ کے ویریئنٹس، کمرے کی A4 کوٹیشن، فٹنگ چارج کی لائن، کھاتے میں ایڈوانس، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Carpet shop highlights",
+   "ur": "کارپٹ شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Carpet shop software units screen: carpet and vinyl by the square foot, runner by the metre, edge strip by the foot and rugs by the piece, each with its own stock",
+   "ur": "کارپٹ شاپ سافٹ ویئر کی یونٹس اسکرین: قالین اور وینائل مربع فٹ میں، رنر میٹر میں، کنارے کی پٹی فٹ میں اور رگز پیس میں، ہر ایک اپنے اسٹاک کے ساتھ"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "A4 quotation for a drawing room with carpet, underlay and fitting charge, and the advance payment on the customer ledger in carpet shop POS software",
+   "ur": "کارپٹ شاپ POS سافٹ ویئر میں ڈرائنگ روم کی A4 کوٹیشن، جس میں قالین، انڈر لے اور فٹنگ چارج ہیں، اور گاہک کے کھاتے میں ایڈوانس ادائیگی"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Carpet shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "کارپٹ شاپ کے POS آلات: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How carpet shop software works: receive rolls, send a room quotation, take the advance, make the final bill and see profit",
+   "ur": "کارپٹ شاپ سافٹ ویئر کیسے کام کرتا ہے: رول وصول کریں، کمرے کی کوٹیشن بھیجیں، ایڈوانس لیں، فائنل بل بنائیں اور منافع دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
