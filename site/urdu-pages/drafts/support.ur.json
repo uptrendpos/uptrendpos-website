@@ -1,0 +1,870 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]Support[[/s1]]",
+   "ur": "[[s1]]سپورٹ[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "Help center",
+   "ur": "ہیلپ سینٹر"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "UpTrendPos [[s1]]support[[/s1]], in Urdu or English.",
+   "ur": "UpTrendPos [[s1]]سپورٹ[[/s1]]، اردو یا انگریزی میں۔"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "UpTrendPos support helps you on WhatsApp, phone or email. Our team helps with setup, printers, sync, FBR and anything in the app. Support hours are Monday to Saturday, 10 am to 7 pm, Pakistan time.",
+   "ur": "UpTrendPos سپورٹ واٹس ایپ، فون یا ای میل پر آپ کی مدد کرتی ہے۔ ہماری ٹیم سیٹ اپ، پرنٹر، سنک، FBR اور ایپ کی ہر چیز میں مدد دیتی ہے۔ سپورٹ کے اوقات پاکستانی وقت کے مطابق پیر سے ہفتہ، صبح 10 سے شام 7 بجے تک ہیں۔"
+  },
+  {
+   "id": "u5",
+   "tag": "div",
+   "en": "[[a1]][[s2]] WhatsApp support[[/a1]] [[a3]]Call 0319 2223292[[/a3]] [[a4]]Call 0315 1777384[[/a4]]",
+   "ur": "[[a1]][[s2]] واٹس ایپ سپورٹ[[/a1]] [[a3]]کال کریں 0319 2223292[[/a3]] [[a4]]کال کریں 0315 1777384[[/a4]]"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Mon-Sat, 10 am-7 pm",
+   "ur": "پیر سے ہفتہ، صبح 10 سے شام 7"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Urdu or English",
+   "ur": "اردو یا انگریزی"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Included in every paid plan",
+   "ur": "ہر پیڈ پلان میں شامل"
+  },
+  {
+   "id": "u9",
+   "tag": "span",
+   "en": "Contact support",
+   "ur": "سپورٹ سے رابطہ"
+  },
+  {
+   "id": "u10",
+   "tag": "h2",
+   "en": "Four ways to reach UpTrendPos support",
+   "ur": "UpTrendPos سپورٹ سے رابطے کے چار طریقے"
+  },
+  {
+   "id": "u11",
+   "tag": "p",
+   "en": "The same team answers every channel. Pick the one that is easiest for you.",
+   "ur": "ہر جگہ ایک ہی ٹیم جواب دیتی ہے۔ جو طریقہ آپ کے لیے سب سے آسان ہو، وہ چنیں۔"
+  },
+  {
+   "id": "u12",
+   "tag": "h3",
+   "en": "WhatsApp",
+   "ur": "واٹس ایپ"
+  },
+  {
+   "id": "u13",
+   "tag": "p",
+   "en": "Fastest for most questions. Send screenshots and videos.",
+   "ur": "زیادہ تر سوالوں کے لیے سب سے تیز۔ اسکرین شاٹ اور ویڈیو بھیجیں۔"
+  },
+  {
+   "id": "u15",
+   "tag": "h3",
+   "en": "Phone",
+   "ur": "فون"
+  },
+  {
+   "id": "u16",
+   "tag": "p",
+   "en": "Talk to a person when billing has stopped.",
+   "ur": "بلنگ رک جائے تو براہِ راست ہمارے نمائندے سے بات کریں۔"
+  },
+  {
+   "id": "u18",
+   "tag": "h3",
+   "en": "Email",
+   "ur": "ای میل"
+  },
+  {
+   "id": "u19",
+   "tag": "p",
+   "en": "Best for invoices, data requests and long questions.",
+   "ur": "انوائس، ڈیٹا کی درخواستوں اور لمبے سوالوں کے لیے بہترین۔"
+  },
+  {
+   "id": "u20",
+   "tag": "span",
+   "en": "sales@uptrendpos.com",
+   "ur": "sales@uptrendpos.com"
+  },
+  {
+   "id": "u21",
+   "tag": "h3",
+   "en": "In the app",
+   "ur": "ایپ کے اندر"
+  },
+  {
+   "id": "u22",
+   "tag": "p",
+   "en": "Menu > Help & Support. Shop and device details go with your message.",
+   "ur": "مینیو > مدد اور سپورٹ۔ دکان اور ڈیوائس کی تفصیل آپ کے پیغام کے ساتھ آ جاتی ہے۔"
+  },
+  {
+   "id": "u23",
+   "tag": "span",
+   "en": "Open the app",
+   "ur": "ایپ کھولیں"
+  },
+  {
+   "id": "u24",
+   "tag": "span",
+   "en": "Hours and replies",
+   "ur": "اوقات اور جواب"
+  },
+  {
+   "id": "u25",
+   "tag": "h2",
+   "en": "UpTrendPos support hours and reply times",
+   "ur": "UpTrendPos سپورٹ کے اوقات اور جواب کا وقت"
+  },
+  {
+   "id": "u26",
+   "tag": "p",
+   "en": "We answer the most serious problems first. These are our targets during support hours, Monday to Saturday, 10 am to 7 pm.",
+   "ur": "ہم سب سے سنگین مسئلے پہلے دیکھتے ہیں۔ یہ سپورٹ کے اوقات (پیر سے ہفتہ، صبح 10 سے شام 7 بجے تک) میں ہمارے اہداف ہیں۔"
+  },
+  {
+   "id": "u27",
+   "tag": "caption",
+   "en": "Support priority levels and reply targets",
+   "ur": "سپورٹ کی ترجیح اور جواب کے اہداف"
+  },
+  {
+   "id": "u28",
+   "tag": "th",
+   "en": "Priority",
+   "ur": "ترجیح"
+  },
+  {
+   "id": "u29",
+   "tag": "th",
+   "en": "Example",
+   "ur": "مثال"
+  },
+  {
+   "id": "u30",
+   "tag": "th",
+   "en": "First reply target",
+   "ur": "پہلے جواب کا ہدف"
+  },
+  {
+   "id": "u31",
+   "tag": "th",
+   "en": "[[s1]]Urgent[[/s1]]",
+   "ur": "[[s1]]فوری[[/s1]]"
+  },
+  {
+   "id": "u32",
+   "tag": "td",
+   "en": "Billing has stopped on all counters",
+   "ur": "تمام کاؤنٹرز پر بلنگ رک گئی ہے"
+  },
+  {
+   "id": "u33",
+   "tag": "td",
+   "en": "Within 2 working hours",
+   "ur": "کام کے 2 گھنٹوں کے اندر"
+  },
+  {
+   "id": "u34",
+   "tag": "th",
+   "en": "[[s1]]High[[/s1]]",
+   "ur": "[[s1]]اہم[[/s1]]"
+  },
+  {
+   "id": "u35",
+   "tag": "td",
+   "en": "Printer, sync or FBR problem on one device",
+   "ur": "ایک ڈیوائس پر پرنٹر، سنک یا FBR کا مسئلہ"
+  },
+  {
+   "id": "u36",
+   "tag": "td",
+   "en": "Same working day",
+   "ur": "کام کے اسی دن"
+  },
+  {
+   "id": "u37",
+   "tag": "th",
+   "en": "[[s1]]Normal[[/s1]]",
+   "ur": "[[s1]]عام[[/s1]]"
+  },
+  {
+   "id": "u38",
+   "tag": "td",
+   "en": "How-to questions, reports, settings",
+   "ur": "استعمال کے سوال، رپورٹس، سیٹنگز"
+  },
+  {
+   "id": "u39",
+   "tag": "td",
+   "en": "Within 1 working day",
+   "ur": "کام کے 1 دن کے اندر"
+  },
+  {
+   "id": "u40",
+   "tag": "th",
+   "en": "[[s1]]Request[[/s1]]",
+   "ur": "[[s1]]درخواست[[/s1]]"
+  },
+  {
+   "id": "u41",
+   "tag": "td",
+   "en": "New feature ideas and changes",
+   "ur": "نئے فیچرز کے مشورے اور تبدیلیاں"
+  },
+  {
+   "id": "u42",
+   "tag": "td",
+   "en": "Within 3 working days",
+   "ur": "کام کے 3 دنوں کے اندر"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Sunday and public holidays: messages are answered on the next working day. Billing keeps working offline, so a short internet problem will not stop your shop.",
+   "ur": "اتوار اور سرکاری چھٹیاں: پیغامات کا جواب اگلے کام کے دن دیا جاتا ہے۔ بلنگ آف لائن چلتی رہتی ہے، اس لیے انٹرنیٹ کا چھوٹا سا مسئلہ آپ کی دکان نہیں روکتا۔"
+  },
+  {
+   "id": "u44",
+   "tag": "span",
+   "en": "Before you contact us",
+   "ur": "ہم سے رابطہ کرنے سے پہلے"
+  },
+  {
+   "id": "u45",
+   "tag": "h2",
+   "en": "Send these details for a faster fix",
+   "ur": "جلد حل کے لیے یہ تفصیل بھیجیں"
+  },
+  {
+   "id": "u46",
+   "tag": "p",
+   "en": "With these details we can find your shop and the problem at once, without asking you again.",
+   "ur": "اس تفصیل سے ہم آپ کی دکان اور مسئلہ فوراً ڈھونڈ لیتے ہیں اور آپ سے دوبارہ پوچھنا نہیں پڑتا۔"
+  },
+  {
+   "id": "u47",
+   "tag": "li",
+   "en": "Shop name and registered mobile number",
+   "ur": "دکان کا نام اور رجسٹرڈ موبائل نمبر"
+  },
+  {
+   "id": "u48",
+   "tag": "li",
+   "en": "Device: Android, Windows or web browser",
+   "ur": "ڈیوائس: اینڈرائیڈ، ونڈوز یا ویب براؤزر"
+  },
+  {
+   "id": "u49",
+   "tag": "li",
+   "en": "App version (at the bottom of the app menu)",
+   "ur": "ایپ کا ورژن (ایپ کے مینیو میں سب سے نیچے)"
+  },
+  {
+   "id": "u50",
+   "tag": "li",
+   "en": "What you did and what happened",
+   "ur": "آپ نے کیا کیا اور پھر کیا ہوا"
+  },
+  {
+   "id": "u51",
+   "tag": "li",
+   "en": "A screenshot or short video of the error",
+   "ur": "خرابی کا اسکرین شاٹ یا چھوٹی ویڈیو"
+  },
+  {
+   "id": "u52",
+   "tag": "li",
+   "en": "Invoice number, if the problem is with a bill",
+   "ur": "انوائس نمبر، اگر مسئلہ کسی بل کا ہو"
+  },
+  {
+   "id": "u53",
+   "tag": "h3",
+   "en": "Stay safe",
+   "ur": "محفوظ رہیں"
+  },
+  {
+   "id": "u54",
+   "tag": "li",
+   "en": "We never ask for your password or login code",
+   "ur": "ہم کبھی آپ کا پاس ورڈ یا لاگ اِن کوڈ نہیں مانگتے"
+  },
+  {
+   "id": "u55",
+   "tag": "li",
+   "en": "We never ask you to pay into a personal account",
+   "ur": "ہم کبھی کسی ذاتی اکاؤنٹ میں رقم بھیجنے کو نہیں کہتے"
+  },
+  {
+   "id": "u56",
+   "tag": "li",
+   "en": "Our only support numbers are 0319 2223292 and 0315 1777384",
+   "ur": "ہمارے سپورٹ نمبر صرف 0319 2223292 اور 0315 1777384 ہیں"
+  },
+  {
+   "id": "u57",
+   "tag": "li",
+   "en": "Report anything strange to sales@uptrendpos.com",
+   "ur": "کوئی بھی مشکوک بات sales@uptrendpos.com پر بتائیں"
+  },
+  {
+   "id": "u58",
+   "tag": "span",
+   "en": "Quick fixes",
+   "ur": "فوری حل"
+  },
+  {
+   "id": "u59",
+   "tag": "h2",
+   "en": "Fix common problems in a minute",
+   "ur": "عام مسئلے ایک منٹ میں حل کریں"
+  },
+  {
+   "id": "u60",
+   "tag": "p",
+   "en": "Try these steps first. If the problem stays, send us a WhatsApp message with a screenshot.",
+   "ur": "پہلے یہ آسان کام آزمائیں۔ مسئلہ پھر بھی رہے تو اسکرین شاٹ کے ساتھ ہمیں واٹس ایپ پر پیغام بھیجیں۔"
+  },
+  {
+   "id": "u61",
+   "tag": "h3",
+   "en": "Sales are not syncing",
+   "ur": "سیلز سنک نہیں ہو رہیں"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Check the internet on that device",
+   "ur": "اس ڈیوائس کا انٹرنیٹ چیک کریں"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Open the app and wait on the home screen for a minute",
+   "ur": "ایپ کھولیں اور ہوم اسکرین پر ایک منٹ انتظار کریں"
+  },
+  {
+   "id": "u64",
+   "tag": "li",
+   "en": "Look for the sync banner and its message",
+   "ur": "سنک کی پٹی اور اس پر لکھا پیغام دیکھیں"
+  },
+  {
+   "id": "u65",
+   "tag": "li",
+   "en": "Still stuck? Do not uninstall. Send us a screenshot.",
+   "ur": "اب بھی مسئلہ ہے؟ ایپ ان انسٹال نہ کریں۔ ہمیں اسکرین شاٹ بھیجیں۔"
+  },
+  {
+   "id": "u66",
+   "tag": "h3",
+   "en": "Printer is not printing",
+   "ur": "پرنٹر پرنٹ نہیں کر رہا"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Check paper, power and the cable or Bluetooth",
+   "ur": "کاغذ، بجلی اور کیبل یا بلوٹوتھ چیک کریں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "On a phone, plug the Type-C cable in again",
+   "ur": "فون پر Type-C کیبل نکال کر دوبارہ لگائیں"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Select the printer again in print settings",
+   "ur": "پرنٹ سیٹنگز میں پرنٹر دوبارہ چنیں"
+  },
+  {
+   "id": "u70",
+   "tag": "li",
+   "en": "Print a test receipt, then send us the model",
+   "ur": "ایک ٹیسٹ رسید پرنٹ کریں، پھر ہمیں پرنٹر کا ماڈل بھیجیں"
+  },
+  {
+   "id": "u71",
+   "tag": "h3",
+   "en": "Cannot log in",
+   "ur": "لاگ اِن نہیں ہو رہا"
+  },
+  {
+   "id": "u72",
+   "tag": "li",
+   "en": "Owners: use Forgot Password on the login screen",
+   "ur": "مالک: لاگ اِن اسکرین پر \"پاس ورڈ بھول گئے\" (Forgot Password) دبائیں"
+  },
+  {
+   "id": "u73",
+   "tag": "li",
+   "en": "Staff: ask the owner or admin to reset your PIN",
+   "ur": "عملہ: مالک یا ایڈمن سے اپنا PIN ری سیٹ کروائیں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "Check the mobile number you are typing",
+   "ur": "جو موبائل نمبر آپ لکھ رہے ہیں اسے چیک کریں"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Login needs internet the first time",
+   "ur": "پہلی بار لاگ اِن کے لیے انٹرنیٹ ضروری ہے"
+  },
+  {
+   "id": "u76",
+   "tag": "h3",
+   "en": "App says offline too long",
+   "ur": "ایپ کہتی ہے کہ بہت دیر سے آف لائن ہیں"
+  },
+  {
+   "id": "u77",
+   "tag": "li",
+   "en": "Connect the device to the internet",
+   "ur": "ڈیوائس کو انٹرنیٹ سے جوڑیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Open the app and let it check your plan",
+   "ur": "ایپ کھولیں اور اسے آپ کا پلان چیک کرنے دیں"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Do not change the phone date or time",
+   "ur": "فون کی تاریخ یا وقت نہ بدلیں"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Your data on the device is safe",
+   "ur": "ڈیوائس پر آپ کا ڈیٹا محفوظ ہے"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "FBR invoice not reported",
+   "ur": "FBR انوائس رپورٹ نہیں ہوئی"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Offline bills are reported to FBR when the internet is back",
+   "ur": "آف لائن بل انٹرنیٹ واپس آنے پر FBR کو رپورٹ ہوتے ہیں"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Check NTN, STRN, POS ID and token in FBR settings",
+   "ur": "FBR سیٹنگز میں NTN، STRN، POS ID اور ٹوکن چیک کریں"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Test in sandbox before production",
+   "ur": "پروڈکشن سے پہلے سینڈ باکس میں ٹیسٹ کریں"
+  },
+  {
+   "id": "u85",
+   "tag": "li",
+   "en": "Send us the invoice number and error",
+   "ur": "ہمیں انوائس نمبر اور خرابی کا پیغام بھیجیں"
+  },
+  {
+   "id": "u86",
+   "tag": "h3",
+   "en": "Scanner is not reading",
+   "ur": "اسکینر بارکوڈ نہیں پڑھ رہا"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Click inside the search box first",
+   "ur": "پہلے سرچ کے خانے کے اندر کلک کریں"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Try a different barcode to test",
+   "ur": "ٹیسٹ کے لیے کوئی دوسرا بارکوڈ آزمائیں"
+  },
+  {
+   "id": "u89",
+   "tag": "li",
+   "en": "Re-plug the USB scanner",
+   "ur": "USB اسکینر نکال کر دوبارہ لگائیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Check the barcode is saved on the item",
+   "ur": "دیکھیں کہ بارکوڈ اس آئٹم پر محفوظ ہے"
+  },
+  {
+   "id": "u91",
+   "tag": "span",
+   "en": "What support covers",
+   "ur": "سپورٹ میں کیا شامل ہے"
+  },
+  {
+   "id": "u92",
+   "tag": "h2",
+   "en": "What UpTrendPos support includes",
+   "ur": "UpTrendPos سپورٹ میں کیا کیا ملتا ہے"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Included in every paid plan",
+   "ur": "ہر پیڈ پلان میں شامل"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Help to set up your shop, items, staff and branches",
+   "ur": "دکان، آئٹمز، عملہ اور برانچیں سیٹ کرنے میں مدد"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Printer, scanner and Type-C phone printer setup",
+   "ur": "پرنٹر، اسکینر اور فون کے Type-C پرنٹر کا سیٹ اپ"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Sync, offline and login problems",
+   "ur": "سنک، آف لائن اور لاگ اِن کے مسئلے"
+  },
+  {
+   "id": "u97",
+   "tag": "li",
+   "en": "FBR setup help and testing",
+   "ur": "FBR سیٹ اپ میں مدد اور ٹیسٹنگ"
+  },
+  {
+   "id": "u98",
+   "tag": "li",
+   "en": "How-to questions about any screen",
+   "ur": "کسی بھی اسکرین کے استعمال کے سوال"
+  },
+  {
+   "id": "u99",
+   "tag": "li",
+   "en": "Staff training on billing, returns and udhaar",
+   "ur": "بلنگ، واپسی اور ادھار پر عملے کی ٹریننگ"
+  },
+  {
+   "id": "u100",
+   "tag": "li",
+   "en": "Fixing problems in the UpTrendPos app",
+   "ur": "UpTrendPos ایپ کے مسئلے ٹھیک کرنا"
+  },
+  {
+   "id": "u101",
+   "tag": "h3",
+   "en": "Not included, or quoted separately",
+   "ur": "شامل نہیں، یا قیمت الگ بتائی جاتی ہے"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Repair of printers, scanners, phones or computers",
+   "ur": "پرنٹر، اسکینر، فون یا کمپیوٹر کی مرمت"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Windows, Android or internet problems not caused by UpTrendPos",
+   "ur": "ونڈوز، اینڈرائیڈ یا انٹرنیٹ کے وہ مسئلے جو UpTrendPos کی وجہ سے نہ ہوں"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Entering your full product list or old records for you",
+   "ur": "آپ کی پوری پروڈکٹ لسٹ یا پرانا ریکارڈ آپ کے لیے درج کرنا"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Custom features made only for your shop",
+   "ur": "صرف آپ کی دکان کے لیے بنائے گئے خاص فیچرز"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Visits to your shop, depending on your city",
+   "ur": "آپ کی دکان پر وزٹ، آپ کے شہر کے حساب سے"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "Tax, accounting or legal advice",
+   "ur": "ٹیکس، اکاؤنٹنگ یا قانونی مشورہ"
+  },
+  {
+   "id": "u108",
+   "tag": "span",
+   "en": "Your data",
+   "ur": "آپ کا ڈیٹا"
+  },
+  {
+   "id": "u109",
+   "tag": "h2",
+   "en": "Backup, export and account deletion",
+   "ur": "بیک اپ، ایکسپورٹ اور اکاؤنٹ ڈیلیٹ کرنا"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "[[s1]]Export[[/s1]][[s2]]Save lists and reports as PDF or CSV from the app, any time.[[/s2]]",
+   "ur": "[[s1]]ایکسپورٹ[[/s1]][[s2]]فہرستیں اور رپورٹس جب چاہیں ایپ سے PDF یا CSV میں محفوظ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "[[s1]]Backup[[/s1]][[s2]]Cloud backup depends on your plan. On Android and Windows, use Settings & Data > Backup & Restore for a device backup.[[/s2]]",
+   "ur": "[[s1]]بیک اپ[[/s1]][[s2]]کلاؤڈ بیک اپ آپ کے پلان پر منحصر ہے۔ اینڈرائیڈ اور ونڈوز پر ڈیوائس کے بیک اپ کے لیے سیٹنگز اور ڈیٹا > بیک اپ اور ری اسٹور استعمال کریں۔[[/s2]]"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "[[s1]]Delete account[[/s1]][[s2]]The shop admin can delete the account from the app menu, or email us from the registered contact with the shop name.[[/s2]]",
+   "ur": "[[s1]]اکاؤنٹ ڈیلیٹ کریں[[/s1]][[s2]]دکان کا ایڈمن ایپ کے مینیو سے اکاؤنٹ ڈیلیٹ کر سکتا ہے، یا اپنے رجسٹرڈ رابطے سے دکان کے نام کے ساتھ ہمیں ای میل کریں۔[[/s2]]"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "[[s1]]After deletion[[/s1]][[s2]]Data is removed within 30 days, except records the law requires, such as invoices reported to FBR. Export first.[[/s2]]",
+   "ur": "[[s1]]ڈیلیٹ کرنے کے بعد[[/s1]][[s2]]ڈیٹا 30 دن کے اندر ہٹا دیا جاتا ہے، سوائے اس ریکارڈ کے جو قانون کے مطابق رکھنا ضروری ہے، جیسے FBR کو رپورٹ کی گئی انوائسز۔ پہلے ایکسپورٹ کر لیں۔[[/s2]]"
+  },
+  {
+   "id": "u114",
+   "tag": "p",
+   "en": "Read how we handle your data in our [[a1]]Privacy Policy[[/a1]] and the rules of the service in our [[a2]]Terms and Conditions[[/a2]].",
+   "ur": "ہم آپ کا ڈیٹا کیسے سنبھالتے ہیں، یہ ہماری [[a1]]پرائیویسی پالیسی[[/a1]] میں پڑھیں، اور سروس کے اصول ہماری [[a2]]شرائط و ضوابط[[/a2]] میں۔"
+  },
+  {
+   "id": "u115",
+   "tag": "span",
+   "en": "Not solved?",
+   "ur": "مسئلہ حل نہیں ہوا؟"
+  },
+  {
+   "id": "u116",
+   "tag": "h2",
+   "en": "Escalate a problem or share feedback",
+   "ur": "مسئلہ سینئر ٹیم تک پہنچائیں یا رائے دیں"
+  },
+  {
+   "id": "u117",
+   "tag": "p",
+   "en": "If your problem is not solved in the target time, email sales@uptrendpos.com with the subject \"Escalation\" and your shop name. A senior team member will take it over. Ideas for new features are welcome on the same email or WhatsApp.",
+   "ur": "اگر آپ کا مسئلہ مقررہ وقت میں حل نہ ہو تو sales@uptrendpos.com پر ای میل کریں۔ ای میل کے عنوان میں \"Escalation\" اور اپنی دکان کا نام لکھیں۔ سینئر ٹیم کا ایک رکن اسے خود دیکھے گا۔ نئے فیچرز کے مشورے بھی اسی ای میل یا واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u118",
+   "tag": "p",
+   "en": "Found a security problem? Email us with the subject \"Security\". Please do not share it publicly until we fix it.",
+   "ur": "سیکیورٹی کا کوئی مسئلہ ملا؟ ہمیں \"Security\" کے عنوان سے ای میل کریں۔ جب تک ہم اسے ٹھیک نہ کر لیں، براہِ کرم اسے عام نہ کریں۔"
+  },
+  {
+   "id": "u119",
+   "tag": "div",
+   "en": "[[a1]]Email an escalation[[/a1]] [[s2]]Include your shop name and invoice numbers[[/s2]]",
+   "ur": "[[a1]]سینئر ٹیم کو ای میل کریں[[/a1]] [[s2]]اپنی دکان کا نام اور انوائس نمبر ضرور لکھیں[[/s2]]"
+  },
+  {
+   "id": "u120",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u121",
+   "tag": "h2",
+   "en": "UpTrendPos support questions",
+   "ur": "UpTrendPos سپورٹ کے بارے میں سوالات"
+  },
+  {
+   "id": "u122",
+   "tag": "summary",
+   "en": "What are your support hours?",
+   "ur": "سپورٹ کے اوقات کیا ہیں؟"
+  },
+  {
+   "id": "u123",
+   "tag": "p",
+   "en": "UpTrendPos support hours are Monday to Saturday, 10 am to 7 pm, Pakistan time. Messages sent on Sunday, public holidays or after hours are answered on the next working day. When billing has fully stopped, we handle it first.",
+   "ur": "UpTrendPos سپورٹ کے اوقات پاکستانی وقت کے مطابق پیر سے ہفتہ، صبح 10 سے شام 7 بجے تک ہیں۔ اتوار، سرکاری چھٹی یا اوقات کے بعد بھیجے گئے پیغامات کا جواب اگلے کام کے دن دیا جاتا ہے۔ اگر بلنگ مکمل رک گئی ہو تو ہم اسے سب سے پہلے دیکھتے ہیں۔"
+  },
+  {
+   "id": "u124",
+   "tag": "summary",
+   "en": "Is UpTrendPos support free?",
+   "ur": "کیا UpTrendPos سپورٹ مفت ہے؟"
+  },
+  {
+   "id": "u125",
+   "tag": "p",
+   "en": "Yes. Support is included in every paid plan at no extra cost. That covers how-to questions, sync and printer help, FBR setup help and fixing problems in the app. Custom work, data entry for you and on-site visits are quoted separately if you need them.",
+   "ur": "جی ہاں۔ سپورٹ ہر پیڈ پلان میں بغیر کسی اضافی خرچ کے شامل ہے۔ اس میں استعمال کے سوال، سنک اور پرنٹر میں مدد، FBR سیٹ اپ میں مدد اور ایپ کے مسئلے ٹھیک کرنا شامل ہے۔ خاص آپ کے لیے بنایا گیا کام، آپ کی طرف سے ڈیٹا انٹری اور دکان پر وزٹ کی ضرورت ہو تو ان کی قیمت الگ بتائی جاتی ہے۔"
+  },
+  {
+   "id": "u126",
+   "tag": "summary",
+   "en": "Can you help me set up my shop?",
+   "ur": "کیا آپ میری دکان سیٹ کرنے میں مدد کر سکتے ہیں؟"
+  },
+  {
+   "id": "u127",
+   "tag": "p",
+   "en": "Yes. After you sign up, our team helps you add your items, connect your printer and scanner, set up staff logins and branches, and train your staff. Send your item list in Excel or a clear photo and we help you load it.",
+   "ur": "جی ہاں۔ سائن اپ کے بعد ہماری ٹیم آئٹمز شامل کرنے، پرنٹر اور اسکینر جوڑنے، عملے کے لاگ اِن اور برانچیں بنانے اور آپ کے عملے کی ٹریننگ میں مدد کرتی ہے۔ اپنی آئٹم لسٹ Excel میں یا صاف تصویر کی صورت میں بھیجیں، ہم اسے ایپ میں ڈالنے میں مدد کریں گے۔"
+  },
+  {
+   "id": "u128",
+   "tag": "summary",
+   "en": "How do I export my data or delete my account?",
+   "ur": "میں اپنا ڈیٹا کیسے ایکسپورٹ کروں یا اکاؤنٹ کیسے ڈیلیٹ کروں؟"
+  },
+  {
+   "id": "u129",
+   "tag": "p",
+   "en": "Export lists and reports as PDF or CSV from the app. To delete your account, the shop admin can use the app menu, or email us from your registered contact with your shop name. Export what you need first, because deleted data cannot be brought back.",
+   "ur": "ایپ سے فہرستیں اور رپورٹس PDF یا CSV میں ایکسپورٹ کریں۔ اکاؤنٹ ڈیلیٹ کرنے کے لیے دکان کا ایڈمن ایپ کا مینیو استعمال کر سکتا ہے، یا اپنے رجسٹرڈ رابطے سے دکان کے نام کے ساتھ ہمیں ای میل کریں۔ جو ڈیٹا چاہیے وہ پہلے ایکسپورٹ کر لیں، کیونکہ ڈیلیٹ کیا ہوا ڈیٹا واپس نہیں آ سکتا۔"
+  },
+  {
+   "id": "u130",
+   "tag": "summary",
+   "en": "Do you give support in Urdu?",
+   "ur": "کیا آپ اردو میں سپورٹ دیتے ہیں؟"
+  },
+  {
+   "id": "u131",
+   "tag": "p",
+   "en": "Yes. Our team supports you in Urdu and English on WhatsApp, phone and email. You can send voice notes, screenshots or short videos on WhatsApp, which is often the fastest way to show us the problem.",
+   "ur": "جی ہاں۔ ہماری ٹیم واٹس ایپ، فون اور ای میل پر اردو اور انگریزی میں سپورٹ دیتی ہے۔ آپ واٹس ایپ پر وائس نوٹ، اسکرین شاٹ یا چھوٹی ویڈیو بھیج سکتے ہیں۔ مسئلہ دکھانے کا یہ اکثر سب سے تیز طریقہ ہے۔"
+  },
+  {
+   "id": "u132",
+   "tag": "summary",
+   "en": "Can you see my shop data when I ask for help?",
+   "ur": "جب میں مدد مانگوں تو کیا آپ میری دکان کا ڈیٹا دیکھ سکتے ہیں؟"
+  },
+  {
+   "id": "u133",
+   "tag": "p",
+   "en": "Only when you ask for help and only what we need to fix the problem. Support access to a shop is limited and logged. We never ask for your password or login code. If someone asks for them, it is not us.",
+   "ur": "صرف تب جب آپ مدد مانگیں، اور صرف اتنا جتنا مسئلہ حل کرنے کے لیے ضروری ہو۔ دکان تک سپورٹ ٹیم کی رسائی محدود ہے اور اس کا ریکارڈ رکھا جاتا ہے۔ ہم کبھی آپ کا پاس ورڈ یا لاگ اِن کوڈ نہیں مانگتے۔ اگر کوئی یہ مانگے تو وہ ہم نہیں ہیں۔"
+  },
+  {
+   "id": "u134",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]20 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لائیو ایپ سے ملا کر لکھا اور چیک کیا۔ آخری اپڈیٹ [[t2]]4 دسمبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u138",
+   "tag": "h2",
+   "en": "Need help right now?",
+   "ur": "ابھی مدد چاہیے؟"
+  },
+  {
+   "id": "u139",
+   "tag": "p",
+   "en": "Send us a WhatsApp message with your shop name and a screenshot. We will take it from there.",
+   "ur": "اپنی دکان کے نام اور اسکرین شاٹ کے ساتھ ہمیں واٹس ایپ پر پیغام بھیجیں۔ آگے کا کام ہم سنبھال لیں گے۔"
+  },
+  {
+   "id": "u140",
+   "tag": "div",
+   "en": "[[a1]]WhatsApp support[[/a1]] [[a2]]Contact page[[/a2]]",
+   "ur": "[[a1]]واٹس ایپ سپورٹ[[/a1]] [[a2]]رابطے کا صفحہ[[/a2]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "UpTrendPos Support: Help on WhatsApp, Phone & Email",
+   "ur": "UpTrendPos سپورٹ: واٹس ایپ، فون اور ای میل پر مدد"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Get UpTrendPos support on WhatsApp, phone or email in Urdu or English. Monday to Saturday, 10 am to 7 pm. Quick fixes, reply times and setup help.",
+   "ur": "UpTrendPos سپورٹ واٹس ایپ، فون یا ای میل پر، اردو یا انگریزی میں۔ پیر سے ہفتہ، صبح 10 سے شام 7 بجے تک۔ فوری حل، جواب کا وقت اور سیٹ اپ میں مدد۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "UpTrendPos support, UpTrendPos help center, POS software support Pakistan",
+   "ur": "UpTrendPos سپورٹ, UpTrendPos ہیلپ سینٹر, POS سافٹ ویئر سپورٹ پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}

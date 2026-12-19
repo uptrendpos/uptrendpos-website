@@ -327,7 +327,9 @@
   "order": 41,
   "slug": "support",
   "kind": "core",
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-19",
+  "url": "https://uptrendpos.com/ur/support/"
  },
  {
   "order": 42,
