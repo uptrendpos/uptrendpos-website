@@ -379,7 +379,9 @@
   "order": 47,
   "slug": "terms-and-conditions",
   "kind": "core",
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-21",
+  "url": "https://uptrendpos.com/ur/terms-and-conditions/"
  },
  {
   "order": 48,
