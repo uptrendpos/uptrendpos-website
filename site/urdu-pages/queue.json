@@ -371,7 +371,9 @@
   "order": 46,
   "slug": "privacy-policy",
   "kind": "core",
-  "status": "queued"
+  "status": "published",
+  "published": "2026-12-20",
+  "url": "https://uptrendpos.com/ur/privacy-policy/"
  },
  {
   "order": 47,

@@ -1,0 +1,1206 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]Privacy Policy[[/s1]]",
+   "ur": "[[s1]]پرائیویسی پالیسی[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "Legal",
+   "ur": "قانونی معلومات"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "UpTrendPos [[s1]]Privacy Policy[[/s1]]",
+   "ur": "UpTrendPos کی [[s1]]پرائیویسی پالیسی[[/s1]]"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "This privacy policy explains, in simple words, what data UpTrendPos collects, why we need it, who we share it with and how you stay in control. Your shop data belongs to you.",
+   "ur": "یہ پرائیویسی پالیسی آسان الفاظ میں بتاتی ہے کہ UpTrendPos کون سا ڈیٹا جمع کرتا ہے، ہمیں اس کی ضرورت کیوں ہے، ہم اسے کس کے ساتھ شیئر کرتے ہیں اور آپ کا اختیار کیسے برقرار رہتا ہے۔ آپ کی دکان کا ڈیٹا آپ کا ہے۔"
+  },
+  {
+   "id": "u5",
+   "tag": "li",
+   "en": "Last updated: [[s1]]27 November 2026[[/s1]]",
+   "ur": "آخری اپڈیٹ: [[s1]]27 نومبر 2026[[/s1]]"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Effective from: [[s1]]13 October 2026[[/s1]]",
+   "ur": "لاگو ہونے کی تاریخ: [[s1]]13 اکتوبر 2026[[/s1]]"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Applies to: uptrendpos.com, live.uptrendpos.com, Android and Windows apps",
+   "ur": "ان سب پر لاگو ہے: uptrendpos.com، live.uptrendpos.com، اینڈرائیڈ اور ونڈوز ایپس"
+  },
+  {
+   "id": "u8",
+   "tag": "p",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "[[a1]]1. Who we are[[/a1]]",
+   "ur": "[[a1]]1۔ ہم کون ہیں[[/a1]]"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "[[a1]]2. Our role with your data[[/a1]]",
+   "ur": "[[a1]]2۔ آپ کے ڈیٹا میں ہمارا کردار[[/a1]]"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[a1]]3. Information we collect[[/a1]]",
+   "ur": "[[a1]]3۔ ہم کون سی معلومات جمع کرتے ہیں[[/a1]]"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[a1]]4. What we never do[[/a1]]",
+   "ur": "[[a1]]4۔ جو کام ہم کبھی نہیں کرتے[[/a1]]"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[a1]]5. App permissions[[/a1]]",
+   "ur": "[[a1]]5۔ ایپ کی اجازتیں[[/a1]]"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[a1]]6. How we use your information[[/a1]]",
+   "ur": "[[a1]]6۔ ہم آپ کی معلومات کیسے استعمال کرتے ہیں[[/a1]]"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[a1]]7. Offline data on your devices[[/a1]]",
+   "ur": "[[a1]]7۔ آپ کی ڈیوائسز پر آف لائن ڈیٹا[[/a1]]"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[a1]]8. Who we share data with[[/a1]]",
+   "ur": "[[a1]]8۔ ہم ڈیٹا کس کے ساتھ شیئر کرتے ہیں[[/a1]]"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[a1]]9. WhatsApp, SMS and sharing[[/a1]]",
+   "ur": "[[a1]]9۔ واٹس ایپ، SMS اور شیئرنگ[[/a1]]"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[a1]]10. Where your data is stored[[/a1]]",
+   "ur": "[[a1]]10۔ آپ کا ڈیٹا کہاں محفوظ ہوتا ہے[[/a1]]"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]11. How we protect your data[[/a1]]",
+   "ur": "[[a1]]11۔ ہم آپ کے ڈیٹا کی حفاظت کیسے کرتے ہیں[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]12. If something goes wrong[[/a1]]",
+   "ur": "[[a1]]12۔ اگر کچھ غلط ہو جائے[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]13. How long we keep data[[/a1]]",
+   "ur": "[[a1]]13۔ ہم ڈیٹا کتنی دیر رکھتے ہیں[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]14. Your rights and choices[[/a1]]",
+   "ur": "[[a1]]14۔ آپ کے حقوق اور اختیارات[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]15. Your duty for customer and staff data[[/a1]]",
+   "ur": "[[a1]]15۔ گاہکوں اور عملے کے ڈیٹا کے لیے آپ کی ذمہ داری[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]16. Cookies and browser storage[[/a1]]",
+   "ur": "[[a1]]16۔ کوکیز اور براؤزر اسٹوریج[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]17. Children[[/a1]]",
+   "ur": "[[a1]]17۔ بچے[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "li",
+   "en": "[[a1]]18. Pakistani law[[/a1]]",
+   "ur": "[[a1]]18۔ پاکستانی قانون[[/a1]]"
+  },
+  {
+   "id": "u27",
+   "tag": "li",
+   "en": "[[a1]]19. Changes to this privacy policy[[/a1]]",
+   "ur": "[[a1]]19۔ اس پرائیویسی پالیسی میں تبدیلیاں[[/a1]]"
+  },
+  {
+   "id": "u28",
+   "tag": "li",
+   "en": "[[a1]]20. Questions about this privacy policy[[/a1]]",
+   "ur": "[[a1]]20۔ اس پرائیویسی پالیسی کے بارے میں سوالات[[/a1]]"
+  },
+  {
+   "id": "u29",
+   "tag": "p",
+   "en": "[[s1]]Questions?[[/s1]] We reply in Urdu or English.",
+   "ur": "[[s1]]کوئی سوال؟[[/s1]] ہم اردو یا انگریزی میں جواب دیتے ہیں۔"
+  },
+  {
+   "id": "u30",
+   "tag": "a",
+   "en": "WhatsApp 0319 2223292",
+   "ur": "واٹس ایپ 0319 2223292"
+  },
+  {
+   "id": "u31",
+   "tag": "a",
+   "en": "Call 0315 1777384",
+   "ur": "کال کریں 0315 1777384"
+  },
+  {
+   "id": "u32",
+   "tag": "a",
+   "en": "sales@uptrendpos.com",
+   "ur": "sales@uptrendpos.com"
+  },
+  {
+   "id": "u33",
+   "tag": "p",
+   "en": "The short version",
+   "ur": "مختصر بات"
+  },
+  {
+   "id": "u34",
+   "tag": "li",
+   "en": "Your shop data is yours. We never sell it or use it for ads.",
+   "ur": "آپ کی دکان کا ڈیٹا آپ کا ہے۔ ہم اسے کبھی نہیں بیچتے اور نہ اشتہاروں کے لیے استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u35",
+   "tag": "li",
+   "en": "We collect only what we need to run the app and help you.",
+   "ur": "ہم صرف وہی ڈیٹا جمع کرتے ہیں جو ایپ چلانے اور آپ کی مدد کے لیے ضروری ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "li",
+   "en": "Each shop's data is kept separate and sent over HTTPS.",
+   "ur": "ہر دکان کا ڈیٹا الگ رکھا جاتا ہے اور HTTPS کے ذریعے بھیجا جاتا ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "li",
+   "en": "You can export your data or delete your account any time.",
+   "ur": "آپ کسی بھی وقت اپنا ڈیٹا ایکسپورٹ کر سکتے ہیں یا اپنا اکاؤنٹ ڈیلیٹ کر سکتے ہیں۔"
+  },
+  {
+   "id": "u38",
+   "tag": "li",
+   "en": "Questions? Email sales@uptrendpos.com or WhatsApp 0319 2223292, or call 0315 1777384.",
+   "ur": "کوئی سوال ہے؟ sales@uptrendpos.com پر ای میل کریں، واٹس ایپ کریں 0319 2223292, یا کال کریں 0315 1777384۔"
+  },
+  {
+   "id": "u39",
+   "tag": "h2",
+   "en": "[[s1]]1[[/s1]]Who we are",
+   "ur": "[[s1]]1[[/s1]]ہم کون ہیں"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "UpTrendPos is point of sale (POS), inventory and accounting software for shops and businesses in Pakistan. It is built and run by the UpTrendPos team in Sahiwal, Punjab. In this privacy policy, \"we\", \"us\" and \"our\" mean UpTrendPos. \"You\" means the shop owner, the staff who use the app, and visitors to our website.",
+   "ur": "UpTrendPos پاکستان کی دکانوں اور کاروباروں کے لیے پوائنٹ آف سیل (POS)، اسٹاک اور اکاؤنٹنگ سافٹ ویئر ہے۔ اسے ساہیوال، پنجاب میں UpTrendPos کی ٹیم بناتی اور چلاتی ہے۔ اس پرائیویسی پالیسی میں \"ہم\" اور \"ہمارا\" سے مراد UpTrendPos ہے۔ \"آپ\" سے مراد دکان کا مالک، ایپ استعمال کرنے والا عملہ اور ہماری ویب سائٹ پر آنے والے لوگ ہیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "This policy covers our website uptrendpos.com, the web app at live.uptrendpos.com, and the UpTrendPos Android and Windows apps.",
+   "ur": "یہ پالیسی ہماری ویب سائٹ uptrendpos.com، ویب ایپ live.uptrendpos.com اور UpTrendPos کی اینڈرائیڈ اور ونڈوز ایپس پر لاگو ہے۔"
+  },
+  {
+   "id": "u42",
+   "tag": "h2",
+   "en": "[[s1]]2[[/s1]]Our role with your data",
+   "ur": "[[s1]]2[[/s1]]آپ کے ڈیٹا میں ہمارا کردار"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "There are two kinds of data, and our role is different for each:",
+   "ur": "ڈیٹا دو قسم کا ہے، اور دونوں میں ہمارا کردار الگ ہے:"
+  },
+  {
+   "id": "u44",
+   "tag": "li",
+   "en": "[[s1]]Your shop records[[/s1]] (products, sales, customers, udhaar, staff, suppliers): you decide what to save and why. We store and process this data only to run the service for you, and only on your instructions.",
+   "ur": "[[s1]]آپ کی دکان کا ریکارڈ[[/s1]] (پروڈکٹس، سیلز، گاہک، ادھار، عملہ، سپلائر): کیا محفوظ کرنا ہے اور کیوں، یہ فیصلہ آپ کرتے ہیں۔ ہم یہ ڈیٹا صرف آپ کو سروس دینے کے لیے اور صرف آپ کی ہدایت پر محفوظ اور پراسیس کرتے ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "li",
+   "en": "[[s1]]Your account and our website[[/s1]] (owner details, payments, support chats, website visits): we decide how this data is used, as explained in this privacy policy.",
+   "ur": "[[s1]]آپ کا اکاؤنٹ اور ہماری ویب سائٹ[[/s1]] (مالک کی تفصیل، ادائیگیاں، سپورٹ چیٹ، ویب سائٹ کے وزٹ): یہ ڈیٹا کیسے استعمال ہوگا، یہ فیصلہ ہم کرتے ہیں، جیسا کہ اس پرائیویسی پالیسی میں بتایا گیا ہے۔"
+  },
+  {
+   "id": "u46",
+   "tag": "h2",
+   "en": "[[s1]]3[[/s1]]Information we collect",
+   "ur": "[[s1]]3[[/s1]]ہم کون سی معلومات جمع کرتے ہیں"
+  },
+  {
+   "id": "u47",
+   "tag": "h3",
+   "en": "Account and business details",
+   "ur": "اکاؤنٹ اور کاروبار کی تفصیل"
+  },
+  {
+   "id": "u48",
+   "tag": "li",
+   "en": "Owner name, verified mobile number and email",
+   "ur": "مالک کا نام، تصدیق شدہ موبائل نمبر اور ای میل"
+  },
+  {
+   "id": "u49",
+   "tag": "li",
+   "en": "Shop name, business type, address, branches and logo",
+   "ur": "دکان کا نام، کاروبار کی قسم، پتہ، برانچیں اور لوگو"
+  },
+  {
+   "id": "u50",
+   "tag": "li",
+   "en": "NTN, STRN, POS ID and FBR token, only if you turn on FBR invoicing",
+   "ur": "NTN، STRN، POS ID اور FBR ٹوکن، صرف اگر آپ FBR انوائسنگ آن کریں"
+  },
+  {
+   "id": "u51",
+   "tag": "h3",
+   "en": "Shop records you enter",
+   "ur": "دکان کا ریکارڈ جو آپ درج کرتے ہیں"
+  },
+  {
+   "id": "u52",
+   "tag": "li",
+   "en": "Products, prices, stock, batches and expiry dates",
+   "ur": "پروڈکٹس، قیمتیں، اسٹاک، بیچ اور ایکسپائری کی تاریخیں"
+  },
+  {
+   "id": "u53",
+   "tag": "li",
+   "en": "Sales, returns, purchases, expenses and account entries",
+   "ur": "سیلز، واپسی، خریداری، خرچے اور اکاؤنٹس کی انٹریاں"
+  },
+  {
+   "id": "u54",
+   "tag": "li",
+   "en": "We never ask for your online banking password or card PIN",
+   "ur": "ہم آپ سے آن لائن بینکنگ کا پاس ورڈ یا کارڈ کا PIN کبھی نہیں مانگتے"
+  },
+  {
+   "id": "u55",
+   "tag": "h3",
+   "en": "Staff records",
+   "ur": "عملے کا ریکارڈ"
+  },
+  {
+   "id": "u56",
+   "tag": "li",
+   "en": "Name, phone, role, PIN login and access rights",
+   "ur": "نام، فون، کام کی ذمہ داری، PIN لاگ اِن اور رسائی کے اختیارات"
+  },
+  {
+   "id": "u57",
+   "tag": "li",
+   "en": "CNIC, attendance and salary, only if you use these features",
+   "ur": "شناختی کارڈ، حاضری اور تنخواہ، صرف اگر آپ یہ فیچرز استعمال کریں"
+  },
+  {
+   "id": "u58",
+   "tag": "h3",
+   "en": "Your customers and suppliers",
+   "ur": "آپ کے گاہک اور سپلائر"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Name, phone and address you save",
+   "ur": "نام، فون اور پتہ جو آپ محفوظ کریں"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Udhaar balances, payments and installment plans",
+   "ur": "ادھار کا بیلنس، ادائیگیاں اور قسطوں کے پلان"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Guarantor details, only if you add them for installments",
+   "ur": "ضامن کی تفصیل، صرف اگر آپ قسطوں کے لیے شامل کریں"
+  },
+  {
+   "id": "u62",
+   "tag": "h3",
+   "en": "Delivery riders",
+   "ur": "ڈیلیوری رائیڈر"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Name, phone and CNIC photos when a rider applies to a shop. These are shared only with that shop.",
+   "ur": "نام، فون اور شناختی کارڈ کی تصویریں، جب کوئی رائیڈر کسی دکان میں درخواست دے۔ یہ صرف اسی دکان کے ساتھ شیئر ہوتی ہیں۔"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Device and usage data",
+   "ur": "ڈیوائس اور استعمال کا ڈیٹا"
+  },
+  {
+   "id": "u65",
+   "tag": "li",
+   "en": "Device type, app version, IP address and error reports",
+   "ur": "ڈیوائس کی قسم، ایپ کا ورژن، آئی پی ایڈریس اور خرابی کی رپورٹس"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Login and sync history, audit trail of changes and a notification token",
+   "ur": "لاگ اِن اور سنک کی ہسٹری، تبدیلیوں کا آڈٹ ٹریل اور نوٹیفکیشن ٹوکن"
+  },
+  {
+   "id": "u67",
+   "tag": "h3",
+   "en": "Files and payments",
+   "ur": "فائلیں اور ادائیگیاں"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Logos, bills, receipts and screenshots you upload or send to support",
+   "ur": "لوگو، بل، رسیدیں اور اسکرین شاٹ جو آپ اپ لوڈ کریں یا سپورٹ کو بھیجیں"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Plan, amount, date and payment reference. We do not store card numbers.",
+   "ur": "پلان، رقم، تاریخ اور ادائیگی کا حوالہ نمبر۔ ہم کارڈ نمبر محفوظ نہیں کرتے۔"
+  },
+  {
+   "id": "u70",
+   "tag": "h3",
+   "en": "Website visitors",
+   "ur": "ویب سائٹ پر آنے والے لوگ"
+  },
+  {
+   "id": "u71",
+   "tag": "li",
+   "en": "Details you type in our demo or contact form (name, phone, city, business type)",
+   "ur": "وہ تفصیل جو آپ ہمارے ڈیمو یا رابطہ فارم میں لکھتے ہیں (نام، فون، شہر، کاروبار کی قسم)"
+  },
+  {
+   "id": "u72",
+   "tag": "li",
+   "en": "Basic visit data from analytics, such as pages viewed and device type",
+   "ur": "اینالیٹکس سے وزٹ کا بنیادی ڈیٹا، جیسے دیکھے گئے صفحے اور ڈیوائس کی قسم"
+  },
+  {
+   "id": "u73",
+   "tag": "h2",
+   "en": "[[s1]]4[[/s1]]What we never do",
+   "ur": "[[s1]]4[[/s1]]جو کام ہم کبھی نہیں کرتے"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "We never sell your data or your customers' data",
+   "ur": "ہم آپ کا یا آپ کے گاہکوں کا ڈیٹا کبھی نہیں بیچتے"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "We never show ads inside the app or use shop records for advertising",
+   "ur": "ہم ایپ میں اشتہار کبھی نہیں دکھاتے اور نہ دکان کا ریکارڈ اشتہاروں کے لیے استعمال کرتے ہیں"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "We do not collect your location, phone contacts or microphone recordings",
+   "ur": "ہم آپ کی لوکیشن، فون کے کانٹیکٹس یا مائیکروفون کی ریکارڈنگ جمع نہیں کرتے"
+  },
+  {
+   "id": "u77",
+   "tag": "li",
+   "en": "We do not look at your shop records unless you ask for support or the law requires it",
+   "ur": "ہم آپ کی دکان کا ریکارڈ نہیں دیکھتے، جب تک آپ سپورٹ نہ مانگیں یا قانون اس کا تقاضا نہ کرے"
+  },
+  {
+   "id": "u78",
+   "tag": "h2",
+   "en": "[[s1]]5[[/s1]]App permissions",
+   "ur": "[[s1]]5[[/s1]]ایپ کی اجازتیں"
+  },
+  {
+   "id": "u79",
+   "tag": "p",
+   "en": "The apps ask for these permissions only when you use the feature. You can turn them off in your device settings at any time.",
+   "ur": "ایپس یہ اجازتیں صرف تب مانگتی ہیں جب آپ وہ فیچر استعمال کریں۔ آپ انہیں کسی بھی وقت اپنی ڈیوائس کی سیٹنگز سے بند کر سکتے ہیں۔"
+  },
+  {
+   "id": "u80",
+   "tag": "th",
+   "en": "Permission",
+   "ur": "اجازت"
+  },
+  {
+   "id": "u81",
+   "tag": "th",
+   "en": "Why we need it",
+   "ur": "ہمیں اس کی ضرورت کیوں ہے"
+  },
+  {
+   "id": "u82",
+   "tag": "th",
+   "en": "Camera",
+   "ur": "کیمرا"
+  },
+  {
+   "id": "u83",
+   "tag": "td",
+   "en": "Scan barcodes and take product or bill photos",
+   "ur": "بارکوڈ اسکین کرنا اور پروڈکٹ یا بل کی تصویر لینا"
+  },
+  {
+   "id": "u84",
+   "tag": "th",
+   "en": "Photos and files",
+   "ur": "تصویریں اور فائلیں"
+  },
+  {
+   "id": "u85",
+   "tag": "td",
+   "en": "Attach images, save exports and make backups",
+   "ur": "تصویر لگانا، ایکسپورٹ محفوظ کرنا اور بیک اپ بنانا"
+  },
+  {
+   "id": "u86",
+   "tag": "th",
+   "en": "Bluetooth and USB",
+   "ur": "بلوٹوتھ اور USB"
+  },
+  {
+   "id": "u87",
+   "tag": "td",
+   "en": "Connect receipt printers, label printers and barcode scanners, including a printer on your phone's Type-C port",
+   "ur": "رسید پرنٹر، لیبل پرنٹر اور بارکوڈ اسکینر جوڑنا، فون کے Type-C پورٹ پر لگے پرنٹر سمیت"
+  },
+  {
+   "id": "u88",
+   "tag": "th",
+   "en": "Notifications",
+   "ur": "نوٹیفکیشن"
+  },
+  {
+   "id": "u89",
+   "tag": "td",
+   "en": "Low stock, expiry, payment and sync alerts",
+   "ur": "کم اسٹاک، ایکسپائری، ادائیگی اور سنک کے الرٹس"
+  },
+  {
+   "id": "u90",
+   "tag": "h2",
+   "en": "[[s1]]6[[/s1]]How we use your information",
+   "ur": "[[s1]]6[[/s1]]ہم آپ کی معلومات کیسے استعمال کرتے ہیں"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Run the app: billing, stock, udhaar, purchases, reports and accounts",
+   "ur": "ایپ چلانے کے لیے: بلنگ، اسٹاک، ادھار، خریداری، رپورٹس اور اکاؤنٹس"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Keep your devices, counters and branches in sync",
+   "ur": "آپ کی ڈیوائسز، کاؤنٹرز اور برانچوں کو سنک رکھنے کے لیے"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Send invoices to FBR, only when you turn FBR on",
+   "ur": "FBR کو انوائس بھیجنے کے لیے، صرف جب آپ FBR آن کریں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Manage your plan, payments and invoices",
+   "ur": "آپ کے پلان، ادائیگیوں اور انوائسز کو سنبھالنے کے لیے"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Give support and train your staff when you ask",
+   "ur": "جب آپ کہیں تو سپورٹ دینے اور آپ کے عملے کو ٹریننگ دینے کے لیے"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Keep the service safe and stop misuse or fraud",
+   "ur": "سروس کو محفوظ رکھنے اور غلط استعمال یا فراڈ روکنے کے لیے"
+  },
+  {
+   "id": "u97",
+   "tag": "li",
+   "en": "Send service messages, such as payment reminders and important changes",
+   "ur": "سروس کے پیغامات بھیجنے کے لیے، جیسے ادائیگی کی یاد دہانی اور اہم تبدیلیاں"
+  },
+  {
+   "id": "u98",
+   "tag": "li",
+   "en": "Send product news only if you agree. You can stop it any time.",
+   "ur": "پروڈکٹ کی خبریں صرف آپ کی رضامندی سے بھیجنے کے لیے۔ آپ انہیں کسی بھی وقت بند کر سکتے ہیں۔"
+  },
+  {
+   "id": "u99",
+   "tag": "h2",
+   "en": "[[s1]]7[[/s1]]Offline data on your devices",
+   "ur": "[[s1]]7[[/s1]]آپ کی ڈیوائسز پر آف لائن ڈیٹا"
+  },
+  {
+   "id": "u100",
+   "tag": "li",
+   "en": "Your shop data is saved on your phone or PC so you can sell without internet. It uploads when you are back online.",
+   "ur": "آپ کی دکان کا ڈیٹا آپ کے فون یا کمپیوٹر پر محفوظ ہوتا ہے تاکہ آپ انٹرنیٹ کے بغیر بھی سیل کر سکیں۔ دوبارہ آن لائن ہوتے ہی یہ اپ لوڈ ہو جاتا ہے۔"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Data that is lost, reset or uninstalled before it syncs cannot be recovered. Connect to the internet daily if you can.",
+   "ur": "جو ڈیٹا سنک ہونے سے پہلے گم ہو جائے، یا ری سیٹ یا ایپ اَن انسٹال کرنے سے ختم ہو جائے، وہ واپس نہیں آ سکتا۔ ہو سکے تو روزانہ انٹرنیٹ سے جڑیں۔"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Offline sign-in uses a one-way hash. Your password is not saved in plain text.",
+   "ur": "آف لائن سائن اِن میں یک طرفہ ہیش استعمال ہوتا ہے۔ آپ کا پاس ورڈ سادہ تحریر میں محفوظ نہیں ہوتا۔"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "When you switch to another shop on the same device, the old shop's data is removed from that device.",
+   "ur": "جب آپ اسی ڈیوائس پر کسی دوسری دکان میں جاتے ہیں تو پرانی دکان کا ڈیٹا اس ڈیوائس سے ہٹا دیا جاتا ہے۔"
+  },
+  {
+   "id": "u104",
+   "tag": "h2",
+   "en": "[[s1]]8[[/s1]]Who we share data with",
+   "ur": "[[s1]]8[[/s1]]ہم ڈیٹا کس کے ساتھ شیئر کرتے ہیں"
+  },
+  {
+   "id": "u105",
+   "tag": "p",
+   "en": "We share data only with the services we need to run UpTrendPos, and only as much as they need:",
+   "ur": "ہم ڈیٹا صرف ان سروسز کے ساتھ شیئر کرتے ہیں جو UpTrendPos چلانے کے لیے ضروری ہیں، اور صرف اتنا جتنا انہیں چاہیے:"
+  },
+  {
+   "id": "u106",
+   "tag": "th",
+   "en": "Who",
+   "ur": "کون"
+  },
+  {
+   "id": "u107",
+   "tag": "th",
+   "en": "Why",
+   "ur": "کیوں"
+  },
+  {
+   "id": "u108",
+   "tag": "th",
+   "en": "Supabase (cloud database)",
+   "ur": "Supabase (کلاؤڈ ڈیٹابیس)"
+  },
+  {
+   "id": "u109",
+   "tag": "td",
+   "en": "Stores your synced shop data and logins",
+   "ur": "آپ کی دکان کا سنک شدہ ڈیٹا اور لاگ اِن محفوظ کرتا ہے"
+  },
+  {
+   "id": "u110",
+   "tag": "th",
+   "en": "Google Firebase",
+   "ur": "گوگل فائر بیس"
+  },
+  {
+   "id": "u111",
+   "tag": "td",
+   "en": "Sends app notifications",
+   "ur": "ایپ کے نوٹیفکیشن بھیجتا ہے"
+  },
+  {
+   "id": "u112",
+   "tag": "th",
+   "en": "Hostinger",
+   "ur": "Hostinger"
+  },
+  {
+   "id": "u113",
+   "tag": "td",
+   "en": "Hosts our website and web app",
+   "ur": "ہماری ویب سائٹ اور ویب ایپ کو ہوسٹ کرتا ہے"
+  },
+  {
+   "id": "u114",
+   "tag": "th",
+   "en": "SMS and OTP provider",
+   "ur": "SMS اور OTP سروس"
+  },
+  {
+   "id": "u115",
+   "tag": "td",
+   "en": "Sends login and verification codes",
+   "ur": "لاگ اِن اور تصدیق کے کوڈ بھیجتی ہے"
+  },
+  {
+   "id": "u116",
+   "tag": "th",
+   "en": "FBR",
+   "ur": "FBR"
+  },
+  {
+   "id": "u117",
+   "tag": "td",
+   "en": "Receives your invoices, only when you turn FBR on",
+   "ur": "آپ کی انوائسز وصول کرتا ہے، صرف جب آپ FBR آن کریں"
+  },
+  {
+   "id": "u118",
+   "tag": "th",
+   "en": "People you add",
+   "ur": "وہ لوگ جنہیں آپ شامل کریں"
+  },
+  {
+   "id": "u119",
+   "tag": "td",
+   "en": "Your staff see what their role allows",
+   "ur": "آپ کا عملہ وہی دیکھتا ہے جس کی اجازت اس کی ذمہ داری کے مطابق ہو"
+  },
+  {
+   "id": "u120",
+   "tag": "th",
+   "en": "Government and courts",
+   "ur": "حکومت اور عدالتیں"
+  },
+  {
+   "id": "u121",
+   "tag": "td",
+   "en": "Only when Pakistani law requires it, such as a lawful request under PECA 2016",
+   "ur": "صرف جب پاکستانی قانون اس کا تقاضا کرے، جیسے PECA 2016 کے تحت کوئی قانونی درخواست"
+  },
+  {
+   "id": "u122",
+   "tag": "p",
+   "en": "If UpTrendPos is ever merged or sold, your data would move to the new owner under this same policy, and we would tell you first.",
+   "ur": "اگر کبھی UpTrendPos کسی اور کمپنی میں ضم ہو یا فروخت ہو جائے تو آپ کا ڈیٹا اسی پالیسی کے تحت نئے مالک کے پاس جائے گا، اور ہم آپ کو پہلے بتائیں گے۔"
+  },
+  {
+   "id": "u123",
+   "tag": "h2",
+   "en": "[[s1]]9[[/s1]]WhatsApp, SMS and sharing",
+   "ur": "[[s1]]9[[/s1]]واٹس ایپ، SMS اور شیئرنگ"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "When you send a bill, statement or report on WhatsApp, it goes from your own phone through your own WhatsApp. WhatsApp's own privacy policy applies to that message.",
+   "ur": "جب آپ واٹس ایپ پر بل، اسٹیٹمنٹ یا رپورٹ بھیجتے ہیں تو وہ آپ کے اپنے فون سے، آپ کے اپنے واٹس ایپ کے ذریعے جاتی ہے۔ اس پیغام پر واٹس ایپ کی اپنی پرائیویسی پالیسی لاگو ہوتی ہے۔"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Check the customer's number before you send. We cannot see or recall messages sent from your phone.",
+   "ur": "بھیجنے سے پہلے گاہک کا نمبر چیک کر لیں۔ آپ کے فون سے بھیجے گئے پیغام ہم نہ دیکھ سکتے ہیں اور نہ واپس لے سکتے ہیں۔"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Login codes come by SMS. We never ask for your code by phone or chat.",
+   "ur": "لاگ اِن کوڈ SMS سے آتے ہیں۔ ہم فون یا چیٹ پر آپ کا کوڈ کبھی نہیں مانگتے۔"
+  },
+  {
+   "id": "u127",
+   "tag": "h2",
+   "en": "[[s1]]10[[/s1]]Where your data is stored",
+   "ur": "[[s1]]10[[/s1]]آپ کا ڈیٹا کہاں محفوظ ہوتا ہے"
+  },
+  {
+   "id": "u128",
+   "tag": "p",
+   "en": "Our cloud providers may store data on servers outside Pakistan. They are large, well-known providers that protect data with strong security. We choose providers that keep each customer's data private and only process it for us.",
+   "ur": "ہمارے کلاؤڈ فراہم کنندہ ڈیٹا پاکستان سے باہر کے سرورز پر رکھ سکتے ہیں۔ یہ بڑے اور جانے پہچانے ادارے ہیں جو مضبوط سیکیورٹی سے ڈیٹا کی حفاظت کرتے ہیں۔ ہم ایسے ادارے چنتے ہیں جو ہر گاہک کا ڈیٹا نجی رکھیں اور اسے صرف ہمارے لیے پراسیس کریں۔"
+  },
+  {
+   "id": "u129",
+   "tag": "h2",
+   "en": "[[s1]]11[[/s1]]How we protect your data",
+   "ur": "[[s1]]11[[/s1]]ہم آپ کے ڈیٹا کی حفاظت کیسے کرتے ہیں"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "HTTPS encryption for all data sent between your device and our servers",
+   "ur": "آپ کی ڈیوائس اور ہمارے سرورز کے درمیان جانے والے تمام ڈیٹا کے لیے HTTPS انکرپشن"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop at database level",
+   "ur": "ڈیٹابیس کی سطح پر ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Role-based staff access and PIN lock",
+   "ur": "ذمہ داری کے مطابق عملے کی رسائی اور PIN لاک"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes (Pro and Enterprise plans)",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل (Pro اور Enterprise پلان)"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Support access to a shop is limited and logged",
+   "ur": "کسی دکان تک سپورٹ ٹیم کی رسائی محدود ہے اور اس کا ریکارڈ رکھا جاتا ہے"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Regular backups on the cloud, depending on your plan",
+   "ur": "کلاؤڈ پر باقاعدہ بیک اپ، آپ کے پلان کے مطابق"
+  },
+  {
+   "id": "u136",
+   "tag": "h2",
+   "en": "[[s1]]12[[/s1]]If something goes wrong",
+   "ur": "[[s1]]12[[/s1]]اگر کچھ غلط ہو جائے"
+  },
+  {
+   "id": "u137",
+   "tag": "p",
+   "en": "If a security incident affects your data, we will tell the affected shops without undue delay. We will explain what happened, what data was affected and what you should do. We will also take steps to stop it from happening again.",
+   "ur": "اگر سیکیورٹی کے کسی واقعے سے آپ کا ڈیٹا متاثر ہو تو ہم متاثرہ دکانوں کو بلا وجہ تاخیر کے بغیر بتائیں گے۔ ہم بتائیں گے کہ کیا ہوا، کون سا ڈیٹا متاثر ہوا اور آپ کو کیا کرنا چاہیے۔ ہم ایسے اقدامات بھی کریں گے کہ یہ دوبارہ نہ ہو۔"
+  },
+  {
+   "id": "u138",
+   "tag": "h2",
+   "en": "[[s1]]13[[/s1]]How long we keep data",
+   "ur": "[[s1]]13[[/s1]]ہم ڈیٹا کتنی دیر رکھتے ہیں"
+  },
+  {
+   "id": "u139",
+   "tag": "th",
+   "en": "Data",
+   "ur": "ڈیٹا"
+  },
+  {
+   "id": "u140",
+   "tag": "th",
+   "en": "How long",
+   "ur": "کتنی دیر"
+  },
+  {
+   "id": "u141",
+   "tag": "th",
+   "en": "Shop records",
+   "ur": "دکان کا ریکارڈ"
+  },
+  {
+   "id": "u142",
+   "tag": "td",
+   "en": "While your account is active",
+   "ur": "جب تک آپ کا اکاؤنٹ فعال ہے"
+  },
+  {
+   "id": "u143",
+   "tag": "th",
+   "en": "After you delete your account",
+   "ur": "آپ کے اکاؤنٹ ڈیلیٹ کرنے کے بعد"
+  },
+  {
+   "id": "u144",
+   "tag": "td",
+   "en": "Removed from live systems within 30 days. Backups clear on their normal cycle.",
+   "ur": "30 دن کے اندر لائیو سسٹم سے ہٹا دیا جاتا ہے۔ بیک اپ اپنے معمول کے وقت پر صاف ہوتے ہیں۔"
+  },
+  {
+   "id": "u145",
+   "tag": "th",
+   "en": "Records the law requires",
+   "ur": "وہ ریکارڈ جو قانون کے لیے ضروری ہے"
+  },
+  {
+   "id": "u146",
+   "tag": "td",
+   "en": "Kept as long as Pakistani law requires, for example invoices already reported to FBR",
+   "ur": "اتنی دیر رکھا جاتا ہے جتنا پاکستانی قانون کا تقاضا ہو، مثلاً وہ انوائسز جو FBR کو رپورٹ ہو چکی ہیں"
+  },
+  {
+   "id": "u147",
+   "tag": "th",
+   "en": "Support chats and form messages",
+   "ur": "سپورٹ چیٹ اور فارم کے پیغامات"
+  },
+  {
+   "id": "u148",
+   "tag": "td",
+   "en": "As long as needed to help you, then deleted",
+   "ur": "جتنی دیر آپ کی مدد کے لیے ضروری ہو، پھر ڈیلیٹ کر دیے جاتے ہیں"
+  },
+  {
+   "id": "u149",
+   "tag": "th",
+   "en": "Usage statistics",
+   "ur": "استعمال کے اعداد و شمار"
+  },
+  {
+   "id": "u150",
+   "tag": "td",
+   "en": "May be kept only in a form that does not identify you",
+   "ur": "صرف ایسی شکل میں رکھے جا سکتے ہیں جس سے آپ کی پہچان نہ ہو"
+  },
+  {
+   "id": "u151",
+   "tag": "h2",
+   "en": "[[s1]]14[[/s1]]Your rights and choices",
+   "ur": "[[s1]]14[[/s1]]آپ کے حقوق اور اختیارات"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "[[s1]]See and export[[/s1]] your records as PDF or CSV from the app",
+   "ur": "ایپ سے اپنا ریکارڈ PDF یا CSV میں [[s1]]دیکھیں اور ایکسپورٹ کریں[[/s1]]"
+  },
+  {
+   "id": "u153",
+   "tag": "li",
+   "en": "[[s1]]Correct[[/s1]] wrong details in the app or by asking us",
+   "ur": "غلط تفصیل ایپ میں خود یا ہم سے کہہ کر [[s1]]درست کریں[[/s1]]"
+  },
+  {
+   "id": "u154",
+   "tag": "li",
+   "en": "[[s1]]Delete[[/s1]] your account from the app menu, or by email",
+   "ur": "ایپ کے مینیو سے یا ای میل کے ذریعے اپنا اکاؤنٹ [[s1]]ڈیلیٹ کریں[[/s1]]"
+  },
+  {
+   "id": "u155",
+   "tag": "li",
+   "en": "[[s1]]Stop[[/s1]] product news and marketing messages any time",
+   "ur": "پروڈکٹ کی خبریں اور مارکیٹنگ کے پیغامات کسی بھی وقت [[s1]]روکیں[[/s1]]"
+  },
+  {
+   "id": "u156",
+   "tag": "li",
+   "en": "[[s1]]Turn off[[/s1]] app permissions in your device settings",
+   "ur": "اپنی ڈیوائس کی سیٹنگز سے ایپ کی اجازتیں [[s1]]بند کریں[[/s1]]"
+  },
+  {
+   "id": "u157",
+   "tag": "p",
+   "en": "To make a privacy request, email [[a1]]sales@uptrendpos.com[[/a1]] with the subject \"Privacy request\" from your registered email or phone, and add your shop name. We may ask you to confirm it is you. We aim to reply within 30 days.",
+   "ur": "پرائیویسی کی درخواست کے لیے اپنے رجسٹرڈ ای میل یا فون سے [[a1]]sales@uptrendpos.com[[/a1]] پر ای میل کریں، سبجیکٹ میں \"پرائیویسی کی درخواست\" لکھیں اور اپنی دکان کا نام شامل کریں۔ ہم آپ سے تصدیق مانگ سکتے ہیں کہ درخواست آپ ہی کی ہے۔ ہماری کوشش ہوتی ہے کہ 30 دن کے اندر جواب دیں۔"
+  },
+  {
+   "id": "u158",
+   "tag": "h2",
+   "en": "[[s1]]15[[/s1]]Your duty for customer and staff data",
+   "ur": "[[s1]]15[[/s1]]گاہکوں اور عملے کے ڈیٹا کے لیے آپ کی ذمہ داری"
+  },
+  {
+   "id": "u159",
+   "tag": "li",
+   "en": "You decide what customer and staff data to save. Save only what you need.",
+   "ur": "گاہکوں اور عملے کا کون سا ڈیٹا محفوظ کرنا ہے، یہ فیصلہ آپ کرتے ہیں۔ صرف وہی محفوظ کریں جس کی ضرورت ہو۔"
+  },
+  {
+   "id": "u160",
+   "tag": "li",
+   "en": "Get permission where the law needs it, for example before saving CNIC copies or guarantor details.",
+   "ur": "جہاں قانون کے مطابق ضروری ہو وہاں اجازت لیں، مثلاً شناختی کارڈ کی کاپی یا ضامن کی تفصیل محفوظ کرنے سے پہلے۔"
+  },
+  {
+   "id": "u161",
+   "tag": "li",
+   "en": "Tell staff and customers how you use their data if they ask.",
+   "ur": "اگر عملہ یا گاہک پوچھیں تو انہیں بتائیں کہ آپ ان کا ڈیٹا کیسے استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u162",
+   "tag": "li",
+   "en": "Remove data you no longer need.",
+   "ur": "جس ڈیٹا کی اب ضرورت نہیں، اسے ہٹا دیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h2",
+   "en": "[[s1]]16[[/s1]]Cookies and browser storage",
+   "ur": "[[s1]]16[[/s1]]کوکیز اور براؤزر اسٹوریج"
+  },
+  {
+   "id": "u164",
+   "tag": "th",
+   "en": "Used for",
+   "ur": "کس کام کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "th",
+   "en": "Why",
+   "ur": "کیوں"
+  },
+  {
+   "id": "u166",
+   "tag": "th",
+   "en": "Staying signed in",
+   "ur": "سائن اِن رہنا"
+  },
+  {
+   "id": "u167",
+   "tag": "td",
+   "en": "Keeps you logged in to the web app",
+   "ur": "آپ کو ویب ایپ میں لاگ اِن رکھتا ہے"
+  },
+  {
+   "id": "u168",
+   "tag": "th",
+   "en": "Offline data",
+   "ur": "آف لائن ڈیٹا"
+  },
+  {
+   "id": "u169",
+   "tag": "td",
+   "en": "Lets the web app keep working during short internet breaks",
+   "ur": "انٹرنیٹ کچھ دیر کے لیے بند ہو تو بھی ویب ایپ چلتی رہتی ہے"
+  },
+  {
+   "id": "u170",
+   "tag": "th",
+   "en": "Settings",
+   "ur": "سیٹنگز"
+  },
+  {
+   "id": "u171",
+   "tag": "td",
+   "en": "Remembers your theme and screen choices",
+   "ur": "آپ کی تھیم اور اسکرین کی پسند یاد رکھتا ہے"
+  },
+  {
+   "id": "u172",
+   "tag": "th",
+   "en": "One active tab",
+   "ur": "ایک فعال ٹیب"
+  },
+  {
+   "id": "u173",
+   "tag": "td",
+   "en": "Stops two tabs from saving the same sale twice",
+   "ur": "دو ٹیبز کو ایک ہی سیل دو بار محفوظ کرنے سے روکتا ہے"
+  },
+  {
+   "id": "u174",
+   "tag": "th",
+   "en": "Website analytics",
+   "ur": "ویب سائٹ اینالیٹکس"
+  },
+  {
+   "id": "u175",
+   "tag": "td",
+   "en": "Counts visits so we can improve the website",
+   "ur": "وزٹ گنتا ہے تاکہ ہم ویب سائٹ کو بہتر بنا سکیں"
+  },
+  {
+   "id": "u176",
+   "tag": "p",
+   "en": "We do not use advertising or cross-site tracking cookies.",
+   "ur": "ہم اشتہاری کوکیز یا مختلف ویب سائٹس پر ٹریک کرنے والی کوکیز استعمال نہیں کرتے۔"
+  },
+  {
+   "id": "u177",
+   "tag": "h2",
+   "en": "[[s1]]17[[/s1]]Children",
+   "ur": "[[s1]]17[[/s1]]بچے"
+  },
+  {
+   "id": "u178",
+   "tag": "p",
+   "en": "UpTrendPos is for businesses. You must be 18 or older to create an account. We do not knowingly collect data from children. If you think a child has given us data, contact us and we will delete it.",
+   "ur": "UpTrendPos کاروبار کے لیے ہے۔ اکاؤنٹ بنانے کے لیے آپ کی عمر 18 سال یا اس سے زیادہ ہونی چاہیے۔ ہم جان بوجھ کر بچوں کا ڈیٹا جمع نہیں کرتے۔ اگر آپ کو لگے کہ کسی بچے نے ہمیں ڈیٹا دیا ہے تو ہم سے رابطہ کریں، ہم اسے ڈیلیٹ کر دیں گے۔"
+  },
+  {
+   "id": "u179",
+   "tag": "h2",
+   "en": "[[s1]]18[[/s1]]Pakistani law",
+   "ur": "[[s1]]18[[/s1]]پاکستانی قانون"
+  },
+  {
+   "id": "u180",
+   "tag": "p",
+   "en": "We follow the laws of Pakistan, including the Prevention of Electronic Crimes Act 2016 and the Electronic Transactions Ordinance 2002. If a personal data protection law comes into force in Pakistan, we will update this privacy policy to follow it.",
+   "ur": "ہم پاکستان کے قوانین پر عمل کرتے ہیں، جن میں پریوینشن آف الیکٹرانک کرائمز ایکٹ 2016 اور الیکٹرانک ٹرانزیکشنز آرڈیننس 2002 شامل ہیں۔ اگر پاکستان میں ذاتی ڈیٹا کے تحفظ کا قانون نافذ ہوا تو ہم اس کے مطابق یہ پرائیویسی پالیسی اپڈیٹ کریں گے۔"
+  },
+  {
+   "id": "u181",
+   "tag": "h2",
+   "en": "[[s1]]19[[/s1]]Changes to this privacy policy",
+   "ur": "[[s1]]19[[/s1]]اس پرائیویسی پالیسی میں تبدیلیاں"
+  },
+  {
+   "id": "u182",
+   "tag": "p",
+   "en": "When we change this privacy policy, we update the date at the top. For important changes, we tell you in the app or by email before they take effect.",
+   "ur": "جب ہم یہ پرائیویسی پالیسی بدلتے ہیں تو اوپر دی گئی تاریخ اپڈیٹ کرتے ہیں۔ اہم تبدیلیوں کے بارے میں ہم ان کے لاگو ہونے سے پہلے آپ کو ایپ میں یا ای میل سے بتاتے ہیں۔"
+  },
+  {
+   "id": "u183",
+   "tag": "h2",
+   "en": "[[s1]]20[[/s1]]Questions about this privacy policy",
+   "ur": "[[s1]]20[[/s1]]اس پرائیویسی پالیسی کے بارے میں سوالات"
+  },
+  {
+   "id": "u184",
+   "tag": "p",
+   "en": "For any question about this privacy policy or your data, contact us:",
+   "ur": "اس پرائیویسی پالیسی یا اپنے ڈیٹا کے بارے میں کسی بھی سوال کے لیے ہم سے رابطہ کریں:"
+  },
+  {
+   "id": "u185",
+   "tag": "p",
+   "en": "[[s1]]UpTrendPos[[/s1]][[br]]House No 193/A, Umer Block, Shadab Town, Sahiwal 57000, Punjab, Pakistan",
+   "ur": "[[s1]]UpTrendPos[[/s1]][[br]]مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال 57000, پنجاب، پاکستان"
+  },
+  {
+   "id": "u186",
+   "tag": "p",
+   "en": "Email: [[a1]]sales@uptrendpos.com[[/a1]][[br]]Phone and WhatsApp: [[a2]]+92 319 2223292[[/a2]][[br]]Phone: [[a3]]+92 315 1777384[[/a3]][[br]]In the app: Menu > Help & Support",
+   "ur": "ای میل: [[a1]]sales@uptrendpos.com[[/a1]][[br]]فون اور واٹس ایپ: [[a2]]⁦+92 319 2223292⁩[[/a2]][[br]]فون: [[a3]]⁦+92 315 1777384⁩[[/a3]][[br]]ایپ میں: مینیو > مدد اور سپورٹ"
+  },
+  {
+   "id": "u187",
+   "tag": "p",
+   "en": "Last updated: [[s1]]20 October 2026[[/s1]]. Read also:",
+   "ur": "آخری اپڈیٹ: [[s1]]20 اکتوبر 2026[[/s1]]۔ یہ بھی پڑھیں:"
+  },
+  {
+   "id": "u188",
+   "tag": "div",
+   "en": "[[a1]]Terms and Conditions[[/a1]][[a2]]Support[[/a2]][[a3]]Contact us[[/a3]]",
+   "ur": "[[a1]]شرائط و ضوابط[[/a1]][[a2]]سپورٹ[[/a2]][[a3]]رابطہ کریں[[/a3]]"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "Written in plain words and reviewed by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]20 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ آسان الفاظ میں لکھا گیا ہے اور ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے اسے چیک کیا ہے۔ آخری اپڈیٹ [[t2]]20 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u190",
+   "tag": "li",
+   "en": "Plain words",
+   "ur": "آسان الفاظ"
+  },
+  {
+   "id": "u191",
+   "tag": "li",
+   "en": "Pakistani law",
+   "ur": "پاکستانی قانون"
+  },
+  {
+   "id": "u192",
+   "tag": "li",
+   "en": "Questions answered on WhatsApp",
+   "ur": "سوالوں کے جواب واٹس ایپ پر"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Privacy Policy: How UpTrendPos Protects Your Data",
+   "ur": "پرائیویسی پالیسی: آپ کی دکان کا ڈیٹا کیسے محفوظ ہے | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Read the UpTrendPos privacy policy: what shop data we collect, why we need it, who we share it with, how we protect it and how to export or delete it.",
+   "ur": "UpTrendPos کی پرائیویسی پالیسی پڑھیں: ہم دکان کا کون سا ڈیٹا جمع کرتے ہیں، کیوں، کس سے شیئر کرتے ہیں، حفاظت کیسے کرتے ہیں اور ڈیٹا ایکسپورٹ یا ڈیلیٹ کیسے کریں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "privacy policy, UpTrendPos privacy policy, POS data privacy Pakistan",
+   "ur": "پرائیویسی پالیسی, UpTrendPos پرائیویسی پالیسی, POS ڈیٹا پرائیویسی پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Document",
+   "ur": "دستاویز"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
