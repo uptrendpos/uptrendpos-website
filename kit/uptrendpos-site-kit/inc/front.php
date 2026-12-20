@@ -281,6 +281,29 @@ function utpk_current_slug() {
 	return is_singular() ? (string) get_post_field( 'post_name', get_queried_object_id() ) : '';
 }
 
+/**
+ * 1.9.14 Business models (Abdul, 20 Dec 2026): Retail POS is live; wholesale, warehouse,
+ * distribution and manufacturing are the next stages on the same system. Shown as
+ * "Coming soon" with no link until each module and its page are live.
+ */
+function utpk_models() {
+	return array(
+		array( 'retail', 'Retail POS', true ),
+		array( 'wholesale', 'Wholesale', false ),
+		array( 'warehouse', 'Warehouse', false ),
+		array( 'distribution', 'Distribution', false ),
+		array( 'manufacturing', 'Manufacturing', false ),
+	);
+}
+
+function utpk_models_menu_html( $cls = 'utn-models' ) {
+	$h = '<div class="' . esc_attr( $cls ) . '"><p class="utn-models-t">One system, step by step</p><ul>';
+	foreach ( utpk_models() as $m ) {
+		$h .= '<li class="m-' . esc_attr( $m[0] ) . ( $m[2] ? ' is-live' : '' ) . '"><span class="m-n">' . esc_html( $m[1] ) . '</span>' . ( $m[2] ? '<em class="m-live">Live</em>' : '<em class="m-soon">Coming soon</em>' ) . '</li>';
+	}
+	return $h . '</ul></div>';
+}
+
 function utpk_header_html() {
 	$b      = utpk_brand();
 	$cur    = utpk_current_slug();
@@ -331,6 +354,7 @@ function utpk_header_html() {
 	$h .= '<div class="utn-mega" id="utn-mega"><div class="utn-mega-main">' . ( $mega ? '<div class="utn-mega-grid">' . $mega . '</div>' : '' ) . $more_link . '</div>';
 	$h .= '<div class="utn-mega-side"><span class="utn-side-k">' . utpk_ic( 'grid', 16 ) . ' 30+ business types</span><p class="utn-side-t">Ready setup for your shop</p><p class="utn-side-p">Pick your business type at sign up. Fields, units and reports open ready for it.</p>';
 	$h .= '<a class="utn-side-btn" href="' . esc_url( $hub ) . '" data-track="menu_all_types">See all business types ' . utpk_ic( 'arrow', 16 ) . '</a>';
+	$h .= utpk_models_menu_html(); // 1.9.14
 	if ( utpk_is_live( 'fbr-pos-integration' ) ) {
 		$h .= '<a class="utn-side-fbr" href="' . utpk_u( '/fbr-pos-integration/' ) . '" data-track="menu_fbr"><span>' . utpk_ic( 'qr', 18 ) . '</span><span><strong>FBR POS integration</strong><small>FBR invoice number and QR on every bill</small></span></a>';
 	}
@@ -356,7 +380,7 @@ function utpk_header_html() {
 			$h .= '<a href="' . esc_url( utpk_industry_url( $t['slug'] ) ) . '"><span class="mi mi-' . esc_attr( $t['group'] ) . '">' . utpk_ic( $t['icon'], 18 ) . '</span>' . esc_html( $t['name'] ) . ( ! empty( $t['badge'] ) ? '<em class="utn-new">' . esc_html( $t['badge'] ) . '</em>' : '' ) . '</a>';
 		}
 	}
-	$h .= '<a class="utn-all" href="' . esc_url( $hub ) . '">See all business types ' . utpk_ic( 'arrow', 16 ) . '</a></div></details>';
+	$h .= '<a class="utn-all" href="' . esc_url( $hub ) . '">See all business types ' . utpk_ic( 'arrow', 16 ) . '</a>' . utpk_models_menu_html( 'utn-models utn-models-d' ) . '</div></details>'; // 1.9.14 models
 	foreach ( $nav as $n ) {
 		if ( in_array( $n[0], array( 'fbr-pos-integration', 'pos-software-features' ), true ) && ! utpk_is_live( $n[0] ) ) {
 			continue;

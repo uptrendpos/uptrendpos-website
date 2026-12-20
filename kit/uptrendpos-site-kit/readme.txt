@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.13
+Version: 1.9.14
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.14 (20 Dec 2026) =
+* Business models in the Industries menu (desktop + mobile drawer, EN + UR): Retail POS Live; Wholesale, Warehouse, Distribution, Manufacturing Coming soon (no links).
+* CSS for the .utp-models block placed on Home and the Industries hub (EN + UR) by site/models/add_models.py.
+
 = 1.9.13 (18 Dec 2026) =
 * Urdu Downloads page: Android and Windows buttons now get their download links (the script only matched the English page id), with Urdu button and version text.
 * Sitemap: Rank Math sitemap cache is rebuilt whenever a page is published or changed through the API (91 pages were missing).
