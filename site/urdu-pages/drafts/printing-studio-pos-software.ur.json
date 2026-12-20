@@ -1,0 +1,1872 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Printing & Photo Studio[[/s1]]",
+   "ur": "[[s1]]پرنٹنگ اور فوٹو اسٹوڈیو[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Printing presses, photo studios and custom gift shops",
+   "ur": "پرنٹنگ پریس، فوٹو اسٹوڈیو اور کسٹم گفٹ شاپس"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Printing press software for job cards, photo shoots [[s1]]and print orders.[[/s1]]",
+   "ur": "پرنٹنگ پریس سافٹ ویئر، جاب کارڈ، فوٹو شوٹ [[s1]]اور پرنٹ آرڈرز کے لیے۔[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is printing press software for printing presses, photo studios and custom print and gift shops in Pakistan. Save every print job on a job card with the paper, size, quantity and the name to print, book photo shoots in time slots with the right staff member, and send the quote, the order slip and the bill on WhatsApp. Advances and udhaar sit on a clean customer khata, paper, ink and blank mugs come in on proper purchase entries, and billing keeps running when the light goes.",
+   "ur": "UpTrendPos پاکستان میں پرنٹنگ پریس، فوٹو اسٹوڈیو اور کسٹم پرنٹ اور گفٹ شاپس کے لیے پرنٹنگ پریس سافٹ ویئر ہے۔ ہر پرنٹ جاب کو جاب کارڈ پر محفوظ کریں، کاغذ، سائز، تعداد اور پرنٹ ہونے والے نام کے ساتھ۔ فوٹو شوٹ کو ٹائم سلاٹ میں صحیح ملازم کے ساتھ بک کریں، اور کوٹیشن، آرڈر کی پرچی اور بل واٹس ایپ پر بھیجیں۔ ایڈوانس اور ادھار گاہک کے صاف کھاتے میں رہتے ہیں، کاغذ، سیاہی اور سادہ مگ باقاعدہ خریداری کی انٹری سے آتے ہیں، اور بجلی جانے پر بھی بلنگ چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free printing press demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] پرنٹنگ پریس کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Job cards, photo shoots and print orders · Demo in Urdu or English",
+   "ur": "جاب کارڈ، فوٹو شوٹ اور پرنٹ آرڈر · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Job card for every custom order",
+   "ur": "ہر کسٹم آرڈر کا جاب کارڈ"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Photo shoots booked by time slot",
+   "ur": "فوٹو شوٹ ٹائم سلاٹ کے حساب سے بک"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Advance and balance on the khata",
+   "ur": "ایڈوانس اور بقایا کھاتے میں"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Job cards with status",
+   "ur": "[[s1]][[s2]][[/s1]]اسٹیٹس والے جاب کارڈ"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Appointments for photo shoots",
+   "ur": "[[s1]][[s2]][[/s1]]فوٹو شوٹ کے لیے اپائنٹمنٹ"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Paper, size and lamination fields",
+   "ur": "[[s1]][[s2]][[/s1]]کاغذ، سائز اور لیمینیشن کی فیلڈز"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Name to print and design approval",
+   "ur": "[[s1]][[s2]][[/s1]]پرنٹ ہونے والا نام اور ڈیزائن کی منظوری"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]A4 quotation on WhatsApp",
+   "ur": "[[s1]][[s2]][[/s1]]واٹس ایپ پر A4 کوٹیشن"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Advance on the customer ledger",
+   "ur": "[[s1]][[s2]][[/s1]]گاہک کے کھاتے میں ایڈوانس"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Paper, ink and blanks on GRN",
+   "ur": "[[s1]][[s2]][[/s1]]کاغذ، سیاہی اور سادہ مال جی آر این پر"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Jobs and shoots[[/a1]]",
+   "ur": "[[a1]]جاب اور شوٹ[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Hardware[[/a1]]",
+   "ur": "[[a1]]ہارڈویئر[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "Common problems printing presses and studios face without software",
+   "ur": "سافٹ ویئر کے بغیر پرنٹنگ پریس اور اسٹوڈیو کے عام مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "A printing press or photo studio does not sell from a shelf. Every order is made for one customer: a name on a card, a size on a banner, a photo on a mug. Details live on WhatsApp chats and paper slips, and that is where mistakes start. Good printing press software fixes these problems first.",
+   "ur": "پرنٹنگ پریس یا فوٹو اسٹوڈیو شیلف سے مال نہیں بیچتا۔ ہر آرڈر ایک ہی گاہک کے لیے بنتا ہے: کارڈ پر نام، بینر کا سائز، مگ پر تصویر۔ تفصیل واٹس ایپ چیٹ اور کاغذ کی پرچیوں پر رہتی ہے، اور غلطیاں یہیں سے شروع ہوتی ہیں۔ اچھا پرنٹنگ پریس سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h3",
+   "en": "Order details lost in WhatsApp",
+   "ur": "آرڈر کی تفصیل واٹس ایپ میں گم"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "The customer sent the name, the size and the photo in ten messages. The designer picks the wrong spelling and 500 cards are wasted.",
+   "ur": "گاہک نے نام، سائز اور تصویر دس میسجز میں بھیجے۔ ڈیزائنر غلط اسپیلنگ اٹھا لیتا ہے اور 500 کارڈ ضائع ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "One job card holds the name to print, the font, the size, the quantity and how the design came in, so everyone works from the same details.",
+   "ur": "ایک جاب کارڈ پر پرنٹ ہونے والا نام، فونٹ، سائز، تعداد اور ڈیزائن کیسے ملا، سب لکھا ہوتا ہے، اس لیے سب ایک ہی تفصیل پر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u34",
+   "tag": "h3",
+   "en": "Printing before the customer says yes",
+   "ur": "گاہک کی ہاں سے پہلے پرنٹنگ"
+  },
+  {
+   "id": "u35",
+   "tag": "p",
+   "en": "The proof was sent, but nobody wrote down if the customer approved it. The job is printed and then the customer asks for a change.",
+   "ur": "پروف بھیج دیا گیا، مگر کسی نے نہیں لکھا کہ گاہک نے اسے منظور کیا یا نہیں۔ جاب پرنٹ ہو جاتی ہے اور پھر گاہک تبدیلی مانگتا ہے۔"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Design approval is a field on the job card. Print only when it says approved, and the record shows who changed what.",
+   "ur": "ڈیزائن کی منظوری جاب کارڈ کی ایک فیلڈ ہے۔ پرنٹ تبھی کریں جب اس پر منظور لکھا ہو، اور ریکارڈ بتاتا ہے کہ کس نے کیا بدلا۔"
+  },
+  {
+   "id": "u37",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u38",
+   "tag": "h3",
+   "en": "No idea which job is ready",
+   "ur": "پتا نہیں کون سی جاب تیار ہے"
+  },
+  {
+   "id": "u39",
+   "tag": "p",
+   "en": "A customer calls to ask about his shop banner. Staff search the workshop, the counter and a register to find out.",
+   "ur": "گاہک اپنی دکان کے بینر کا پوچھنے کے لیے فون کرتا ہے۔ عملہ پتا کرنے کے لیے ورکشاپ، کاؤنٹر اور رجسٹر میں ڈھونڈتا ہے۔"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Job cards show the status of every job, so you answer the call in seconds and see what is still pending.",
+   "ur": "جاب کارڈ ہر جاب کا اسٹیٹس دکھاتے ہیں، اس لیے آپ چند سیکنڈ میں جواب دیتے ہیں اور دیکھ لیتے ہیں کہ ابھی کیا باقی ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u42",
+   "tag": "h3",
+   "en": "Photo shoots clash",
+   "ur": "فوٹو شوٹ کا وقت ٹکرا جاتا ہے"
+  },
+  {
+   "id": "u43",
+   "tag": "p",
+   "en": "Two families are told 4 pm on the same Sunday, and the photographer is out on another shoot.",
+   "ur": "دو خاندانوں کو ایک ہی اتوار شام 4 بجے کا وقت دے دیا گیا، اور فوٹوگرافر کسی اور شوٹ پر گیا ہوا ہے۔"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Appointments book each shoot in a time slot with a staff member, so the day is planned before the customers arrive.",
+   "ur": "اپائنٹمنٹ میں ہر شوٹ ایک ٹائم سلاٹ اور ایک ملازم کے ساتھ بک ہوتا ہے، اس لیے گاہکوں کے آنے سے پہلے ہی دن کا پلان تیار ہوتا ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u46",
+   "tag": "h3",
+   "en": "Advance slips and udhaar in a diary",
+   "ur": "ایڈوانس کی پرچیاں اور ادھار ڈائری میں"
+  },
+  {
+   "id": "u47",
+   "tag": "p",
+   "en": "A school paid an advance for 2,000 report cards, and an office takes visiting cards on credit every month. Balances never match.",
+   "ur": "ایک اسکول نے 2,000 رپورٹ کارڈز کا ایڈوانس دیا، اور ایک دفتر ہر مہینے ادھار پر وزیٹنگ کارڈ لیتا ہے۔ حساب کبھی نہیں ملتا۔"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Advance and udhaar go on the customer ledger with every payment, and a statement goes on WhatsApp in one tap.",
+   "ur": "ایڈوانس اور ادھار ہر ادائیگی کے ساتھ گاہک کے کھاتے میں جاتے ہیں، اور ایک ٹیپ میں واٹس ایپ پر اسٹیٹمنٹ چلی جاتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u50",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "The light goes on a busy wedding-season evening, and customers wait to pay and collect their prints.",
+   "ur": "شادیوں کے سیزن کی مصروف شام کو بجلی چلی جاتی ہے، اور گاہک رقم دینے اور اپنے پرنٹ لینے کے انتظار میں کھڑے رہتے ہیں۔"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "Our printing press software keeps cash bills running on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا پرنٹنگ پریس سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر نقد بل چلاتا رہتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u53",
+   "tag": "span",
+   "en": "Made for printing and photo studios",
+   "ur": "پرنٹنگ اور فوٹو اسٹوڈیو کے لیے بنا ہوا"
+  },
+  {
+   "id": "u54",
+   "tag": "h2",
+   "en": "Job cards, photo shoots and print details in one printing press software",
+   "ur": "جاب کارڈ، فوٹو شوٹ اور پرنٹ کی تفصیل، ایک ہی پرنٹنگ پریس سافٹ ویئر میں"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Most billing apps were made for shops that sell ready items. A printing press, a photo studio and a custom gift shop sell made-to-order work. UpTrendPos gives you the order details, job tracking and booking tools this kind of business needs.",
+   "ur": "زیادہ تر بلنگ ایپس ان دکانوں کے لیے بنی ہیں جو تیار مال بیچتی ہیں۔ پرنٹنگ پریس، فوٹو اسٹوڈیو اور کسٹم گفٹ شاپ آرڈر پر بنا ہوا کام بیچتے ہیں۔ UpTrendPos آپ کو آرڈر کی تفصیل، جاب کی ٹریکنگ اور بکنگ کے وہ ٹولز دیتا ہے جو اس کاروبار کو چاہییں۔"
+  },
+  {
+   "id": "u57",
+   "tag": "h3",
+   "en": "The right print details on every item and order",
+   "ur": "ہر آئٹم اور آرڈر پر پرنٹ کی صحیح تفصیل"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Switch on the field groups you need in Product Fields. Printing fields cover the print product, print method, paper or media, page size, print colour, sides, lamination and the minimum order in pieces. Photo Studio fields cover the studio service, photo print size, album type and how it is delivered. Custom Order fields hold the name or text to print, the font or writing style, the size in width x height, the quantity, how the photo or design was received, design approval and the delivery details. Gift and Decor fields cover item type, material, size, colour, finish, light or power, personalization, occasion, packing and article or design number. Each field can show on Add Product and on the counter, so staff see what matters while billing.",
+   "ur": "پروڈکٹ فیلڈز میں وہ فیلڈ گروپ آن کریں جو آپ کو چاہییں۔ پرنٹنگ کی فیلڈز میں پرنٹ پروڈکٹ، پرنٹ کا طریقہ، کاغذ یا میڈیا، صفحے کا سائز، پرنٹ کا رنگ، سائیڈز، لیمینیشن اور کم از کم آرڈر کے پیس شامل ہیں۔ فوٹو اسٹوڈیو کی فیلڈز میں اسٹوڈیو سروس، فوٹو پرنٹ کا سائز، البم کی قسم اور ڈیلیوری کا طریقہ شامل ہے۔ کسٹم آرڈر کی فیلڈز میں پرنٹ ہونے والا نام یا تحریر، فونٹ یا لکھائی کا انداز، چوڑائی اور اونچائی میں سائز، تعداد، تصویر یا ڈیزائن کیسے ملا، ڈیزائن کی منظوری اور ڈیلیوری کی تفصیل رہتی ہے۔ گفٹ اور ڈیکور کی فیلڈز میں آئٹم کی قسم، میٹریل، سائز، رنگ، فنش، لائٹ یا پاور، نام یا تصویر لگوانا، موقع، پیکنگ اور آرٹیکل یا ڈیزائن نمبر شامل ہیں۔ ہر فیلڈ پروڈکٹ شامل کرنے کی اسکرین پر اور کاؤنٹر پر نظر آ سکتی ہے، اس لیے عملہ بل بناتے وقت ضروری بات دیکھ لیتا ہے۔"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Printing: paper, size, colour, sides, lamination",
+   "ur": "پرنٹنگ: کاغذ، سائز، رنگ، سائیڈز، لیمینیشن"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Photo Studio: service, print size, album type",
+   "ur": "فوٹو اسٹوڈیو: سروس، پرنٹ کا سائز، البم کی قسم"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Custom Order: name to print, font, size, quantity, approval",
+   "ur": "کسٹم آرڈر: پرنٹ ہونے والا نام، فونٹ، سائز، تعداد، منظوری"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Gift and Decor: material, finish, occasion, packing",
+   "ur": "گفٹ اور ڈیکور: میٹریل، فنش، موقع، پیکنگ"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Job cards for orders, appointments for shoots",
+   "ur": "آرڈر کے لیے جاب کارڈ، شوٹ کے لیے اپائنٹمنٹ"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "Open a job card for every custom order: wedding cards, shop banners, school report cards, a mug with a name or a shield with a logo. Each job card keeps its status, so the counter, the designer and the owner all see which jobs are waiting for approval, which are being printed and which are ready. For a photo studio, Appointments book shoots in time slots and assign the photographer or staff member, so two customers never get the same hour. Send the order slip and the bill on WhatsApp, and the customer knows what was ordered and what is due.",
+   "ur": "ہر کسٹم آرڈر کے لیے جاب کارڈ کھولیں: شادی کارڈ، دکان کے بینر، اسکول کے رپورٹ کارڈ، نام والا مگ یا لوگو والی شیلڈ۔ ہر جاب کارڈ اپنا اسٹیٹس رکھتا ہے، اس لیے کاؤنٹر، ڈیزائنر اور مالک سب دیکھتے ہیں کہ کون سی جاب منظوری کے انتظار میں ہے، کون سی پرنٹ ہو رہی ہے اور کون سی تیار ہے۔ فوٹو اسٹوڈیو کے لیے اپائنٹمنٹ میں شوٹ ٹائم سلاٹ میں بک ہوتے ہیں اور فوٹوگرافر یا ملازم مقرر ہوتا ہے، اس لیے دو گاہکوں کو کبھی ایک ہی وقت نہیں ملتا۔ آرڈر کی پرچی اور بل واٹس ایپ پر بھیجیں، اور گاہک کو معلوم ہوتا ہے کہ کیا آرڈر ہوا اور کتنی رقم باقی ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Job card for each custom order",
+   "ur": "ہر کسٹم آرڈر کا جاب کارڈ"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Status on every job",
+   "ur": "ہر جاب کا اسٹیٹس"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Photo shoots in time slots",
+   "ur": "فوٹو شوٹ ٹائم سلاٹ میں"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Staff assigned to each appointment",
+   "ur": "ہر اپائنٹمنٹ پر ملازم مقرر"
+  },
+  {
+   "id": "u70",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "What you can do with our printing press software",
+   "ur": "ہمارے پرنٹنگ پریس سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "UpTrendPos is complete printing press software for Pakistani print shops and studios. Orders, jobs, bookings, stock, cash and accounts all work together.",
+   "ur": "UpTrendPos پاکستان کی پرنٹ شاپس اور اسٹوڈیوز کے لیے مکمل پرنٹنگ پریس سافٹ ویئر ہے۔ آرڈر، جاب، بکنگ، اسٹاک، کیش اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "h3",
+   "en": "Quote and book orders",
+   "ur": "کوٹیشن دیں اور آرڈر بک کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "A4 quotation with your logo",
+   "ur": "آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Sent on WhatsApp",
+   "ur": "واٹس ایپ پر بھیجی گئی"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "Converted to a sale in one tap",
+   "ur": "ایک ٹیپ میں سیل میں تبدیل"
+  },
+  {
+   "id": "u77",
+   "tag": "h3",
+   "en": "Keep job details",
+   "ur": "جاب کی تفصیل رکھیں"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "Paper, size and sides",
+   "ur": "کاغذ، سائز اور سائیڈز"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "Name and font to print",
+   "ur": "پرنٹ ہونے والا نام اور فونٹ"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Design approval",
+   "ur": "ڈیزائن کی منظوری"
+  },
+  {
+   "id": "u81",
+   "tag": "h3",
+   "en": "Track every job",
+   "ur": "ہر جاب پر نظر رکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Job cards with status",
+   "ur": "اسٹیٹس والے جاب کارڈ"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Pending and ready jobs",
+   "ur": "باقی اور تیار جابز"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Delivery method and city",
+   "ur": "ڈیلیوری کا طریقہ اور شہر"
+  },
+  {
+   "id": "u85",
+   "tag": "h3",
+   "en": "Run the photo studio",
+   "ur": "فوٹو اسٹوڈیو چلائیں"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "Appointments in time slots",
+   "ur": "ٹائم سلاٹ میں اپائنٹمنٹ"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Staff on each shoot",
+   "ur": "ہر شوٹ پر ملازم"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Print size and album type",
+   "ur": "پرنٹ کا سائز اور البم کی قسم"
+  },
+  {
+   "id": "u89",
+   "tag": "h3",
+   "en": "Control paper and blanks",
+   "ur": "کاغذ اور سادہ مال قابو میں رکھیں"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "Paper by box or pack",
+   "ur": "کاغذ باکس یا پیک کے حساب سے"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "Ink and toner",
+   "ur": "سیاہی اور ٹونر"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Mugs, frames and shields",
+   "ur": "مگ، فریم اور شیلڈ"
+  },
+  {
+   "id": "u93",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "Sales by product and day",
+   "ur": "پروڈکٹ اور دن کے حساب سے سیل"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "Advances and udhaar",
+   "ur": "ایڈوانس اور ادھار"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u97",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Printing press software features, in full detail",
+   "ur": "پرنٹنگ پریس سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Here is everything a printing press, photo studio or custom gift shop gets in UpTrendPos. Choose Printing Studio when you sign up and these tools open ready for you. Switch on only the field groups you use, so the screens stay simple for your staff.",
+   "ur": "یہ ہے وہ سب کچھ جو پرنٹنگ پریس، فوٹو اسٹوڈیو یا کسٹم گفٹ شاپ کو UpTrendPos میں ملتا ہے۔ سائن اپ کرتے وقت پرنٹنگ اسٹوڈیو چنیں اور یہ ٹولز آپ کے لیے تیار کھلتے ہیں۔ صرف وہی فیلڈ گروپ آن کریں جو آپ استعمال کرتے ہیں، تاکہ عملے کے لیے اسکرین سادہ رہے۔"
+  },
+  {
+   "id": "u100",
+   "tag": "h3",
+   "en": "Counter and billing",
+   "ur": "کاؤنٹر اور بلنگ"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Search by name or scan a barcode",
+   "ur": "نام سے تلاش کریں یا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Visiting cards, prints, banners and gifts on one bill",
+   "ur": "وزیٹنگ کارڈ، پرنٹ، بینر اور گفٹ ایک ہی بل پر"
+  },
+  {
+   "id": "u103",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "Returns and bill edits keep the same bill number",
+   "ur": "واپسی اور بل میں تبدیلی پر بل نمبر وہی رہتا ہے"
+  },
+  {
+   "id": "u107",
+   "tag": "h3",
+   "en": "Quotes, orders and slips",
+   "ur": "کوٹیشن، آرڈر اور پرچیاں"
+  },
+  {
+   "id": "u108",
+   "tag": "li",
+   "en": "A4 quotation with your logo for bulk jobs",
+   "ur": "بڑی جابز کے لیے آپ کے لوگو کے ساتھ A4 کوٹیشن"
+  },
+  {
+   "id": "u109",
+   "tag": "li",
+   "en": "Quote sent on WhatsApp, converted to a sale in one tap",
+   "ur": "کوٹیشن واٹس ایپ پر بھیجیں، ایک ٹیپ میں سیل میں تبدیل"
+  },
+  {
+   "id": "u110",
+   "tag": "li",
+   "en": "Advance on the customer ledger",
+   "ur": "ایڈوانس گاہک کے کھاتے میں"
+  },
+  {
+   "id": "u111",
+   "tag": "li",
+   "en": "Order slip and bill on WhatsApp as a picture or PDF",
+   "ur": "آرڈر کی پرچی اور بل واٹس ایپ پر تصویر یا PDF میں"
+  },
+  {
+   "id": "u112",
+   "tag": "li",
+   "en": "80mm thermal bill or A4 invoice",
+   "ur": "80mm تھرمل بل یا A4 انوائس"
+  },
+  {
+   "id": "u113",
+   "tag": "li",
+   "en": "Delivery method and address or city on the order",
+   "ur": "آرڈر پر ڈیلیوری کا طریقہ اور پتا یا شہر"
+  },
+  {
+   "id": "u114",
+   "tag": "h3",
+   "en": "Print and studio fields",
+   "ur": "پرنٹ اور اسٹوڈیو کی فیلڈز"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Printing: print product, method, paper or media, page size",
+   "ur": "پرنٹنگ: پرنٹ پروڈکٹ، طریقہ، کاغذ یا میڈیا، صفحے کا سائز"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Printing: print colour, sides, lamination, minimum order pieces",
+   "ur": "پرنٹنگ: پرنٹ کا رنگ، سائیڈز، لیمینیشن، کم از کم آرڈر کے پیس"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Photo Studio: studio service, photo print size, album type, delivered as",
+   "ur": "فوٹو اسٹوڈیو: اسٹوڈیو سروس، فوٹو پرنٹ کا سائز، البم کی قسم، ڈیلیوری کی شکل"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Custom Order: name or text to print, font or writing style, width x height",
+   "ur": "کسٹم آرڈر: پرنٹ ہونے والا نام یا تحریر، فونٹ یا لکھائی کا انداز، چوڑائی اور اونچائی"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Gift and Decor: item type, material, size, colour, finish, occasion",
+   "ur": "گفٹ اور ڈیکور: آئٹم کی قسم، میٹریل، سائز، رنگ، فنش، موقع"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Each field on Add Product and on the counter",
+   "ur": "ہر فیلڈ پروڈکٹ شامل کرنے کی اسکرین پر اور کاؤنٹر پر"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Job cards and appointments",
+   "ur": "جاب کارڈ اور اپائنٹمنٹ"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Job card for every custom order",
+   "ur": "ہر کسٹم آرڈر کا جاب کارڈ"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Status on each job card",
+   "ur": "ہر جاب کارڈ پر اسٹیٹس"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Quantity in pieces and design approval",
+   "ur": "پیس میں تعداد اور ڈیزائن کی منظوری"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Photo or design received by: WhatsApp, USB or by hand",
+   "ur": "تصویر یا ڈیزائن کیسے ملا: واٹس ایپ، USB یا دستی"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Appointments in time slots for photo shoots",
+   "ur": "فوٹو شوٹ کے لیے ٹائم سلاٹ میں اپائنٹمنٹ"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Staff member assigned to each appointment",
+   "ur": "ہر اپائنٹمنٹ پر ایک ملازم مقرر"
+  },
+  {
+   "id": "u128",
+   "tag": "h3",
+   "en": "Paper, ink and blanks",
+   "ur": "کاغذ، سیاہی اور سادہ مال"
+  },
+  {
+   "id": "u129",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Units: box, pack and piece on one entry",
+   "ur": "یونٹس: ایک ہی انٹری پر باکس، پیک اور پیس"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Blank mugs, frames, shields and albums with their own stock",
+   "ur": "سادہ مگ، فریم، شیلڈ اور البم، ہر ایک کا اپنا اسٹاک"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u135",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u137",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Barcode label printing [[e1]]Pro+[[/e1]]",
+   "ur": "بارکوڈ لیبل پرنٹنگ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u141",
+   "tag": "li",
+   "en": "Staff attendance and salary [[e1]]Enterprise[[/e1]]",
+   "ur": "عملے کی حاضری اور تنخواہ [[e1]]Enterprise[[/e1]]"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u143",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. [[e2]]Enterprise[[/e2]] means the Enterprise plan. Everything else is in every plan of our printing press software. [[a3]]See all features[[/a3]] or [[a4]]see what each plan includes[[/a4]].",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ [[e2]]Enterprise[[/e2]] کا مطلب ہے Enterprise پلان۔ باقی سب کچھ ہمارے پرنٹنگ پریس سافٹ ویئر کے ہر پلان میں ہے۔ [[a3]]تمام فیچرز دیکھیں[[/a3]] یا [[a4]]دیکھیں ہر پلان میں کیا شامل ہے[[/a4]]۔"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "Hardware for your printing press or studio counter",
+   "ur": "آپ کے پرنٹنگ پریس یا اسٹوڈیو کاؤنٹر کے لیے ہارڈویئر"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "You do not need new machines to start. Our printing press software works with common devices you can buy in any computer market in Pakistan, next to the printers you already run.",
+   "ur": "شروع کرنے کے لیے نئی مشینوں کی ضرورت نہیں۔ ہمارا پرنٹنگ پریس سافٹ ویئر عام ڈیوائسز کے ساتھ چلتا ہے جو آپ پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے خرید سکتے ہیں، ان پرنٹرز کے ساتھ ساتھ جو آپ پہلے سے چلا رہے ہیں۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u148",
+   "tag": "p",
+   "en": "For the counter, job cards, A4 quotations and reports. Your design PC can stay as it is.",
+   "ur": "کاؤنٹر، جاب کارڈ، A4 کوٹیشن اور رپورٹس کے لیے۔ آپ کا ڈیزائن والا کمپیوٹر جیسا ہے ویسا ہی رہ سکتا ہے۔"
+  },
+  {
+   "id": "u149",
+   "tag": "h3",
+   "en": "Android phone or tablet",
+   "ur": "اینڈرائیڈ فون یا ٹیبلیٹ"
+  },
+  {
+   "id": "u150",
+   "tag": "p",
+   "en": "For a small studio or gift shop, or for the owner to check jobs and sales from home.",
+   "ur": "چھوٹے اسٹوڈیو یا گفٹ شاپ کے لیے، یا مالک کے لیے کہ گھر سے جاب اور سیل دیکھ سکے۔"
+  },
+  {
+   "id": "u151",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u152",
+   "tag": "p",
+   "en": "For customer bills and order slips. Thermal paper, no ink needed.",
+   "ur": "گاہک کے بل اور آرڈر کی پرچیوں کے لیے۔ تھرمل پیپر، سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u154",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print bills at a small counter or a stall.",
+   "ur": "چھوٹے کاؤنٹر یا اسٹال پر بل پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u156",
+   "tag": "p",
+   "en": "Scans packed gifts, frames and albums for a fast bill.",
+   "ur": "تیز بل کے لیے پیک شدہ گفٹ، فریم اور البم اسکین کرتا ہے۔"
+  },
+  {
+   "id": "u157",
+   "tag": "h3",
+   "en": "Cash drawer",
+   "ur": "کیش دراز"
+  },
+  {
+   "id": "u158",
+   "tag": "p",
+   "en": "Keeps each shift's cash in one place for the cash session count.",
+   "ur": "ہر شفٹ کا کیش ایک جگہ رکھتی ہے تاکہ کیش سیشن کی گنتی آسان ہو۔"
+  },
+  {
+   "id": "u159",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u160",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u161",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u162",
+   "tag": "p",
+   "en": "Our printing press software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا پرنٹنگ پریس سافٹ ویئر فون پر، چھوٹے پرنٹر والے فون پر، یا پورے کاؤنٹر کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u163",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u164",
+   "tag": "p",
+   "en": "For a small photo or gift studio",
+   "ur": "چھوٹے فوٹو یا گفٹ اسٹوڈیو کے لیے"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Bills and order slips on WhatsApp",
+   "ur": "بل اور آرڈر کی پرچیاں واٹس ایپ پر"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Appointments and job cards",
+   "ur": "اپائنٹمنٹ اور جاب کارڈ"
+  },
+  {
+   "id": "u168",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u170",
+   "tag": "p",
+   "en": "For a busy print counter",
+   "ur": "مصروف پرنٹ کاؤنٹر کے لیے"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Paper bill for every customer",
+   "ur": "ہر گاہک کے لیے کاغذی بل"
+  },
+  {
+   "id": "u174",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u175",
+   "tag": "p",
+   "en": "For a printing press with staff",
+   "ur": "عملے والے پرنٹنگ پریس کے لیے"
+  },
+  {
+   "id": "u176",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "80mm printer and A4 quotations",
+   "ur": "80mm پرنٹر اور A4 کوٹیشن"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Owner checks jobs on the phone",
+   "ur": "مالک فون پر جاب دیکھتا ہے"
+  },
+  {
+   "id": "u179",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u180",
+   "tag": "h2",
+   "en": "How printing press software works, from order to profit",
+   "ur": "پرنٹنگ پریس سافٹ ویئر کیسے کام کرتا ہے، آرڈر سے منافع تک"
+  },
+  {
+   "id": "u181",
+   "tag": "p",
+   "en": "This is one wedding card job in a printing press using UpTrendPos printing press software. Each step feeds the next: when you save the bill, the customer ledger, the stock and your accounts change on their own.",
+   "ur": "یہ ایک پرنٹنگ پریس میں شادی کارڈ کی ایک جاب ہے، جو UpTrendPos پرنٹنگ پریس سافٹ ویئر استعمال کرتا ہے۔ ہر قدم اگلے قدم کو چلاتا ہے: جب آپ بل محفوظ کرتے ہیں تو گاہک کا کھاتہ، اسٹاک اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "[[s1]]Quote the job[[/s1]][[s2]]Make an A4 quotation for 300 wedding cards with the paper, size and price, and send it on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]جاب کی کوٹیشن دیں[[/s1]][[s2]]300 شادی کارڈز کی A4 کوٹیشن کاغذ، سائز اور قیمت کے ساتھ بنائیں اور واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u183",
+   "tag": "li",
+   "en": "[[s1]]Open the job card[[/s1]][[s2]]Save the names to print, the font, the size, the quantity and how the design came in. Record the advance.[[/s2]]",
+   "ur": "[[s1]]جاب کارڈ کھولیں[[/s1]][[s2]]پرنٹ ہونے والے نام، فونٹ، سائز، تعداد اور ڈیزائن کیسے ملا، سب محفوظ کریں۔ ایڈوانس درج کریں۔[[/s2]]"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "[[s1]]Get approval[[/s1]][[s2]]Send the proof and set design approval when the customer says yes. Only then the job goes to print.[[/s2]]",
+   "ur": "[[s1]]منظوری لیں[[/s1]][[s2]]پروف بھیجیں اور جب گاہک ہاں کہے تو ڈیزائن کو منظور لکھ دیں۔ اس کے بعد ہی جاب پرنٹ پر جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "[[s1]]Print and deliver[[/s1]][[s2]]Update the job status as it moves. When it is ready, bill the balance and send the bill on WhatsApp.[[/s2]]",
+   "ur": "[[s1]]پرنٹ اور ڈیلیور کریں[[/s1]][[s2]]جاب جیسے جیسے آگے بڑھے، اس کا اسٹیٹس اپڈیٹ کریں۔ تیار ہونے پر باقی رقم کا بل بنائیں اور بل واٹس ایپ پر بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "[[s1]]Close the day[[/s1]][[s2]]Close the cash session and check the day report: sales, advances, expenses and profit.[[/s2]]",
+   "ur": "[[s1]]دن بند کریں[[/s1]][[s2]]کیش سیشن بند کریں اور دن کی رپورٹ دیکھیں: سیل، ایڈوانس، اخراجات اور منافع۔[[/s2]]"
+  },
+  {
+   "id": "u187",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u188",
+   "tag": "h2",
+   "en": "Keep your print counter billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنے پرنٹ کاؤنٹر کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u189",
+   "tag": "p",
+   "en": "Wedding season and the school rush do not wait for the internet. Our printing press software is built offline-first: cash bills save on your PC or phone and sync when the internet is back.",
+   "ur": "شادیوں کا سیزن اور اسکولوں کا رش انٹرنیٹ کا انتظار نہیں کرتا۔ ہمارا پرنٹنگ پریس سافٹ ویئر آف لائن چلنے کے لیے بنا ہے: نقد بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u190",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and order slips save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور آرڈر کی پرچیاں ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u191",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u192",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check jobs and sales from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے جاب اور سیل دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "Cash bills work offline. Udhaar (and qist) work offline too, and every device shows the same balance once the internet is back.",
+   "ur": "نقد بل آف لائن چلتے ہیں۔ ادھار (اور قسطیں) بھی آف لائن چلتے ہیں، اور انٹرنیٹ واپس آتے ہی ہر ڈیوائس پر ایک ہی بقایا نظر آتا ہے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u195",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your printing press or studio",
+   "ur": "آپ کے پرنٹنگ پریس یا اسٹوڈیو کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u196",
+   "tag": "p",
+   "en": "Print and photo work lives on details and deadlines. This is what owners get from printing press software made for the way they work.",
+   "ur": "پرنٹ اور فوٹو کا کام تفصیل اور وقت کی پابندی پر چلتا ہے۔ مالکان کو اپنے کام کے انداز کے مطابق بنے پرنٹنگ پریس سافٹ ویئر سے یہ ملتا ہے۔"
+  },
+  {
+   "id": "u197",
+   "tag": "li",
+   "en": "[[s1]]Right details, first time[[/s1]][[s2]]Names, sizes and quantities sit on the job card, not in a chat.[[/s2]]",
+   "ur": "[[s1]]پہلی بار میں صحیح تفصیل[[/s1]][[s2]]نام، سائز اور تعداد جاب کارڈ پر رہتے ہیں، چیٹ میں نہیں۔[[/s2]]"
+  },
+  {
+   "id": "u198",
+   "tag": "li",
+   "en": "[[s1]]No printing without approval[[/s1]][[s2]]Design approval is on record before the job goes to print.[[/s2]]",
+   "ur": "[[s1]]منظوری کے بغیر پرنٹنگ نہیں[[/s1]][[s2]]جاب پرنٹ پر جانے سے پہلے ڈیزائن کی منظوری ریکارڈ پر ہوتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u199",
+   "tag": "li",
+   "en": "[[s1]]Every job tracked[[/s1]][[s2]]Job card status shows what is pending and what is ready.[[/s2]]",
+   "ur": "[[s1]]ہر جاب پر نظر[[/s1]][[s2]]جاب کارڈ کا اسٹیٹس بتاتا ہے کہ کیا باقی ہے اور کیا تیار ہے۔[[/s2]]"
+  },
+  {
+   "id": "u200",
+   "tag": "li",
+   "en": "[[s1]]No double bookings[[/s1]][[s2]]Photo shoots are booked in time slots with a staff member.[[/s2]]",
+   "ur": "[[s1]]ایک وقت پر دو بکنگ نہیں[[/s1]][[s2]]فوٹو شوٹ ٹائم سلاٹ میں ایک ملازم کے ساتھ بک ہوتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u201",
+   "tag": "li",
+   "en": "[[s1]]Advances never lost[[/s1]][[s2]]Every advance and payment sits on the customer ledger in our printing press software.[[/s2]]",
+   "ur": "[[s1]]ایڈوانس کبھی گم نہیں[[/s1]][[s2]]ہمارے پرنٹنگ پریس سافٹ ویئر میں ہر ایڈوانس اور ادائیگی گاہک کے کھاتے میں رہتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u202",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Sales, paper and ink cost, rent and salaries come together, so you know what you earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]سیل، کاغذ اور سیاہی کی لاگت، کرایہ اور تنخواہیں ایک جگہ آتی ہیں، اس لیے آپ جانتے ہیں کہ آپ کتنا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u203",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u204",
+   "tag": "h2",
+   "en": "Reports a printing press owner checks every day",
+   "ur": "وہ رپورٹس جو پرنٹنگ پریس کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Our printing press software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا پرنٹنگ پریس سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u206",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Prints, cards, banners, gifts and studio services sold today, with profit and cash in the drawer.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]آج بکنے والے پرنٹ، کارڈ، بینر، گفٹ اور اسٹوڈیو سروسز، منافع اور دراز میں کیش کے ساتھ۔[[/s2]]"
+  },
+  {
+   "id": "u207",
+   "tag": "li",
+   "en": "[[s1]]Balances to collect[[/s1]][[s2]]What each customer, school and office still owes after the advance, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی رقم[[/s1]][[s2]]ایڈوانس کے بعد ہر گاہک، اسکول اور دفتر سے ابھی کتنا لینا ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u208",
+   "tag": "li",
+   "en": "[[s1]]Paper, ink and blanks[[/s1]][[s2]]Stock left of paper, toner, mugs, frames and shields, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]کاغذ، سیاہی اور سادہ مال[[/s1]][[s2]]کاغذ، ٹونر، مگ، فریم اور شیلڈ کا بچا ہوا اسٹاک، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u209",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each paper and blanks supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے کاغذ اور سادہ مال کے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u210",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u211",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Damage report",
+   "ur": "نقصان کی رپورٹ"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Dead stock",
+   "ur": "ڈیڈ اسٹاک"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u221",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u222",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u223",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u224",
+   "tag": "p",
+   "en": "Advances, credit jobs for offices and schools, and many staff need tight control. Bigger presses may also need FBR invoices. Our printing press software handles both.",
+   "ur": "ایڈوانس، دفتروں اور اسکولوں کا ادھار کام، اور زیادہ عملہ، ان سب پر مضبوط کنٹرول چاہیے۔ بڑے پریس کو FBR انوائس کی ضرورت بھی ہو سکتی ہے۔ ہمارا پرنٹنگ پریس سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u225",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u228",
+   "tag": "li",
+   "en": "Every bill saved with its own number",
+   "ur": "ہر بل اپنے نمبر کے ساتھ محفوظ"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u231",
+   "tag": "h3",
+   "en": "FBR-ready bills for bigger presses",
+   "ur": "بڑے پریس کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u234",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u235",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u236",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u237",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u238",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u239",
+   "tag": "h2",
+   "en": "Printing press software for every kind of print and photo business",
+   "ur": "ہر طرح کے پرنٹ اور فوٹو کاروبار کے لیے پرنٹنگ پریس سافٹ ویئر"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "From a one-room photo studio to a busy printing press near the courts and a custom gift shop in the mall, UpTrendPos printing press software fits the way you work.",
+   "ur": "ایک کمرے کے فوٹو اسٹوڈیو سے لے کر کچہری کے پاس مصروف پرنٹنگ پریس اور شاپنگ مال کی کسٹم گفٹ شاپ تک، UpTrendPos پرنٹنگ پریس سافٹ ویئر آپ کے کام کے انداز کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u241",
+   "tag": "h3",
+   "en": "Printing press",
+   "ur": "پرنٹنگ پریس"
+  },
+  {
+   "id": "u242",
+   "tag": "p",
+   "en": "Visiting cards, letterheads, bill books and wedding cards with paper, size and quantity on every job.",
+   "ur": "وزیٹنگ کارڈ، لیٹر ہیڈ، بل بک اور شادی کارڈ، ہر جاب پر کاغذ، سائز اور تعداد کے ساتھ۔"
+  },
+  {
+   "id": "u243",
+   "tag": "h3",
+   "en": "Photo studio",
+   "ur": "فوٹو اسٹوڈیو"
+  },
+  {
+   "id": "u244",
+   "tag": "p",
+   "en": "Passport photos, family shoots and wedding albums, with shoots booked in time slots.",
+   "ur": "پاسپورٹ سائز تصویریں، فیملی شوٹ اور شادی کے البم، اور شوٹ ٹائم سلاٹ میں بک۔"
+  },
+  {
+   "id": "u245",
+   "tag": "h3",
+   "en": "Custom gift shop",
+   "ur": "کسٹم گفٹ شاپ"
+  },
+  {
+   "id": "u246",
+   "tag": "p",
+   "en": "Name mugs, frames, shields and lamps with material, finish and personalization.",
+   "ur": "نام والے مگ، فریم، شیلڈ اور لیمپ، میٹریل، فنش اور نام یا تصویر کی تفصیل کے ساتھ۔"
+  },
+  {
+   "id": "u247",
+   "tag": "h3",
+   "en": "Banner and flex shop",
+   "ur": "بینر اور فلیکس شاپ"
+  },
+  {
+   "id": "u248",
+   "tag": "p",
+   "en": "Shop banners and flex by width x height, with design approval before print.",
+   "ur": "دکان کے بینر اور فلیکس چوڑائی اور اونچائی کے حساب سے، پرنٹ سے پہلے ڈیزائن کی منظوری کے ساتھ۔"
+  },
+  {
+   "id": "u249",
+   "tag": "h3",
+   "en": "Schools and offices on credit",
+   "ur": "اسکول اور دفتر ادھار پر"
+  },
+  {
+   "id": "u250",
+   "tag": "p",
+   "en": "Report cards, ID cards and office stationery printing on udhaar, each with a clean ledger.",
+   "ur": "رپورٹ کارڈ، آئی ڈی کارڈ اور دفتر کی اسٹیشنری کی پرنٹنگ ادھار پر، ہر ایک کا صاف کھاتہ۔"
+  },
+  {
+   "id": "u251",
+   "tag": "h3",
+   "en": "Studio with two branches",
+   "ur": "دو برانچوں والا اسٹوڈیو"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Each branch with its own stock and jobs, and one owner view of both.",
+   "ur": "ہر برانچ کا اپنا اسٹاک اور اپنی جابز، اور مالک دونوں کو ایک ہی جگہ دیکھتا ہے۔"
+  },
+  {
+   "id": "u253",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u254",
+   "tag": "h2",
+   "en": "Which plan fits your printing press?",
+   "ur": "آپ کے پرنٹنگ پریس کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u255",
+   "tag": "p",
+   "en": "Every plan of our printing press software includes job cards, appointments, the print and studio fields, A4 quotations, advance and udhaar, and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہمارے پرنٹنگ پریس سافٹ ویئر کے ہر پلان میں جاب کارڈ، اپائنٹمنٹ، پرنٹ اور اسٹوڈیو کی فیلڈز، A4 کوٹیشن، ایڈوانس اور ادھار، اور آف لائن بلنگ شامل ہے۔ پلان برانچوں، یوزرز اور چند ایڈوانس ٹولز کے حساب سے بدلتے ہیں۔"
+  },
+  {
+   "id": "u256",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u257",
+   "tag": "h3",
+   "en": "One studio or print shop",
+   "ur": "ایک اسٹوڈیو یا پرنٹ شاپ"
+  },
+  {
+   "id": "u258",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Job cards, appointments, billing, stock, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ جاب کارڈ، اپائنٹمنٹ، بلنگ، اسٹاک، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u259",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u260",
+   "tag": "h3",
+   "en": "A busy printing press",
+   "ur": "مصروف پرنٹنگ پریس"
+  },
+  {
+   "id": "u261",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds FBR invoices, barcode labels, profit dashboard and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں FBR انوائس، بارکوڈ لیبل، منافع کا ڈیش بورڈ اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u262",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u263",
+   "tag": "h3",
+   "en": "A press or studio with two branches",
+   "ur": "دو برانچوں والا پریس یا اسٹوڈیو"
+  },
+  {
+   "id": "u264",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u265",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u266",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u267",
+   "tag": "h2",
+   "en": "Printing press software questions",
+   "ur": "پرنٹنگ پریس سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u268",
+   "tag": "summary",
+   "en": "Which is the best printing press software in Pakistan?",
+   "ur": "پاکستان میں بہترین پرنٹنگ پریس سافٹ ویئر کون سا ہے؟"
+  },
+  {
+   "id": "u269",
+   "tag": "p",
+   "en": "The best printing press software is built for made-to-order work. Check five things: job cards with status, print details like paper, size and quantity, design approval before printing, advances on the customer ledger, and offline billing in load-shedding. UpTrendPos does all five, and you can test it free for 7 days.",
+   "ur": "بہترین پرنٹنگ پریس سافٹ ویئر وہ ہے جو آرڈر پر بننے والے کام کے لیے بنا ہو۔ پانچ چیزیں دیکھیں: اسٹیٹس والے جاب کارڈ، پرنٹ کی تفصیل جیسے کاغذ، سائز اور تعداد، پرنٹ سے پہلے ڈیزائن کی منظوری، گاہک کے کھاتے میں ایڈوانس، اور لوڈشیڈنگ میں آف لائن بلنگ۔ UpTrendPos یہ پانچوں کام کرتا ہے، اور آپ اسے 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u270",
+   "tag": "summary",
+   "en": "Can I make a job card for every custom order?",
+   "ur": "کیا میں ہر کسٹم آرڈر کا جاب کارڈ بنا سکتا ہوں؟"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Yes. Open a job card for each order and save the name or text to print, the font, the size, the quantity in pieces, how the photo or design was received, design approval and the delivery details. Each job card shows its status.",
+   "ur": "جی ہاں۔ ہر آرڈر کے لیے جاب کارڈ کھولیں اور پرنٹ ہونے والا نام یا تحریر، فونٹ، سائز، پیس میں تعداد، تصویر یا ڈیزائن کیسے ملا، ڈیزائن کی منظوری اور ڈیلیوری کی تفصیل محفوظ کریں۔ ہر جاب کارڈ اپنا اسٹیٹس دکھاتا ہے۔"
+  },
+  {
+   "id": "u272",
+   "tag": "summary",
+   "en": "Can I book photo shoots by time?",
+   "ur": "کیا میں فوٹو شوٹ وقت کے حساب سے بک کر سکتا ہوں؟"
+  },
+  {
+   "id": "u273",
+   "tag": "p",
+   "en": "Yes. Appointments book each shoot in a time slot and assign a staff member, like the photographer. You see the whole day before customers arrive, so two shoots do not clash.",
+   "ur": "جی ہاں۔ اپائنٹمنٹ میں ہر شوٹ ایک ٹائم سلاٹ میں بک ہوتا ہے اور ایک ملازم مقرر ہوتا ہے، جیسے فوٹوگرافر۔ گاہکوں کے آنے سے پہلے آپ پورا دن دیکھ لیتے ہیں، اس لیے دو شوٹ آپس میں نہیں ٹکراتے۔"
+  },
+  {
+   "id": "u274",
+   "tag": "summary",
+   "en": "Which print details can I save on a product?",
+   "ur": "میں پروڈکٹ پر پرنٹ کی کون سی تفصیل محفوظ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u275",
+   "tag": "p",
+   "en": "Switch on the field groups you need in Product Fields: Printing, Photo Studio, Custom Order and Gift and Decor. For printing you can save the print product, print method, paper or media, page size, print colour, sides, lamination and minimum order in pieces. Each field can show on Add Product and on the counter.",
+   "ur": "پروڈکٹ فیلڈز میں وہ فیلڈ گروپ آن کریں جو آپ کو چاہییں: پرنٹنگ، فوٹو اسٹوڈیو، کسٹم آرڈر، اور گفٹ اور ڈیکور۔ پرنٹنگ کے لیے آپ پرنٹ پروڈکٹ، پرنٹ کا طریقہ، کاغذ یا میڈیا، صفحے کا سائز، پرنٹ کا رنگ، سائیڈز، لیمینیشن اور کم از کم آرڈر کے پیس محفوظ کر سکتے ہیں۔ ہر فیلڈ پروڈکٹ شامل کرنے کی اسکرین پر اور کاؤنٹر پر نظر آ سکتی ہے۔"
+  },
+  {
+   "id": "u276",
+   "tag": "summary",
+   "en": "Can I send a quotation and take an advance?",
+   "ur": "کیا میں کوٹیشن بھیج کر ایڈوانس لے سکتا ہوں؟"
+  },
+  {
+   "id": "u277",
+   "tag": "p",
+   "en": "Yes. Make an A4 quotation with your logo and send it on WhatsApp. Record the advance on the customer ledger, and when the job is ready, convert the quote to a sale in one tap. The ledger shows the balance still due.",
+   "ur": "جی ہاں۔ اپنے لوگو کے ساتھ A4 کوٹیشن بنائیں اور واٹس ایپ پر بھیجیں۔ ایڈوانس گاہک کے کھاتے میں درج کریں، اور جاب تیار ہونے پر ایک ٹیپ میں کوٹیشن کو سیل میں بدلیں۔ کھاتہ دکھاتا ہے کہ ابھی کتنی رقم باقی ہے۔"
+  },
+  {
+   "id": "u278",
+   "tag": "summary",
+   "en": "Can I keep stock of paper, ink and blank mugs?",
+   "ur": "کیا میں کاغذ، سیاہی اور سادہ مگ کا اسٹاک رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u279",
+   "tag": "p",
+   "en": "Yes. Buy paper, ink, toner and blanks like mugs, frames, shields and albums with a purchase order and goods received note. Stock and average cost update on their own, and low stock alerts tell you what to reorder.",
+   "ur": "جی ہاں۔ کاغذ، سیاہی، ٹونر اور سادہ مال جیسے مگ، فریم، شیلڈ اور البم پرچیز آرڈر اور وصول شدہ مال کی رسید کے ساتھ خریدیں۔ اسٹاک اور اوسط لاگت خود اپڈیٹ ہوتے ہیں، اور کم اسٹاک الرٹس بتاتے ہیں کہ کیا دوبارہ منگوانا ہے۔"
+  },
+  {
+   "id": "u280",
+   "tag": "summary",
+   "en": "Does it have an online design tool or a customer upload page?",
+   "ur": "کیا اس میں آن لائن ڈیزائن ٹول یا گاہک کے لیے اپ لوڈ پیج ہے؟"
+  },
+  {
+   "id": "u281",
+   "tag": "p",
+   "en": "No. UpTrendPos does not have an online design editor, a web-to-print shop or a page where customers upload files. Customers send designs the way they do today, and you note on the job card how the photo or design was received.",
+   "ur": "جی نہیں۔ UpTrendPos میں آن لائن ڈیزائن ایڈیٹر، ویب سے پرنٹ آرڈر لینے والی دکان یا ایسا صفحہ نہیں ہے جہاں گاہک فائلیں اپ لوڈ کریں۔ گاہک ڈیزائن ویسے ہی بھیجتے ہیں جیسے آج بھیجتے ہیں، اور آپ جاب کارڈ پر لکھ لیتے ہیں کہ تصویر یا ڈیزائن کیسے ملا۔"
+  },
+  {
+   "id": "u282",
+   "tag": "summary",
+   "en": "Does it connect to my printing machines?",
+   "ur": "کیا یہ میری پرنٹنگ مشینوں سے جڑتا ہے؟"
+  },
+  {
+   "id": "u283",
+   "tag": "p",
+   "en": "No. UpTrendPos does not connect to offset, digital or flex machines. It runs your counter, job cards, bookings, stock and accounts, while your machines work as they do now.",
+   "ur": "جی نہیں۔ UpTrendPos آفسیٹ، ڈیجیٹل یا فلیکس مشینوں سے نہیں جڑتا۔ یہ آپ کا کاؤنٹر، جاب کارڈ، بکنگ، اسٹاک اور حسابات چلاتا ہے، اور آپ کی مشینیں ویسے ہی کام کرتی ہیں جیسے اب کرتی ہیں۔"
+  },
+  {
+   "id": "u284",
+   "tag": "summary",
+   "en": "Can schools and offices buy on udhaar?",
+   "ur": "کیا اسکول اور دفتر ادھار پر خرید سکتے ہیں؟"
+  },
+  {
+   "id": "u285",
+   "tag": "p",
+   "en": "Yes. The unpaid part goes on the customer ledger as udhaar, with every later payment. Send a statement as PDF, print or WhatsApp, and see old balances in the AR aging report.",
+   "ur": "جی ہاں۔ بقایا رقم ادھار کے طور پر گاہک کے کھاتے میں جاتی ہے، بعد کی ہر ادائیگی کے ساتھ۔ اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر بھیجیں، اور پرانی باقی رقم گاہکوں کے بقایا کی ایجنگ رپورٹ میں دیکھیں۔"
+  },
+  {
+   "id": "u286",
+   "tag": "summary",
+   "en": "Does it work during load-shedding?",
+   "ur": "کیا یہ لوڈشیڈنگ میں چلتا ہے؟"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "Yes. Cash billing keeps running on the Windows and Android apps when the internet or light goes. Bills save on the device and sync on their own later. Udhaar works offline too and syncs to every device when the internet is back.",
+   "ur": "جی ہاں۔ انٹرنیٹ یا بجلی جانے پر بھی ونڈوز اور اینڈرائیڈ ایپس پر نقد بلنگ چلتی رہتی ہے۔ بل ڈیوائس پر محفوظ ہوتے ہیں اور بعد میں خود سنک ہو جاتے ہیں۔ ادھار بھی آف لائن چلتا ہے اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u288",
+   "tag": "summary",
+   "en": "How much does printing press software cost?",
+   "ur": "پرنٹنگ پریس سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "It depends on your plan. Basic suits one studio or print shop, Pro suits a busy printing press, and Enterprise suits a business with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ Basic ایک اسٹوڈیو یا پرنٹ شاپ کے لیے، Pro مصروف پرنٹنگ پریس کے لیے اور Enterprise دو برانچوں والے کاروبار کے لیے مناسب ہے۔ 7 دن کی مفت آزمائش کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u290",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u291",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u292",
+   "tag": "div",
+   "en": "[[a1]]Stationery & Book Shop[[/a1]] [[a2]]Toys & Gift Shop[[/a2]] [[a3]]Tailoring & Boutique[[/a3]] [[a4]]Mobile, Computer & Printer Shop[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]اسٹیشنری اور بک شاپ[[/a1]] [[a2]]کھلونے اور گفٹ شاپ[[/a2]] [[a3]]ٹیلر شاپ اور بوتیک[[/a3]] [[a4]]موبائل، کمپیوٹر اور پرنٹر شاپ[[/a4]] [[a5]]تمام 30+ کاروبار کی اقسام[[/a5]]"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]29 October 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے جانچا۔ آخری اپڈیٹ [[t2]]29 اکتوبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u294",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u295",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u296",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u297",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your printing press for 7 days",
+   "ur": "اپنے پرنٹنگ پریس میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u298",
+   "tag": "p",
+   "en": "Open your first job card today and book your first photo shoot, or message us and we will set it up with you. Simple printing press software for Pakistani printing presses, photo studios and custom gift shops.",
+   "ur": "آج ہی اپنا پہلا جاب کارڈ کھولیں اور پہلا فوٹو شوٹ بک کریں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ مل کر سیٹ اپ کر دیں گے۔ پاکستان کے پرنٹنگ پریس، فوٹو اسٹوڈیو اور کسٹم گفٹ شاپس کے لیے آسان پرنٹنگ پریس سافٹ ویئر۔"
+  },
+  {
+   "id": "u299",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u300",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Printing Press Software in Pakistan | UpTrendPos",
+   "ur": "پرنٹنگ پریس سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Printing press software for Pakistani print shops and photo studios: job cards with status, photo shoot appointments, print details, quotes and advances.",
+   "ur": "پاکستان کی پرنٹ شاپس اور فوٹو اسٹوڈیو کے لیے پرنٹنگ پریس سافٹ ویئر: اسٹیٹس والے جاب کارڈ، فوٹو شوٹ کی اپائنٹمنٹ، پرنٹ کی تفصیل، کوٹیشن اور ایڈوانس۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "printing press software, photo studio software, printing shop billing software, print shop POS Pakistan",
+   "ur": "پرنٹنگ پریس سافٹ ویئر, فوٹو اسٹوڈیو سافٹ ویئر, پرنٹنگ شاپ بلنگ سافٹ ویئر, پرنٹ شاپ POS پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: Job card per order, Design approval field, Status on job cards, Appointments by time slot, Advance on the ledger, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: ہر آرڈر کا جاب کارڈ، ڈیزائن کی منظوری، جاب کارڈ پر اسٹیٹس، ٹائم سلاٹ میں اپائنٹمنٹ، کھاتے میں ایڈوانس، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Printing and photo studio highlights",
+   "ur": "پرنٹنگ اور فوٹو اسٹوڈیو کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Printing press software product fields: visiting card with offset print, art card paper, size, both sides and matt lamination, and a wedding card job with name, font, quantity and design approval",
+   "ur": "پرنٹنگ پریس سافٹ ویئر کی پروڈکٹ فیلڈز: آفسیٹ پرنٹ والا وزیٹنگ کارڈ، آرٹ کارڈ پیپر، سائز، دونوں سائیڈز اور میٹ لیمینیشن، اور شادی کارڈ کی جاب جس میں نام، فونٹ، تعداد اور ڈیزائن کی منظوری ہے"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Printing press software job cards list with design approval, printing, ready and delivered jobs, next to a day of photo shoot appointments with staff names",
+   "ur": "پرنٹنگ پریس سافٹ ویئر میں جاب کارڈز کی فہرست: ڈیزائن کی منظوری، پرنٹنگ، تیار اور ڈیلیور شدہ جابز، اور ساتھ میں عملے کے ناموں کے ساتھ دن بھر کے فوٹو شوٹ کی اپائنٹمنٹ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Printing press software hardware: Windows PC at the counter, 80mm receipt printer, barcode scanner, owner phone with job cards and small Type-C printer",
+   "ur": "پرنٹنگ پریس سافٹ ویئر کے آلات: کاؤنٹر پر ونڈوز کمپیوٹر، 80mm رسید پرنٹر، بارکوڈ اسکینر، جاب کارڈ والا مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "How printing press software works: quote the job, take the advance, get design approval, print and deliver, and see the day's sales",
+   "ur": "پرنٹنگ پریس سافٹ ویئر کیسے کام کرتا ہے: جاب کی کوٹیشن دیں، ایڈوانس لیں، ڈیزائن کی منظوری لیں، پرنٹ اور ڈیلیور کریں، اور دن کی سیل دیکھیں"
+  },
+  {
+   "id": "a11",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
