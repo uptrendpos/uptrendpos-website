@@ -1,0 +1,756 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Pricing[[/a1]]",
+   "ur": "[[a1]]قیمتیں[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]One-Time License Terms[[/s1]]",
+   "ur": "[[s1]]ون ٹائم لائسنس کی شرائط[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Legal",
+   "ur": "قانونی معلومات"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "UpTrendPos [[s1]]One-Time License Terms[[/s1]]",
+   "ur": "UpTrendPos [[s1]]ون ٹائم لائسنس کی شرائط[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "These one-time license terms explain, in simple words, what you get when you buy UpTrendPos once, how yearly support works, what keeps working if you stop it, and what we cannot guarantee.",
+   "ur": "ون ٹائم لائسنس کی یہ شرائط آسان الفاظ میں بتاتی ہیں کہ UpTrendPos ایک بار خریدنے پر آپ کو کیا ملتا ہے، سالانہ سپورٹ کیسے کام کرتی ہے، اسے بند کرنے پر کیا چلتا رہتا ہے، اور ہم کس چیز کی گارنٹی نہیں دے سکتے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Last updated: [[s1]]30 November 2026[[/s1]]",
+   "ur": "آخری اپڈیٹ: [[s1]]30 نومبر 2026[[/s1]]"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Effective from: [[s1]]27 November 2026[[/s1]]",
+   "ur": "لاگو ہونے کی تاریخ: [[s1]]27 نومبر 2026[[/s1]]"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Applies to: one-time license of the Basic, Pro and Enterprise plans",
+   "ur": "کس پر لاگو: Basic، Pro اور Enterprise پلان کا ون ٹائم لائسنس"
+  },
+  {
+   "id": "u9",
+   "tag": "p",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "[[a1]]1. What the one-time license is[[/a1]]",
+   "ur": "[[a1]]1۔ ون ٹائم لائسنس کیا ہے[[/a1]]"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[a1]]2. What the one-time installation includes[[/a1]]",
+   "ur": "[[a1]]2۔ ون ٹائم انسٹالیشن میں کیا شامل ہے[[/a1]]"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[a1]]3. Payment[[/a1]]",
+   "ur": "[[a1]]3۔ ادائیگی[[/a1]]"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[a1]]4. Yearly support and backup (from the second year)[[/a1]]",
+   "ur": "[[a1]]4۔ سالانہ سپورٹ اور بیک اپ (دوسرے سال سے)[[/a1]]"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[a1]]5. If you do not renew yearly support[[/a1]]",
+   "ur": "[[a1]]5۔ اگر آپ سالانہ سپورٹ نہ لیں[[/a1]]"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[a1]]6. Your data[[/a1]]",
+   "ur": "[[a1]]6۔ آپ کا ڈیٹا[[/a1]]"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[a1]]7. Data safety and what we cannot guarantee[[/a1]]",
+   "ur": "[[a1]]7۔ ڈیٹا کی حفاظت اور جس کی ہم گارنٹی نہیں دے سکتے[[/a1]]"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[a1]]8. Branches, users and upgrades[[/a1]]",
+   "ur": "[[a1]]8۔ برانچیں، یوزرز اور اپگریڈ[[/a1]]"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[a1]]9. Support and visit charges[[/a1]]",
+   "ur": "[[a1]]9۔ سپورٹ اور وزٹ چارجز[[/a1]]"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]10. Refunds and other terms[[/a1]]",
+   "ur": "[[a1]]10۔ رقم کی واپسی اور دوسری شرائط[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]11. Law and questions[[/a1]]",
+   "ur": "[[a1]]11۔ قانون اور سوالات[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "p",
+   "en": "[[s1]]Questions?[[/s1]] We reply in Urdu or English.",
+   "ur": "[[s1]]کوئی سوال؟[[/s1]] ہم اردو یا انگریزی میں جواب دیتے ہیں۔"
+  },
+  {
+   "id": "u22",
+   "tag": "a",
+   "en": "WhatsApp 0319 2223292",
+   "ur": "واٹس ایپ 0319 2223292"
+  },
+  {
+   "id": "u23",
+   "tag": "a",
+   "en": "Call 0315 1777384",
+   "ur": "کال کریں 0315 1777384"
+  },
+  {
+   "id": "u24",
+   "tag": "a",
+   "en": "sales@uptrendpos.com",
+   "ur": "sales@uptrendpos.com"
+  },
+  {
+   "id": "u25",
+   "tag": "p",
+   "en": "The short version",
+   "ur": "مختصر بات"
+  },
+  {
+   "id": "u26",
+   "tag": "li",
+   "en": "Pay once for the license. Your software is never locked.",
+   "ur": "لائسنس کی رقم ایک بار ادا کریں۔ آپ کا سافٹ ویئر کبھی لاک نہیں ہوتا۔"
+  },
+  {
+   "id": "u27",
+   "tag": "li",
+   "en": "The first year of cloud backup, updates and support is included.",
+   "ur": "پہلے سال کا کلاؤڈ بیک اپ، اپڈیٹس اور سپورٹ شامل ہیں۔"
+  },
+  {
+   "id": "u28",
+   "tag": "li",
+   "en": "From the second year, a yearly support charge keeps backup, updates, FBR changes, sync and support running.",
+   "ur": "دوسرے سال سے سالانہ سپورٹ چارج دینے پر بیک اپ، اپڈیٹس، FBR کی تبدیلیاں، سنک اور سپورٹ چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "u29",
+   "tag": "li",
+   "en": "Your data is yours. Export it to Excel any time.",
+   "ur": "آپ کا ڈیٹا آپ کا ہے۔ جب چاہیں اسے Excel میں ایکسپورٹ کریں۔"
+  },
+  {
+   "id": "u30",
+   "tag": "li",
+   "en": "Your devices and the data on them are your responsibility. Keep them synced and keep your own copy.",
+   "ur": "آپ کے ڈیوائسز اور ان میں محفوظ ڈیٹا آپ کی ذمہ داری ہیں۔ انہیں سنک رکھیں اور اپنی کاپی خود بھی رکھیں۔"
+  },
+  {
+   "id": "u31",
+   "tag": "h2",
+   "en": "[[s1]]1[[/s1]]What the one-time license is",
+   "ur": "[[s1]]1[[/s1]]ون ٹائم لائسنس کیا ہے"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "The one-time license lets your business use UpTrendPos by paying once for the license, instead of paying every month. It is sold for the same three plans as our monthly plans, with the same limits:",
+   "ur": "ون ٹائم لائسنس سے آپ کا کاروبار ہر مہینے ادائیگی کے بجائے لائسنس کی رقم ایک بار دے کر UpTrendPos استعمال کر سکتا ہے۔ یہ ہمارے ماہانہ پلانز والے انہی تین پلانز کے لیے، انہی حدوں کے ساتھ ملتا ہے:"
+  },
+  {
+   "id": "u33",
+   "tag": "th",
+   "en": "Plan",
+   "ur": "پلان"
+  },
+  {
+   "id": "u34",
+   "tag": "th",
+   "en": "Branches and users",
+   "ur": "برانچیں اور یوزرز"
+  },
+  {
+   "id": "u35",
+   "tag": "th",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u36",
+   "tag": "td",
+   "en": "1 branch, 3 users",
+   "ur": "1 برانچ، 3 یوزرز"
+  },
+  {
+   "id": "u37",
+   "tag": "th",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u38",
+   "tag": "td",
+   "en": "1 branch, 6 users",
+   "ur": "1 برانچ، 6 یوزرز"
+  },
+  {
+   "id": "u39",
+   "tag": "th",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u40",
+   "tag": "td",
+   "en": "2 branches, 9 users",
+   "ur": "2 برانچیں، 9 یوزرز"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "The license price is shared on WhatsApp or a call. These terms are for the one-time license. Our [[a1]]Terms and Conditions[[/a1]] and [[a2]]Privacy Policy[[/a2]] also apply. If they say something different, these terms win for the one-time license.",
+   "ur": "لائسنس کی قیمت واٹس ایپ یا کال پر بتائی جاتی ہے۔ یہ شرائط ون ٹائم لائسنس کے لیے ہیں۔ ہماری [[a1]]شرائط و ضوابط[[/a1]] اور [[a2]]پرائیویسی پالیسی[[/a2]] بھی لاگو ہوتی ہیں۔ اگر ان میں کوئی بات مختلف ہو تو ون ٹائم لائسنس کے لیے یہی شرائط مانی جائیں گی۔"
+  },
+  {
+   "id": "u42",
+   "tag": "h2",
+   "en": "[[s1]]2[[/s1]]What the one-time installation includes",
+   "ur": "[[s1]]2[[/s1]]ون ٹائم انسٹالیشن میں کیا شامل ہے"
+  },
+  {
+   "id": "u43",
+   "tag": "li",
+   "en": "A permanent license for the branches and users of your plan",
+   "ur": "آپ کے پلان کی برانچوں اور یوزرز کے لیے مستقل لائسنس"
+  },
+  {
+   "id": "u44",
+   "tag": "li",
+   "en": "Setup with your products, your logo and your bill design",
+   "ur": "آپ کے پروڈکٹس، آپ کے لوگو اور آپ کے بل ڈیزائن کے ساتھ سیٹ اپ"
+  },
+  {
+   "id": "u45",
+   "tag": "li",
+   "en": "Basic training for you and your staff",
+   "ur": "آپ اور آپ کے عملے کے لیے بنیادی ٹریننگ"
+  },
+  {
+   "id": "u46",
+   "tag": "li",
+   "en": "The first year of cloud backup, updates and support",
+   "ur": "پہلے سال کا کلاؤڈ بیک اپ، اپڈیٹس اور سپورٹ"
+  },
+  {
+   "id": "u47",
+   "tag": "h2",
+   "en": "[[s1]]3[[/s1]]Payment",
+   "ur": "[[s1]]3[[/s1]]ادائیگی"
+  },
+  {
+   "id": "u48",
+   "tag": "li",
+   "en": "The full license amount is paid before the license is turned on.",
+   "ur": "لائسنس چالو ہونے سے پہلے لائسنس کی پوری رقم ادا کی جاتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "li",
+   "en": "Advance or installments are possible only with a written agreement.",
+   "ur": "ایڈوانس یا قسطیں صرف تحریری معاہدے کے ساتھ ممکن ہیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "li",
+   "en": "The license is issued in the name of your business.",
+   "ur": "لائسنس آپ کے کاروبار کے نام پر جاری ہوتا ہے۔"
+  },
+  {
+   "id": "u51",
+   "tag": "li",
+   "en": "Computers, printers, scanners and other hardware are not included.",
+   "ur": "کمپیوٹر، پرنٹر، اسکینر اور دوسرا ہارڈویئر شامل نہیں ہے۔"
+  },
+  {
+   "id": "u52",
+   "tag": "h2",
+   "en": "[[s1]]4[[/s1]]Yearly support and backup (from the second year)",
+   "ur": "[[s1]]4[[/s1]]سالانہ سپورٹ اور بیک اپ (دوسرے سال سے)"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "From the second year, a yearly support charge keeps these services running:",
+   "ur": "دوسرے سال سے سالانہ سپورٹ چارج دینے پر یہ سروسز چلتی رہتی ہیں:"
+  },
+  {
+   "id": "u54",
+   "tag": "li",
+   "en": "Daily cloud backup of your data, and restore when you need it",
+   "ur": "آپ کے ڈیٹا کا روزانہ کلاؤڈ بیک اپ، اور ضرورت پڑنے پر ریسٹور"
+  },
+  {
+   "id": "u55",
+   "tag": "li",
+   "en": "Updates, bug fixes and new FBR rules",
+   "ur": "اپڈیٹس، خرابیوں کی درستی اور FBR کے نئے اصول"
+  },
+  {
+   "id": "u56",
+   "tag": "li",
+   "en": "Online sync between your phone, computer and the web app",
+   "ur": "آپ کے فون، کمپیوٹر اور ویب ایپ کے درمیان آن لائن سنک"
+  },
+  {
+   "id": "u57",
+   "tag": "li",
+   "en": "Support on WhatsApp, phone and remote screen sharing (AnyDesk)",
+   "ur": "واٹس ایپ، فون اور ریموٹ اسکرین شیئرنگ (AnyDesk) پر سپورٹ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "We remind you 15 days before the due date, and you have 30 days to pay. The yearly charge for your plan is shared on WhatsApp or a call.",
+   "ur": "ہم مقررہ تاریخ سے 15 دن پہلے آپ کو یاد دلاتے ہیں، اور ادائیگی کے لیے آپ کے پاس 30 دن ہوتے ہیں۔ آپ کے پلان کا سالانہ چارج واٹس ایپ یا کال پر بتایا جاتا ہے۔"
+  },
+  {
+   "id": "u59",
+   "tag": "h2",
+   "en": "[[s1]]5[[/s1]]If you do not renew yearly support",
+   "ur": "[[s1]]5[[/s1]]اگر آپ سالانہ سپورٹ نہ لیں"
+  },
+  {
+   "id": "u60",
+   "tag": "p",
+   "en": "[[s1]]Your software is never locked.[[/s1]] It keeps working on your device. These keep working:",
+   "ur": "[[s1]]آپ کا سافٹ ویئر کبھی لاک نہیں ہوتا۔[[/s1]] یہ آپ کے ڈیوائس پر چلتا رہتا ہے۔ یہ چیزیں چلتی رہتی ہیں:"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Billing, returns and udhaar",
+   "ur": "بلنگ، واپسی اور ادھار"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Stock, purchases and reports",
+   "ur": "اسٹاک، خریداری اور رپورٹس"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "The data saved on your device",
+   "ur": "آپ کے ڈیوائس میں محفوظ ڈیٹا"
+  },
+  {
+   "id": "u64",
+   "tag": "li",
+   "en": "Export of your data to Excel",
+   "ur": "آپ کے ڈیٹا کی Excel میں ایکسپورٹ"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "These stop until you renew:",
+   "ur": "سپورٹ دوبارہ لینے تک یہ بند رہتی ہیں:"
+  },
+  {
+   "id": "u66",
+   "tag": "li",
+   "en": "Cloud backup",
+   "ur": "کلاؤڈ بیک اپ"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Updates and new FBR rules",
+   "ur": "اپڈیٹس اور FBR کے نئے اصول"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Online sync and the web app",
+   "ur": "آن لائن سنک اور ویب ایپ"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Free support",
+   "ur": "مفت سپورٹ"
+  },
+  {
+   "id": "u70",
+   "tag": "p",
+   "en": "You can restart support at any time by paying the charge for the current year. While support is stopped, keeping a copy of your data is your own responsibility.",
+   "ur": "آپ موجودہ سال کا چارج دے کر کسی بھی وقت سپورٹ دوبارہ شروع کر سکتے ہیں۔ جب تک سپورٹ بند ہے، اپنے ڈیٹا کی کاپی رکھنا آپ کی اپنی ذمہ داری ہے۔"
+  },
+  {
+   "id": "u71",
+   "tag": "h2",
+   "en": "[[s1]]6[[/s1]]Your data",
+   "ur": "[[s1]]6[[/s1]]آپ کا ڈیٹا"
+  },
+  {
+   "id": "u72",
+   "tag": "li",
+   "en": "Your data belongs to you. Export it to Excel at any time.",
+   "ur": "آپ کا ڈیٹا آپ کا ہے۔ اسے جب چاہیں Excel میں ایکسپورٹ کریں۔"
+  },
+  {
+   "id": "u73",
+   "tag": "li",
+   "en": "We never sell or share your business data.",
+   "ur": "ہم آپ کے کاروبار کا ڈیٹا کبھی نہیں بیچتے اور نہ کسی کو دیتے ہیں۔"
+  },
+  {
+   "id": "u74",
+   "tag": "li",
+   "en": "If you stop using UpTrendPos, you get a full export of your data.",
+   "ur": "اگر آپ UpTrendPos استعمال کرنا بند کریں تو آپ کو اپنے ڈیٹا کی پوری ایکسپورٹ ملتی ہے۔"
+  },
+  {
+   "id": "u75",
+   "tag": "li",
+   "en": "Keep your devices, passwords and admin PIN safe. Do not share them.",
+   "ur": "اپنے ڈیوائسز، پاس ورڈ اور ایڈمن PIN محفوظ رکھیں۔ یہ کسی کو نہ بتائیں۔"
+  },
+  {
+   "id": "u76",
+   "tag": "h2",
+   "en": "[[s1]]7[[/s1]]Data safety and what we cannot guarantee",
+   "ur": "[[s1]]7[[/s1]]ڈیٹا کی حفاظت اور جس کی ہم گارنٹی نہیں دے سکتے"
+  },
+  {
+   "id": "u77",
+   "tag": "p",
+   "en": "After installation, UpTrendPos runs on your own computers and phones. The safety of those devices and of the data saved on them is your responsibility.",
+   "ur": "انسٹالیشن کے بعد UpTrendPos آپ کے اپنے کمپیوٹرز اور فونز پر چلتا ہے۔ ان ڈیوائسز کی اور ان میں محفوظ ڈیٹا کی حفاظت آپ کی ذمہ داری ہے۔"
+  },
+  {
+   "id": "u78",
+   "tag": "p",
+   "en": "[[s1]]We do not guarantee against loss or damage of data[[/s1]] caused by any of these:",
+   "ur": "ان میں سے کسی بھی وجہ سے [[s1]]ڈیٹا ضائع یا خراب ہونے کی ہم گارنٹی نہیں دیتے[[/s1]]:"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "A broken computer, phone or hard disk, or a device that is stolen, burnt or wet",
+   "ur": "کمپیوٹر، فون یا ہارڈ ڈسک کا خراب ہونا، یا ڈیوائس کا چوری ہونا، جل جانا یا گیلا ہو جانا"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "Viruses or other harmful software on your device",
+   "ur": "آپ کے ڈیوائس میں وائرس یا کوئی دوسرا نقصان دہ سافٹ ویئر"
+  },
+  {
+   "id": "u81",
+   "tag": "li",
+   "en": "Formatting the device, or reinstalling Windows or Android",
+   "ur": "ڈیوائس فارمیٹ کرنا، یا ونڈوز یا اینڈرائیڈ دوبارہ انسٹال کرنا"
+  },
+  {
+   "id": "u82",
+   "tag": "li",
+   "en": "Deleting or uninstalling the app before your data has synced",
+   "ur": "ڈیٹا سنک ہونے سے پہلے ایپ ڈیلیٹ یا ان انسٹال کرنا"
+  },
+  {
+   "id": "u83",
+   "tag": "li",
+   "en": "Power failure or a sudden shutdown while the app is saving",
+   "ur": "ایپ کے سیو کرتے وقت بجلی جانا یا ڈیوائس اچانک بند ہو جانا"
+  },
+  {
+   "id": "u84",
+   "tag": "li",
+   "en": "Wrong entries or deletes made by you or your staff",
+   "ur": "آپ یا آپ کے عملے کی غلط انٹریاں یا ڈیلیٹ"
+  },
+  {
+   "id": "u85",
+   "tag": "li",
+   "en": "Changes made to your device by other people or other software",
+   "ur": "دوسرے لوگوں یا دوسرے سافٹ ویئر کی طرف سے آپ کے ڈیوائس میں کی گئی تبدیلیاں"
+  },
+  {
+   "id": "u86",
+   "tag": "p",
+   "en": "Cloud backup only protects data that has synced to your account while yearly support is active. Open the app online every day so it syncs, and export your data to Excel regularly as your own copy.",
+   "ur": "کلاؤڈ بیک اپ صرف اس ڈیٹا کو محفوظ رکھتا ہے جو سالانہ سپورٹ فعال ہونے کے دوران آپ کے اکاؤنٹ میں سنک ہو چکا ہو۔ ایپ روزانہ آن لائن کھولیں تاکہ وہ سنک ہو جائے، اور اپنی کاپی کے طور پر اپنا ڈیٹا باقاعدگی سے Excel میں ایکسپورٹ کریں۔"
+  },
+  {
+   "id": "u87",
+   "tag": "p",
+   "en": "Getting data back from a broken device is not part of the license. If we try to help, it is on a best effort basis, with no promise that the data can be recovered.",
+   "ur": "خراب ڈیوائس سے ڈیٹا واپس نکالنا لائسنس میں شامل نہیں ہے۔ اگر ہم مدد کی کوشش کریں تو یہ ہماری پوری کوشش کی بنیاد پر ہوگی، اس وعدے کے بغیر کہ ڈیٹا واپس مل جائے گا۔"
+  },
+  {
+   "id": "u88",
+   "tag": "p",
+   "en": "UpTrendPos is provided as it is. During active support we fix the problems you report, but we do not promise that the software will be free of every error or will run without any break. New Windows or Android versions and new hardware are supported only while yearly support is active.",
+   "ur": "UpTrendPos \"جیسا ہے\" کی بنیاد پر دیا جاتا ہے۔ فعال سپورٹ کے دوران ہم آپ کی بتائی ہوئی خرابیاں ٹھیک کرتے ہیں، لیکن یہ وعدہ نہیں کرتے کہ سافٹ ویئر میں کبھی کوئی غلطی نہیں ہوگی یا یہ بغیر کسی رکاوٹ کے چلے گا۔ ونڈوز یا اینڈرائیڈ کے نئے ورژن اور نیا ہارڈویئر صرف سالانہ سپورٹ فعال ہونے کے دوران سپورٹ کیے جاتے ہیں۔"
+  },
+  {
+   "id": "u89",
+   "tag": "p",
+   "en": "We are not responsible for problems caused by hardware, internet, electricity, or by the FBR system and your own FBR registration.",
+   "ur": "ہارڈویئر، انٹرنیٹ، بجلی، یا FBR سسٹم اور آپ کی اپنی FBR رجسٹریشن کی وجہ سے ہونے والے مسائل کے ہم ذمہ دار نہیں ہیں۔"
+  },
+  {
+   "id": "u90",
+   "tag": "p",
+   "en": "[[s1]]Limit of our responsibility:[[/s1]] in every case, our total responsibility is limited to the license amount you paid. We are not responsible for loss of profit, sales, business or other indirect loss.",
+   "ur": "[[s1]]ہماری ذمہ داری کی حد:[[/s1]] ہر صورت میں ہماری کل ذمہ داری اس لائسنس کی رقم تک محدود ہے جو آپ نے ادا کی۔ منافع، فروخت، کاروبار کے نقصان یا کسی دوسرے بالواسطہ نقصان کے ہم ذمہ دار نہیں ہیں۔"
+  },
+  {
+   "id": "u91",
+   "tag": "h2",
+   "en": "[[s1]]8[[/s1]]Branches, users and upgrades",
+   "ur": "[[s1]]8[[/s1]]برانچیں، یوزرز اور اپگریڈ"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "Extra branches or users are added on a quotation.",
+   "ur": "اضافی برانچیں یا یوزرز کوٹیشن پر شامل کیے جاتے ہیں۔"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Move to a bigger plan by paying the difference of the installation.",
+   "ur": "انسٹالیشن کا فرق ادا کر کے بڑے پلان پر جائیں۔"
+  },
+  {
+   "id": "u94",
+   "tag": "li",
+   "en": "The license cannot be sold, given or copied to another business.",
+   "ur": "لائسنس کسی دوسرے کاروبار کو بیچا، دیا یا کاپی نہیں کیا جا سکتا۔"
+  },
+  {
+   "id": "u95",
+   "tag": "li",
+   "en": "While support is active, we move the license to a new device for free.",
+   "ur": "سپورٹ فعال ہونے کے دوران ہم لائسنس مفت میں نئے ڈیوائس پر منتقل کرتے ہیں۔"
+  },
+  {
+   "id": "u96",
+   "tag": "li",
+   "en": "Custom features or reports are priced separately.",
+   "ur": "اپنی مرضی کے فیچرز یا رپورٹس کی قیمت الگ ہوتی ہے۔"
+  },
+  {
+   "id": "u97",
+   "tag": "h2",
+   "en": "[[s1]]9[[/s1]]Support and visit charges",
+   "ur": "[[s1]]9[[/s1]]سپورٹ اور وزٹ چارجز"
+  },
+  {
+   "id": "u98",
+   "tag": "li",
+   "en": "Remote support on WhatsApp or AnyDesk is free while yearly support is active. Without active support, remote help is charged per issue.",
+   "ur": "سالانہ سپورٹ فعال ہونے کے دوران واٹس ایپ یا AnyDesk پر ریموٹ سپورٹ مفت ہے۔ فعال سپورٹ کے بغیر ریموٹ مدد کا چارج ہر مسئلے کے حساب سے ہوتا ہے۔"
+  },
+  {
+   "id": "u99",
+   "tag": "li",
+   "en": "Shop visits in the city, and visits outside the city with travel costs, are charged.",
+   "ur": "شہر میں دکان کے وزٹ، اور سفر کے اخراجات کے ساتھ شہر سے باہر کے وزٹ کا چارج لیا جاتا ہے۔"
+  },
+  {
+   "id": "u100",
+   "tag": "li",
+   "en": "All charges are paid before the work starts.",
+   "ur": "تمام چارجز کام شروع ہونے سے پہلے ادا کیے جاتے ہیں۔"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "One visit covers up to 2 hours of work. Each extra hour is charged.",
+   "ur": "ایک وزٹ میں 2 گھنٹے تک کا کام شامل ہے۔ ہر اضافی گھنٹے کا چارج الگ ہے۔"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Ask us on WhatsApp for the current charges.",
+   "ur": "موجودہ چارجز کے لیے واٹس ایپ پر ہم سے پوچھیں۔"
+  },
+  {
+   "id": "u103",
+   "tag": "h2",
+   "en": "[[s1]]10[[/s1]]Refunds and other terms",
+   "ur": "[[s1]]10[[/s1]]رقم کی واپسی اور دوسری شرائط"
+  },
+  {
+   "id": "u104",
+   "tag": "li",
+   "en": "If UpTrendPos does not work as shown in your demo, you can cancel within 30 days of installation. We refund the license amount after keeping 20% for setup and training.",
+   "ur": "اگر UpTrendPos ویسے کام نہ کرے جیسا آپ کے ڈیمو میں دکھایا گیا تھا تو آپ انسٹالیشن کے 30 دن کے اندر منسوخ کر سکتے ہیں۔ ہم سیٹ اپ اور ٹریننگ کے لیے 20% رکھ کر لائسنس کی رقم واپس کرتے ہیں۔"
+  },
+  {
+   "id": "u105",
+   "tag": "li",
+   "en": "There is no refund after 30 days. The yearly support charge is not refundable.",
+   "ur": "30 دن کے بعد رقم واپس نہیں ہوتی۔ سالانہ سپورٹ چارج واپس نہیں ہوتا۔"
+  },
+  {
+   "id": "u106",
+   "tag": "li",
+   "en": "If the software is copied, cracked or sold again, support ends with no refund.",
+   "ur": "اگر سافٹ ویئر کاپی، کریک یا دوبارہ بیچا جائے تو سپورٹ ختم ہو جاتی ہے اور کوئی رقم واپس نہیں ہوتی۔"
+  },
+  {
+   "id": "u107",
+   "tag": "li",
+   "en": "We tell you about changes to these terms 30 days before. Changes never affect a year you have already paid for.",
+   "ur": "ان شرائط میں تبدیلی کا ہم آپ کو 30 دن پہلے بتاتے ہیں۔ تبدیلیاں اس سال پر کبھی اثر نہیں ڈالتیں جس کی آپ ادائیگی کر چکے ہیں۔"
+  },
+  {
+   "id": "u108",
+   "tag": "h2",
+   "en": "[[s1]]11[[/s1]]Law and questions",
+   "ur": "[[s1]]11[[/s1]]قانون اور سوالات"
+  },
+  {
+   "id": "u109",
+   "tag": "p",
+   "en": "These terms follow the laws of Pakistan. Any dispute goes to the courts of Sahiwal.",
+   "ur": "یہ شرائط پاکستان کے قوانین کے مطابق ہیں۔ کوئی بھی تنازعہ ساہیوال کی عدالتوں میں جائے گا۔"
+  },
+  {
+   "id": "u110",
+   "tag": "p",
+   "en": "[[s1]]UpTrendPos[[/s1]][[br]]House No 193/A, Umer Block, Shadab Town, Sahiwal 57000, Punjab, Pakistan",
+   "ur": "[[s1]]UpTrendPos[[/s1]][[br]]مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال 57000, پنجاب، پاکستان"
+  },
+  {
+   "id": "u111",
+   "tag": "p",
+   "en": "Phone and WhatsApp: [[a1]]0319 2223292[[/a1]] or [[a2]]0315 1777384[[/a2]][[br]]Email: [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "فون اور واٹس ایپ: [[a1]]0319 2223292[[/a1]] یا [[a2]]0315 1777384[[/a2]][[br]]ای میل: [[a3]]sales@uptrendpos.com[[/a3]]"
+  },
+  {
+   "id": "u112",
+   "tag": "p",
+   "en": "Last updated: [[s1]]30 November 2026[[/s1]]. Read also:",
+   "ur": "آخری اپڈیٹ: [[s1]]30 نومبر 2026[[/s1]]۔ یہ بھی پڑھیں:"
+  },
+  {
+   "id": "u113",
+   "tag": "div",
+   "en": "[[a1]]Pricing[[/a1]][[a2]]Terms and Conditions[[/a2]][[a3]]Privacy Policy[[/a3]][[a4]]Contact us[[/a4]]",
+   "ur": "[[a1]]قیمتیں[[/a1]][[a2]]شرائط و ضوابط[[/a2]][[a3]]پرائیویسی پالیسی[[/a3]][[a4]]رابطہ کریں[[/a4]]"
+  },
+  {
+   "id": "u114",
+   "tag": "p",
+   "en": "Written in plain words and reviewed by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]30 November 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ آسان الفاظ میں لکھا گیا ہے اور ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے اسے چیک کیا ہے۔ آخری اپڈیٹ [[t2]]30 نومبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "Plain words",
+   "ur": "آسان الفاظ"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "Pakistani law",
+   "ur": "پاکستانی قانون"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "Questions answered on WhatsApp",
+   "ur": "سوالوں کے جواب واٹس ایپ پر"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "One-Time License Terms: Buy UpTrendPos Once | UpTrendPos",
+   "ur": "ون ٹائم لائسنس کی شرائط: UpTrendPos ایک بار خریدیں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "UpTrendPos one-time license terms: what the license includes, yearly support and backup, what keeps working if you stop, data safety, refunds and charges.",
+   "ur": "UpTrendPos ون ٹائم لائسنس کی شرائط: لائسنس میں کیا شامل ہے، سالانہ سپورٹ اور بیک اپ، سپورٹ بند ہونے پر کیا چلتا ہے، ڈیٹا کی حفاظت، رقم کی واپسی اور چارجز۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "one-time license terms, UpTrendPos one-time license, buy POS software once, lifetime POS license Pakistan",
+   "ur": "ون ٹائم لائسنس کی شرائط, UpTrendPos ون ٹائم لائسنس, POS سافٹ ویئر ایک بار خریدیں, لائف ٹائم POS لائسنس پاکستان"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Document",
+   "ur": "دستاویز"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}

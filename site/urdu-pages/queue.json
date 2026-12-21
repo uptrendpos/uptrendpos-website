@@ -387,8 +387,10 @@
   "order": 48,
   "slug": "one-time-license-terms",
   "kind": "core",
-  "status": "queued",
-  "note": "added 30 Nov 2026 (one-time license terms page)"
+  "status": "published",
+  "note": "added 30 Nov 2026 (one-time license terms page)",
+  "published": "2026-12-21",
+  "url": "https://uptrendpos.com/ur/one-time-license-terms/"
  },
  {
   "order": 49,
