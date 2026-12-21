@@ -183,3 +183,4 @@
 ## 21 Dec 2026
 - Rank tracker (MCP for SEO plugin): 85 keywords added for the 37 business-type pages, each with its target page (`site/seo/kw_verticals.py`, list `site/seo/rank_keywords_verticals.txt`). 94 tracked in total.
 - Connector 429/404 diagnosis for the plugin chat: `site/seo/MCP_Connector_429_404_Diagnosis.md`.
+- 21 Dec: SEO audit + ranking plan (`site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md`). Site Kit 1.9.15 live: Sahiwal office as LocalBusiness schema; 8 core slugs for feature pages + Sahiwal page. Daily SEO run set up: `site/seo/SEO_RUNBOOK.md` + `SEO_QUEUE.json` (23 tasks).

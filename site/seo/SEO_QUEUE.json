@@ -1,0 +1,167 @@
+{
+ "updated": "2026-12-21",
+ "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
+ "queue": [
+  {
+   "order": 1,
+   "id": "A6",
+   "kind": "tracker",
+   "task": "Rank tracker clean-up: remove 'industries near me', 'fbr pos integration near me', 'free jobs'. Add money keywords with targets: pos software pakistan | /, pos software in pakistan | /, best pos software in pakistan | /, pos software price in pakistan | /pos-software-pricing/, billing software pakistan | /, fbr pos integration | /fbr-pos-integration/, fbr pos software | /fbr-pos-integration/, pos software sahiwal | /",
+   "status": "todo"
+  },
+  {
+   "order": 2,
+   "id": "A5",
+   "kind": "index",
+   "task": "Request indexing (gsc_request_indexing) for every URL Index Watch lists as not indexed (gsc_index_report). For 'Discovered - currently not indexed' pages add 1-2 internal links from a related live page (asset HTML + /page republish). Check /ur/support/ redirect: if the Urdu support twin was never meant to exist, leave it; note the finding.",
+   "status": "todo"
+  },
+  {
+   "order": 3,
+   "id": "A1-pricing",
+   "kind": "ctr",
+   "task": "Pricing EN + UR: rewrite data-seo-title / data-seo-desc for the search 'POS software price in Pakistan' (title under 60 chars, e.g. 'POS Software Price in Pakistan: Plans from Rs 1,000 | UpTrendPos'; desc with 7-day free trial, offline, FBR on Pro). Edit pages/pos-software-pricing.html and pages/ur/pos-software-pricing.html, republish both.",
+   "status": "todo"
+  },
+  {
+   "order": 4,
+   "id": "A1-fbr",
+   "kind": "ctr+content",
+   "task": "FBR POS integration EN: new title/desc for 'FBR POS integration' and add one section 'FBR POS integration in Pakistan: quick answers' (5-6 Q&A: who must integrate, what the shop needs, how invoices reach FBR, works offline and syncs later, which plan has FBR = Pro and Enterprise, how a customer checks the invoice) only from FACTS.md. No 'FBR approved/certified'. Republish EN; add Urdu twin to the Urdu queue as an update note (the Urdu task re-translates).",
+   "status": "todo"
+  },
+  {
+   "order": 5,
+   "id": "A1-verticals",
+   "kind": "ctr",
+   "task": "Title + desc rewrite for Pharmacy, Jewellery, Mobile shop, Grocery, Auto parts (pages with 55-113 impressions and low CTR). Use the buyer words: 'pharmacy software Pakistan / medical store software', 'jewellery shop software / gold shop software', 'mobile shop software', 'kiryana / grocery store software', 'auto parts shop software'. One page per run is fine if the run gets long.",
+   "status": "todo"
+  },
+  {
+   "order": 6,
+   "id": "A1-home",
+   "kind": "ctr",
+   "task": "Home EN: check title/desc target 'POS software in Pakistan' + offline + FBR + Urdu; improve only if weaker than the pattern above. Do not touch body sections.",
+   "status": "todo"
+  },
+  {
+   "order": 7,
+   "id": "A3-ind",
+   "kind": "links",
+   "task": "Internal links batch 1: on the 10 industry pages with the most impressions (pharmacy, home goods etc. by gsc page data), add a short 'Learn how' list linking to 3-4 matching Help Center guides + Features + Pricing. Same links on the Urdu twins (English hrefs; the plugin rewrites them).",
+   "status": "todo"
+  },
+  {
+   "order": 8,
+   "id": "A3-help",
+   "kind": "links",
+   "task": "Internal links batch 2: in site/guide/help_content.py add 'Used by' links from each Help Center topic to 2-3 matching industry pages; rebuild with build_help.py; republish changed topics EN + UR (5 topics per run max).",
+   "status": "todo"
+  },
+  {
+   "order": 9,
+   "id": "A7",
+   "kind": "video",
+   "task": "Demo video blocks (no iframes: /page rejects them): a thumbnail image linking to the YouTube video, on Home, Pricing, Download and the top 5 industry pages. Use only UpTrendPos YouTube videos; ask in the notification for the video links if none are recorded in FACTS.md.",
+   "status": "todo"
+  },
+  {
+   "order": 10,
+   "id": "C1",
+   "kind": "page:offline-pos-software",
+   "task": "New core page /offline-pos-software/ 'Offline POS Software in Pakistan'. Intent: buyer. Must link to the blog post /offline-pos-software-load-shedding/ (guide) and the post must link back (use /replace or post edit) so they do not compete.",
+   "status": "todo"
+  },
+  {
+   "order": 11,
+   "id": "C2",
+   "kind": "page:udhaar-khata-app",
+   "task": "New core page /udhaar-khata-app/ 'Udhaar Khata App for Shops'.",
+   "status": "todo"
+  },
+  {
+   "order": 12,
+   "id": "C3",
+   "kind": "page:inventory-management-software",
+   "task": "New core page /inventory-management-software/ 'Inventory Management Software in Pakistan'.",
+   "status": "todo"
+  },
+  {
+   "order": 13,
+   "id": "C4",
+   "kind": "page:installment-software",
+   "task": "New core page /installment-software/ 'Installment (Qist) Software for Shops'.",
+   "status": "todo"
+  },
+  {
+   "order": 14,
+   "id": "C5",
+   "kind": "page:barcode-billing-software",
+   "task": "New core page /barcode-billing-software/ 'Barcode Billing Software'.",
+   "status": "todo"
+  },
+  {
+   "order": 15,
+   "id": "C6",
+   "kind": "page:android-pos-app",
+   "task": "New core page /android-pos-app/ 'Android POS App'.",
+   "status": "todo"
+  },
+  {
+   "order": 16,
+   "id": "C7",
+   "kind": "page:multi-branch-pos-software",
+   "task": "New core page /multi-branch-pos-software/ 'Multi-Branch POS Software'.",
+   "status": "todo"
+  },
+  {
+   "order": 17,
+   "id": "C8",
+   "kind": "page:pos-software-sahiwal",
+   "task": "New core page /pos-software-sahiwal/ 'POS Software in Sahiwal': office address, both numbers, hours Mon-Sat 10 am-7 pm, map link, visits and training at the office, shop types served. Real local content only.",
+   "status": "todo"
+  },
+  {
+   "order": 18,
+   "id": "C9",
+   "kind": "needs-person",
+   "task": "Supermarket / Mart POS page (split from Grocery) needs a new registry entry in data/industries.json + Site Kit release. Do NOT do it in a scheduled run: notify Abdul that it is next and needs a person session.",
+   "status": "todo"
+  },
+  {
+   "order": 19,
+   "id": "C10",
+   "kind": "needs-person",
+   "task": "Bakery & Sweets POS page (split from Restaurant): same as C9.",
+   "status": "todo"
+  },
+  {
+   "order": 20,
+   "id": "C11",
+   "kind": "blog",
+   "task": "Blog guide 1: 'POS software price in Pakistan (2026)': what decides the price, monthly vs one-time license, what to ask (no competitor names, no fee amounts other than plan prices). Draft via content_propose; Abdul approves in the plugin Action center; the next run publishes with content_create and links it from Pricing.",
+   "status": "todo"
+  },
+  {
+   "order": 21,
+   "id": "C12",
+   "kind": "blog",
+   "task": "Blog guide 2: 'FBR POS registration for shops, step by step' (only facts from FACTS.md and the FBR page; no legal advice beyond that).",
+   "status": "todo"
+  },
+  {
+   "order": 22,
+   "id": "C13",
+   "kind": "blog",
+   "task": "Blog guide 3: 'Khata app vs POS software: which one does a shop need?'",
+   "status": "todo"
+  },
+  {
+   "order": 23,
+   "id": "C14",
+   "kind": "blog",
+   "task": "Blog guide 4: 'Thermal printer and barcode scanner for a shop: what works with UpTrendPos' (only hardware listed in the Help Center printer guide).",
+   "status": "todo"
+  }
+ ]
+}
