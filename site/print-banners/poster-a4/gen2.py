@@ -55,7 +55,7 @@ T = {
    trial="7-day free trial",
    h1a="Point of Sale", h1b="Software",
    sub="Billing, stock, udhaar khata and FBR invoices in one app",
-   f1="Works offline", f2="FBR invoices", f3="Android, Windows &amp; Web",
+   f1="Works offline", f2="FBR invoices", f3="Android, PC &amp; Web",
    mid="Made for your business",
    more1="Don't see your business?", more2="We set up many more. Contact us",
    ftop="Free demo: WhatsApp or call",
@@ -99,12 +99,15 @@ base_font = "JNN,P,sans-serif" if UR else "P,sans-serif"
 FIT = """<script>document.fonts.ready.then(function(){
  var n=document.querySelector('.num'),t=document.querySelector('.t1');
  t.style.whiteSpace='nowrap';t.style.display='inline-block';
- var fs=parseFloat(getComputedStyle(t).fontSize)*n.getBoundingClientRect().width/t.getBoundingClientRect().width;
- t.style.fontSize=Math.min(fs,78)+'px';t.style.display='block';t.style.textAlign='right';
+ var rg=document.createRange();rg.selectNodeContents(n);var nw=getComputedStyle(document.body).direction==='rtl'?n.getBoundingClientRect().width:rg.getBoundingClientRect().width;
+ var fs=parseFloat(getComputedStyle(t).fontSize)*nw/t.getBoundingClientRect().width;
+ t.style.fontSize=Math.min(fs,78)+'px';t.style.display='block';t.style.textAlign=getComputedStyle(document.body).direction==='rtl'?'right':'left';
  var fb=document.querySelector('.fb'),su=document.querySelector('.su'),w=document.querySelector('.web');
  su.style.flex='none';su.style.width='max-content';var cs=getComputedStyle(fb),room=fb.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-w.getBoundingClientRect().width-34;
  var f2=parseFloat(getComputedStyle(su).fontSize)*room/su.getBoundingClientRect().width;
- su.style.fontSize=Math.min(f2,46)+'px';document.body.setAttribute('data-fit','1');});</script>""" if UR else ""
+ su.style.fontSize=Math.min(f2,46)+'px';
+ var h=document.querySelector('h1');if(getComputedStyle(document.body).direction!=='rtl'){var sp=h.querySelectorAll('span'),k=1000/(sp[1].getBoundingClientRect().right-sp[0].getBoundingClientRect().left);h.querySelectorAll('span').forEach(function(e){e.style.fontSize=Math.min(parseFloat(getComputedStyle(e).fontSize)*k,112)+'px'});}
+ document.body.setAttribute('data-fit','1');});</script>"""
 
 html = f"""<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><style>{fonts}
 *{{box-sizing:border-box;margin:0;padding:0}}
@@ -124,10 +127,10 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden;{'
 .lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
 .lg svg{{display:block;width:330px;height:auto}}
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
-h1{{margin-top:{30 if UR else 12}px;font-weight:800;line-height:{1.55 if UR else 1.0};word-spacing:0;letter-spacing:{0 if UR else -1.5}px;text-align:center}}
-h1 .a{{display:{'inline' if UR else 'block'};font-size:{122 if UR else 122}px;color:#0b1f44;}}
-h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 if UR else 1};color:#15803d;margin-top:{0 if UR else 2}px;margin-inline-start:{4 if UR else 0}px;padding:0 {0 if UR else 18}px;-webkit-text-stroke:{'0' if UR else '1.2px'} #15803d;background:{'none' if UR else 'linear-gradient(transparent 60%,#FAE814 60%,#FAE814 84%,transparent 84%)'}}}
-.sub{{margin-top:{14 if UR else 12}px;font-size:{36 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.8 if UR else 1.3};word-spacing:{'.25em' if UR else '0'};;text-align:center}}
+h1{{margin-top:{30 if UR else 66}px;font-weight:800;line-height:{1.55 if UR else 1.1};white-space:nowrap;word-spacing:0;letter-spacing:{0 if UR else -1.5}px;text-align:center}}
+h1 .a{{display:inline;font-size:{122 if UR else 96}px;color:#0b1f44;}}
+h1 .b{{display:inline-block;font-size:{118 if UR else 96}px;line-height:{1.55 if UR else 1.1};color:#15803d;margin-inline-start:{4 if UR else 18}px}}
+.sub{{margin-top:{14 if UR else 26}px;font-size:{36 if UR else 31}px;font-weight:600;color:#1e3a6e;line-height:{1.8 if UR else 1.3};word-spacing:{'.25em' if UR else '0'};;text-align:center}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
 .ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.7 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
 .ft span{{width:50px;height:50px;border-radius:14px;background:#0b4fb3;display:flex;align-items:center;justify-content:center;flex:none}}
@@ -169,7 +172,7 @@ h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 i
 </style></head><body dir="{'rtl' if UR else 'ltr'}">
 <div class="part hd"><div class="in">
  <div class="row"><div class="lg">{logo}</div><div class="pill">{bdi(T['trial'])}</div></div>
- <h1><span class="a">{T['h1a']}</span>{' ' if UR else ''}<span class="b">{T['h1b']}</span></h1>
+ <h1><span class="a">{T['h1a']}</span> <span class="b">{T['h1b']}</span></h1>
  <div class="sub">{bdi(T['sub'])}</div>
  <div class="feats">{feat}</div>
 </div></div>
