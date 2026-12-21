@@ -80,6 +80,30 @@ CATALOG = [
     ("1,100+", "auto spare parts"),
 ]
 
+
+import segno
+from urllib.parse import quote
+WA_URL = "https://wa.me/923192223292?text=" + quote("UpTrendPos free demo")
+def qr_svg(size=150):
+    q = segno.make(WA_URL, error="h", boost_error=False)
+    m = [list(r) for r in q.matrix]
+    n = len(m)
+    def finder(x, y):
+        return (f'<rect x="{x+.5}" y="{y+.5}" width="6" height="6" rx="1.8" fill="none" stroke="#0a2a6b" stroke-width="1"/>'
+                f'<rect x="{x+2}" y="{y+2}" width="3" height="3" rx="1" fill="#16a34a"/>')
+    fz = lambda r, c: (r < 7 and c < 7) or (r < 7 and c >= n - 7) or (r >= n - 7 and c < 7)
+    cz0, cz1 = n // 2 - 4, n // 2 + 4
+    dots = []
+    for r in range(n):
+        for c in range(n):
+            if m[r][c] and not fz(r, c) and not (cz0 <= r <= cz1 and cz0 <= c <= cz1):
+                dots.append(f'<rect x="{c+.08}" y="{r+.08}" width=".84" height=".84" rx=".32"/>')
+    logo_box = f'<rect x="{cz0+.6}" y="{cz0+.6}" width="{cz1-cz0-.2}" height="{cz1-cz0-.2}" rx="2" fill="#16a34a"/>'
+    ic_s = ic("message-circle", "#ffffff", 24, 2.4).replace("<svg", f'<svg x="{cz0+1.6}" y="{cz0+1.6}" width="{cz1-cz0-2.2}" height="{cz1-cz0-2.2}"', 1)
+    ic_s = re.sub(r'\swidth="24" height="24"', "", ic_s, count=1)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 {n+2} {n+2}" width="{size}" height="{size}">'
+            f'<g fill="#0a2a6b">{"".join(dots)}</g>{finder(0,0)}{finder(n-7,0)}{finder(0,n-7)}{logo_box}{ic_s}</svg>')
+
 def card(g):
     name, col, tint, items, extra = g
     li = "".join(f'<li><span class="i" style="background:{tint}">{ic(i, col)}</span><span>{t}</span></li>' for i, t in items)
@@ -91,7 +115,7 @@ cols = "".join('<div class="col">' + "".join(card(GROUPS[k]) for k in c) + "</di
 cat = "".join(f'<div class="ct"><b>{n}</b><span>{l}</span></div>' for n, l in CATALOG)
 logo = (D / "logo.svg").read_text()
 logo = re.sub(r'width="1200" height="240"', 'width="300" height="60"', logo, 1)
-wa = ic("message-circle", "#ffffff", 54, 2.2)
+wa = qr_svg(124)
 ph = ic("phone", "#15803d", 26, 2.3)
 chk = lambda c: ic("check", c, 20, 3)
 
@@ -136,8 +160,10 @@ li.extra{{margin-top:4px;padding-top:10px;border-top:1.5px dashed #d6e2c4;font-s
 .why{{display:flex;justify-content:space-between;gap:10px;margin-top:22px}}
 .why div{{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;color:#0f1f3d}}
 .why div span.c{{width:28px;height:28px;border-radius:50%;background:#16a34a;display:flex;align-items:center;justify-content:center;flex:none}}
-.cta{{position:absolute;left:54px;right:54px;bottom:48px;border-radius:26px;background:linear-gradient(120deg,#0f8a3e 0%,#16a34a 55%,#22c55e 100%);color:#fff;display:flex;align-items:center;gap:26px;padding:26px 32px;box-shadow:0 14px 34px rgba(22,163,74,.28)}}
-.cta .w{{width:96px;height:96px;border-radius:50%;background:rgba(255,255,255,.18);border:3px solid rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center;flex:none}}
+.cta{{position:absolute;left:54px;right:54px;bottom:48px;border-radius:26px;background:linear-gradient(120deg,#0f8a3e 0%,#16a34a 55%,#22c55e 100%);color:#fff;display:flex;align-items:center;gap:26px;padding:16px 32px 16px 16px;box-shadow:0 14px 34px rgba(22,163,74,.28)}}
+.cta .w{{background:#fff;border-radius:20px;padding:10px 10px 6px;flex:none;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.18)}}
+.cta .w svg{{display:block}}
+.cta .w small{{display:block;font-size:12.5px;font-weight:700;color:#15803d;letter-spacing:.3px;margin-top:2px}}
 .cta .t small{{display:block;font-size:18px;font-weight:600;letter-spacing:.5px;opacity:.95}}
 .cta .t strong{{display:block;font-size:64px;font-weight:800;line-height:1.02;letter-spacing:.5px}}
 .cta .t .n2{{display:inline-flex;align-items:center;gap:10px;margin-top:8px;background:#fff;color:#15803d;border-radius:30px;padding:5px 16px 5px 12px;font-size:21px;font-weight:700}}
@@ -164,7 +190,7 @@ li.extra{{margin-top:4px;padding-top:10px;border-top:1.5px dashed #d6e2c4;font-s
   <div><span class="c">{chk('#fff')}</span>Urdu &amp; English app</div>
   <div><span class="c">{chk('#fff')}</span>7-day free trial</div>
  </div>
- <div class="cta"><div class="w">{wa}</div>
+ <div class="cta"><div class="w">{wa}<small>Scan for WhatsApp</small></div>
   <div class="t"><small>WhatsApp or call for a free demo</small><strong>0319 2223292</strong><span class="n2">{ph}0315 1777384</span></div>
   <div class="r"><b>We set up your shop</b><span>Business type, products,<br>users and printer</span><div class="web">uptrendpos.com</div></div>
  </div>
