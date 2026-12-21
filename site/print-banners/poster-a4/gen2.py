@@ -129,7 +129,7 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden;{'
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
 h1{{margin-top:{30 if UR else 66}px;font-weight:800;line-height:{1.55 if UR else 1.1};white-space:nowrap;word-spacing:0;letter-spacing:{0 if UR else -1.5}px;text-align:center}}
 h1 .a{{display:inline;font-size:{122 if UR else 96}px;color:#0b1f44;}}
-h1 .b{{display:inline-block;font-size:{118 if UR else 96}px;line-height:{1.55 if UR else 1.1};color:#15803d;margin-inline-start:{4 if UR else 18}px}}
+h1 .b{{display:inline-block;font-size:{118 if UR else 96}px;line-height:{1.55 if UR else 1.1};color:#15803d;margin-inline-start:{4 if UR else 6}px}}
 .sub{{margin-top:{14 if UR else 26}px;font-size:{36 if UR else 31}px;font-weight:600;color:#1e3a6e;line-height:{1.8 if UR else 1.3};word-spacing:{'.25em' if UR else '0'};;text-align:center}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
 .ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.7 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
