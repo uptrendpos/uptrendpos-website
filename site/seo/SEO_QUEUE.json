@@ -7,7 +7,9 @@
    "id": "A6",
    "kind": "tracker",
    "task": "Rank tracker clean-up: remove 'industries near me', 'fbr pos integration near me', 'free jobs'. Add money keywords with targets: pos software pakistan | /, pos software in pakistan | /, best pos software in pakistan | /, pos software price in pakistan | /pos-software-pricing/, billing software pakistan | /, fbr pos integration | /fbr-pos-integration/, fbr pos software | /fbr-pos-integration/, pos software sahiwal | /",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-21",
+   "note": "Removed 'industries near me', 'fbr pos integration near me', 'free jobs'. Added 7 money keywords with targets; 'fbr pos integration' already tracked, target set to /fbr-pos-integration/. 98 tracked. Already in tracker: pharmacy software pakistan. Not added yet (no target page): inventory software pakistan, udhaar app, offline pos software - add with C1-C3."
   },
   {
    "order": 2,
