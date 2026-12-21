@@ -94,6 +94,18 @@ fonts = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url(poppins-lati
 fonts += "@font-face{font-family:JNN;src:url(jnn.woff2)}"
 base_font = "JNN,P,sans-serif" if UR else "P,sans-serif"
 
+
+# Urdu: make the demo line as wide as the phone number, and the setup line fill its bar
+FIT = """<script>document.fonts.ready.then(function(){
+ var n=document.querySelector('.num'),t=document.querySelector('.t1');
+ t.style.whiteSpace='nowrap';t.style.display='inline-block';
+ var fs=parseFloat(getComputedStyle(t).fontSize)*n.getBoundingClientRect().width/t.getBoundingClientRect().width;
+ t.style.fontSize=Math.min(fs,78)+'px';t.style.display='block';t.style.textAlign='right';
+ var fb=document.querySelector('.fb'),su=document.querySelector('.su'),w=document.querySelector('.web');
+ su.style.flex='none';su.style.width='max-content';var cs=getComputedStyle(fb),room=fb.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-w.getBoundingClientRect().width-34;
+ var f2=parseFloat(getComputedStyle(su).fontSize)*room/su.getBoundingClientRect().width;
+ su.style.fontSize=Math.min(f2,46)+'px';document.body.setAttribute('data-fit','1');});</script>""" if UR else ""
+
 html = f"""<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><style>{fonts}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:{W}px;height:{H}px;background:#fff}}
@@ -112,9 +124,9 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden;{'
 .lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
 .lg svg{{display:block;width:330px;height:auto}}
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
-h1{{margin-top:{30 if UR else 12}px;font-weight:800;line-height:{1.55 if UR else 1.0};word-spacing:{'.3em' if UR else '0'};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
+h1{{margin-top:{30 if UR else 12}px;font-weight:800;line-height:{1.55 if UR else 1.0};word-spacing:{'.12em' if UR else '0'};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
 h1 .a{{display:{'inline' if UR else 'block'};font-size:{122 if UR else 122}px;color:#0b1f44;}}
-h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 if UR else 1};color:#15803d;margin-top:{0 if UR else 2}px;margin-inline-start:{30 if UR else 0}px;padding:0 {0 if UR else 18}px;-webkit-text-stroke:{'0' if UR else '1.2px'} #15803d;background:{'none' if UR else 'linear-gradient(transparent 60%,#FAE814 60%,#FAE814 84%,transparent 84%)'}}}
+h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 if UR else 1};color:#15803d;margin-top:{0 if UR else 2}px;margin-inline-start:{22 if UR else 0}px;padding:0 {0 if UR else 18}px;-webkit-text-stroke:{'0' if UR else '1.2px'} #15803d;background:{'none' if UR else 'linear-gradient(transparent 60%,#FAE814 60%,#FAE814 84%,transparent 84%)'}}}
 .sub{{margin-top:{14 if UR else 12}px;font-size:{36 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.8 if UR else 1.3};word-spacing:{'.25em' if UR else '0'};;text-align:center}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
 .ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.7 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
@@ -152,12 +164,12 @@ h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 i
 .fb{{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.14);border-radius:20px;padding:{'6px 22px 12px' if UR else '16px 22px'};display:flex;align-items:center;justify-content:space-between;gap:20px}}
 .fb .su{{display:flex;align-items:center;gap:12px;font-size:{36 if UR else 26}px;font-weight:700;line-height:{1.75 if UR else 1.2};white-space:nowrap}}
 .fb .su span{{width:40px;height:40px;border-radius:50%;background:#FAE814;display:flex;align-items:center;justify-content:center;flex:none}}
-.fb .web{{font-family:P,sans-serif;font-size:40px;font-weight:800;color:#FAE814;direction:ltr;white-space:nowrap}}
+.fb .web{{font-family:P,sans-serif;font-size:{32 if UR else 40}px;font-weight:800;color:#FAE814;direction:ltr;white-space:nowrap}}
 .ad{{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:{17 if UR else 14}px;opacity:.85}}
 </style></head><body dir="{'rtl' if UR else 'ltr'}">
 <div class="part hd"><div class="in">
  <div class="row"><div class="lg">{logo}</div><div class="pill">{bdi(T['trial'])}</div></div>
- <h1><span class="a">{T['h1a']}</span><span class="b">{T['h1b']}</span></h1>
+ <h1><span class="a">{T['h1a']}</span>{' ' if UR else ''}<span class="b">{T['h1b']}</span></h1>
  <div class="sub">{bdi(T['sub'])}</div>
  <div class="feats">{feat}</div>
 </div></div>
@@ -175,7 +187,7 @@ h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 i
  <div class="fb"><div class="su"><span>{ic('check', '#0b1f44', 26, 3.2)}</span>{bdi(T['setup'])}</div><div class="web">uptrendpos.com</div></div>
 </div></div>
 <div class="strip" style="bottom:0;height:{8 + B}px"></div>
-</body></html>"""
+{FIT}</body></html>"""
 out = D / f"poster_{LANG}{'_bleed' if BLEED else ''}.html"
 out.write_text(html)
 print(out, W, H)
