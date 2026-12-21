@@ -55,9 +55,9 @@ T = {
    trial="7-day free trial",
    h1a="Point of Sale", h1b="Software",
    sub="Billing, stock, udhaar khata and FBR invoices in one app",
-   f1="Works without internet", f2="FBR invoices", f3="Android, Windows &amp; Web",
+   f1="Works offline", f2="FBR invoices", f3="Android, Windows &amp; Web",
    mid="Made for your business",
-   more1="Your business is not listed?", more2="We have setups for many more. Contact us",
+   more1="Don't see your business?", more2="We set up many more. Contact us",
    ftop="Free demo: WhatsApp or call",
    scan="Scan for WhatsApp",
    setup="We set up your shop: products, users and printer",
@@ -69,7 +69,7 @@ T = {
    sub="بلنگ، اسٹاک، ادھار کھاتہ اور FBR انوائس، سب ایک ایپ میں",
    f1="انٹرنیٹ کے بغیر بھی چلتا ہے", f2="FBR انوائس", f3="اینڈرائیڈ، ونڈوز اور ویب",
    mid="آپ کے کاروبار کے لیے",
-   more1="آپ کا کاروبار یہاں نہیں؟", more2="اور بھی بہت سے کاروباروں کا سیٹ اپ موجود ہے، رابطہ کریں",
+   more1="آپ کا کاروبار یہاں نہیں؟", more2="اور بھی بہت سے کاروبار، رابطہ کریں",
    ftop="مفت ڈیمو کے لیے واٹس ایپ یا کال کریں",
    scan="واٹس ایپ کے لیے اسکین کریں",
    setup="دکان کا مکمل سیٹ اپ ہم کرتے ہیں: پروڈکٹس، یوزرز اور پرنٹر",
@@ -87,8 +87,8 @@ logo = re.sub(r'width="1200" height="240"', 'width="360" height="72"', (D / "log
 tiles = "".join(
     f'<div class="tile"><span class="ti" style="background:{c[1]}">{ic(i, c[0], 30, 2.3)}</span><span class="tn">{bdi(ur if UR else en)}</span></div>'
     for i, en, ur, c in BIZ)
-more = f'<div class="tile more"><span class="ti" style="background:#fff">{ic("store", "#0b4fb3", 30, 2.3)}</span><span class="tn"><b>{T["more1"]}</b><small>{T["more2"]}</small></span></div>'
-feat = "".join(f'<div class="ft"><span>{ic(i, "#fff", 22, 2.6)}</span>{bdi(t)}</div>'
+more = f'<div class="tile more"><span class="ti" style="background:#fff">{ic("store", "#0b4fb3", 36, 2.4)}</span><span class="tn"><b>{T["more1"]}</b><small>{T["more2"]}</small></span></div>'
+feat = "".join(f'<div class="ft"><span>{ic(i, "#fff", 28, 2.6)}</span>{bdi(t)}</div>'
                for i, t in (("wifi-off", T["f1"]), ("file-check", T["f2"]), ("smartphone", T["f3"])))
 fonts = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url(poppins-latin-{w}-normal.woff2)}}" for w in (400, 500, 600, 700, 800))
 fonts += "@font-face{font-family:JNN;src:url(jnn.woff2)}"
@@ -112,14 +112,14 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden}}
 .lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
 .lg svg{{display:block;width:330px;height:auto}}
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
-h1{{margin-top:{6 if UR else 34}px;font-weight:800;line-height:{1.42 if UR else 1.0};letter-spacing:{0 if UR else -1}px}}
-h1 .a{{display:block;font-size:{86 if UR else 104}px;color:#0b1f44}}
-h1 .b{{display:block;font-size:{74 if UR else 92}px;color:#15803d;margin-top:{-14 if UR else 4}px}}
-.sub{{margin-top:{0 if UR else 20}px;font-size:{32 if UR else 28}px;font-weight:600;color:#1e3a6e;line-height:{1.7 if UR else 1.3}}}
+h1{{margin-top:{0 if UR else 26}px;font-weight:800;line-height:{1.42 if UR else 1.0};letter-spacing:{0 if UR else -1}px}}
+h1 .a{{display:block;font-size:{82 if UR else 98}px;color:#0b1f44}}
+h1 .b{{display:block;font-size:{70 if UR else 86}px;color:#15803d;margin-top:{-14 if UR else 4}px}}
+.sub{{margin-top:{0 if UR else 14}px;font-size:{31 if UR else 27}px;font-weight:600;color:#1e3a6e;line-height:{1.7 if UR else 1.3}}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
-.ft{{flex:1;display:flex;align-items:center;gap:10px;background:#0b4fb3;color:#fff;border-radius:16px;padding:{'4px 14px 10px' if UR else '12px 14px'};font-size:{26 if UR else 19}px;font-weight:700;line-height:1.5}}
-.ft span{{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;flex:none}}
-.ft:nth-child(2){{background:#15803d}}.ft:nth-child(3){{background:#0b1f44}}
+.ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.45 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
+.ft span{{width:50px;height:50px;border-radius:14px;background:#0b4fb3;display:flex;align-items:center;justify-content:center;flex:none}}
+.ft:nth-child(2){{border-color:#15803d}}.ft:nth-child(2) span{{background:#15803d}}.ft:nth-child(3){{border-color:#c2410c}}.ft:nth-child(3) span{{background:#c2410c}}
 .strip{{position:absolute;left:0;width:{W}px;height:8px;background:linear-gradient(90deg,#0884F6 0 33.3%,#FAE814 33.3% 66.6%,#47C683 66.6%)}}
 /* CENTER */
 .md{{top:{P + B}px;height:{P}px;background:#fff}}
@@ -132,8 +132,10 @@ h1 .b{{display:block;font-size:{74 if UR else 92}px;color:#15803d;margin-top:{-1
 .ti{{width:56px;height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;flex:none}}
 .tn{{font-size:{31 if UR else 22}px;font-weight:700;line-height:{1.45 if UR else 1.15};color:#0b1f44}}
 .more{{grid-column:span 2;background:linear-gradient(120deg,#0b4fb3,#0b1f44);border:none}}
-.more .tn b{{display:block;color:#FAE814;font-size:{28 if UR else 22}px}}
-.more .tn small{{display:block;color:#fff;font-size:{22 if UR else 16}px;font-weight:{400 if UR else 500};margin-top:{0 if UR else 3}px}}
+.more{{gap:16px;padding:0 20px}}
+.more .ti{{width:64px;height:64px}}
+.more .tn b{{display:block;color:#FAE814;font-size:{34 if UR else 27}px;font-weight:800;line-height:{1.45 if UR else 1.15}}}
+.more .tn small{{display:block;color:#fff;font-size:{29 if UR else 20}px;font-weight:{400 if UR else 600};margin-top:{0 if UR else 5}px;line-height:{1.5 if UR else 1.2}}}
 /* FOOTER */
 .fo{{top:{2 * P + B}px;height:{P + B}px;background:
   radial-gradient(rgba(255,255,255,.13) 1.7px,transparent 2px) 0 0/24px 24px,
