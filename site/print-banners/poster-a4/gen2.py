@@ -60,7 +60,7 @@ T = {
    more1="Don't see your business?", more2="We set up many more. Contact us",
    ftop="Free demo: WhatsApp or call",
    scan="Scan for WhatsApp",
-   setup="We set up your shop: products, users and printer",
+   setup="Full shop setup: products, users &amp; printer",
    addr="House No 193/A, Umer Block, Shadab Town, Sahiwal",
  ),
  "ur": dict(
@@ -107,15 +107,15 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden}}
   radial-gradient(circle at 92% 18%,rgba(71,198,131,.22),transparent 34%),
   radial-gradient(circle at 6% 92%,rgba(8,132,246,.16),transparent 38%),
   radial-gradient(rgba(11,79,179,.16) 1.7px,transparent 2px) 0 0/24px 24px,#f7faff}}
-.hd .in{{top:{B + 44}px;bottom:30px}}
+.hd .in{{top:{B + 34}px;bottom:28px}}
 .row{{display:flex;align-items:center;justify-content:space-between}}
 .lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
 .lg svg{{display:block;width:330px;height:auto}}
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
-h1{{margin-top:{0 if UR else 26}px;font-weight:800;line-height:{1.42 if UR else 1.0};letter-spacing:{0 if UR else -1}px}}
-h1 .a{{display:block;font-size:{82 if UR else 98}px;color:#0b1f44}}
-h1 .b{{display:block;font-size:{70 if UR else 86}px;color:#15803d;margin-top:{-14 if UR else 4}px}}
-.sub{{margin-top:{0 if UR else 14}px;font-size:{31 if UR else 27}px;font-weight:600;color:#1e3a6e;line-height:{1.7 if UR else 1.3}}}
+h1{{margin-top:{0 if UR else 12}px;font-weight:800;line-height:{1.38 if UR else 1.0};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
+h1 .a{{display:block;font-size:{98 if UR else 122}px;color:#0b1f44;{'-webkit-text-stroke:1.6px #0b1f44;' if UR else ''}}}
+h1 .b{{display:inline-block;font-size:{86 if UR else 104}px;color:#15803d;margin-top:{-22 if UR else 2}px;padding:0 18px;-webkit-text-stroke:{'2px' if UR else '1.2px'} #15803d;background:linear-gradient(transparent {66 if UR else 60}%,#FAE814 {66 if UR else 60}%,#FAE814 {86 if UR else 84}%,transparent {86 if UR else 84}%)}}
+.sub{{margin-top:{0 if UR else 12}px;font-size:{35 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.55 if UR else 1.3};text-align:center}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
 .ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.45 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
 .ft span{{width:50px;height:50px;border-radius:14px;background:#0b4fb3;display:flex;align-items:center;justify-content:center;flex:none}}
@@ -141,18 +141,19 @@ h1 .b{{display:block;font-size:{70 if UR else 86}px;color:#15803d;margin-top:{-1
   radial-gradient(rgba(255,255,255,.13) 1.7px,transparent 2px) 0 0/24px 24px,
   linear-gradient(125deg,#0c7a37 0%,#15983f 50%,#1fb553 100%);color:#fff}}
 .fo .in{{top:30px;bottom:{B + 30}px}}
-.fr{{position:absolute;left:0;right:0;top:0;bottom:96px}}
+.fr{{position:absolute;left:0;right:0;top:0;bottom:104px}}
 .fr{{display:flex;align-items:center;gap:36px}}
 .qr{{background:#fff;border-radius:26px;padding:16px 16px 10px;text-align:center;flex:none;box-shadow:0 12px 30px rgba(0,0,0,.22)}}
 .qr svg{{display:block}}
 .qr small{{display:block;color:#15803d;font-weight:800;font-size:{21 if UR else 17}px;margin-top:{0 if UR else 6}px;line-height:1.4}}
 .ct{{flex:1;min-width:0}}
-.ct .t1{{font-size:{38 if UR else 30}px;font-weight:700;line-height:{1.6 if UR else 1.2};opacity:.97}}
+.ct .t1{{font-size:{50 if UR else 40}px;font-weight:800;line-height:{1.55 if UR else 1.15};{'-webkit-text-stroke:.8px #fff;' if UR else ''}}}
 .ct .num{{font-family:P,sans-serif;direction:ltr;unicode-bidi:isolate;display:block;white-space:nowrap;font-size:98px;font-weight:800;line-height:1.05;letter-spacing:1px;margin-top:{0 if UR else 8}px;text-align:{'right' if UR else 'left'}}}
-.ct .n2{{display:inline-flex;align-items:center;gap:12px;margin-top:16px;background:#fff;color:#15803d;border-radius:40px;padding:8px 24px 8px 18px;font-family:P,sans-serif;font-size:34px;font-weight:800;direction:ltr}}
-.fb{{position:absolute;left:0;right:0;bottom:0;border-top:2px solid rgba(255,255,255,.3);padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}}
-.fb .su{{font-size:{30 if UR else 23}px;font-weight:600;line-height:{1.6 if UR else 1.3}}}
-.fb .web{{font-family:P,sans-serif;font-size:36px;font-weight:800;color:#FAE814;direction:ltr}}
+.ct .n2{{display:inline-flex;align-items:center;gap:14px;margin-top:14px;background:#fff;color:#15803d;border-radius:50px;padding:8px 30px 8px 22px;font-family:P,sans-serif;font-size:54px;font-weight:800;direction:ltr;box-shadow:0 8px 20px rgba(0,0,0,.18)}}
+.fb{{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.14);border-radius:20px;padding:{'6px 22px 12px' if UR else '16px 22px'};display:flex;align-items:center;justify-content:space-between;gap:20px}}
+.fb .su{{display:flex;align-items:center;gap:12px;font-size:{36 if UR else 26}px;font-weight:700;line-height:{1.5 if UR else 1.2};white-space:nowrap}}
+.fb .su span{{width:40px;height:40px;border-radius:50%;background:#FAE814;display:flex;align-items:center;justify-content:center;flex:none}}
+.fb .web{{font-family:P,sans-serif;font-size:40px;font-weight:800;color:#FAE814;direction:ltr;white-space:nowrap}}
 .ad{{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:{17 if UR else 14}px;opacity:.85}}
 </style></head><body dir="{'rtl' if UR else 'ltr'}">
 <div class="part hd"><div class="in">
@@ -170,9 +171,9 @@ h1 .b{{display:block;font-size:{70 if UR else 86}px;color:#15803d;margin-top:{-1
  <div class="fr">
   <div class="qr">{qr_svg(262)}<small>{T['scan']}</small></div>
   <div class="ct"><div class="t1">{T['ftop']}</div><span class="num">0319 2223292</span>
-   <span class="n2">{ic("phone", "#15803d", 30, 2.5)}0315 1777384</span></div>
+   <span class="n2">{ic("phone", "#15803d", 44, 2.5)}0315 1777384</span></div>
  </div>
- <div class="fb"><div class="su">{bdi(T['setup'])}</div><div class="web">uptrendpos.com</div></div>
+ <div class="fb"><div class="su"><span>{ic('check', '#0b1f44', 26, 3.2)}</span>{bdi(T['setup'])}</div><div class="web">uptrendpos.com</div></div>
 </div></div>
 <div class="strip" style="bottom:0;height:{8 + B}px"></div>
 </body></html>"""
