@@ -85,7 +85,7 @@ def card(g):
     li = "".join(f'<li><span class="i" style="background:{tint}">{ic(i, col)}</span><span>{t}</span></li>' for i, t in items)
     if extra:
         li += f'<li class="extra"><span class="i" style="background:{col}">{ic(extra[0], "#ffffff")}</span><span><b>{extra[1].split(":")[0]}:</b>{extra[1].split(":",1)[1]}</span></li>'
-    return f'<div class="card"><div class="ch" style="color:{col}"><i style="background:{col}"></i>{name}<em style="background:{tint};color:{col}">{len(items)}</em></div><ul>{li}</ul></div>'
+    return f'<div class="card"><div class="ch" style="color:{col}"><i style="background:{col}"></i>{name}</div><ul>{li}</ul></div>'
 
 cols = "".join('<div class="col">' + "".join(card(GROUPS[k]) for k in c) + "</div>" for c in COLS)
 cat = "".join(f'<div class="ct"><b>{n}</b><span>{l}</span></div>' for n, l in CATALOG)
@@ -152,7 +152,7 @@ li.extra{{margin-top:4px;padding-top:10px;border-top:1.5px dashed #d6e2c4;font-s
 <div class="pg">
  <div class="top"><div>
   <div class="kick">Each business, its own setup</div>
-  <h1>POS software for<br><span>{n_types} business types</span></h1>
+  <h1>One smart POS for<br><span>every kind of shop</span></h1>
   <div class="sub">Billing, stock, udhaar khata and FBR invoices. Works offline too.</div>
  </div><div class="lg">{logo}</div></div>
  <div class="grid">{cols}</div>
