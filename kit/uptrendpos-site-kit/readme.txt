@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.14
+Version: 1.9.15
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.15 (21 Dec 2026) =
+* Sahiwal office as LocalBusiness schema (address, phones, hours, map) inside Organization.
+* Core pages for the SEO plan: 7 feature sales pages + POS software in Sahiwal (draft until published), breadcrumb names, llms.txt lines once live.
+
 = 1.9.14 (20 Dec 2026) =
 * Business models in the Industries menu (desktop + mobile drawer, EN + UR): Retail POS Live; Wholesale, Warehouse, Distribution, Manufacturing Coming soon (no links).
 * CSS for the .utp-models block placed on Home and the Industries hub (EN + UR) by site/models/add_models.py.

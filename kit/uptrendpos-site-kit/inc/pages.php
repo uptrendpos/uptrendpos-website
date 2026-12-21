@@ -113,6 +113,15 @@ function utpk_core_page_list() {
 		'delete-account'         => 'Delete Account', // 1.8.1
 		'pos-software-guide'     => 'POS Software User Guide', // 1.8.9
 		'field-marketing-jobs'   => 'Field Marketing Jobs', // 1.9.7
+		// 1.9.15 (21 Dec 2026): feature sales pages + Sahiwal page (SEO plan Phase C; Abdul allowed content pages)
+		'offline-pos-software'          => 'Offline POS Software',
+		'udhaar-khata-app'              => 'Udhaar Khata App',
+		'inventory-management-software' => 'Inventory Management Software',
+		'installment-software'          => 'Installment (Qist) Software',
+		'barcode-billing-software'      => 'Barcode Billing Software',
+		'android-pos-app'               => 'Android POS App',
+		'multi-branch-pos-software'     => 'Multi-Branch POS Software',
+		'pos-software-sahiwal'          => 'POS Software in Sahiwal',
 	);
 }
 

@@ -89,6 +89,14 @@ function utpk_llms_txt() {
 		array( '/contact-us/', 'Contact', 'Free demo on WhatsApp, phone, email, office' ),
 		array( '/support/', 'Support', 'Help channels, hours and reply targets' ),
 		array( '/field-marketing-jobs/', 'Field marketing jobs', 'Commission job: free 2-day training in Sahiwal, visit shops in your city, apply on WhatsApp' ), // 1.9.7
+		array( '/offline-pos-software/', 'Offline POS software', 'Billing, udhaar, qist and FBR invoices keep working without internet and sync later' ), // 1.9.15
+		array( '/udhaar-khata-app/', 'Udhaar khata app', 'Customer credit ledger with limits, reminders and statements inside the POS' ),
+		array( '/inventory-management-software/', 'Inventory management software', 'Stock, purchases, carton-pack-piece units, batch and expiry alerts' ),
+		array( '/installment-software/', 'Installment (qist) software', 'Sell on qist with plans, due dates and reminders' ),
+		array( '/barcode-billing-software/', 'Barcode billing software', 'Scan to bill and print barcode labels' ),
+		array( '/android-pos-app/', 'Android POS app', 'The same POS on an Android phone or tablet' ),
+		array( '/multi-branch-pos-software/', 'Multi-branch POS software', 'Run more than one branch with one owner view' ),
+		array( '/pos-software-sahiwal/', 'POS software in Sahiwal', 'Our office, visits and support in Sahiwal' ),
 	);
 	foreach ( $core as $c ) {
 		$slug = trim( $c[0], '/' );
