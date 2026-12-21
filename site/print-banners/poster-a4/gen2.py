@@ -8,6 +8,7 @@ D = pathlib.Path(__file__).parent
 ICON = D / "node_modules/lucide-static/icons"
 LANG = sys.argv[1] if len(sys.argv) > 1 else "en"
 BLEED = len(sys.argv) > 2 and sys.argv[2] == "bleed"
+SOCIAL = len(sys.argv) > 2 and sys.argv[2] == "social"  # native 4:5 (1280 x 1600) for Facebook / Instagram
 UR = LANG == "ur"
 
 def ic(name, color, size=26, sw=2.2):
@@ -81,7 +82,8 @@ def bdi(s):  # Latin runs inside Urdu stay left-to-right
     return re.sub(r"([A-Za-z0-9][A-Za-z0-9/.\-]*)", r'<bdi class="lat">\1</bdi>', s) if UR else s
 
 B = 17 if BLEED else 0
-W, H = 1131 + 2 * B, 1600 + 2 * B
+W, H = (1280, 1600) if SOCIAL else (1131 + 2 * B, 1600 + 2 * B)
+M = 64 if SOCIAL else 56  # side margin
 P = 533  # each of the three parts
 logo = re.sub(r'width="1200" height="240"', 'width="360" height="72"', (D / "logo.svg").read_text(), count=1)
 tiles = "".join(
@@ -106,7 +108,7 @@ FIT = """<script>document.fonts.ready.then(function(){
  su.style.flex='none';su.style.width='max-content';var cs=getComputedStyle(fb),room=fb.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-w.getBoundingClientRect().width-34;
  var f2=parseFloat(getComputedStyle(su).fontSize)*room/su.getBoundingClientRect().width;
  su.style.fontSize=Math.min(f2,46)+'px';
- var h=document.querySelector('h1');if(getComputedStyle(document.body).direction!=='rtl'){var sp=h.querySelectorAll('span'),k=1000/(sp[1].getBoundingClientRect().right-sp[0].getBoundingClientRect().left);h.querySelectorAll('span').forEach(function(e){e.style.fontSize=Math.min(parseFloat(getComputedStyle(e).fontSize)*k,112)+'px'});}
+ var h=document.querySelector('h1');if(getComputedStyle(document.body).direction!=='rtl'){var sp=h.querySelectorAll('span'),k=(h.clientWidth-19)/(sp[1].getBoundingClientRect().right-sp[0].getBoundingClientRect().left);h.querySelectorAll('span').forEach(function(e){e.style.fontSize=Math.min(parseFloat(getComputedStyle(e).fontSize)*k,112)+'px'});}
  document.body.setAttribute('data-fit','1');});</script>"""
 
 html = f"""<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><style>{fonts}
@@ -116,7 +118,7 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden;{'
 .lat{{font-family:P,sans-serif;direction:ltr;unicode-bidi:isolate}}
 .pill .lat{{margin-inline-end:.3em}}
 .part{{position:absolute;left:0;width:{W}px;overflow:hidden}}
-.in{{position:absolute;left:{B + 56}px;right:{B + 56}px}}
+.in{{position:absolute;left:{B + M}px;right:{B + M}px}}
 /* HEADER */
 .hd{{top:0;height:{P + B}px;background:
   radial-gradient(circle at 92% 18%,rgba(71,198,131,.22),transparent 34%),
@@ -191,6 +193,6 @@ h1 .b{{display:inline-block;font-size:{118 if UR else 96}px;line-height:{1.55 if
 </div></div>
 <div class="strip" style="bottom:0;height:{8 + B}px"></div>
 {FIT}</body></html>"""
-out = D / f"poster_{LANG}{'_bleed' if BLEED else ''}.html"
+out = D / f"poster_{LANG}{'_bleed' if BLEED else ''}{'_social' if SOCIAL else ''}.html"
 out.write_text(html)
 print(out, W, H)
