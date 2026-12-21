@@ -1,0 +1,408 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Privacy Policy[[/a1]]",
+   "ur": "[[a1]]پرائیویسی پالیسی[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Delete Account[[/s1]]",
+   "ur": "[[s1]]اکاؤنٹ ڈیلیٹ کریں[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "Your data",
+   "ur": "آپ کا ڈیٹا"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Delete Your [[s1]]UpTrendPos Account[[/s1]]",
+   "ur": "اپنا [[s1]]UpTrendPos اکاؤنٹ[[/s1]] ڈیلیٹ کریں"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "You can delete your UpTrendPos account and shop data at any time, from the app or by asking us. This page shows how, what is deleted and what the law makes us keep.",
+   "ur": "آپ جب چاہیں اپنا UpTrendPos اکاؤنٹ اور دکان کا ڈیٹا ڈیلیٹ کر سکتے ہیں، ایپ سے یا ہم سے کہہ کر۔ یہ صفحہ بتاتا ہے کہ کیسے، کیا ڈیلیٹ ہوتا ہے اور قانون کے مطابق ہمیں کیا رکھنا پڑتا ہے۔"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Last updated: [[s1]]3 December 2026[[/s1]]",
+   "ur": "آخری اپڈیٹ: [[s1]]3 دسمبر 2026[[/s1]]"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "App: [[s1]]UpTrendPos[[/s1]] (Android, Windows and web)",
+   "ur": "ایپ: [[s1]]UpTrendPos[[/s1]] (اینڈرائیڈ، ونڈوز اور ویب)"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Developer: UpTrendPos, Sahiwal, Pakistan",
+   "ur": "ڈویلپر: UpTrendPos، ساہیوال، پاکستان"
+  },
+  {
+   "id": "u9",
+   "tag": "p",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "[[a1]]1. Delete your account in the app[[/a1]]",
+   "ur": "[[a1]]1۔ ایپ میں اپنا اکاؤنٹ ڈیلیٹ کریں[[/a1]]"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[a1]]2. Ask us to delete it (without the app)[[/a1]]",
+   "ur": "[[a1]]2۔ ہم سے ڈیلیٹ کروائیں (ایپ کے بغیر)[[/a1]]"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[a1]]3. What is deleted[[/a1]]",
+   "ur": "[[a1]]3۔ کیا ڈیلیٹ ہوتا ہے[[/a1]]"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[a1]]4. What we keep, and for how long[[/a1]]",
+   "ur": "[[a1]]4۔ ہم کیا رکھتے ہیں، اور کتنی دیر تک[[/a1]]"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[a1]]5. Before you delete[[/a1]]",
+   "ur": "[[a1]]5۔ ڈیلیٹ کرنے سے پہلے[[/a1]]"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[a1]]6. Questions[[/a1]]",
+   "ur": "[[a1]]6۔ سوالات[[/a1]]"
+  },
+  {
+   "id": "u16",
+   "tag": "p",
+   "en": "[[s1]]Questions?[[/s1]] We reply in Urdu or English.",
+   "ur": "[[s1]]کوئی سوال؟[[/s1]] ہم اردو یا انگریزی میں جواب دیتے ہیں۔"
+  },
+  {
+   "id": "u17",
+   "tag": "a",
+   "en": "WhatsApp 0319 2223292",
+   "ur": "واٹس ایپ 0319 2223292"
+  },
+  {
+   "id": "u18",
+   "tag": "a",
+   "en": "Call 0315 1777384",
+   "ur": "کال کریں 0315 1777384"
+  },
+  {
+   "id": "u19",
+   "tag": "a",
+   "en": "sales@uptrendpos.com",
+   "ur": "sales@uptrendpos.com"
+  },
+  {
+   "id": "u20",
+   "tag": "p",
+   "en": "The short version",
+   "ur": "مختصر بات"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "In the app: menu, [[s1]]Delete account[[/s1]], enter your password, [[s2]]Delete my account[[/s2]].",
+   "ur": "ایپ میں: مینیو، [[s1]]اکاؤنٹ ڈیلیٹ کریں[[/s1]]، اپنا پاس ورڈ لکھیں، [[s2]]میرا اکاؤنٹ ڈیلیٹ کریں[[/s2]]۔"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "No app? Send a request on WhatsApp or email from your registered number or email.",
+   "ur": "ایپ نہیں ہے؟ اپنے رجسٹرڈ نمبر یا ای میل سے واٹس ایپ یا ای میل پر درخواست بھیجیں۔"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "Your shop, all logins and shop data are deleted. It cannot be undone.",
+   "ur": "آپ کی دکان، تمام لاگ اِن اور دکان کا ڈیٹا ڈیلیٹ ہو جاتا ہے۔ یہ واپس نہیں ہو سکتا۔"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "Only sales and tax invoices that FBR law requires are kept, for the legal period, then removed.",
+   "ur": "صرف وہ سیلز اور ٹیکس انوائسز رکھی جاتی ہیں جو FBR قانون کے تحت ضروری ہیں، قانونی مدت تک، پھر ہٹا دی جاتی ہیں۔"
+  },
+  {
+   "id": "u25",
+   "tag": "h2",
+   "en": "[[s1]]1[[/s1]]Delete your account in the app",
+   "ur": "[[s1]]1[[/s1]]ایپ میں اپنا اکاؤنٹ ڈیلیٹ کریں"
+  },
+  {
+   "id": "u26",
+   "tag": "p",
+   "en": "The fastest way is from the UpTrendPos app. Use the shop owner (admin) login.",
+   "ur": "سب سے تیز طریقہ UpTrendPos ایپ سے ہے۔ دکان کے مالک (ایڈمن) کا لاگ اِن استعمال کریں۔"
+  },
+  {
+   "id": "u27",
+   "tag": "li",
+   "en": "Open the UpTrendPos app and sign in with the owner (admin) account.",
+   "ur": "UpTrendPos ایپ کھولیں اور مالک (ایڈمن) کے اکاؤنٹ سے لاگ اِن کریں۔"
+  },
+  {
+   "id": "u28",
+   "tag": "li",
+   "en": "Open the menu and tap [[s1]]Delete account[[/s1]] at the bottom.",
+   "ur": "مینیو کھولیں اور نیچے [[s1]]اکاؤنٹ ڈیلیٹ کریں[[/s1]] پر ٹیپ کریں۔"
+  },
+  {
+   "id": "u29",
+   "tag": "li",
+   "en": "Read the notice, then enter your password to confirm it is you.",
+   "ur": "نوٹس پڑھیں، پھر تصدیق کے لیے کہ یہ آپ ہی ہیں، اپنا پاس ورڈ لکھیں۔"
+  },
+  {
+   "id": "u30",
+   "tag": "li",
+   "en": "Tap [[s1]]Delete my account[[/s1]]. Your shop is deactivated and every login is signed out at once.",
+   "ur": "[[s1]]میرا اکاؤنٹ ڈیلیٹ کریں[[/s1]] پر ٹیپ کریں۔ آپ کی دکان بند ہو جاتی ہے اور ہر لاگ اِن فوراً سائن آؤٹ ہو جاتا ہے۔"
+  },
+  {
+   "id": "u31",
+   "tag": "h2",
+   "en": "[[s1]]2[[/s1]]Ask us to delete it (without the app)",
+   "ur": "[[s1]]2[[/s1]]ہم سے ڈیلیٹ کروائیں (ایپ کے بغیر)"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "If you cannot open the app, send us a deletion request from the phone number or email address registered with your shop. Write your shop name and your registered email or phone number.",
+   "ur": "اگر آپ ایپ نہیں کھول سکتے تو اپنی دکان کے ساتھ رجسٹرڈ فون نمبر یا ای میل سے ہمیں ڈیلیٹ کرنے کی درخواست بھیجیں۔ اپنی دکان کا نام اور اپنا رجسٹرڈ ای میل یا فون نمبر لکھیں۔"
+  },
+  {
+   "id": "u33",
+   "tag": "li",
+   "en": "WhatsApp: [[a1]]0319 2223292[[/a1]]",
+   "ur": "واٹس ایپ: [[a1]]0319 2223292[[/a1]]"
+  },
+  {
+   "id": "u34",
+   "tag": "li",
+   "en": "Email: [[a1]]sales@uptrendpos.com[[/a1]] with the subject \"Delete my UpTrendPos account\"",
+   "ur": "ای میل: [[a1]]sales@uptrendpos.com[[/a1]]، موضوع میں لکھیں \"میرا UpTrendPos اکاؤنٹ ڈیلیٹ کریں\""
+  },
+  {
+   "id": "u35",
+   "tag": "li",
+   "en": "Call: [[a1]]0319 2223292[[/a1]] or [[a2]]0315 1777384[[/a2]]",
+   "ur": "کال: [[a1]]0319 2223292[[/a1]] یا [[a2]]0315 1777384[[/a2]]"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "We first check that the request comes from the shop owner, so nobody else can delete your shop. Then we delete the account and confirm it to you on WhatsApp or email.",
+   "ur": "ہم پہلے چیک کرتے ہیں کہ درخواست دکان کے مالک کی طرف سے ہے، تاکہ کوئی اور آپ کی دکان ڈیلیٹ نہ کر سکے۔ پھر ہم اکاؤنٹ ڈیلیٹ کرتے ہیں اور واٹس ایپ یا ای میل پر آپ کو اس کی تصدیق بھیجتے ہیں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "h2",
+   "en": "[[s1]]3[[/s1]]What is deleted",
+   "ur": "[[s1]]3[[/s1]]کیا ڈیلیٹ ہوتا ہے"
+  },
+  {
+   "id": "u38",
+   "tag": "li",
+   "en": "Your shop account and all its logins: owner, staff and branch logins",
+   "ur": "آپ کی دکان کا اکاؤنٹ اور اس کے تمام لاگ اِن: مالک، عملے اور برانچ کے لاگ اِن"
+  },
+  {
+   "id": "u39",
+   "tag": "li",
+   "en": "Your products, stock, customers, vendors, ledgers and udhaar records",
+   "ur": "آپ کے پروڈکٹس، اسٹاک، گاہک، سپلائر، لیجر اور ادھار کا ریکارڈ"
+  },
+  {
+   "id": "u40",
+   "tag": "li",
+   "en": "Your shop settings, bill design, logo and notes",
+   "ur": "آپ کی دکان کی سیٹنگز، بل ڈیزائن، لوگو اور نوٹس"
+  },
+  {
+   "id": "u41",
+   "tag": "li",
+   "en": "Your sign-in details (email, phone number and password)",
+   "ur": "آپ کی لاگ اِن تفصیلات (ای میل، فون نمبر اور پاس ورڈ)"
+  },
+  {
+   "id": "u42",
+   "tag": "p",
+   "en": "After deletion you cannot open this shop or its data again. This cannot be undone.",
+   "ur": "ڈیلیٹ کرنے کے بعد آپ یہ دکان یا اس کا ڈیٹا دوبارہ نہیں کھول سکتے۔ یہ واپس نہیں ہو سکتا۔"
+  },
+  {
+   "id": "u43",
+   "tag": "h2",
+   "en": "[[s1]]4[[/s1]]What we keep, and for how long",
+   "ur": "[[s1]]4[[/s1]]ہم کیا رکھتے ہیں، اور کتنی دیر تک"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "Sales and tax invoices that Pakistani tax law (FBR) requires a business to keep are retained only for the period the law requires. They are not used for anything else and are permanently removed when that period ends.",
+   "ur": "وہ سیلز اور ٹیکس انوائسز جو پاکستان کے ٹیکس قانون (FBR) کے تحت کاروبار کو رکھنی ہوتی ہیں، صرف قانون میں دی گئی مدت تک رکھی جاتی ہیں۔ انہیں کسی اور کام کے لیے استعمال نہیں کیا جاتا اور وہ مدت ختم ہوتے ہی ہمیشہ کے لیے ہٹا دی جاتی ہیں۔"
+  },
+  {
+   "id": "u45",
+   "tag": "p",
+   "en": "Data saved on your own phone or computer stays there until you uninstall the app or clear its data.",
+   "ur": "آپ کے اپنے فون یا کمپیوٹر میں محفوظ ڈیٹا وہیں رہتا ہے جب تک آپ ایپ ان انسٹال نہ کریں یا اس کا ڈیٹا صاف نہ کریں۔"
+  },
+  {
+   "id": "u46",
+   "tag": "h2",
+   "en": "[[s1]]5[[/s1]]Before you delete",
+   "ur": "[[s1]]5[[/s1]]ڈیلیٹ کرنے سے پہلے"
+  },
+  {
+   "id": "u47",
+   "tag": "li",
+   "en": "Export your sales, stock and ledgers to Excel if you want your own copy. After deletion we cannot give your data back.",
+   "ur": "اگر آپ اپنی کاپی چاہتے ہیں تو اپنی سیلز، اسٹاک اور لیجر Excel میں ایکسپورٹ کر لیں۔ ڈیلیٹ کے بعد ہم آپ کا ڈیٹا واپس نہیں دے سکتے۔"
+  },
+  {
+   "id": "u48",
+   "tag": "li",
+   "en": "If you only want to stop for a while, you do not need to delete. Talk to us and we will tell you your options.",
+   "ur": "اگر آپ صرف کچھ عرصے کے لیے رکنا چاہتے ہیں تو ڈیلیٹ کرنے کی ضرورت نہیں۔ ہم سے بات کریں، ہم آپ کو آپ کے آپشنز بتائیں گے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "li",
+   "en": "Deleting the account does not delete the app from your phone. Uninstall it as well if you no longer need it.",
+   "ur": "اکاؤنٹ ڈیلیٹ کرنے سے ایپ آپ کے فون سے ڈیلیٹ نہیں ہوتی۔ اگر اب ضرورت نہیں تو اسے بھی ان انسٹال کر دیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "h2",
+   "en": "[[s1]]6[[/s1]]Questions",
+   "ur": "[[s1]]6[[/s1]]سوالات"
+  },
+  {
+   "id": "u51",
+   "tag": "p",
+   "en": "This page is part of our [[a1]]Privacy Policy[[/a1]]. For any question about your data, contact us:",
+   "ur": "یہ صفحہ ہماری [[a1]]پرائیویسی پالیسی[[/a1]] کا حصہ ہے۔ اپنے ڈیٹا کے بارے میں کسی بھی سوال کے لیے ہم سے رابطہ کریں:"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "[[s1]]UpTrendPos[[/s1]][[br]]House No 193/A, Umer Block, Shadab Town, Sahiwal 57000, Punjab, Pakistan",
+   "ur": "[[s1]]UpTrendPos[[/s1]][[br]]مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال 57000, پنجاب، پاکستان"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "Phone and WhatsApp: [[a1]]0319 2223292[[/a1]] or [[a2]]0315 1777384[[/a2]][[br]]Email: [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "فون اور واٹس ایپ: [[a1]]0319 2223292[[/a1]] یا [[a2]]0315 1777384[[/a2]][[br]]ای میل: [[a3]]sales@uptrendpos.com[[/a3]]"
+  },
+  {
+   "id": "u54",
+   "tag": "p",
+   "en": "Last updated: [[s1]]3 December 2026[[/s1]]. Read also:",
+   "ur": "آخری اپڈیٹ: [[s1]]3 دسمبر 2026[[/s1]]۔ یہ بھی پڑھیں:"
+  },
+  {
+   "id": "u55",
+   "tag": "div",
+   "en": "[[a1]]Terms and Conditions[[/a1]][[a2]]Privacy Policy[[/a2]][[a3]]Contact us[[/a3]]",
+   "ur": "[[a1]]شرائط و ضوابط[[/a1]][[a2]]پرائیویسی پالیسی[[/a2]][[a3]]رابطہ کریں[[/a3]]"
+  },
+  {
+   "id": "u56",
+   "tag": "p",
+   "en": "Written in plain words and reviewed by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]3 December 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ آسان الفاظ میں لکھا گیا ہے اور ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے اسے چیک کیا ہے۔ آخری اپڈیٹ [[t2]]3 دسمبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u57",
+   "tag": "li",
+   "en": "Plain words",
+   "ur": "آسان الفاظ"
+  },
+  {
+   "id": "u58",
+   "tag": "li",
+   "en": "Your data, your choice",
+   "ur": "آپ کا ڈیٹا، آپ کی مرضی"
+  },
+  {
+   "id": "u59",
+   "tag": "li",
+   "en": "Questions answered on WhatsApp",
+   "ur": "سوالوں کے جواب واٹس ایپ پر"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Delete Your UpTrendPos Account and Data | UpTrendPos",
+   "ur": "اپنا UpTrendPos اکاؤنٹ اور ڈیٹا ڈیلیٹ کریں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "How to delete your UpTrendPos account: in the app or by WhatsApp or email. What is deleted, what tax law makes us keep and for how long.",
+   "ur": "اپنا UpTrendPos اکاؤنٹ ڈیلیٹ کرنے کا طریقہ: ایپ میں یا واٹس ایپ اور ای میل سے۔ کیا ڈیلیٹ ہوتا ہے، اور ٹیکس قانون کے تحت ہم کیا اور کتنی دیر تک رکھتے ہیں۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "delete UpTrendPos account, UpTrendPos data deletion, delete POS account",
+   "ur": "UpTrendPos اکاؤنٹ ڈیلیٹ کریں, UpTrendPos ڈیٹا ڈیلیٹ, POS اکاؤنٹ ڈیلیٹ کریں"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Document",
+   "ur": "دستاویز"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}

@@ -396,8 +396,10 @@
   "order": 49,
   "slug": "delete-account",
   "kind": "core",
-  "status": "queued",
-  "note": "added 3 Dec 2026 (account deletion page, Google Play data-deletion URL)"
+  "status": "published",
+  "note": "added 3 Dec 2026 (account deletion page, Google Play data-deletion URL)",
+  "published": "2026-12-21",
+  "url": "https://uptrendpos.com/ur/delete-account/"
  },
  {
   "order": 50,
