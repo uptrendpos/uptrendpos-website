@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""A4 wall poster v2 (3 equal parts: header / businesses / contact). python3 gen2.py en|ur [bleed]"""
+import re, sys, pathlib
+from urllib.parse import quote
+import segno
+
+D = pathlib.Path(__file__).parent
+ICON = D / "node_modules/lucide-static/icons"
+LANG = sys.argv[1] if len(sys.argv) > 1 else "en"
+BLEED = len(sys.argv) > 2 and sys.argv[2] == "bleed"
+UR = LANG == "ur"
+
+def ic(name, color, size=26, sw=2.2):
+    s = (ICON / f"{name}.svg").read_text()
+    s = re.sub(r"<!--.*?-->", "", s, flags=re.S)
+    s = re.sub(r'width="\d+"', f'width="{size}"', s, count=1)
+    s = re.sub(r'height="\d+"', f'height="{size}"', s, count=1)
+    s = s.replace('stroke="currentColor"', f'stroke="{color}"').replace('stroke-width="2"', f'stroke-width="{sw}"')
+    return re.sub(r'class="[^"]*"', "", s).strip()
+
+WA_URL = "https://wa.me/923192223292?text=" + quote("UpTrendPos free demo")
+def qr_svg(size):
+    q = segno.make(WA_URL, error="h", boost_error=False)
+    m = [list(r) for r in q.matrix]; n = len(m)
+    fz = lambda r, c: (r < 7 and c < 7) or (r < 7 and c >= n - 7) or (r >= n - 7 and c < 7)
+    a, b = n // 2 - 4, n // 2 + 4
+    dots = "".join(f'<rect x="{c+.08}" y="{r+.08}" width=".84" height=".84" rx=".32"/>'
+                   for r in range(n) for c in range(n) if m[r][c] and not fz(r, c) and not (a <= r <= b and a <= c <= b))
+    fd = lambda x, y: (f'<rect x="{x+.5}" y="{y+.5}" width="6" height="6" rx="1.8" fill="none" stroke="#0a2a6b" stroke-width="1"/>'
+                       f'<rect x="{x+2}" y="{y+2}" width="3" height="3" rx="1" fill="#16a34a"/>')
+    icon = ic("message-circle", "#ffffff", 24, 2.4)
+    icon = re.sub(r'\swidth="24" height="24"', "", icon, count=1).replace("<svg", f'<svg x="{a+1.6}" y="{a+1.6}" width="{b-a-2.2}" height="{b-a-2.2}"', 1)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 {n+2} {n+2}" width="{size}" height="{size}"><g fill="#0a2a6b">{dots}</g>'
+            f'{fd(0,0)}{fd(n-7,0)}{fd(0,n-7)}<rect x="{a+.6}" y="{a+.6}" width="{b-a-.2}" height="{b-a-.2}" rx="2" fill="#16a34a"/>{icon}</svg>')
+
+BLUE, GREEN, ORANGE = ("#0b4fb3", "#e8f0fd"), ("#15803d", "#e7f6ec"), ("#c2410c", "#fdeee4")
+BIZ = [  # icon, English, Urdu, colour
+    ("pill", "Pharmacy", "فارمیسی", GREEN),
+    ("shopping-cart", "Grocery &amp; Mart", "کریانہ اور مارٹ", BLUE),
+    ("sun", "Solar Shop", "سولر شاپ", ORANGE),
+    ("tv", "Electronics", "الیکٹرونکس", BLUE),
+    ("sprout", "Seeds &amp; Fertilizer", "بیج اور کھاد", GREEN),
+    ("chef-hat", "Restaurants", "ریسٹورنٹ", ORANGE),
+    ("sparkles", "Cosmetics", "کاسمیٹکس", GREEN),
+    ("shirt", "Clothing", "کپڑے اور گارمنٹس", BLUE),
+    ("footprints", "Shoes &amp; Footwear", "جوتوں کی دکان", ORANGE),
+    ("smartphone", "Mobile Shops", "موبائل شاپ", BLUE),
+    ("hammer", "Hardware &amp; Sanitary", "ہارڈویئر اور سینیٹری", GREEN),
+    ("paint-roller", "Paint Shops", "پینٹ اسٹور", ORANGE),
+    ("wrench", "Auto Spare Parts", "آٹو اسپیئر پارٹس", BLUE),
+    ("car", "Vehicle Showrooms", "وہیکل شوروم", GREEN),
+]
+T = {
+ "en": dict(
+   trial="7-day free trial",
+   h1a="Point of Sale", h1b="Software",
+   sub="Billing, stock, udhaar khata and FBR invoices in one app",
+   f1="Works without internet", f2="FBR invoices", f3="Android, Windows &amp; Web",
+   mid="Made for your business",
+   more1="Your business is not listed?", more2="We have setups for many more. Contact us",
+   ftop="Free demo: WhatsApp or call",
+   scan="Scan for WhatsApp",
+   setup="We set up your shop: products, users and printer",
+   addr="House No 193/A, Umer Block, Shadab Town, Sahiwal",
+ ),
+ "ur": dict(
+   trial="7 دن کی مفت آزمائش",
+   h1a="پوائنٹ آف سیل", h1b="سافٹ ویئر",
+   sub="بلنگ، اسٹاک، ادھار کھاتہ اور FBR انوائس، سب ایک ایپ میں",
+   f1="انٹرنیٹ کے بغیر بھی چلتا ہے", f2="FBR انوائس", f3="اینڈرائیڈ، ونڈوز اور ویب",
+   mid="آپ کے کاروبار کے لیے",
+   more1="آپ کا کاروبار یہاں نہیں؟", more2="اور بھی بہت سے کاروباروں کا سیٹ اپ موجود ہے، رابطہ کریں",
+   ftop="مفت ڈیمو کے لیے واٹس ایپ یا کال کریں",
+   scan="واٹس ایپ کے لیے اسکین کریں",
+   setup="دکان کا مکمل سیٹ اپ ہم کرتے ہیں: پروڈکٹس، یوزرز اور پرنٹر",
+   addr="مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال",
+ ),
+}[LANG]
+
+def bdi(s):  # Latin runs inside Urdu stay left-to-right
+    return re.sub(r"([A-Za-z0-9][A-Za-z0-9/.\-]*)", r'<bdi class="lat">\1</bdi>', s) if UR else s
+
+B = 17 if BLEED else 0
+W, H = 1131 + 2 * B, 1600 + 2 * B
+P = 533  # each of the three parts
+logo = re.sub(r'width="1200" height="240"', 'width="360" height="72"', (D / "logo.svg").read_text(), count=1)
+tiles = "".join(
+    f'<div class="tile"><span class="ti" style="background:{c[1]}">{ic(i, c[0], 30, 2.3)}</span><span class="tn">{bdi(ur if UR else en)}</span></div>'
+    for i, en, ur, c in BIZ)
+more = f'<div class="tile more"><span class="ti" style="background:#fff">{ic("store", "#0b4fb3", 30, 2.3)}</span><span class="tn"><b>{T["more1"]}</b><small>{T["more2"]}</small></span></div>'
+feat = "".join(f'<div class="ft"><span>{ic(i, "#fff", 22, 2.6)}</span>{bdi(t)}</div>'
+               for i, t in (("wifi-off", T["f1"]), ("file-check", T["f2"]), ("smartphone", T["f3"])))
+fonts = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url(poppins-latin-{w}-normal.woff2)}}" for w in (400, 500, 600, 700, 800))
+fonts += "@font-face{font-family:JNN;src:url(jnn.woff2)}"
+base_font = "JNN,P,sans-serif" if UR else "P,sans-serif"
+
+html = f"""<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><style>{fonts}
+*{{box-sizing:border-box;margin:0;padding:0}}
+html,body{{width:{W}px;height:{H}px;background:#fff}}
+body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden}}
+.lat{{font-family:P,sans-serif;direction:ltr;unicode-bidi:isolate}}
+.pill .lat{{margin-inline-end:.3em}}
+.part{{position:absolute;left:0;width:{W}px;overflow:hidden}}
+.in{{position:absolute;left:{B + 56}px;right:{B + 56}px}}
+/* HEADER */
+.hd{{top:0;height:{P + B}px;background:
+  radial-gradient(circle at 92% 18%,rgba(71,198,131,.22),transparent 34%),
+  radial-gradient(circle at 6% 92%,rgba(8,132,246,.16),transparent 38%),
+  radial-gradient(rgba(11,79,179,.16) 1.7px,transparent 2px) 0 0/24px 24px,#f7faff}}
+.hd .in{{top:{B + 44}px;bottom:30px}}
+.row{{display:flex;align-items:center;justify-content:space-between}}
+.lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
+.lg svg{{display:block;width:330px;height:auto}}
+.pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
+h1{{margin-top:{6 if UR else 34}px;font-weight:800;line-height:{1.42 if UR else 1.0};letter-spacing:{0 if UR else -1}px}}
+h1 .a{{display:block;font-size:{86 if UR else 104}px;color:#0b1f44}}
+h1 .b{{display:block;font-size:{74 if UR else 92}px;color:#15803d;margin-top:{-14 if UR else 4}px}}
+.sub{{margin-top:{0 if UR else 20}px;font-size:{32 if UR else 28}px;font-weight:600;color:#1e3a6e;line-height:{1.7 if UR else 1.3}}}
+.feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
+.ft{{flex:1;display:flex;align-items:center;gap:10px;background:#0b4fb3;color:#fff;border-radius:16px;padding:{'4px 14px 10px' if UR else '12px 14px'};font-size:{26 if UR else 19}px;font-weight:700;line-height:1.5}}
+.ft span{{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;flex:none}}
+.ft:nth-child(2){{background:#15803d}}.ft:nth-child(3){{background:#0b1f44}}
+.strip{{position:absolute;left:0;width:{W}px;height:8px;background:linear-gradient(90deg,#0884F6 0 33.3%,#FAE814 33.3% 66.6%,#47C683 66.6%)}}
+/* CENTER */
+.md{{top:{P + B}px;height:{P}px;background:#fff}}
+.md .in{{top:26px;bottom:22px;display:flex;flex-direction:column}}
+.mh{{display:flex;align-items:center;gap:16px;font-size:{40 if UR else 32}px;font-weight:800;color:#0b1f44;line-height:{1.5 if UR else 1.2}}}
+.mh:before,.mh:after{{content:"";flex:1;height:3px;border-radius:2px;background:linear-gradient(90deg,transparent,#c9d8f0)}}
+.mh:after{{background:linear-gradient(90deg,#c9d8f0,transparent)}}
+.grid{{flex:1;margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:12px}}
+.tile{{display:flex;align-items:center;gap:12px;border:2px solid #e3eaf5;border-radius:18px;padding:0 12px;background:#fff;box-shadow:0 4px 12px rgba(11,31,68,.05)}}
+.ti{{width:56px;height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;flex:none}}
+.tn{{font-size:{31 if UR else 22}px;font-weight:700;line-height:{1.45 if UR else 1.15};color:#0b1f44}}
+.more{{grid-column:span 2;background:linear-gradient(120deg,#0b4fb3,#0b1f44);border:none}}
+.more .tn b{{display:block;color:#FAE814;font-size:{28 if UR else 22}px}}
+.more .tn small{{display:block;color:#fff;font-size:{22 if UR else 16}px;font-weight:{400 if UR else 500};margin-top:{0 if UR else 3}px}}
+/* FOOTER */
+.fo{{top:{2 * P + B}px;height:{P + B}px;background:
+  radial-gradient(rgba(255,255,255,.13) 1.7px,transparent 2px) 0 0/24px 24px,
+  linear-gradient(125deg,#0c7a37 0%,#15983f 50%,#1fb553 100%);color:#fff}}
+.fo .in{{top:30px;bottom:{B + 30}px}}
+.fr{{position:absolute;left:0;right:0;top:0;bottom:96px}}
+.fr{{display:flex;align-items:center;gap:36px}}
+.qr{{background:#fff;border-radius:26px;padding:16px 16px 10px;text-align:center;flex:none;box-shadow:0 12px 30px rgba(0,0,0,.22)}}
+.qr svg{{display:block}}
+.qr small{{display:block;color:#15803d;font-weight:800;font-size:{21 if UR else 17}px;margin-top:{0 if UR else 6}px;line-height:1.4}}
+.ct{{flex:1;min-width:0}}
+.ct .t1{{font-size:{38 if UR else 30}px;font-weight:700;line-height:{1.6 if UR else 1.2};opacity:.97}}
+.ct .num{{font-family:P,sans-serif;direction:ltr;unicode-bidi:isolate;display:block;white-space:nowrap;font-size:98px;font-weight:800;line-height:1.05;letter-spacing:1px;margin-top:{0 if UR else 8}px;text-align:{'right' if UR else 'left'}}}
+.ct .n2{{display:inline-flex;align-items:center;gap:12px;margin-top:16px;background:#fff;color:#15803d;border-radius:40px;padding:8px 24px 8px 18px;font-family:P,sans-serif;font-size:34px;font-weight:800;direction:ltr}}
+.fb{{position:absolute;left:0;right:0;bottom:0;border-top:2px solid rgba(255,255,255,.3);padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}}
+.fb .su{{font-size:{30 if UR else 23}px;font-weight:600;line-height:{1.6 if UR else 1.3}}}
+.fb .web{{font-family:P,sans-serif;font-size:36px;font-weight:800;color:#FAE814;direction:ltr}}
+.ad{{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:{17 if UR else 14}px;opacity:.85}}
+</style></head><body dir="{'rtl' if UR else 'ltr'}">
+<div class="part hd"><div class="in">
+ <div class="row"><div class="lg">{logo}</div><div class="pill">{bdi(T['trial'])}</div></div>
+ <h1><span class="a">{T['h1a']}</span><span class="b">{T['h1b']}</span></h1>
+ <div class="sub">{bdi(T['sub'])}</div>
+ <div class="feats">{feat}</div>
+</div></div>
+<div class="strip" style="top:{P + B - 4}px"></div>
+<div class="part md"><div class="in">
+ <div class="mh">{T['mh'] if 'mh' in T else T['mid']}</div>
+ <div class="grid">{tiles}{more}</div>
+</div></div>
+<div class="part fo"><div class="in">
+ <div class="fr">
+  <div class="qr">{qr_svg(262)}<small>{T['scan']}</small></div>
+  <div class="ct"><div class="t1">{T['ftop']}</div><span class="num">0319 2223292</span>
+   <span class="n2">{ic("phone", "#15803d", 30, 2.5)}0315 1777384</span></div>
+ </div>
+ <div class="fb"><div class="su">{bdi(T['setup'])}</div><div class="web">uptrendpos.com</div></div>
+</div></div>
+<div class="strip" style="bottom:0;height:{8 + B}px"></div>
+</body></html>"""
+out = D / f"poster_{LANG}{'_bleed' if BLEED else ''}.html"
+out.write_text(html)
+print(out, W, H)
