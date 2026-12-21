@@ -46,8 +46,8 @@ BIZ = [  # icon, English, Urdu, colour
     ("footprints", "Shoes &amp; Footwear", "جوتوں کی دکان", ORANGE),
     ("smartphone", "Mobile Shops", "موبائل شاپ", BLUE),
     ("hammer", "Hardware &amp; Sanitary", "ہارڈویئر اور سینیٹری", GREEN),
-    ("paint-roller", "Paint Shops", "پینٹ اسٹور", ORANGE),
-    ("wrench", "Auto Spare Parts", "آٹو اسپیئر پارٹس", BLUE),
+    ("paint-roller", "Paint Shops", "پینٹ سٹور", ORANGE),
+    ("wrench", "Auto Spare Parts", "آٹو سپیئر پارٹس", BLUE),
     ("car", "Vehicle Showrooms", "وہیکل شوروم", GREEN),
 ]
 T = {
@@ -60,19 +60,19 @@ T = {
    more1="Don't see your business?", more2="We set up many more. Contact us",
    ftop="Free demo: WhatsApp or call",
    scan="Scan for WhatsApp",
-   setup="Full shop setup: products, users &amp; printer",
+   setup="Full shop setup: products, staff &amp; printer",
    addr="House No 193/A, Umer Block, Shadab Town, Sahiwal",
  ),
  "ur": dict(
-   trial="7 دن کی مفت آزمائش",
+   trial="7 دن فری ٹرائل",
    h1a="پوائنٹ آف سیل", h1b="سافٹ ویئر",
-   sub="بلنگ، اسٹاک، ادھار کھاتہ اور FBR انوائس، سب ایک ایپ میں",
+   sub="بلنگ، سٹاک، ادھار کھاتہ اور FBR انوائس، سب ایک ایپ میں",
    f1="انٹرنیٹ کے بغیر بھی چلتا ہے", f2="FBR انوائس", f3="اینڈرائیڈ، ونڈوز اور ویب",
    mid="آپ کے کاروبار کے لیے",
    more1="آپ کا کاروبار یہاں نہیں؟", more2="اور بھی بہت سے کاروبار، رابطہ کریں",
    ftop="مفت ڈیمو کے لیے واٹس ایپ یا کال کریں",
-   scan="واٹس ایپ کے لیے اسکین کریں",
-   setup="دکان کا مکمل سیٹ اپ ہم کرتے ہیں: پروڈکٹس، یوزرز اور پرنٹر",
+   scan="واٹس ایپ کے لیے سکین کریں",
+   setup="دکان کا مکمل سیٹ اپ ہم کرتے ہیں: آئٹمز، سٹاف اور پرنٹر",
    addr="مکان نمبر 193/A، عمر بلاک، شاداب ٹاؤن، ساہیوال",
  ),
 }[LANG]
@@ -97,7 +97,7 @@ base_font = "JNN,P,sans-serif" if UR else "P,sans-serif"
 html = f"""<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><style>{fonts}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:{W}px;height:{H}px;background:#fff}}
-body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden}}
+body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden;{'word-spacing:.14em;' if UR else ''}}}
 .lat{{font-family:P,sans-serif;direction:ltr;unicode-bidi:isolate}}
 .pill .lat{{margin-inline-end:.3em}}
 .part{{position:absolute;left:0;width:{W}px;overflow:hidden}}
@@ -112,12 +112,12 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden}}
 .lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
 .lg svg{{display:block;width:330px;height:auto}}
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
-h1{{margin-top:{0 if UR else 12}px;font-weight:800;line-height:{1.3 if UR else 1.0};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
-h1 .a{{display:block;font-size:{118 if UR else 122}px;color:#0b1f44;{'-webkit-text-stroke:3.4px #0b1f44;' if UR else ''}}}
-h1 .b{{display:inline-block;font-size:{100 if UR else 104}px;color:#15803d;margin-top:{-40 if UR else 2}px;padding:0 18px;-webkit-text-stroke:{'3.4px' if UR else '1.2px'} #15803d;background:linear-gradient(transparent {66 if UR else 60}%,#FAE814 {66 if UR else 60}%,#FAE814 {86 if UR else 84}%,transparent {86 if UR else 84}%)}}
-.sub{{margin-top:{-6 if UR else 12}px;font-size:{35 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.55 if UR else 1.3};text-align:center}}
+h1{{margin-top:{30 if UR else 12}px;font-weight:800;line-height:{1.55 if UR else 1.0};word-spacing:{'.12em' if UR else '0'};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
+h1 .a{{display:{'inline' if UR else 'block'};font-size:{114 if UR else 122}px;color:#0b1f44;{'-webkit-text-stroke:2.4px #0b1f44;' if UR else ''}}}
+h1 .b{{display:inline-block;font-size:{112 if UR else 104}px;line-height:{1.55 if UR else 1};color:#15803d;margin-top:{0 if UR else 2}px;margin-inline-start:{18 if UR else 0}px;padding:0 18px;-webkit-text-stroke:{'2.4px' if UR else '1.2px'} #15803d;background:linear-gradient(transparent {66 if UR else 60}%,#FAE814 {66 if UR else 60}%,#FAE814 {86 if UR else 84}%,transparent {86 if UR else 84}%)}}
+.sub{{margin-top:{14 if UR else 12}px;font-size:{36 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.8 if UR else 1.3};word-spacing:{'.15em' if UR else '0'};{'-webkit-text-stroke:.5px #1e3a6e;' if UR else ''};text-align:center}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
-.ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.45 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
+.ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.7 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
 .ft span{{width:50px;height:50px;border-radius:14px;background:#0b4fb3;display:flex;align-items:center;justify-content:center;flex:none}}
 .ft:nth-child(2){{border-color:#15803d}}.ft:nth-child(2) span{{background:#15803d}}.ft:nth-child(3){{border-color:#c2410c}}.ft:nth-child(3) span{{background:#c2410c}}
 .strip{{position:absolute;left:0;width:{W}px;height:8px;background:linear-gradient(90deg,#0884F6 0 33.3%,#FAE814 33.3% 66.6%,#47C683 66.6%)}}
@@ -130,11 +130,11 @@ h1 .b{{display:inline-block;font-size:{100 if UR else 104}px;color:#15803d;margi
 .grid{{flex:1;margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:12px}}
 .tile{{display:flex;align-items:center;gap:12px;border:2px solid #e3eaf5;border-radius:18px;padding:0 12px;background:#fff;box-shadow:0 4px 12px rgba(11,31,68,.05)}}
 .ti{{width:56px;height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;flex:none}}
-.tn{{font-size:{32 if UR else 22}px;font-weight:700;line-height:{1.45 if UR else 1.15};color:#0b1f44;{'-webkit-text-stroke:.7px #0b1f44;' if UR else ''}}}
+.tn{{font-size:{32 if UR else 22}px;font-weight:700;line-height:{1.7 if UR else 1.15};color:#0b1f44;{'-webkit-text-stroke:.7px #0b1f44;' if UR else ''}}}
 .more{{grid-column:span 2;background:#fffbe0;border:2.5px dashed #e3c400;justify-content:center;text-align:center;padding:0 14px}}
 .more .tn{{width:100%}}
-.more .tn b{{display:block;color:#15803d;font-size:{38 if UR else 30}px;font-weight:800;line-height:{1.25 if UR else 1.15};{'-webkit-text-stroke:1.2px #15803d;' if UR else ''}}}
-.more .tn small{{display:block;color:#0b1f44;font-size:{30 if UR else 23}px;font-weight:{400 if UR else 700};margin-top:{0 if UR else 6}px;line-height:{1.3 if UR else 1.2};{'-webkit-text-stroke:.6px #0b1f44;' if UR else ''}}}
+.more .tn b{{display:block;color:#15803d;font-size:{35 if UR else 30}px;font-weight:800;line-height:{1.4 if UR else 1.15};{'-webkit-text-stroke:1.2px #15803d;' if UR else ''}}}
+.more .tn small{{display:block;color:#0b1f44;font-size:{28 if UR else 23}px;font-weight:{400 if UR else 700};margin-top:{0 if UR else 6}px;line-height:{1.45 if UR else 1.2};{'-webkit-text-stroke:.6px #0b1f44;' if UR else ''}}}
 /* FOOTER */
 .fo{{top:{2 * P + B}px;height:{P + B}px;background:
   radial-gradient(rgba(255,255,255,.13) 1.7px,transparent 2px) 0 0/24px 24px,
@@ -146,11 +146,11 @@ h1 .b{{display:inline-block;font-size:{100 if UR else 104}px;color:#15803d;margi
 .qr svg{{display:block}}
 .qr small{{display:block;color:#15803d;font-weight:800;font-size:{21 if UR else 17}px;margin-top:{0 if UR else 6}px;line-height:1.4}}
 .ct{{flex:1;min-width:0}}
-.ct .t1{{font-size:{50 if UR else 40}px;font-weight:800;line-height:{1.55 if UR else 1.15};{'-webkit-text-stroke:.8px #fff;' if UR else ''}}}
+.ct .t1{{font-size:{50 if UR else 40}px;font-weight:800;line-height:{1.8 if UR else 1.15};{'-webkit-text-stroke:.8px #fff;' if UR else ''}}}
 .ct .num{{font-family:P,sans-serif;direction:ltr;unicode-bidi:isolate;display:block;white-space:nowrap;font-size:98px;font-weight:800;line-height:1.05;letter-spacing:1px;margin-top:{0 if UR else 8}px;text-align:{'right' if UR else 'left'}}}
 .ct .n2{{display:inline-flex;align-items:center;gap:14px;margin-top:14px;background:#fff;color:#15803d;border-radius:50px;padding:8px 30px 8px 22px;font-family:P,sans-serif;font-size:54px;font-weight:800;direction:ltr;box-shadow:0 8px 20px rgba(0,0,0,.18)}}
 .fb{{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.14);border-radius:20px;padding:{'6px 22px 12px' if UR else '16px 22px'};display:flex;align-items:center;justify-content:space-between;gap:20px}}
-.fb .su{{display:flex;align-items:center;gap:12px;font-size:{36 if UR else 26}px;font-weight:700;line-height:{1.5 if UR else 1.2};white-space:nowrap}}
+.fb .su{{display:flex;align-items:center;gap:12px;font-size:{36 if UR else 26}px;font-weight:700;line-height:{1.75 if UR else 1.2};white-space:nowrap}}
 .fb .su span{{width:40px;height:40px;border-radius:50%;background:#FAE814;display:flex;align-items:center;justify-content:center;flex:none}}
 .fb .web{{font-family:P,sans-serif;font-size:40px;font-weight:800;color:#FAE814;direction:ltr;white-space:nowrap}}
 .ad{{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:{17 if UR else 14}px;opacity:.85}}
