@@ -124,9 +124,9 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden;{'
 .lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
 .lg svg{{display:block;width:330px;height:auto}}
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
-h1{{margin-top:{30 if UR else 12}px;font-weight:800;line-height:{1.55 if UR else 1.0};word-spacing:{'.12em' if UR else '0'};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
+h1{{margin-top:{30 if UR else 12}px;font-weight:800;line-height:{1.55 if UR else 1.0};word-spacing:0;letter-spacing:{0 if UR else -1.5}px;text-align:center}}
 h1 .a{{display:{'inline' if UR else 'block'};font-size:{122 if UR else 122}px;color:#0b1f44;}}
-h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 if UR else 1};color:#15803d;margin-top:{0 if UR else 2}px;margin-inline-start:{22 if UR else 0}px;padding:0 {0 if UR else 18}px;-webkit-text-stroke:{'0' if UR else '1.2px'} #15803d;background:{'none' if UR else 'linear-gradient(transparent 60%,#FAE814 60%,#FAE814 84%,transparent 84%)'}}}
+h1 .b{{display:inline-block;font-size:{118 if UR else 104}px;line-height:{1.55 if UR else 1};color:#15803d;margin-top:{0 if UR else 2}px;margin-inline-start:{16 if UR else 0}px;padding:0 {0 if UR else 18}px;-webkit-text-stroke:{'0' if UR else '1.2px'} #15803d;background:{'none' if UR else 'linear-gradient(transparent 60%,#FAE814 60%,#FAE814 84%,transparent 84%)'}}}
 .sub{{margin-top:{14 if UR else 12}px;font-size:{36 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.8 if UR else 1.3};word-spacing:{'.25em' if UR else '0'};;text-align:center}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
 .ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.7 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
