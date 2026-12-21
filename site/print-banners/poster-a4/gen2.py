@@ -87,7 +87,7 @@ logo = re.sub(r'width="1200" height="240"', 'width="360" height="72"', (D / "log
 tiles = "".join(
     f'<div class="tile"><span class="ti" style="background:{c[1]}">{ic(i, c[0], 30, 2.3)}</span><span class="tn">{bdi(ur if UR else en)}</span></div>'
     for i, en, ur, c in BIZ)
-more = f'<div class="tile more"><span class="ti" style="background:#fff">{ic("store", "#0b4fb3", 36, 2.4)}</span><span class="tn"><b>{T["more1"]}</b><small>{T["more2"]}</small></span></div>'
+more = f'<div class="tile more"><span class="tn"><b>{T["more1"]}</b><small>{T["more2"]}</small></span></div>'
 feat = "".join(f'<div class="ft"><span>{ic(i, "#fff", 28, 2.6)}</span>{bdi(t)}</div>'
                for i, t in (("wifi-off", T["f1"]), ("file-check", T["f2"]), ("smartphone", T["f3"])))
 fonts = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url(poppins-latin-{w}-normal.woff2)}}" for w in (400, 500, 600, 700, 800))
@@ -112,10 +112,10 @@ body{{font-family:{base_font};color:#0b1f44;position:relative;overflow:hidden}}
 .lg{{background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 8px 24px rgba(11,31,68,.12)}}
 .lg svg{{display:block;width:330px;height:auto}}
 .pill{{background:#FAE814;color:#0b1f44;font-weight:800;font-size:{30 if UR else 24}px;border-radius:40px;padding:{'4px 26px 10px' if UR else '12px 26px'};box-shadow:0 6px 16px rgba(180,160,0,.25)}}
-h1{{margin-top:{0 if UR else 12}px;font-weight:800;line-height:{1.38 if UR else 1.0};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
-h1 .a{{display:block;font-size:{98 if UR else 122}px;color:#0b1f44;{'-webkit-text-stroke:1.6px #0b1f44;' if UR else ''}}}
-h1 .b{{display:inline-block;font-size:{86 if UR else 104}px;color:#15803d;margin-top:{-22 if UR else 2}px;padding:0 18px;-webkit-text-stroke:{'2px' if UR else '1.2px'} #15803d;background:linear-gradient(transparent {66 if UR else 60}%,#FAE814 {66 if UR else 60}%,#FAE814 {86 if UR else 84}%,transparent {86 if UR else 84}%)}}
-.sub{{margin-top:{0 if UR else 12}px;font-size:{35 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.55 if UR else 1.3};text-align:center}}
+h1{{margin-top:{0 if UR else 12}px;font-weight:800;line-height:{1.3 if UR else 1.0};letter-spacing:{0 if UR else -1.5}px;text-align:center}}
+h1 .a{{display:block;font-size:{118 if UR else 122}px;color:#0b1f44;{'-webkit-text-stroke:3.4px #0b1f44;' if UR else ''}}}
+h1 .b{{display:inline-block;font-size:{100 if UR else 104}px;color:#15803d;margin-top:{-40 if UR else 2}px;padding:0 18px;-webkit-text-stroke:{'3.4px' if UR else '1.2px'} #15803d;background:linear-gradient(transparent {66 if UR else 60}%,#FAE814 {66 if UR else 60}%,#FAE814 {86 if UR else 84}%,transparent {86 if UR else 84}%)}}
+.sub{{margin-top:{-6 if UR else 12}px;font-size:{35 if UR else 29}px;font-weight:600;color:#1e3a6e;line-height:{1.55 if UR else 1.3};text-align:center}}
 .feats{{position:absolute;left:0;right:0;bottom:0;display:flex;gap:14px}}
 .ft{{flex:1;display:flex;align-items:center;gap:12px;background:#fff;color:#0b1f44;border:2.5px solid #0b4fb3;border-radius:18px;padding:{'2px 10px 6px' if UR else '9px 12px'};font-size:{34 if UR else 22}px;font-weight:800;line-height:{1.45 if UR else 1.15};box-shadow:0 6px 16px rgba(11,31,68,.10)}}
 .ft span{{width:50px;height:50px;border-radius:14px;background:#0b4fb3;display:flex;align-items:center;justify-content:center;flex:none}}
@@ -124,18 +124,17 @@ h1 .b{{display:inline-block;font-size:{86 if UR else 104}px;color:#15803d;margin
 /* CENTER */
 .md{{top:{P + B}px;height:{P}px;background:#fff}}
 .md .in{{top:26px;bottom:22px;display:flex;flex-direction:column}}
-.mh{{display:flex;align-items:center;gap:16px;font-size:{40 if UR else 32}px;font-weight:800;color:#0b1f44;line-height:{1.5 if UR else 1.2}}}
+.mh{{display:flex;align-items:center;gap:16px;font-size:{42 if UR else 32}px;font-weight:800;color:#0b1f44;line-height:{1.35 if UR else 1.2};{'-webkit-text-stroke:1px #0b1f44;' if UR else ''}}}
 .mh:before,.mh:after{{content:"";flex:1;height:3px;border-radius:2px;background:linear-gradient(90deg,transparent,#c9d8f0)}}
 .mh:after{{background:linear-gradient(90deg,#c9d8f0,transparent)}}
 .grid{{flex:1;margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:12px}}
 .tile{{display:flex;align-items:center;gap:12px;border:2px solid #e3eaf5;border-radius:18px;padding:0 12px;background:#fff;box-shadow:0 4px 12px rgba(11,31,68,.05)}}
 .ti{{width:56px;height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;flex:none}}
-.tn{{font-size:{31 if UR else 22}px;font-weight:700;line-height:{1.45 if UR else 1.15};color:#0b1f44}}
-.more{{grid-column:span 2;background:linear-gradient(120deg,#0b4fb3,#0b1f44);border:none}}
-.more{{gap:16px;padding:0 20px}}
-.more .ti{{width:64px;height:64px}}
-.more .tn b{{display:block;color:#FAE814;font-size:{34 if UR else 27}px;font-weight:800;line-height:{1.45 if UR else 1.15}}}
-.more .tn small{{display:block;color:#fff;font-size:{29 if UR else 20}px;font-weight:{400 if UR else 600};margin-top:{0 if UR else 5}px;line-height:{1.5 if UR else 1.2}}}
+.tn{{font-size:{32 if UR else 22}px;font-weight:700;line-height:{1.45 if UR else 1.15};color:#0b1f44;{'-webkit-text-stroke:.7px #0b1f44;' if UR else ''}}}
+.more{{grid-column:span 2;background:#fffbe0;border:2.5px dashed #e3c400;justify-content:center;text-align:center;padding:0 14px}}
+.more .tn{{width:100%}}
+.more .tn b{{display:block;color:#15803d;font-size:{38 if UR else 30}px;font-weight:800;line-height:{1.25 if UR else 1.15};{'-webkit-text-stroke:1.2px #15803d;' if UR else ''}}}
+.more .tn small{{display:block;color:#0b1f44;font-size:{30 if UR else 23}px;font-weight:{400 if UR else 700};margin-top:{0 if UR else 6}px;line-height:{1.3 if UR else 1.2};{'-webkit-text-stroke:.6px #0b1f44;' if UR else ''}}}
 /* FOOTER */
 .fo{{top:{2 * P + B}px;height:{P + B}px;background:
   radial-gradient(rgba(255,255,255,.13) 1.7px,transparent 2px) 0 0/24px 24px,
