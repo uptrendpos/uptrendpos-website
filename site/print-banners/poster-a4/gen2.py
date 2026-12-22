@@ -42,7 +42,7 @@ BIZ = [  # icon, English, Urdu, colour
     ("tv", "Electronics", "الیکٹرونکس", BLUE),
     ("sprout", "Seeds &amp; Fertilizer", "بیج اور کھاد", GREEN),
     ("chef-hat", "Restaurants", "ریسٹورنٹ", ORANGE),
-    ("sparkles", "Cosmetics", "کاسمیٹـکس", GREEN),
+    ("sparkles", "Cosmetics", "کاسمیٹکس", GREEN),
     ("shirt", "Clothing", "گارمنٹس شاپ", BLUE),
     ("footprints", "Shoes &amp; Footwear", "جوتوں کی دکان", ORANGE),
     ("smartphone", "Mobile Shops", "موبائل شاپ", BLUE),
@@ -94,6 +94,8 @@ feat = "".join(f'<div class="ft"><span>{ic(i, "#fff", 28, 2.6)}</span>{bdi(t)}</
                for i, t in (("wifi-off", T["f1"]), ("file-check", T["f2"]), ("smartphone", T["f3"])))
 fonts = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url(poppins-latin-{w}-normal.woff2)}}" for w in (400, 500, 600, 700, 800))
 fonts += "@font-face{font-family:JNN;src:url(jnn.woff2)}"
+# JNN copy where only the small tah mark of ٹ is moved clear of the ک stroke (used for کاسمیٹکس only)
+fonts += "@font-face{font-family:JNNC;src:url(jnn_cosm.woff2)}"
 base_font = "JNN,P,sans-serif" if UR else "P,sans-serif"
 
 
@@ -195,5 +197,6 @@ h1 .b{{display:inline-block;font-size:{118 if UR else 96}px;line-height:{1.55 if
 <div class="strip" style="bottom:0;height:{8 + B}px"></div>
 {FIT}</body></html>"""
 out = D / f"poster_{LANG}{'_bleed' if BLEED else ''}{'_social' if SOCIAL else ''}.html"
+html = html.replace(">کاسمیٹکس<", "><span style=\"font-family:JNNC,JNN\">کاسمیٹکس</span><", 1)
 out.write_text(html)
 print(out, W, H)
