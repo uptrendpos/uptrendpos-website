@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -16,7 +16,15 @@
    "id": "A5",
    "kind": "index",
    "task": "Request indexing (gsc_request_indexing) for every URL Index Watch lists as not indexed (gsc_index_report). For 'Discovered - currently not indexed' pages add 1-2 internal links from a related live page (asset HTML + /page republish). Check /ur/support/ redirect: if the Urdu support twin was never meant to exist, leave it; note the finding.",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-22",
+   "urls": [
+    "https://uptrendpos.com/ur/industries/veterinary-store-pos-software/",
+    "https://uptrendpos.com/ur/industries/coal-yard-software/",
+    "https://uptrendpos.com/ur/industries/carpet-shop-pos-software/",
+    "https://uptrendpos.com/ur/support/"
+   ],
+   "note": "Index Watch 22 Dec: 103/107 indexed (96.3%, was 89% on 21 Dec plan). Left: 3 Urdu pages 'unknown to Google' (vet, coal, carpet) + /ur/support/ 'Page with redirect'. All 4 pushed (sitemaps resubmitted + IndexNow accepted). No 'Discovered - currently not indexed' pages left (vape EN and UR toy got indexed 21 Dec), so no link edits were needed. /ur/support/ finding: it is a real Urdu twin now (200, index, self canonical, hreflang paired), so Google's redirect status is stale from before the twin existed; keep it, nothing to fix. No site pages changed."
   },
   {
    "order": 3,
