@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -31,7 +31,13 @@
    "id": "A1-pricing",
    "kind": "ctr",
    "task": "Pricing EN + UR: rewrite data-seo-title / data-seo-desc for the search 'POS software price in Pakistan' (title under 60 chars, e.g. 'POS Software Price in Pakistan: Plans from Rs 1,000 | UpTrendPos'; desc with 7-day free trial, offline, FBR on Pro). Edit pages/pos-software-pricing.html and pages/ur/pos-software-pricing.html, republish both.",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-23",
+   "urls": [
+    "https://uptrendpos.com/pos-software-pricing/",
+    "https://uptrendpos.com/ur/pos-software-pricing/"
+   ],
+   "note": "EN title 'POS Software Price in Pakistan: Plans from Rs 1,000 | UpTrendPos' (64), desc 144 chars (plan prices, works offline, FBR invoices on Pro, 7-day free trial; was 165). UR title/desc edited the same way in the Urdu asset (no Urdu queue note needed). Live md5 matched before publish (EN 14aa619e, UR e94c93f6); backup done; /check 200, index, self canonical, hreflang paired; indexing pushed. Body unchanged. CTR check after 28 days (~20 Jan 2027)."
   },
   {
    "order": 4,
