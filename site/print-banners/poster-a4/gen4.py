@@ -86,7 +86,7 @@ tiles = "".join(
 more = f'<div class="tile more"><span class="tn"><b>{T["more1"]}</b></span></div>'
 scene = f'''<div class="scene"><div class="cap">{T["cap"]}</div>
 <div class="dv"><div class="lid"><img src="dev_screen.png"></div><div class="base"><i></i></div><div class="foot"></div>
-<div class="phs"></div><div class="ph"><img src="dev_phone.png"><i></i></div><div class="prs"></div><div class="pr"><div class="top"></div><div class="slot"></div><div class="rc"><img src="dev_receipt.png"></div><div class="lip"></div><div class="body"><u></u><b></b><s></s></div></div></div></div>'''
+<div class="phs"></div><div class="ph"><img src="dev_phone.png"><i></i></div><div class="prs"></div><img class="rp" src="printer_small.png"></div></div>'''
 feat = "".join(f'<div class="ft"><span>{ic(i, "#fff", 28, 2.6)}</span>{bdi(t)}</div>'
                for i, t in (("wifi-off", T["f1"]), ("file-check", T["f2"]), ("smartphone", T["f3"])))
 fonts = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url(poppins-latin-{w}-normal.woff2)}}" for w in (400, 500, 600, 700, 800))
@@ -160,7 +160,8 @@ h1 .b{{display:inline-block;font-size:{118 if UR else 96}px;line-height:{1.55 if
 .phs{{position:absolute;left:20px;top:340px;width:108px;height:14px;border-radius:50%;background:rgba(11,31,68,.42);filter:blur(6px)}}
 .cap{{position:absolute;left:0;right:0;bottom:{8 if UR else 20}px;text-align:center;font-weight:800;color:#0b1f44;font-size:{43 if UR else 28}px;line-height:{1.3 if UR else 1.2};white-space:nowrap;direction:{'rtl' if UR else 'ltr'};word-spacing:{'.12em' if UR else '0'}}}
 .pr{{position:absolute;left:222px;top:78px;width:200px;height:272px}}
-.prs{{position:absolute;left:226px;top:338px;width:194px;height:16px;border-radius:50%;background:rgba(11,31,68,.42);filter:blur(6px)}}
+.prs{{position:absolute;left:236px;top:337px;width:172px;height:18px;border-radius:50%;background:rgba(11,31,68,.5);filter:blur(7px)}}
+.rp{{position:absolute;right:8px;bottom:calc(100% - 352px);width:204px;filter:drop-shadow(0 4px 8px rgba(11,31,68,.28))}}
 .top{{position:absolute;left:7px;top:148px;width:186px;height:36px;background:linear-gradient(180deg,#5a6679,#2c3544);clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}}
 .slot{{position:absolute;left:26px;top:163px;width:148px;height:9px;border-radius:5px;background:#05080d}}
 .rc{{position:absolute;left:33px;top:0;width:134px;height:168px;overflow:hidden;filter:drop-shadow(0 3px 7px rgba(11,31,68,.35))}}
