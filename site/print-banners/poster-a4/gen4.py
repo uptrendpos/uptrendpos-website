@@ -52,7 +52,7 @@ T = {
    sub="Billing, stock, udhaar khata and FBR invoices in one app",
    f1="Works offline", f2="FBR invoices", f3="Android, PC &amp; Web",
    mid="Made for your business",
-   more1="And many more. Contact us", cap="Make the bill,<br>print it<br>in seconds",
+   more1="And many more. Contact us", cap="Works on mobile &amp; laptop",
    ftop="Free demo: WhatsApp or call",
    scan="Scan for WhatsApp",
    setup="Full shop setup: products, staff &amp; printer",
@@ -64,7 +64,7 @@ T = {
    sub="بلنگ، سٹاک، ادھار کھاتہ اور FBR انوائس، سب ایک ایپ میں",
    f1="انٹرنیٹ کے بغیر بھی چلتا ہے", f2="FBR انوائس", f3="اینڈرائیڈ، ونڈوز اور ویب",
    mid="آپ کے کاروبار کے لیے",
-   more1="اور بھی بہت سے کاروبار، رابطہ کریں", cap="بل بنائیں<br>فوراً پرنٹ نکالیں",
+   more1="اور بھی بہت سے کاروبار، رابطہ کریں", cap="موبائل اور لیپ ٹاپ، دونوں پر",
    ftop="مفت ڈیمو کے لیے واٹس ایپ یا کال کریں",
    scan="واٹس ایپ کے لیے سکین کریں",
    setup="دکان کا مکمل سیٹ اپ ہم کرتے ہیں: آئٹمز، سٹاف اور پرنٹر",
@@ -85,8 +85,8 @@ tiles = "".join(
     for i, en, ur, c in BIZ)
 more = f'<div class="tile more"><span class="tn"><b>{T["more1"]}</b></span></div>'
 scene = f'''<div class="scene"><div class="cap">{T["cap"]}</div>
-<div class="lid"><img src="dev_screen.png"></div><div class="base"><i></i></div><div class="foot"></div>
-<div class="prs"></div><div class="pr"><div class="top"></div><div class="slot"></div><div class="rc"><img src="dev_receipt.png"></div><div class="lip"></div><div class="body"><u></u><b></b><s></s></div></div></div>'''
+<div class="dv"><div class="lid"><img src="dev_screen.png"></div><div class="base"><i></i></div><div class="foot"></div>
+<div class="phs"></div><div class="ph"><img src="dev_phone.png"><i></i></div><div class="prs"></div><div class="pr"><div class="top"></div><div class="slot"></div><div class="rc"><img src="dev_receipt.png"></div><div class="lip"></div><div class="body"><u></u><b></b><s></s></div></div></div></div>'''
 feat = "".join(f'<div class="ft"><span>{ic(i, "#fff", 28, 2.6)}</span>{bdi(t)}</div>'
                for i, t in (("wifi-off", T["f1"]), ("file-check", T["f2"]), ("smartphone", T["f3"])))
 fonts = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url(poppins-latin-{w}-normal.woff2)}}" for w in (400, 500, 600, 700, 800))
@@ -148,14 +148,19 @@ h1 .b{{display:inline-block;font-size:{118 if UR else 96}px;line-height:{1.55 if
 .grid{{flex:1;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:11px}}
 .scene{{width:436px;flex:none;position:relative;direction:ltr;border-radius:26px;overflow:hidden;border:2px solid #dbe6f6;background:radial-gradient(circle at 88% 8%,rgba(71,198,131,.30),transparent 46%),radial-gradient(circle at 4% 96%,rgba(8,132,246,.24),transparent 52%),radial-gradient(rgba(11,79,179,.14) 1.5px,transparent 1.8px) 0 0/20px 20px,#f4f9ff}}
 .scene *{{box-sizing:border-box}}
-.lid{{position:absolute;left:36px;top:18px;width:352px;height:228px;border-radius:13px 13px 4px 4px;background:linear-gradient(160deg,#2b3444,#0c1220 60%);padding:9px 9px 11px;box-shadow:inset 0 0 0 1.5px #4a566b}}
-.lid img{{display:block;width:334px;height:208px;border-radius:4px}}
-.base{{position:absolute;left:14px;top:246px;width:396px;height:15px;border-radius:3px 3px 16px 16px;background:linear-gradient(180deg,#eef2f7,#b9c3d1 55%,#8a96a8)}}
-.base i{{position:absolute;left:50%;top:0;width:66px;height:6px;margin-left:-33px;border-radius:0 0 8px 8px;background:#9aa6b7}}
-.foot{{position:absolute;left:24px;top:260px;width:376px;height:13px;border-radius:50%;background:rgba(11,31,68,.28);filter:blur(6px)}}
-.cap{{position:absolute;left:14px;width:{204 if UR else 196}px;top:{272 if UR else 292}px;text-align:center;font-weight:800;color:#0b1f44;font-size:{45 if UR else 27}px;line-height:{1.45 if UR else 1.2};white-space:nowrap;direction:{'rtl' if UR else 'ltr'};word-spacing:{'.1em' if UR else '0'}}}
-.pr{{position:absolute;left:222px;top:126px;width:200px;height:272px}}
-.prs{{position:absolute;left:226px;top:386px;width:194px;height:16px;border-radius:50%;background:rgba(11,31,68,.42);filter:blur(6px)}}
+.dv{{position:absolute;inset:0;transform:scale({.93 if UR else 1});transform-origin:50% 0}}
+.lid{{position:absolute;left:50px;top:14px;width:336px;height:216px;border-radius:13px 13px 4px 4px;background:linear-gradient(160deg,#2b3444,#0c1220 60%);padding:8px 8px 9px;box-shadow:inset 0 0 0 1.5px #4a566b}}
+.lid img{{display:block;width:320px;height:200px;border-radius:5px}}
+.base{{position:absolute;left:28px;top:230px;width:380px;height:14px;border-radius:3px 3px 16px 16px;background:linear-gradient(180deg,#eef2f7,#b9c3d1 55%,#8a96a8)}}
+.base i{{position:absolute;left:50%;top:0;width:62px;height:6px;margin-left:-31px;border-radius:0 0 8px 8px;background:#9aa6b7}}
+.foot{{position:absolute;left:40px;top:243px;width:356px;height:13px;border-radius:50%;background:rgba(11,31,68,.26);filter:blur(6px)}}
+.ph{{position:absolute;left:16px;top:122px;width:112px;height:226px;border-radius:19px;background:linear-gradient(150deg,#3a4558,#0b1019 55%);padding:4px;box-shadow:inset 0 0 0 1px #66738a,0 6px 16px rgba(11,31,68,.32)}}
+.ph img{{display:block;width:104px;height:218px;border-radius:15px}}
+.ph i{{position:absolute;left:50%;top:10px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#05080d}}
+.phs{{position:absolute;left:20px;top:340px;width:108px;height:14px;border-radius:50%;background:rgba(11,31,68,.42);filter:blur(6px)}}
+.cap{{position:absolute;left:0;right:0;bottom:{8 if UR else 20}px;text-align:center;font-weight:800;color:#0b1f44;font-size:{43 if UR else 28}px;line-height:{1.3 if UR else 1.2};white-space:nowrap;direction:{'rtl' if UR else 'ltr'};word-spacing:{'.12em' if UR else '0'}}}
+.pr{{position:absolute;left:222px;top:78px;width:200px;height:272px}}
+.prs{{position:absolute;left:226px;top:338px;width:194px;height:16px;border-radius:50%;background:rgba(11,31,68,.42);filter:blur(6px)}}
 .top{{position:absolute;left:7px;top:148px;width:186px;height:36px;background:linear-gradient(180deg,#5a6679,#2c3544);clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}}
 .slot{{position:absolute;left:26px;top:163px;width:148px;height:9px;border-radius:5px;background:#05080d}}
 .rc{{position:absolute;left:33px;top:0;width:134px;height:168px;overflow:hidden;filter:drop-shadow(0 3px 7px rgba(11,31,68,.35))}}
