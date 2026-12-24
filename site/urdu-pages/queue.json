@@ -20,9 +20,10 @@
   "order": 3,
   "slug": "fbr-pos-integration",
   "kind": "core",
-  "status": "published",
+  "status": "queued",
   "published": "2026-11-28",
-  "url": "https://uptrendpos.com/ur/fbr-pos-integration/"
+  "url": "https://uptrendpos.com/ur/fbr-pos-integration/",
+  "note": "24 Dec 2026 (SEO run A1-fbr): English page updated - new SEO title/desc and a new 'quick answers' section (6 cards) after the hero, reviewed date 24 Dec. Re-translate the whole page from the live English source and republish /ur/fbr-pos-integration/."
  },
  {
   "order": 4,

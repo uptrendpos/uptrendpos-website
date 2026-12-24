@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -44,7 +44,12 @@
    "id": "A1-fbr",
    "kind": "ctr+content",
    "task": "FBR POS integration EN: new title/desc for 'FBR POS integration' and add one section 'FBR POS integration in Pakistan: quick answers' (5-6 Q&A: who must integrate, what the shop needs, how invoices reach FBR, works offline and syncs later, which plan has FBR = Pro and Enterprise, how a customer checks the invoice) only from FACTS.md. No 'FBR approved/certified'. Republish EN; add Urdu twin to the Urdu queue as an update note (the Urdu task re-translates).",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-24",
+   "urls": [
+    "https://uptrendpos.com/fbr-pos-integration/"
+   ],
+   "note": "EN title 'FBR POS Integration in Pakistan, Works Offline | UpTrendPos' (59), desc 155 chars (Tier-1, FBR number + QR + Re 1 fee, works offline, Pro plan, 7-day trial); kw adds 'FBR POS integration Pakistan', 'FBR POS software'. New section #utp-quick 'FBR POS integration in Pakistan: quick answers' after the hero: 6 cards (who must integrate, what the shop needs, how invoices reach FBR, works offline + 24 h rule, Pro and Enterprise, customer checks with Tax Asaan QR) + links to Help Center FBR guide, Features, Download. Reviewed date 24 Dec 2026. Page now ~2,800 words. Live md5 matched (e2a72e42) before publish; backup done; /check 200, index, self canonical, hreflang paired, FAQPage schema; indexing pushed. Urdu twin set to 'queued' in urdu-pages/queue.json with an update note (Urdu task re-translates). CTR check ~21 Jan 2027."
   },
   {
    "order": 5,
