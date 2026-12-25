@@ -248,3 +248,14 @@ Plugin release steps: edit `kit/`, bump `UTPK_VERSION` + header + readme, `php -
 - **Note:** SEO titles of Site Kit pages live in the page code (`data-seo-*`); a Rank Math or plugin seo_update edit is overwritten on the next publish.
 - **Watch:** the Urdu daily task's connector list still holds the old "UpTrendPos" connector (5b27cfe2), not "MCP_for_SEO_uptrendpos_com" (ff3ea91f). If the old one is removed, add the new one to that task.
 - **Off-site work for Abdul's team (plan Phase B):** Google reviews, case studies, directory listings, real links; monthly check in Search Console > Links.
+
+## 26. 25 Dec 2026: app features synced to the site (EN + UR, 68 pages)
+Abdul: collect everything built so far, put it on the Features page and the Glass & Aluminium page, audit the rest, both languages.
+- **Features page EN/UR:** 73 -> 88 cards ("85+" shown; the builder rounds down to 5), new group "By trade" (`#fx-trade`), 3 new business chips (glass, jewellery, tailor), 1 new FAQ. Builder `site/core/build_features.py` is the source again (the crop card was missing in it, put back). Urdu twin is synced from the English cards by `site/dec25/ur_features_dec25.py`.
+- **Glass page EN/UR:** sheet sizes row + picture `uptrendpos-glass-shop-sheet-sizes.webp` (media 4476, `hw/gen_glass.py`), 2 new FAQ, price per sq ft or per sheet, calculator = coming soon. Script `site/dec25/glass_dec25.py`; `build_glass.py` matches the live text.
+- **28 business pages EN/UR (`site/dec25/sweep_dec25.py`):** "Coming soon" removed from things that are live (season sale offers = Enterprise, stock transfer, special price lists); staff commission is in every plan (Pro+ tag was still live on 23 English and 24 Urdu pages); legends and dates follow. All `build_*.py` files changed too.
+- **Help Center EN/UR:** add-products (maund size, square feet, field request), buy-stock (several sheet sizes), prices (never below cost). **Home EN/UR:** "See all 85+ features".
+- Titles, descriptions, keywords, slugs, H1, canonical and hreflang unchanged. Urdu check ok, overlap issues 0, font 0 mismatches (v 843527d28f). Restore point + backup before publishing; asset tag `b0` = 031914b = the state before.
+- **Fast publish:** one `wp_run_php` call can loop over `rest_do_request( POST /utpk/v1/page )`, about 1.3 s a page (needs a restore point of the last 24 hours), with an md5 comparison after each page. No 429.
+- **Check for next time:** compare live md5 with the repo first (`utpk_page_html($id)` over all published pages in one call). On 25 Dec 23 English pages differed from the repo.
+- **Open:** Help Center needs new screenshots from the current app: Shop Settings (Selling Settings and Discount Limits were merged, CF-36), Counter Stock, Commission Book, Crop Purchase, ledger book, Users & Access limits, square feet on Add Product and purchase. `how-to-set-prices...` steps 3-4 still describe the old screens.

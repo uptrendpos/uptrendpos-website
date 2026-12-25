@@ -73,13 +73,13 @@ c = dict(
                ('layers', 'y', 'Carpet, rugs and stock', ['Units: sq ft, metre, foot, piece, roll, box', 'Variant generator: rug size x colour or design', 'Categories for carpet, rugs, vinyl, laminate and mats',
                                                           'Low stock alerts and demand list', 'Damage entries for torn or stained pieces', 'Stock audit and adjustment entries']),
                ('cash', 't', 'Customers, advance and udhaar', ['Customer list with phone number', 'Advance payments on the customer ledger', 'Udhaar for decorators and builders',
-                                                              'Statements as PDF, print or WhatsApp', 'Qist plans with guarantor' + plan('Pro+'), 'Special prices for decorators' + soon()]),
+                                                              'Statements as PDF, print or WhatsApp', 'Qist plans with guarantor' + plan('Pro+'), 'Special prices for decorators']),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier for faulty rolls', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
                                                           'Barcode labels for rugs and boxes' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our carpet shop POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. Everything else is in every plan of our carpet shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="cp_feat_pricing">See what each plan includes</a> or '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-features/" data-track="cp_feat_all">see all features</a>.'),
     hardware=('Carpet shop POS hardware you need',

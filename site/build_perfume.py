@@ -70,13 +70,13 @@ c = dict(
                ('layers', 'y', 'Products and stock', ['300+ perfume and attar products ready to add', 'Variant generator: fragrance x bottle size', 'Units: litre, ml, carton, box, pack and piece on one bill',
                                                       'Categories and brands, plus your own products', 'Batch number and expiry date on purchase, where a product carries one', 'Low stock alerts, demand list and stock audit']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                     'Customer installments (qist)' + plan('Pro+'), 'Loyalty points' + soon(), 'Season sale offers' + soon()]),
+                                                     'Customer installments (qist)' + plan('Pro+'), 'Loyalty points' + soon(), 'Season sale offers' + plan('Enterprise')]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like bottles, packing and rent in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Staff commission rules and report', 'Audit trail of deletes and changes' + plan('Pro+'),
                                                           'Barcode labels for your own bottles' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our perfume shop POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our perfume shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="pf_feat_pricing">See what each plan includes</a>'),
     hardware=('Perfume shop POS hardware you need',
               'You do not need costly machines. Our perfume shop POS software works with common devices you can buy in any computer market in Pakistan, and a small counter has room for all of them.',

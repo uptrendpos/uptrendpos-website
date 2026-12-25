@@ -70,13 +70,13 @@ c = dict(
                ('layers', 'y', 'Products and stock', ['150+ watch products ready to add', 'Variant generator: model x dial colour', 'Units: carton, box, pack and piece on one bill',
                                                       'Categories and brands, plus your own products', 'Low stock alerts and demand list', 'Damage, sample, adjustment and stock audit']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                     'Customer installments (qist) with guarantor' + plan('Pro+'), 'Loyalty points' + soon(), 'Season sale offers' + soon()]),
+                                                     'Customer installments (qist) with guarantor' + plan('Pro+'), 'Loyalty points' + soon(), 'Season sale offers' + plan('Enterprise')]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like rent and packing in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Staff commission rules and report', 'Audit trail of deletes and changes' + plan('Pro+'),
                                                           'Barcode labels for watches and boxes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Repair job cards' + soon(), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our watch shop POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our watch shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="wt_feat_pricing">See what each plan includes</a>'),
     hardware=('Watch shop POS hardware you need',
               'You do not need costly machines. Our watch shop POS software works with common devices you can buy in any computer market in Pakistan, and they all fit on a small glass counter.',

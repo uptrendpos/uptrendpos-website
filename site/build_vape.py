@@ -65,7 +65,7 @@ c = dict(
               [('bill', 'g', 'Billing at the counter', ['Scan a barcode or search by name', 'Packs, pieces and bottles on one bill', 'Quick bill and calculator',
                                                         'Discount on the bill', 'Hold a bill and serve the next customer', 'Cash, bank or udhaar']),
                ('doc', 'b', 'Bills and quotes', ['Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF', 'A4 quotation for shop and office orders, sale in one tap',
-                                                 'Returns and bill edits keep the same invoice number', 'Bills without the UpTrendPos badge' + plan('Pro+'), 'Season sale offers' + soon()]),
+                                                 'Returns and bill edits keep the same invoice number', 'Bills without the UpTrendPos badge' + plan('Pro+'), 'Season sale offers' + plan('Enterprise')]),
                ('layers', 'y', 'Stock and variants', ['Variant generator: flavour x size, model x colour', 'Units: pack, piece, box, carton, crate, bottle', 'Batch number and expiry date on purchase',
                                                       'Low stock alerts and demand list', 'Damage, sample and stock audit entries', 'Categories and brands for your own items']),
                ('cash', 't', 'Cash and staff', ['Cash sessions: open and close the drawer per shift', 'Own login and access for each staff member', 'Cashier records for every bill',
@@ -74,7 +74,7 @@ c = dict(
                                                           'Returns to the supplier for damaged stock', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('book', 'b', 'Customers and accounts', ['Customer list with phone number', 'Udhaar on the customer ledger for regular buyers', 'Statements as PDF, print or WhatsApp',
                                                         'Profit dashboard' + plan('Pro+'), 'Barcode labels for loose items' + plan('Pro+'), 'Loyalty points' + soon()])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our vape shop POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our vape shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="vp_feat_pricing">See what each plan includes</a>'),
     hardware=('Vape shop POS hardware you need',
               'You do not need costly machines. Our vape shop POS software works with common devices you can buy in any computer market in Pakistan.',

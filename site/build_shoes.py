@@ -63,13 +63,13 @@ c = dict(
                ('bill', 'y', 'Billing at the counter', ['Scan or search by article, colour or size', 'Quick bill and calculator', 'Hold a bill and serve the next customer',
                                                         'Discount on the bill', 'Cash, bank or udhaar', 'Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF']),
                ('sync', 't', 'Returns and size swaps', ['Edit a bill to swap a size or colour', 'Return a pair to stock', 'The bill number stays the same',
-                                                        'Return history with every change', 'Sale offers: % off, buy 1 get 1' + soon()]),
+                                                        'Return history with every change', 'Sale offers: % off between two dates' + plan('Enterprise')]),
                ('book', 'n', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar khata for regular buyers', 'Statements as PDF, print or WhatsApp',
                                                       'Purchase history of each customer', 'Loyalty points for regular buyers' + soon()]),
                ('shield', 'b', 'Staff, cash and branches', ['Own login and access for each salesman', 'Cash sessions: open and close the drawer per shift',
                                                             'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
-                                                            'More branches, each with its own stock', 'Stock transfer between branches' + soon(), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our shoe store POS software. '
+                                                            'More branches, each with its own stock', 'Stock transfer between branches', 'Backup and restore'])],
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our shoe store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="sh_feat_pricing">See what each plan includes</a>'),
     hardware=('Shoe store POS hardware you need',
               'You do not need costly machines. Our shoe store POS software works with common devices you can buy in any computer market in Pakistan.',

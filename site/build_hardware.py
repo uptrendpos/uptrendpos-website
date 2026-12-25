@@ -67,13 +67,13 @@ c = dict(
                                                         'Hold a bill and serve the next customer', 'Discount on the bill', 'Cash, bank or udhaar',
                                                         'Price lists and offers with dates: dealer and retail prices', 'Discount limits for each cashier (% and Rs)']),
                ('book', 't', 'Plumbers, contractors and udhaar', ['Customer list with phone number', 'Udhaar khata for plumbers, masons and contractors', 'Statements as PDF, print or WhatsApp',
-                                                                  'Payments recorded on the ledger', 'Special price lists for contractors' + soon()]),
+                                                                  'Payments recorded on the ledger', 'Special price lists for contractors']),
                ('truck', 'n', 'Suppliers and stock', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                       'Damage, sample and stock audit entries', 'Returns to the supplier', 'Demand list of what to reorder']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for loose items' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our hardware store POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. Everything else is in every plan of our hardware store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="hw_feat_pricing">See what each plan includes</a> or '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-features/" data-track="hw_feat_all">see all features</a>.'),
     hardware=('Hardware store POS hardware you need',

@@ -66,13 +66,13 @@ c = dict(
                ('layers', 'y', 'Designs and stock', ['Variant generator: design x colour', 'Units: piece, pair, set or dozen on one bill', 'Categories and brands of your own',
                                                      'Low stock alerts and demand list', 'Stock audit, damage, sample and adjustment entries', 'Stock value at cost and at sale price']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                      'Qist with guarantor' + plan('Pro+'), 'Season sale offers' + soon(), 'Loyalty points' + soon()]),
+                                                      'Qist with guarantor' + plan('Pro+'), 'Season sale offers' + plan('Enterprise'), 'Loyalty points' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Barcode labels for small items' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'),
                                                           'Profit dashboard' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our artificial jewellery shop POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our artificial jewellery shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="aj_feat_pricing">See what each plan includes</a>'),
     hardware=('Artificial jewellery shop POS hardware you need',
               'You do not need costly machines. Our artificial jewellery shop POS software works with common devices you can buy in any computer market in Pakistan.',

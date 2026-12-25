@@ -71,18 +71,18 @@ c = dict(
               [('bill', 'g', 'Billing at the counter', ['Scan a barcode or search by name', 'Bags, kg, bottles and packets on one bill', 'Quick bill and calculator',
                                                         'Discount on the bill', 'Hold a bill and serve the next farmer', 'Cash, bank or udhaar']),
                ('doc', 'b', 'Bills and quotes', ['Thermal receipt or A4 invoice with your logo', 'Bill on WhatsApp as a picture or PDF', 'A4 quotation for big orders, sale in one tap',
-                                                 'Returns and bill edits keep the same invoice number', 'Bills without the UpTrendPos badge' + plan('Pro+'), 'Season sale offers' + soon()]),
+                                                 'Returns and bill edits keep the same invoice number', 'Bills without the UpTrendPos badge' + plan('Pro+'), 'Season sale offers' + plan('Enterprise')]),
                ('cal', 'y', 'Stock, batch and expiry', ['Units: bag, kg, carton, bottle, litre, packet', 'Batch number and expiry date on purchase', 'Expiring and expired alerts',
                                                         'Batch-wise stock and expiry report', 'Low stock alerts and demand list', 'Damage, sample and stock audit entries',
                                                         'Daily Weight Book: kg bought, sold, left and lost, with the profit of the day']),
                ('cash', 't', 'Farmers and udhaar', ['Customer list with phone number', 'Season-long udhaar on the customer ledger', 'Payments in parts after the harvest',
-                                                   'Statements as PDF, print or WhatsApp', 'Qist plans with guarantor' + plan('Pro+'), 'Special prices for farmer groups' + soon()]),
+                                                   'Statements as PDF, print or WhatsApp', 'Qist plans with guarantor' + plan('Pro+'), 'Special prices for farmer groups']),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier for expired or damaged stock', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'),
                                                           'Barcode labels for loose items' + plan('Pro+'), 'Staff commission rules and report', 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our fertilizer shop POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. Everything else is in every plan of our fertilizer shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ag_feat_pricing">See what each plan includes</a> or '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-features/" data-track="ag_feat_all">see all features</a>.'),
     hardware=('Fertilizer shop POS hardware you need',

@@ -70,13 +70,13 @@ c = dict(
                ('layers', 'y', 'Products and stock', ['250+ sports products ready to add', 'Variant generator: size x colour for kits and shoes', 'Sports as categories, plus brands',
                                                       'Units: piece, pair, set, box and dozen on one bill', 'Low stock alerts and demand list', 'Damage, sample, adjustment and stock audit']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar for schools, clubs and academies on the ledger', 'Statements as PDF, print or WhatsApp',
-                                                     'Customer installments (qist) with guarantor' + plan('Pro+'), 'Special price lists for schools and clubs' + soon(), 'Season sale offers' + soon()]),
+                                                     'Customer installments (qist) with guarantor' + plan('Pro+'), 'Special price lists for schools and clubs', 'Season sale offers' + plan('Enterprise')]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier, like a bat with a crack', 'A4 print of PO and GRN', 'Expenses like rent and loading in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Barcode labels for items with no barcode' + plan('Pro+'), 'Staff commission rules and report',
-                                                          'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches' + soon(), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our sports shop POS software. '
+                                                          'Audit trail of deletes and changes' + plan('Pro+'), 'Profit dashboard' + plan('Pro+'), 'Stock transfer between branches', 'Backup and restore'])],
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag">Enterprise</em> means the Enterprise plan. Everything else is in every plan of our sports shop POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="sp_feat_pricing">See what each plan includes</a>'),
     hardware=('Sports shop POS hardware you need',
               'You do not need costly machines. Our sports shop POS software works with common devices you can buy in any computer market in Pakistan.',

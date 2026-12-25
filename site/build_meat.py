@@ -74,7 +74,7 @@ c = dict(
                                                    'Batch number and expiry date for frozen packs', 'Low stock alerts and demand list', 'Stock audit, damage and adjustment entries',
                                                    'Daily Weight Book: kg bought, sold, left and lost, with the profit of the day']),
                ('cash', 't', 'Customers and udhaar', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                     'Customer installments (qist)' + plan('Pro+'), 'Special rates for hotels and caterers' + soon(), 'Delivery scheduling' + soon()]),
+                                                     'Customer installments (qist)' + plan('Pro+'), 'Special rates for hotels and caterers', 'Delivery scheduling' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses like ice, bags and rent in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',

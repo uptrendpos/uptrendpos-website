@@ -82,13 +82,13 @@ c = dict(
                ('truck', 'y', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'A4 print of PO and GRN', 'Supplier ledger and balance due',
                                                          'Average cost updates on its own', 'Returns to the supplier']),
                ('book', 't', 'Mechanics and udhaar', ['Customer list with phone number', 'Udhaar khata for mechanics and workshops', 'Statements as PDF, print or WhatsApp',
-                                                      'Payments recorded on the ledger', 'A4 quotation, converted to a sale in one tap', 'Special price lists for mechanics' + soon()]),
+                                                      'Payments recorded on the ledger', 'A4 quotation, converted to a sale in one tap', 'Special price lists for mechanics']),
                ('clock', 'n', 'Stock control', ['Low stock alerts', 'Demand list of what to reorder', 'Damage, sample and stock audit entries',
-                                                'Returns and bill edits keep the same invoice number', 'Stock transfer between branches' + soon()]),
+                                                'Returns and bill edits keep the same invoice number', 'Stock transfer between branches']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for parts with no barcode' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our auto parts POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. Everything else is in every plan of our auto parts POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="ap_feat_pricing">See what each plan includes</a>'),
     hardware=('Auto parts POS hardware you need',
               'You do not need costly machines. Our auto parts POS software works with common devices you can buy in any computer market in Pakistan.',

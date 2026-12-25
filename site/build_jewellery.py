@@ -67,7 +67,7 @@ c = dict(
                ('layers', 'y', 'Designs and stock', ['Variant generator: design x size', 'Weights in grams', 'Categories for rings, sets, bangles and more',
                                                      'Low stock alerts and demand list', 'Stock audit, damage and adjustment entries', 'Stock value at cost and at sale price']),
                ('cash', 't', 'Customers, udhaar and qist', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                           'Qist plans with guarantor' + plan('Pro+'), 'Special prices for regular customers' + soon(), 'Loyalty points' + soon()]),
+                                                           'Qist plans with guarantor' + plan('Pro+'), 'Special prices for regular customers', 'Loyalty points' + soon()]),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',

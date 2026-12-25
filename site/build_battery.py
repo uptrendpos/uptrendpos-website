@@ -69,7 +69,7 @@ c = dict(
                ('layers', 'y', 'Batteries and stock', ['Variant generator: ampere x type', 'Carton, box, piece and litre on one bill', 'Categories for car, bike, UPS and solar batteries',
                                                        'Batch number on purchase', 'Low stock alerts and demand list', 'Stock audit, damage and adjustment entries']),
                ('cash', 't', 'Customers, udhaar and qist', ['Customer list with phone number', 'Udhaar and payments on the customer ledger', 'Statements as PDF, print or WhatsApp',
-                                                           'Qist plans with guarantor' + plan('Pro+'), 'Old battery trade-in' + soon(), 'Special prices for mechanics and dealers' + soon()]),
+                                                           'Qist plans with guarantor' + plan('Pro+'), 'Old battery trade-in' + soon(), 'Special prices for mechanics and dealers']),
                ('truck', 'n', 'Suppliers and purchases', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                           'Returns to the supplier for dead batteries', 'A4 print of PO and GRN', 'Expenses in your accounts']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',

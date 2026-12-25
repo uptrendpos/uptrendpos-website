@@ -63,13 +63,13 @@ c = dict(
                ('bill', 'y', 'Billing at the counter', ['Search paint by name, shade or code', 'Scan the barcode on the tin', 'Quick bill and calculator',
                                                         'Hold a bill and serve the next customer', 'Discount on the bill', 'Cash, bank or udhaar']),
                ('book', 't', 'Painters, contractors and udhaar', ['Customer list with phone number', 'Udhaar khata for painters and contractors', 'Statements as PDF, print or WhatsApp',
-                                                                  'Payments recorded on the ledger', 'Special price lists for painters' + soon()]),
+                                                                  'Payments recorded on the ledger', 'Special price lists for painters']),
                ('truck', 'n', 'Suppliers and stock', ['Purchase order, goods received (GRN) and purchase invoice', 'Supplier ledger and balance due', 'Average cost updates on its own',
                                                       'Damage, sample and stock audit entries', 'Returns to the supplier', 'Demand list of what to reorder']),
                ('shield', 'b', 'Staff, cash and safety', ['Own login and access for each staff member', 'Cash sessions: open and close the drawer per shift',
                                                           'Staff commission rules and report', 'Profit dashboard and profit and loss' + plan('Pro+'),
                                                           'Barcode labels for tins with no barcode' + plan('Pro+'), 'Audit trail of deletes and changes' + plan('Pro+'), 'Backup and restore'])],
-              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. <em class="utp-ptag soon">Coming soon</em> items are not live yet. Everything else is in every plan of our paint store POS software. '
+              '<em class="utp-ptag">Pro+</em> means Pro and Enterprise plans. Everything else is in every plan of our paint store POS software. '
               '<a class="utp-link" href="https://uptrendpos.com/pos-software-pricing/" data-track="pt_feat_pricing">See what each plan includes</a>'),
     hardware=('Paint store POS hardware you need',
               'You do not need costly machines. Our paint store POS software works with common devices you can buy in any computer market in Pakistan.',
