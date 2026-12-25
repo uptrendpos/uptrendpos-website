@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -56,7 +56,16 @@
    "id": "A1-verticals",
    "kind": "ctr",
    "task": "Title + desc rewrite for Pharmacy, Jewellery, Mobile shop, Grocery, Auto parts (pages with 55-113 impressions and low CTR). Use the buyer words: 'pharmacy software Pakistan / medical store software', 'jewellery shop software / gold shop software', 'mobile shop software', 'kiryana / grocery store software', 'auto parts shop software'. One page per run is fine if the run gets long.",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-25",
+   "urls": [
+    "https://uptrendpos.com/industries/pharmacy-pos-software/",
+    "https://uptrendpos.com/industries/jewellery-shop-pos-software/",
+    "https://uptrendpos.com/industries/mobile-shop-pos-software/",
+    "https://uptrendpos.com/industries/grocery-store-pos-software/",
+    "https://uptrendpos.com/industries/auto-parts-pos-software/"
+   ],
+   "note": "EN data-seo title/desc/kw rewritten with buyer words (body unchanged): Pharmacy 'Pharmacy Software Pakistan: Medical Store POS' (58, desc 149); Jewellery 'Jewellery & Gold Shop Software in Pakistan' (55, desc 157, qist on Pro); Mobile 'Mobile Shop Software in Pakistan with IMEI' (55, desc 152); Grocery 'Kiryana & Grocery Store Software in Pakistan' (57, desc 156, 7-day trial); Auto parts 'Auto Parts Shop Software in Pakistan' (49, desc 151). Descs keep only counts already live (17,000+, 700+, 7,000+, 1,100+) and add 'works offline'. Live md5 of all 5 matched the repo before publish; backup done; /check 200, index, self canonical, hreflang paired; indexing pushed (sitemaps + IndexNow). Urdu twins NOT changed (their Urdu titles target Urdu searches; title/desc-only change, no re-translation needed; note added in urdu-pages/queue.json). CTR check after 28 days (~22 Jan 2027)."
   },
   {
    "order": 6,
