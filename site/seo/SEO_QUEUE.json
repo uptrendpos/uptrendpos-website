@@ -84,8 +84,22 @@
    "id": "A3-ind",
    "kind": "links",
    "task": "Internal links batch 1: on the 10 industry pages with the most impressions (pharmacy, home goods etc. by gsc page data), add a short 'Learn how' list linking to 3-4 matching Help Center guides + Features + Pricing. Same links on the Urdu twins (English hrefs; the plugin rewrites them).",
-   "status": "in-progress",
-   "started": "2026-12-27T12:53+05:00 catch-up"
+   "status": "partial",
+   "date": "2026-12-27",
+   "urls": [
+    "https://uptrendpos.com/industries/pharmacy-pos-software/",
+    "https://uptrendpos.com/ur/industries/pharmacy-pos-software/",
+    "https://uptrendpos.com/industries/battery-shop-pos-software/",
+    "https://uptrendpos.com/ur/industries/battery-shop-pos-software/",
+    "https://uptrendpos.com/industries/auto-parts-pos-software/",
+    "https://uptrendpos.com/ur/industries/auto-parts-pos-software/",
+    "https://uptrendpos.com/industries/grocery-store-pos-software/",
+    "https://uptrendpos.com/ur/industries/grocery-store-pos-software/",
+    "https://uptrendpos.com/industries/mobile-shop-pos-software/",
+    "https://uptrendpos.com/ur/industries/mobile-shop-pos-software/"
+   ],
+   "progress": "Batch 1 of 2 done (27 Dec catch-up): top 10 by GSC 90-day impressions = pharmacy 144, battery 78, auto parts 72, grocery 62, mobile 60, jewellery 57, solar 56, paint 51, baby 42, clothing 36. Done: pharmacy, battery, auto parts, grocery, mobile EN + UR. Left: jewellery-shop, solar-shop, paint-store, baby-store, clothing-store (guide map ready in site/seo/add_learn_links.py; run: python3 site/seo/add_learn_links.py <assets>/pages <slug...>).",
+   "note": "New section id utp-learn after 'Related' chips: H2 'Learn how to run your <trade> in UpTrendPos' + 4 matching Help Center guides (Pro+ tag on installments, barcode labels, FBR) + All features + Plans and prices. Urdu twins same links (English hrefs, plugin rewrites to /ur/; checked on /ur/ mobile: 98 links to /ur/). No data-page attribute on these links (utpk_gate_html would turn non-business slugs into plain text). Urdu font check vs live subset: 0 mismatches. Live md5 of all 10 matched the repo before publish; backup done; /page OK (SEO title/keywords unchanged, index); /check pharmacy EN + mobile UR: 200, index, self canonical, hreflang paired, 1 H1; indexing pushed (sitemaps + IndexNow). Assets 2691806."
   },
   {
    "order": 8,
