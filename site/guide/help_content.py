@@ -1113,4 +1113,10 @@ USED_BY = {
  'how-to-set-up-categories-and-units': ['grocery-store-pos-software', 'fertilizer-shop-pos-software', 'coal-yard-software'],
  'how-to-buy-stock-from-suppliers': ['pharmacy-pos-software', 'auto-parts-pos-software', 'veterinary-store-pos-software'],
  'how-to-set-prices-offers-and-discounts': ['cosmetics-store-pos-software', 'crockery-shop-pos-software', 'electronics-store-pos-software'],
+ # batch 4 (27 Dec 2026, catch-up run)
+ 'how-to-record-expenses-and-income': ['stationery-shop-pos-software', 'toy-shop-pos-software', 'watch-shop-pos-software'],
+ 'how-to-manage-cash-and-bank': ['jewellery-shop-pos-software', 'mobile-shop-pos-software', 'electrical-store-pos-software'],
+ 'how-to-use-accounts-and-ledgers': ['fertilizer-shop-pos-software', 'coal-yard-software', 'tyre-shop-pos-software'],
+ 'how-to-see-reports': ['perfume-shop-pos-software', 'artificial-jewellery-shop-pos-software', 'baby-store-pos-software'],
+ 'how-to-manage-staff-and-salaries': ['clothing-store-pos-software', 'sports-shop-pos-software', 'battery-shop-pos-software'],
 }
