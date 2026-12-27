@@ -1119,4 +1119,10 @@ USED_BY = {
  'how-to-use-accounts-and-ledgers': ['fertilizer-shop-pos-software', 'coal-yard-software', 'tyre-shop-pos-software'],
  'how-to-see-reports': ['perfume-shop-pos-software', 'artificial-jewellery-shop-pos-software', 'baby-store-pos-software'],
  'how-to-manage-staff-and-salaries': ['clothing-store-pos-software', 'sports-shop-pos-software', 'battery-shop-pos-software'],
+ # batch 5 (27 Dec 2026, catch-up run)
+ 'how-to-add-users-and-branches': ['pharmacy-pos-software', 'hardware-store-pos-software', 'bag-shop-pos-software'],
+ 'how-to-set-up-approvals': ['electronics-store-pos-software', 'auto-parts-pos-software', 'mobile-shop-pos-software'],
+ 'how-to-send-fbr-invoices': ['clothing-store-pos-software', 'shoe-store-pos-software', 'cosmetics-store-pos-software'],
+ 'how-to-set-up-printers-and-letterhead': ['paint-store-pos-software', 'glass-shop-pos-software', 'furniture-shop-pos-software'],
+ 'how-to-design-bills-and-add-signature': ['jewellery-shop-pos-software', 'carpet-shop-pos-software', 'sports-shop-pos-software'],
 }
