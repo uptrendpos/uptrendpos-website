@@ -216,8 +216,12 @@
    "id": "C3",
    "kind": "page:inventory-management-software",
    "task": "New core page /inventory-management-software/ 'Inventory Management Software in Pakistan'.",
-   "status": "in-progress",
-   "started": "2026-12-27T22:55:00+05:00 catch-up"
+   "status": "done",
+   "date": "2026-12-27",
+   "urls": [
+    "https://uptrendpos.com/inventory-management-software/"
+   ],
+   "note": "catch-up run: new core page (page id 4625, assets 2de7a48, ~1,450 words, 1 H1, 19 internal links: 6 industries + hub, 5 Help Center guides, Features, Pricing, Download, offline POS page, udhaar khata page). Title 'Inventory Management Software in Pakistan | UpTrendPos'. Rank tracker +3 (inventory management software, inventory software pakistan, stock management software). Urdu twin queued. Godown/warehouse not mentioned (held back in FACTS)."
   },
   {
    "order": 13,
