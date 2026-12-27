@@ -204,7 +204,8 @@
    "id": "C2",
    "kind": "page:udhaar-khata-app",
    "task": "New core page /udhaar-khata-app/ 'Udhaar Khata App for Shops'.",
-   "status": "todo"
+   "status": "in-progress",
+   "started": "2026-12-27T21:53+05:00 catch-up"
   },
   {
    "order": 12,
