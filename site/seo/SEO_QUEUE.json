@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -72,7 +72,12 @@
    "id": "A1-home",
    "kind": "ctr",
    "task": "Home EN: check title/desc target 'POS software in Pakistan' + offline + FBR + Urdu; improve only if weaker than the pattern above. Do not touch body sections.",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-27",
+   "urls": [
+    "https://uptrendpos.com/"
+   ],
+   "note": "Old title 'POS Software in Pakistan: Easy & FBR Ready' had no offline/Urdu, desc no Urdu and no trial (weaker than the A1 pattern). New EN title 'POS Software in Pakistan: Offline, FBR & Urdu | UpTrendPos' (58), desc 146 chars (billing, stock, udhaar khata, FBR invoices, Urdu or English app, works offline, 7-day free trial); kw adds 'Urdu POS software'. Body, H1 unchanged. GSC 28 days: home 26 clicks / 127 impressions, pos 8.9 (mostly anonymous queries). Live md5 matched (06617e7f) before publish; backup done; /check 200, index, self canonical, hreflang paired; indexing pushed (sitemaps + IndexNow). Urdu home not changed (no queue entry; Urdu title targets Urdu searches). CTR check ~24 Jan 2027."
   },
   {
    "order": 7,
