@@ -116,7 +116,7 @@
    "id": "A3-help",
    "kind": "links",
    "task": "Internal links batch 2: in site/guide/help_content.py add 'Used by' links from each Help Center topic to 2-3 matching industry pages; rebuild with build_help.py; republish changed topics EN + UR (5 topics per run max).",
-   "status": "in-progress",
+   "status": "partial",
    "date": "2026-12-27",
    "urls": [
     "https://uptrendpos.com/pos-software-guide/how-to-make-a-sale/",
@@ -128,11 +128,20 @@
     "https://uptrendpos.com/pos-software-guide/how-to-print-barcode-labels/",
     "https://uptrendpos.com/ur/pos-software-guide/how-to-print-barcode-labels/",
     "https://uptrendpos.com/pos-software-guide/how-to-check-stock/",
-    "https://uptrendpos.com/ur/pos-software-guide/how-to-check-stock/"
+    "https://uptrendpos.com/ur/pos-software-guide/how-to-check-stock/",
+    "https://uptrendpos.com/pos-software-guide/how-to-create-your-shop/",
+    "https://uptrendpos.com/ur/pos-software-guide/how-to-create-your-shop/",
+    "https://uptrendpos.com/pos-software-guide/how-to-use-the-home-dashboard/",
+    "https://uptrendpos.com/ur/pos-software-guide/how-to-use-the-home-dashboard/",
+    "https://uptrendpos.com/pos-software-guide/how-to-use-the-app-in-urdu/",
+    "https://uptrendpos.com/ur/pos-software-guide/how-to-use-the-app-in-urdu/",
+    "https://uptrendpos.com/pos-software-guide/how-to-change-theme-and-menu/",
+    "https://uptrendpos.com/ur/pos-software-guide/how-to-change-theme-and-menu/",
+    "https://uptrendpos.com/pos-software-guide/how-to-return-or-exchange-a-sale/",
+    "https://uptrendpos.com/ur/pos-software-guide/how-to-return-or-exchange-a-sale/"
    ],
-   "progress": "Batch 1/6 done (27 Dec catch-up): make-a-sale, manage-customer-udhaar, sell-on-installments, print-barcode-labels, check-stock (EN + UR). 23 topics left; next batch: next 5 topics in INDEX order not yet in help_content.USED_BY.",
-   "note": "'Used by these businesses' block (section ga-can ga-used, 3 industry links, Urdu links to /ur/industries/) after 'What else you can do'. Data help_content.USED_BY + IND_NAMES, renderer site/guide/used_by.py (build_help.py hook), live files patched with site/seo/add_used_by.py (rebuild not possible here: docs_work/help/sizes.json missing). Assets 3d2fa30. Live md5 of all 10 matched the repo; backup done; /page OK (SEO title/keywords unchanged, index, thumbnails kept); Urdu font check of new text vs live subset 0 mismatches; /check installments EN + check-stock UR: 200, index, self canonical, hreflang paired, 1 H1; indexing pushed (sitemaps + IndexNow accepted).",
-   "started": "2026-12-27T15:53+05:00 catch-up"
+   "progress": "Batch 2/6 done (27 Dec catch-up): create-your-shop, use-the-home-dashboard, use-the-app-in-urdu, change-theme-and-menu, return-or-exchange-a-sale (EN + UR). Batch 1: make-a-sale, manage-customer-udhaar, sell-on-installments, print-barcode-labels, check-stock. 18 topics left; next batch: next 5 topics in INDEX order not yet in help_content.USED_BY (sales-orders-and-quotations, add-products, set-up-categories-and-units, buy-stock-from-suppliers, set-prices-offers-and-discounts).",
+   "note": "'Used by these businesses' block (section ga-can ga-used, 3 industry links, Urdu links to /ur/industries/) after 'What else you can do'. Data help_content.USED_BY + IND_NAMES, renderer site/guide/used_by.py (build_help.py hook), live files patched with site/seo/add_used_by.py (rebuild not possible here: docs_work/help/sizes.json missing). Assets 3d2fa30. Live md5 of all 10 matched the repo; backup done; /page OK (SEO title/keywords unchanged, index, thumbnails kept); Urdu font check of new text vs live subset 0 mismatches; /check installments EN + check-stock UR: 200, index, self canonical, hreflang paired, 1 H1; indexing pushed (sitemaps + IndexNow accepted). Batch 2 (assets ff4dbe5): 15 more IND_NAMES from the Industries hub card titles (EN + UR); live md5 of all 10 matched; backup done; /page OK (EN change-theme first call timed out, live md5 unchanged, retried OK); /check change-theme UR: 200, index, self canonical, hreflang paired, 1 H1; Urdu names copied from live hub text (no new glyphs); indexing pushed (sitemaps + IndexNow accepted)."
   },
   {
    "order": 9,
