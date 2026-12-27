@@ -1089,6 +1089,10 @@ IND_NAMES = {
  'shoe-store-pos-software': ('Shoes & Footwear', 'جوتوں کی دکان'),
  'baby-store-pos-software': ('Baby & Diaper Store', 'بے بی شاپ اور ڈائپر اسٹور'),
  'undergarments-shop-pos-software': ('Undergarments & Hosiery', 'انڈر گارمنٹس اور ہوزری'),
+ 'carpet-shop-pos-software': ('Carpet, Rug & Flooring', 'قالین، رگ اور فلورنگ شاپ'),
+ 'paint-store-pos-software': ('Paint Store', 'پینٹ اسٹور'),
+ 'glass-shop-pos-software': ('Glass & Aluminium Shop', 'گلاس اور ایلومینیم شاپ'),
+ 'coal-yard-software': ('Coal Yard', 'کوئلہ ڈپو (کول یارڈ)'),
 }
 USED_BY = {
  # batch 1 (27 Dec 2026)
@@ -1103,4 +1107,10 @@ USED_BY = {
  'how-to-use-the-app-in-urdu': ['meat-shop-pos-software', 'tyre-shop-pos-software', 'battery-shop-pos-software'],
  'how-to-change-theme-and-menu': ['bag-shop-pos-software', 'sports-shop-pos-software', 'crockery-shop-pos-software'],
  'how-to-return-or-exchange-a-sale': ['shoe-store-pos-software', 'baby-store-pos-software', 'undergarments-shop-pos-software'],
+ # batch 3 (27 Dec 2026, daily SEO run)
+ 'how-to-make-sales-orders-and-quotations': ['hardware-store-pos-software', 'furniture-shop-pos-software', 'carpet-shop-pos-software'],
+ 'how-to-add-products': ['shoe-store-pos-software', 'paint-store-pos-software', 'glass-shop-pos-software'],
+ 'how-to-set-up-categories-and-units': ['grocery-store-pos-software', 'fertilizer-shop-pos-software', 'coal-yard-software'],
+ 'how-to-buy-stock-from-suppliers': ['pharmacy-pos-software', 'auto-parts-pos-software', 'veterinary-store-pos-software'],
+ 'how-to-set-prices-offers-and-discounts': ['cosmetics-store-pos-software', 'crockery-shop-pos-software', 'electronics-store-pos-software'],
 }
