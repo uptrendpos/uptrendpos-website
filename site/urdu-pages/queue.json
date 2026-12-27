@@ -453,5 +453,12 @@
   "kind": "type",
   "status": "queued",
   "note": "added 17 Dec 2026 (new business type); only after the English page is live"
+ },
+ {
+  "order": 46,
+  "slug": "barcode-billing-software",
+  "kind": "core",
+  "status": "queued",
+  "note": "added by SEO run 2026-12-28 (C5 feature page, catch-up run)"
  }
 ]
