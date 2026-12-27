@@ -252,8 +252,12 @@
    "id": "C6",
    "kind": "page:android-pos-app",
    "task": "New core page /android-pos-app/ 'Android POS App'.",
-   "status": "in-progress",
-   "started": "2026-12-28T01:52+05:00 catch-up"
+   "status": "done",
+   "date": "2026-12-28",
+   "urls": [
+    "https://uptrendpos.com/android-pos-app/"
+   ],
+   "note": "catch-up run: new core page (page id 4628, assets 3133c9b, ~1,500 words, 1 H1, 24 internal links: 6 industries + hub, 6 Help Center guides, Features, Pricing, Download, FBR, offline POS, udhaar khata, inventory, installment, barcode billing pages). Title 'Android POS App for Shops in Pakistan | UpTrendPos'. Rank tracker +3 (android pos app, pos app for android, mobile pos app). Urdu twin queued. Note: Download page keeps 'POS app for Android' in its data-seo-kw - not changed. No Play Store claim (APK from uptrendpos.com, as on the Download page)."
   },
   {
    "order": 16,
