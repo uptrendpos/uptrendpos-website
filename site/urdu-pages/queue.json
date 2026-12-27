@@ -467,5 +467,12 @@
   "kind": "core",
   "status": "queued",
   "note": "added by SEO run 2026-12-28 (C6 feature page, catch-up run)"
+ },
+ {
+  "order": 52,
+  "slug": "multi-branch-pos-software",
+  "kind": "core",
+  "status": "queued",
+  "note": "added by SEO run 2026-12-28 (C7 feature page, catch-up run)"
  }
 ]

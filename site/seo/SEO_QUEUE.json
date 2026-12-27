@@ -264,8 +264,12 @@
    "id": "C7",
    "kind": "page:multi-branch-pos-software",
    "task": "New core page /multi-branch-pos-software/ 'Multi-Branch POS Software'.",
-   "status": "in-progress",
-   "started": "2026-12-28T02:53+05:00 catch-up"
+   "status": "done",
+   "date": "2026-12-28",
+   "urls": [
+    "https://uptrendpos.com/multi-branch-pos-software/"
+   ],
+   "note": "catch-up run: new core page (page id 4629, assets 2289301, ~1,400 words, 1 H1, 24 internal links: 6 industries + hub, 6 Help Center guides, Features, Pricing, Download, FBR, offline POS, udhaar khata, inventory, Android, barcode billing pages). Title 'Multi-Branch POS Software in Pakistan | UpTrendPos'. Branches = Enterprise (up to 2 branches, 9 users; more = ask for a quote, as in the Help Center). Rank tracker +3 (multi branch pos software, pos software for multiple shops, multi store pos software). Urdu twin queued. Note: Help Center topic how-to-add-users-and-branches has 'multi branch POS' in its data-seo-kw - not changed. No claim of combined all-branch reports (not in FACTS)."
   },
   {
    "order": 17,
