@@ -1074,6 +1074,21 @@ IND_NAMES = {
  'artificial-jewellery-shop-pos-software': ('Artificial Jewellery Shop', 'آرٹیفیشل جیولری شاپ'),
  'auto-parts-pos-software': ('Auto Spare Parts', 'آٹو اسپیئر پارٹس'),
  'electrical-store-pos-software': ('Electrical & LED Lighting', 'الیکٹریکل اور LED لائٹس'),
+ 'cosmetics-store-pos-software': ('Cosmetics & Beauty Store', 'کاسمیٹکس اور بیوٹی اسٹور'),
+ 'stationery-shop-pos-software': ('Stationery & Book Shop', 'اسٹیشنری اور بک شاپ'),
+ 'veterinary-store-pos-software': ('Veterinary Store', 'ویٹرنری میڈیکل اسٹور'),
+ 'jewellery-shop-pos-software': ('Jewellery & Gold Shop', 'جیولری اور گولڈ شاپ'),
+ 'perfume-shop-pos-software': ('Perfume & Attar Shop', 'پرفیوم اور عطر شاپ'),
+ 'watch-shop-pos-software': ('Watch Shop', 'گھڑیوں کی دکان'),
+ 'meat-shop-pos-software': ('Poultry, Meat & Seafood', 'پولٹری، گوشت اور سی فوڈ'),
+ 'tyre-shop-pos-software': ('Tyre Shop', 'ٹائر شاپ'),
+ 'battery-shop-pos-software': ('Battery Shop', 'بیٹری شاپ'),
+ 'bag-shop-pos-software': ('Bags & Luggage', 'بیگز اور سوٹ کیس'),
+ 'sports-shop-pos-software': ('Sports Goods', 'اسپورٹس کا سامان'),
+ 'crockery-shop-pos-software': ('Crockery & Household Shop', 'کراکری اور گھریلو سامان'),
+ 'shoe-store-pos-software': ('Shoes & Footwear', 'جوتوں کی دکان'),
+ 'baby-store-pos-software': ('Baby & Diaper Store', 'بے بی شاپ اور ڈائپر اسٹور'),
+ 'undergarments-shop-pos-software': ('Undergarments & Hosiery', 'انڈر گارمنٹس اور ہوزری'),
 }
 USED_BY = {
  # batch 1 (27 Dec 2026)
@@ -1082,4 +1097,10 @@ USED_BY = {
  'how-to-sell-on-installments': ['mobile-shop-pos-software', 'electronics-store-pos-software', 'furniture-shop-pos-software'],
  'how-to-print-barcode-labels': ['clothing-store-pos-software', 'toy-shop-pos-software', 'artificial-jewellery-shop-pos-software'],
  'how-to-check-stock': ['pharmacy-pos-software', 'auto-parts-pos-software', 'electrical-store-pos-software'],
+ # batch 2 (27 Dec 2026)
+ 'how-to-create-your-shop': ['cosmetics-store-pos-software', 'stationery-shop-pos-software', 'veterinary-store-pos-software'],
+ 'how-to-use-the-home-dashboard': ['jewellery-shop-pos-software', 'perfume-shop-pos-software', 'watch-shop-pos-software'],
+ 'how-to-use-the-app-in-urdu': ['meat-shop-pos-software', 'tyre-shop-pos-software', 'battery-shop-pos-software'],
+ 'how-to-change-theme-and-menu': ['bag-shop-pos-software', 'sports-shop-pos-software', 'crockery-shop-pos-software'],
+ 'how-to-return-or-exchange-a-sale': ['shoe-store-pos-software', 'baby-store-pos-software', 'undergarments-shop-pos-software'],
 }
