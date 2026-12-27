@@ -401,6 +401,13 @@
  },
  {
   "order": 46,
+  "slug": "installment-software",
+  "kind": "core",
+  "status": "queued",
+  "note": "added by SEO run 2026-12-28 (C4 feature page, catch-up run)"
+ },
+ {
+  "order": 46,
   "slug": "privacy-policy",
   "kind": "core",
   "status": "published",
