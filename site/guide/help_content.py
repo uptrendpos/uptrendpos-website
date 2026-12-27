@@ -1057,3 +1057,29 @@ ARTS.update({
    tips=['فون نمبر بدلنے کے لیے My Profile پر [[Change]] دبائیں، پاس ورڈ لکھیں، پھر نیا نمبر اور SMS کوڈ۔', 'ہماری ٹیم کو 0319 2223292 پر کال یا واٹس ایپ بھی کر سکتے ہیں۔', 'کیا ہٹتا ہے اور کیا رہتا ہے، یہ <a href="https://uptrendpos.com/delete-account/">اکاؤنٹ ڈیلیٹ</a> کے صفحے پر پڑھیں۔'],
    can=['اینڈرائیڈ، ونڈوز اور ویب ایپس', 'ورژن کی تاریخ اور لازمی اپ ڈیٹ', 'پلان، تجدید کی تاریخ اور ادائیگی کی تاریخ', 'ایپ سے ادائیگی یا اپ گریڈ', 'اسکرین شاٹ کے ساتھ سپورٹ ٹکٹ', 'ایپ سے اکاؤنٹ ڈیلیٹ'])),
 })
+
+# A3-help (SEO catch-up 27 Dec 2026): 'Used by' links from each topic to 2-3 matching industry pages.
+# Rendered by used_by.py after 'What else you can do' (build_help.py, and site/seo/add_used_by.py for live asset files).
+# Names = the card titles on the Industries hub (EN + UR). Topics are filled in batches; a topic not listed gets no block.
+IND_NAMES = {
+ 'grocery-store-pos-software': ('Grocery & Kiryana Store', 'کریانہ اسٹور اور مارٹ'),
+ 'pharmacy-pos-software': ('Pharmacy & Medical Store', 'فارمیسی اور میڈیکل اسٹور'),
+ 'clothing-store-pos-software': ('Clothing & Garments', 'کپڑے اور گارمنٹس'),
+ 'fertilizer-shop-pos-software': ('Agri Inputs (Seed, Fertilizer & Pesticides)', 'بیج، کھاد اور زرعی ادویات'),
+ 'hardware-store-pos-software': ('Hardware, Sanitary & Building Material', 'ہارڈویئر، سینیٹری اور بلڈنگ میٹریل'),
+ 'mobile-shop-pos-software': ('Mobile, Computer & Printer Shop', 'موبائل، کمپیوٹر اور پرنٹر شاپ'),
+ 'electronics-store-pos-software': ('Electronics, Appliances & CCTV', 'الیکٹرونکس، ہوم اپلائنسز اور CCTV'),
+ 'furniture-shop-pos-software': ('Furniture Shop', 'فرنیچر شاپ'),
+ 'toy-shop-pos-software': ('Toys & Gift Shop', 'کھلونے اور گفٹ شاپ'),
+ 'artificial-jewellery-shop-pos-software': ('Artificial Jewellery Shop', 'آرٹیفیشل جیولری شاپ'),
+ 'auto-parts-pos-software': ('Auto Spare Parts', 'آٹو اسپیئر پارٹس'),
+ 'electrical-store-pos-software': ('Electrical & LED Lighting', 'الیکٹریکل اور LED لائٹس'),
+}
+USED_BY = {
+ # batch 1 (27 Dec 2026)
+ 'how-to-make-a-sale': ['grocery-store-pos-software', 'pharmacy-pos-software', 'clothing-store-pos-software'],
+ 'how-to-manage-customer-udhaar': ['grocery-store-pos-software', 'fertilizer-shop-pos-software', 'hardware-store-pos-software'],
+ 'how-to-sell-on-installments': ['mobile-shop-pos-software', 'electronics-store-pos-software', 'furniture-shop-pos-software'],
+ 'how-to-print-barcode-labels': ['clothing-store-pos-software', 'toy-shop-pos-software', 'artificial-jewellery-shop-pos-software'],
+ 'how-to-check-stock': ['pharmacy-pos-software', 'auto-parts-pos-software', 'electrical-store-pos-software'],
+}

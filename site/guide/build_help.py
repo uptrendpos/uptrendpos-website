@@ -17,6 +17,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, 'tools'))
 from help_content import CATS, INDEX, START, START_TXT, POPULAR, ARTS  # noqa: E402
 from content import FAQ  # noqa: E402
+from used_by import used_by  # noqa: E402  (A3-help 27 Dec 2026)
 
 U = 'https://uptrendpos.com'
 HUB = 'pos-software-guide'
@@ -239,7 +240,7 @@ def article(slug, lang):
           <ol class="ga-steps">%(steps)s
           </ol>
           <aside class="ga-note"><i>%(bulb)s</i><div><h2>%(th)s</h2><ul>%(tips)s</ul></div></aside>
-          <section class="ga-can"><h2>%(ch)s</h2><ul class="ga-ticks">%(can)s</ul></section>
+          <section class="ga-can"><h2>%(ch)s</h2><ul class="ga-ticks">%(can)s</ul></section>%(used)s
           <nav class="ga-pn" aria-label="%(pnl)s">%(pn)s</nav>
           <div class="ga-help"><div><strong>%(hh)s</strong><p>%(hp)s</p></div><a class="utp-btn utp-btn-primary" href="%(wa)s" target="_blank" rel="noopener" data-track="help_topic_whatsapp">%(wat)s</a></div>
           <p class="ga-rv">%(rv)s</p>
@@ -252,7 +253,7 @@ def article(slug, lang):
 ''' % dict(cc=c['c'], home=home, h=t['home'], hub=url(lang), hc=t['hc'], cid=c['id'], cn=H.escape(cname), st=H.escape(title(row)), ic=icon(c, 14),
            h1=mk(H.escape(a['h1']), lang), intro=mk(a['intro'], lang), meta=meta, it=t['in_topic'], side=side, allt=t['all_t'], wl=t['where'],
            where=where, steps=steps, bulb=I_BULB, th=t['tips_h'], tips=tips, ch=t['can_h'], can=can, pnl=t['next'], pn=pn, hh=t['help_h'],
-           hp=t['help_p'], wa=WA[lang], wat=t['wa'], rv=mk(t['rv'], lang), sh=t['steps_h'], toc=toc, lb=LB)
+           hp=t['help_p'], wa=WA[lang], wat=t['wa'], rv=mk(t['rv'], lang), sh=t['steps_h'], toc=toc, lb=LB, used=used_by(slug, lang))
 
 
 def check(html):
