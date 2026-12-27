@@ -474,5 +474,12 @@
   "kind": "core",
   "status": "queued",
   "note": "added by SEO run 2026-12-28 (C7 feature page, catch-up run)"
+ },
+ {
+  "order": 53,
+  "slug": "pos-software-sahiwal",
+  "kind": "core",
+  "status": "queued",
+  "note": "added by SEO run 2026-12-28 (C8 Sahiwal page, catch-up run)"
  }
 ]

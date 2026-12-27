@@ -276,8 +276,12 @@
    "id": "C8",
    "kind": "page:pos-software-sahiwal",
    "task": "New core page /pos-software-sahiwal/ 'POS Software in Sahiwal': office address, both numbers, hours Mon-Sat 10 am-7 pm, map link, visits and training at the office, shop types served. Real local content only.",
-   "status": "in-progress",
-   "started": "2026-12-28T03:52+05:00 catch-up"
+   "status": "done",
+   "date": "2026-12-28",
+   "urls": [
+    "https://uptrendpos.com/pos-software-sahiwal/"
+   ],
+   "note": "catch-up run: new core page (page id 4630, assets 132e09f, ~1,290 words, 1 H1, 27 internal links: 7 industries + hub, 4 Help Center pages, Features, Pricing, Download, About, Contact, Support, FBR, offline POS, udhaar khata, inventory, installment, barcode billing, Android, multi-branch pages). Title 'POS Software in Sahiwal: Visit Our Office | UpTrendPos'. Local facts only from live Contact/About/Support pages and Site Kit config: office address, both numbers, email, hours Mon-Sat 10 am-7 pm, Google Maps link, free demo, setup help, staff training, shop visits quoted separately (no amounts). No reviews, customer counts or prices. /check OK (200, index, canonical self, LocalBusiness + FAQPage + Breadcrumb). Indexing requested, rank tracker +2 (pos software in sahiwal, billing software sahiwal); 'pos software sahiwal' stays tracked with target / (A6), not changed. Urdu twin queued."
   },
   {
    "order": 18,
