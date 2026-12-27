@@ -84,7 +84,8 @@
    "id": "A3-ind",
    "kind": "links",
    "task": "Internal links batch 1: on the 10 industry pages with the most impressions (pharmacy, home goods etc. by gsc page data), add a short 'Learn how' list linking to 3-4 matching Help Center guides + Features + Pricing. Same links on the Urdu twins (English hrefs; the plugin rewrites them).",
-   "status": "todo"
+   "status": "in-progress",
+   "started": "2026-12-27T12:53+05:00 catch-up"
   },
   {
    "order": 8,
