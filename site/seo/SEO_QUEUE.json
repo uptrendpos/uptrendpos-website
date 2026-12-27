@@ -264,7 +264,8 @@
    "id": "C7",
    "kind": "page:multi-branch-pos-software",
    "task": "New core page /multi-branch-pos-software/ 'Multi-Branch POS Software'.",
-   "status": "todo"
+   "status": "in-progress",
+   "started": "2026-12-28T02:53+05:00 catch-up"
   },
   {
    "order": 17,
