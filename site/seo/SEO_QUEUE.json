@@ -228,8 +228,12 @@
    "id": "C4",
    "kind": "page:installment-software",
    "task": "New core page /installment-software/ 'Installment (Qist) Software for Shops'.",
-   "status": "in-progress",
-   "started": "2026-12-27T23:53:00+05:00 catch-up"
+   "status": "done",
+   "date": "2026-12-28",
+   "urls": [
+    "https://uptrendpos.com/installment-software/"
+   ],
+   "note": "catch-up run: new core page (page id 4626, assets dc03887, ~1,400 words, 1 H1, 19 internal links: 6 industries + hub, 3 Help Center guides, Features, Pricing, Download, FBR, offline POS, udhaar khata, inventory pages). Title 'Installment Software for Shops in Pakistan | UpTrendPos'. Rank tracker +3 (installment software, qist software, installment management software). Urdu twin queued. Note: Help Center topic how-to-sell-on-installments also starts its SEO title with 'Installment Software' - not changed."
   },
   {
    "order": 14,
