@@ -1125,4 +1125,8 @@ USED_BY = {
  'how-to-send-fbr-invoices': ['clothing-store-pos-software', 'shoe-store-pos-software', 'cosmetics-store-pos-software'],
  'how-to-set-up-printers-and-letterhead': ['paint-store-pos-software', 'glass-shop-pos-software', 'furniture-shop-pos-software'],
  'how-to-design-bills-and-add-signature': ['jewellery-shop-pos-software', 'carpet-shop-pos-software', 'sports-shop-pos-software'],
+ # batch 6 (27 Dec 2026, catch-up run, last)
+ 'how-to-use-alerts-notes-and-shortcuts': ['meat-shop-pos-software', 'veterinary-store-pos-software', 'undergarments-shop-pos-software'],
+ 'how-to-sync-and-backup-data': ['tyre-shop-pos-software', 'coal-yard-software', 'stationery-shop-pos-software'],
+ 'how-to-update-the-app-and-get-help': ['baby-store-pos-software', 'watch-shop-pos-software', 'artificial-jewellery-shop-pos-software'],
 }
