@@ -204,8 +204,12 @@
    "id": "C2",
    "kind": "page:udhaar-khata-app",
    "task": "New core page /udhaar-khata-app/ 'Udhaar Khata App for Shops'.",
-   "status": "in-progress",
-   "started": "2026-12-27T21:53+05:00 catch-up"
+   "status": "done",
+   "date": "2026-12-27",
+   "urls": [
+    "https://uptrendpos.com/udhaar-khata-app/"
+   ],
+   "note": "catch-up run: new core page (page id 4624, assets 3e272c3, ~1,350 words, 1 H1, 18 internal links: 6 industries + hub, 4 Help Center guides, Features, Pricing, Download, offline POS page, FBR page). Title 'Udhaar Khata App for Shops in Pakistan | UpTrendPos'. Rank tracker +3 (udhaar khata app, digital khata app, khata app for shop). Urdu twin queued. Note: Help Center topic how-to-manage-customer-udhaar also has SEO title 'Udhaar Khata App: ...' (possible overlap; it links to industries, not to this page) - not changed, Help Center is outside this task."
   },
   {
    "order": 12,
