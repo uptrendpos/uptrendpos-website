@@ -184,7 +184,9 @@
    "id": "A7",
    "kind": "video",
    "task": "Demo video blocks (no iframes: /page rejects them): a thumbnail image linking to the YouTube video, on Home, Pricing, Download and the top 5 industry pages. Use only UpTrendPos YouTube videos; ask in the notification for the video links if none are recorded in FACTS.md.",
-   "status": "todo"
+   "status": "waiting-person",
+   "date": "2026-12-28",
+   "note": "28 Dec daily run: no UpTrendPos demo video links in FACTS.md. Only YouTube video live on the site is 'Letter Heading Printing With Image' (youtu.be/eYeOgRIlZQw, already on Jewellery) - not a general demo, so not used on Home/Pricing/Download. Waiting for Abdul to send the demo video links (YouTube @UpTrendPos), then set back to todo."
   },
   {
    "order": 10,
@@ -288,21 +290,28 @@
    "id": "C9",
    "kind": "needs-person",
    "task": "Supermarket / Mart POS page (split from Grocery) needs a new registry entry in data/industries.json + Site Kit release. Do NOT do it in a scheduled run: notify Abdul that it is next and needs a person session.",
-   "status": "todo"
+   "status": "waiting-person",
+   "date": "2026-12-28",
+   "note": "28 Dec daily run: needs a person session (registry entry in data/industries.json + Site Kit release). Abdul notified."
   },
   {
    "order": 19,
    "id": "C10",
    "kind": "needs-person",
    "task": "Bakery & Sweets POS page (split from Restaurant): same as C9.",
-   "status": "todo"
+   "status": "waiting-person",
+   "date": "2026-12-28",
+   "note": "28 Dec daily run: needs a person session (registry entry in data/industries.json + Site Kit release). Abdul notified."
   },
   {
    "order": 20,
    "id": "C11",
    "kind": "blog",
    "task": "Blog guide 1: 'POS software price in Pakistan (2026)': what decides the price, monthly vs one-time license, what to ask (no competitor names, no fee amounts other than plan prices). Draft via content_propose; Abdul approves in the plugin Action center; the next run publishes with content_create and links it from Pricing.",
-   "status": "todo"
+   "status": "waiting-approval",
+   "date": "2026-12-28",
+   "request_id": "a1668f27",
+   "note": "28 Dec daily run: content_propose request a1668f27 (pending): post 'POS Software Price in Pakistan (2026): What You Really Pay For', slug pos-software-price-guide, keyword 'how much does pos software cost in pakistan' (Pricing keeps 'pos software price in pakistan', so they do not compete). Next run: if approved, content_create with the full post from FACTS.md (plan prices only, setup fee exists with no amount, license price on request, 7-day trial, installments link, no competitor names), then link it from Pricing."
   },
   {
    "order": 21,
