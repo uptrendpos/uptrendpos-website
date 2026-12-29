@@ -28,7 +28,7 @@ This file is the restart point for a new chat about the uptrendpos.com website. 
 | POST /replace `{pairs:[{find,replace}],apply}` | (1.6.4) plain-text find/replace on all UpTrendPos pages + blog posts + Rank Math title/description; dry run without apply |
 | POST /self-update `{"version":"x.y.z"}` | admins only: installs a NEWER Site Kit from asset repo `plugin/uptrendpos-site-kit-<ver>.zip` (zip and version checked). Raw GitHub caches ~5 min, so publish a new version number rather than re-using one |
 
-Plugin release steps: edit `kit/`, bump `UTPK_VERSION` + header + readme, `php -l`, zip `uptrendpos-site-kit/` folder to the assets repo `plugin/`, push both repos, backup (`/backup {"now":true}`), then `/self-update`.
+Plugin release steps: edit `kit/`, bump `UTPK_VERSION` + header + readme, `php -l`, zip `uptrendpos-site-kit/` folder to the assets repo `plugin/`, push both repos, backup (`/backup {"now":true}`), then `/self-update`. After it (29 Dec 2026): `wp_purge_cache` does NOT clear the WP-Optimize minify cache; run `WP_Optimize_Minify_Cache_Functions::reset(); wpo_cache_flush();` with wp_run_php and check that the linked `wpo-minify-header-utpk*.css` holds the new rules on `/` and `/ur/` (Home served old CSS with the new header until this was done).
 
 ## 4. Daily page automation
 - Scheduled task "UpTrendPos daily industry page" (trig_01PU1dBHeyE2hfiPkAMq6tSp): every day 07:47 PKT, 1 page, live by ~08:00, push + email notification, auto approval. Re-enabled 1 Dec 2026 for Coal Yard (2 Dec) and Carpet (3 Dec), see section 13; then one feature-update run per day (section 14).
