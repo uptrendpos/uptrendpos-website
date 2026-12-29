@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.15
+Version: 1.9.16
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.16 (29 Dec 2026) =
+* Industries menu made compact: about 300px high instead of 560px, no empty area on the left. The
+  "more business types" link fills the free cells, the business stages are one line at the bottom.
+* Header logo 160px wide on desktop (was 184px), 152px on tablets, 146px on phones.
 = 1.9.15 (21 Dec 2026) =
 * Sahiwal office as LocalBusiness schema (address, phones, hours, map) inside Organization.
 * Core pages for the SEO plan: 7 feature sales pages + POS software in Sahiwal (draft until published), breadcrumb names, llms.txt lines once live.

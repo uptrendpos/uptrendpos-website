@@ -304,6 +304,25 @@ function utpk_models_menu_html( $cls = 'utn-models' ) {
 	return $h . '</ul></div>';
 }
 
+/**
+ * 1.9.16 Desktop menu: the same stages as one slim line under the menu (live first, then "Coming soon" once,
+ * then the next stages). The tall list in the side panel made the menu too high (Abdul, 29 Dec 2026).
+ * The mobile drawer keeps the list above.
+ */
+function utpk_models_bar_html() {
+	$live = '';
+	$soon = '';
+	foreach ( utpk_models() as $m ) {
+		$li = '<span class="m-n">' . esc_html( $m[1] ) . '</span>';
+		if ( $m[2] ) {
+			$live .= '<li class="is-live">' . $li . '<em class="m-live">Live</em></li>';
+		} else {
+			$soon .= '<li>' . $li . '</li>';
+		}
+	}
+	return '<div class="utn-mbar"><p class="utn-mbar-t">One system, step by step</p><ul>' . $live . ( $soon ? '<li class="m-tag"><em class="m-soon">Coming soon</em></li>' . $soon : '' ) . '</ul></div>';
+}
+
 function utpk_header_html() {
 	$b      = utpk_brand();
 	$cur    = utpk_current_slug();
@@ -351,14 +370,13 @@ function utpk_header_html() {
 	}
 	$more = max( 0, count( utpk_live_slugs_of_types() ) - $in_menu );
 	$more_link = $more ? '<a class="utn-more" href="' . esc_url( $hub ) . '" data-track="menu_more_types"><span>Hardware, paint, auto parts, jewellery and more<small>+' . (int) $more . ' more business types</small></span>' . utpk_ic( 'arrow', 16 ) . '</a>' : '';
-	$h .= '<div class="utn-mega" id="utn-mega"><div class="utn-mega-main">' . ( $mega ? '<div class="utn-mega-grid">' . $mega . '</div>' : '' ) . $more_link . '</div>';
+	$h .= '<div class="utn-mega" id="utn-mega"><div class="utn-mega-main">' . ( $mega ? '<div class="utn-mega-grid">' . $mega . $more_link . '</div>' : $more_link ) . '</div>'; // 1.9.16: the "more" link fills the free cells next to column 1
 	$h .= '<div class="utn-mega-side"><span class="utn-side-k">' . utpk_ic( 'grid', 16 ) . ' 30+ business types</span><p class="utn-side-t">Ready setup for your shop</p><p class="utn-side-p">Pick your business type at sign up. Fields, units and reports open ready for it.</p>';
 	$h .= '<a class="utn-side-btn" href="' . esc_url( $hub ) . '" data-track="menu_all_types">See all business types ' . utpk_ic( 'arrow', 16 ) . '</a>';
-	$h .= utpk_models_menu_html(); // 1.9.14
 	if ( utpk_is_live( 'fbr-pos-integration' ) ) {
 		$h .= '<a class="utn-side-fbr" href="' . utpk_u( '/fbr-pos-integration/' ) . '" data-track="menu_fbr"><span>' . utpk_ic( 'qr', 18 ) . '</span><span><strong>FBR POS integration</strong><small>FBR invoice number and QR on every bill</small></span></a>';
 	}
-	$h .= '</div></div></li>';
+	$h .= '</div>' . utpk_models_bar_html() . '</div></li>'; // 1.9.16 stages as one line
 	foreach ( $nav as $n ) {
 		if ( in_array( $n[0], array( 'fbr-pos-integration', 'pos-software-features' ), true ) && ! utpk_is_live( $n[0] ) ) {
 			continue;
