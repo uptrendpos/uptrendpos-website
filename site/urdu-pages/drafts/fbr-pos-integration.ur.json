@@ -1,0 +1,1392 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]FBR POS Integration[[/s1]]",
+   "ur": "[[s1]]FBR POS انٹیگریشن[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "For Tier-1 retailers",
+   "ur": "Tier-1 ریٹیلرز کے لیے"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "FBR POS integration for retailers in [[s1]]Pakistan.[[/s1]]",
+   "ur": "[[s1]]پاکستان[[/s1]] کے ریٹیلرز کے لیے FBR POS انٹیگریشن۔"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "UpTrendPos gives you ready FBR POS integration. Add the details FBR gives you, turn FBR on, and every bill prints an FBR invoice number, a QR code and the Re 1 POS fee. Billing, stock and udhaar keep working as normal, even when the internet goes off.",
+   "ur": "UpTrendPos آپ کو تیار FBR POS انٹیگریشن دیتا ہے۔ FBR کی دی ہوئی تفصیلات ڈالیں، FBR آن کریں، اور ہر بل پر FBR انوائس نمبر، QR کوڈ اور Re 1 POS فیس پرنٹ ہوگی۔ بلنگ، اسٹاک اور ادھار معمول کے مطابق چلتے رہتے ہیں، انٹرنیٹ چلا جائے تب بھی۔"
+  },
+  {
+   "id": "u5",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Get FBR setup help[[/a1]] [[a3]]Am I a Tier-1 retailer?[[/a3]]",
+   "ur": "[[a1]][[s2]] FBR سیٹ اپ میں مدد لیں[[/a1]] [[a3]]کیا میں Tier-1 ریٹیلر ہوں؟[[/a3]]"
+  },
+  {
+   "id": "u6",
+   "tag": "p",
+   "en": "Free setup call in Urdu or English · We test your first FBR bill with you",
+   "ur": "اردو یا انگریزی میں سیٹ اپ کے لیے مفت کال · آپ کا پہلا FBR بل ہم آپ کے ساتھ ٹیسٹ کرتے ہیں"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "FBR invoice number and QR",
+   "ur": "FBR انوائس نمبر اور QR"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Re 1 fee added on its own",
+   "ur": "Re 1 فیس خود بخود شامل"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Practice, Sandbox and Live modes",
+   "ur": "پریکٹس، سینڈ باکس اور لائیو موڈ"
+  },
+  {
+   "id": "u10",
+   "tag": "span",
+   "en": "Quick answers",
+   "ur": "فوری جواب"
+  },
+  {
+   "id": "u11",
+   "tag": "h2",
+   "en": "FBR POS integration in Pakistan: quick answers",
+   "ur": "پاکستان میں FBR POS انٹیگریشن: فوری جواب"
+  },
+  {
+   "id": "u12",
+   "tag": "p",
+   "en": "The six questions shop owners ask us most, in short. Full details are further down this page.",
+   "ur": "وہ چھ سوال جو دکاندار ہم سے سب سے زیادہ پوچھتے ہیں، مختصر جواب کے ساتھ۔ پوری تفصیل اسی صفحے پر نیچے ہے۔"
+  },
+  {
+   "id": "u13",
+   "tag": "h3",
+   "en": "Who must get FBR POS integration?",
+   "ur": "FBR POS انٹیگریشن کس کے لیے لازمی ہے؟"
+  },
+  {
+   "id": "u14",
+   "tag": "p",
+   "en": "Tier-1 retailers under the Sales Tax Act, 1990: for example a shop in a chain, a shop in an air-conditioned mall, or a shop that takes card payments at the counter. One test is enough. Check yours with the [[a1]]Tier-1 checker[[/a1]] below.",
+   "ur": "سیلز ٹیکس ایکٹ، 1990 کے تحت Tier-1 ریٹیلرز کے لیے: مثلاً کسی چین کی دکان، ایئر کنڈیشنڈ مال میں دکان، یا وہ دکان جو کاؤنٹر پر کارڈ سے ادائیگی لیتی ہے۔ ایک شرط بھی کافی ہے۔ اپنی دکان نیچے دیے گئے [[a1]]Tier-1 چیکر[[/a1]] سے چیک کریں۔"
+  },
+  {
+   "id": "u15",
+   "tag": "h3",
+   "en": "What does my shop need?",
+   "ur": "میری دکان کو کیا چاہیے؟"
+  },
+  {
+   "id": "u16",
+   "tag": "p",
+   "en": "Your NTN and STRN, every counter registered in IRIS, and the POS registration number, terminal ID and API token that FBR gives for each counter. Then UpTrendPos on the Pro or Enterprise plan.",
+   "ur": "آپ کا NTN اور STRN، آئرس میں رجسٹرڈ ہر کاؤنٹر، اور وہ POS رجسٹریشن نمبر، ٹرمینل آئی ڈی اور API ٹوکن جو FBR ہر کاؤنٹر کے لیے دیتا ہے۔ اس کے بعد Pro یا Enterprise پلان پر UpTrendPos۔"
+  },
+  {
+   "id": "u17",
+   "tag": "h3",
+   "en": "How do my invoices reach FBR?",
+   "ur": "میری انوائسز FBR تک کیسے پہنچتی ہیں؟"
+  },
+  {
+   "id": "u18",
+   "tag": "p",
+   "en": "You make the bill in UpTrendPos as normal. It is sent to FBR, FBR sends back the FBR invoice number, and the receipt prints it with a QR code and the Re 1 POS fee. You do not bill twice.",
+   "ur": "آپ UpTrendPos میں معمول کے مطابق بل بناتے ہیں۔ بل FBR کو جاتا ہے، FBR اپنا انوائس نمبر واپس بھیجتا ہے، اور رسید پر یہ نمبر QR کوڈ اور Re 1 POS فیس کے ساتھ پرنٹ ہوتا ہے۔ آپ کو دو بار بل نہیں بنانا پڑتا۔"
+  },
+  {
+   "id": "u19",
+   "tag": "h3",
+   "en": "Does it work without internet?",
+   "ur": "کیا یہ انٹرنیٹ کے بغیر چلتا ہے؟"
+  },
+  {
+   "id": "u20",
+   "tag": "p",
+   "en": "Yes. FBR invoices work offline on Windows and Android. Bills are kept safe on the device and reported to FBR when the internet is back. FBR rules ask for offline bills to reach FBR within 24 hours, so reconnect soon.",
+   "ur": "جی ہاں۔ ونڈوز اور اینڈرائیڈ پر FBR انوائس آف لائن بھی بنتی ہے۔ بل ڈیوائس پر محفوظ رہتے ہیں اور انٹرنیٹ واپس آنے پر FBR کو رپورٹ ہو جاتے ہیں۔ FBR قوانین کے مطابق آف لائن بل 24 گھنٹے کے اندر FBR تک پہنچنے چاہئیں، اس لیے جلد دوبارہ کنیکٹ کریں۔"
+  },
+  {
+   "id": "u21",
+   "tag": "h3",
+   "en": "Which plan has FBR invoices?",
+   "ur": "FBR انوائس کس پلان میں ہے؟"
+  },
+  {
+   "id": "u22",
+   "tag": "p",
+   "en": "Pro and Enterprise. Both include the FBR invoice number, QR code and Re 1 POS fee on every bill. See the [[a1]]plans and prices[[/a1]]; you can try any plan free for 7 days.",
+   "ur": "Pro اور Enterprise میں۔ دونوں میں ہر بل پر FBR انوائس نمبر، QR کوڈ اور Re 1 POS فیس شامل ہے۔ [[a1]]پلان اور قیمتیں[[/a1]] دیکھیں؛ آپ کوئی بھی پلان 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u23",
+   "tag": "h3",
+   "en": "How does a customer check the invoice?",
+   "ur": "گاہک انوائس کیسے چیک کرتا ہے؟"
+  },
+  {
+   "id": "u24",
+   "tag": "p",
+   "en": "The customer scans the QR code on the bill with FBR's Tax Asaan app. The app shows whether the invoice was reported to FBR, so the buyer can trust the sales tax on the bill.",
+   "ur": "گاہک بل پر لگا QR کوڈ FBR کی ٹیکس آسان ایپ سے اسکین کرتا ہے۔ ایپ بتاتی ہے کہ انوائس FBR کو رپورٹ ہوئی یا نہیں، اس لیے خریدار بل پر لگے سیلز ٹیکس پر بھروسہ کر سکتا ہے۔"
+  },
+  {
+   "id": "u25",
+   "tag": "p",
+   "en": "Want to see the screens? Read [[a1]]how to set up FBR invoices in UpTrendPos[[/a1]] in the Help Center, see [[a2]]all UpTrendPos features[[/a2]], or [[a3]]download UpTrendPos for Windows or Android[[/a3]].",
+   "ur": "اسکرینیں دیکھنا چاہتے ہیں؟ ہیلپ سینٹر میں [[a1]]UpTrendPos میں FBR انوائس سیٹ کرنے کا طریقہ[[/a1]] پڑھیں، [[a2]]UpTrendPos کے تمام فیچرز[[/a2]] دیکھیں، یا [[a3]]ونڈوز یا اینڈرائیڈ کے لیے UpTrendPos ڈاؤن لوڈ کریں[[/a3]]۔"
+  },
+  {
+   "id": "u26",
+   "tag": "span",
+   "en": "Why it matters",
+   "ur": "یہ کیوں ضروری ہے"
+  },
+  {
+   "id": "u27",
+   "tag": "h2",
+   "en": "What happens without FBR POS integration",
+   "ur": "FBR POS انٹیگریشن کے بغیر کیا ہوتا ہے"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "If you are a Tier-1 retailer, FBR POS integration is required by the Sales Tax Act, 1990. These are the costs of waiting.",
+   "ur": "اگر آپ Tier-1 ریٹیلر ہیں تو سیلز ٹیکس ایکٹ، 1990 کے تحت FBR POS انٹیگریشن لازمی ہے۔ دیر کرنے کا نقصان یہ ہے۔"
+  },
+  {
+   "id": "u29",
+   "tag": "li",
+   "en": "[[s1]]Rs 500,000[[/s1]][[s2]]Penalty for the first default[[/s2]][[s3]]It grows to Rs 1 million, Rs 2 million and Rs 3 million for later defaults.[[/s3]]",
+   "ur": "[[s1]]Rs 500,000[[/s1]][[s2]]پہلی خلاف ورزی پر جرمانہ[[/s2]][[s3]]بعد کی خلاف ورزیوں پر یہ بڑھ کر Rs 1 ملین، Rs 2 ملین اور Rs 3 ملین ہو جاتا ہے۔[[/s3]]"
+  },
+  {
+   "id": "u30",
+   "tag": "li",
+   "en": "[[s1]]60%[[/s1]][[s2]]Less input tax[[/s2]][[s3]]A Tier-1 retailer who is not integrated loses 60% of adjustable input tax for that period.[[/s3]]",
+   "ur": "[[s1]]60%[[/s1]][[s2]]ان پٹ ٹیکس کم[[/s2]][[s3]]جو Tier-1 ریٹیلر انٹیگریٹ نہیں، وہ اس مدت کا 60% قابلِ ایڈجسٹ ان پٹ ٹیکس کھو دیتا ہے۔[[/s3]]"
+  },
+  {
+   "id": "u31",
+   "tag": "li",
+   "en": "[[s1]]Sealed[[/s1]][[s2]]Shop and utilities[[/s2]][[s3]]FBR can seal the shop and ask to cut gas and electricity connections.[[/s3]]",
+   "ur": "[[s1]]سیل[[/s1]][[s2]]دکان اور یوٹیلیٹیز[[/s2]][[s3]]FBR دکان سیل کر سکتا ہے اور گیس اور بجلی کے کنکشن کاٹنے کا کہہ سکتا ہے۔[[/s3]]"
+  },
+  {
+   "id": "u32",
+   "tag": "li",
+   "en": "[[s1]]24 hours[[/s1]][[s2]]For offline bills[[/s2]][[s3]]Bills made during an outage must reach FBR within 24 hours after the system is back.[[/s3]]",
+   "ur": "[[s1]]24 گھنٹے[[/s1]][[s2]]آف لائن بلوں کے لیے[[/s2]][[s3]]سسٹم بند ہونے کے دوران بنے بل، سسٹم واپس آنے کے بعد 24 گھنٹے میں FBR تک پہنچنے چاہئیں۔[[/s3]]"
+  },
+  {
+   "id": "u33",
+   "tag": "p",
+   "en": "Source: Sales Tax Act 1990 sections 3(9A), 8B(6), 14AB and 33, and the Sales Tax Rules, 2006 (Chapter XIV). Rules change, so always check the latest on the [[a1]]FBR website[[/a1]]. This is general guidance, not tax advice.",
+   "ur": "ماخذ: سیلز ٹیکس ایکٹ 1990 کی دفعات 3(9A)، 8B(6)، 33, 14AB اور سیلز ٹیکس رولز، 2006 (باب XIV)۔ قوانین بدلتے رہتے ہیں، اس لیے تازہ ترین معلومات ہمیشہ [[a1]]FBR کی ویب سائٹ[[/a1]] پر دیکھیں۔ یہ عمومی رہنمائی ہے، ٹیکس مشورہ نہیں۔"
+  },
+  {
+   "id": "u34",
+   "tag": "span",
+   "en": "Free check",
+   "ur": "مفت چیک"
+  },
+  {
+   "id": "u35",
+   "tag": "h2",
+   "en": "Are you a Tier-1 retailer? Check in 30 seconds",
+   "ur": "کیا آپ Tier-1 ریٹیلر ہیں؟ 30 سیکنڈ میں چیک کریں"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "Tick every line that is true for your shop. One tick is enough to make you Tier-1.",
+   "ur": "جو لائن آپ کی دکان پر صحیح ہو، اس پر ٹِک کریں۔ ایک ٹِک بھی آپ کو Tier-1 بنانے کے لیے کافی ہے۔"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "Not sure about one line? Tick what you know and send it to us. We will tell you what applies to your shop.",
+   "ur": "کسی لائن کا یقین نہیں؟ جو معلوم ہے اس پر ٹِک کریں اور ہمیں بھیج دیں۔ ہم بتائیں گے کہ آپ کی دکان پر کیا لاگو ہوتا ہے۔"
+  },
+  {
+   "id": "u38",
+   "tag": "li",
+   "en": "Under section 2(43A) of the Sales Tax Act, 1990",
+   "ur": "سیلز ٹیکس ایکٹ 1990, دفعہ 2(43A) کے تحت"
+  },
+  {
+   "id": "u39",
+   "tag": "li",
+   "en": "Each counter that takes payment must be integrated",
+   "ur": "ادائیگی لینے والا ہر کاؤنٹر انٹیگریٹ ہونا ضروری ہے"
+  },
+  {
+   "id": "u40",
+   "tag": "li",
+   "en": "Wrongly listed as Tier-1? Talk to your tax advisor before you integrate",
+   "ur": "غلطی سے Tier-1 میں شامل ہیں؟ انٹیگریٹ کرنے سے پہلے اپنے ٹیکس ایڈوائزر سے بات کریں"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "My shop is...",
+   "ur": "میری دکان..."
+  },
+  {
+   "id": "u42",
+   "tag": "span",
+   "en": "[[s1]]Part of a chain[[/s1]][[s2]]A unit of a national or international chain of stores, including franchises[[/s2]]",
+   "ur": "[[s1]]کسی چین کا حصہ ہے[[/s1]][[s2]]قومی یا بین الاقوامی چین اسٹور کی ایک شاخ، فرنچائز سمیت[[/s2]]"
+  },
+  {
+   "id": "u43",
+   "tag": "span",
+   "en": "[[s1]]Shop in an air-conditioned mall or plaza[[/s1]][[s2]]Any retail outlet in an air-conditioned mall, plaza or centre (kiosks are not counted)[[/s2]]",
+   "ur": "[[s1]]ایئر کنڈیشنڈ مال یا پلازہ میں ہے[[/s1]][[s2]]ایئر کنڈیشنڈ مال، پلازہ یا سینٹر میں کوئی بھی ریٹیل دکان (کیوسک شمار نہیں ہوتے)[[/s2]]"
+  },
+  {
+   "id": "u44",
+   "tag": "span",
+   "en": "[[s1]]Big electricity bill[[/s1]][[s2]]Total electricity bills of more than Rs 1.2 million in the last 12 months[[/s2]]",
+   "ur": "[[s1]]بجلی کا بڑا بل[[/s1]][[s2]]پچھلے 12 مہینوں میں بجلی کے کل بل Rs 1.2 ملین سے زیادہ[[/s2]]"
+  },
+  {
+   "id": "u45",
+   "tag": "span",
+   "en": "[[s1]]Wholesaler and retailer[[/s1]][[s2]]You import or buy in bulk and also sell to the public[[/s2]]",
+   "ur": "[[s1]]ہول سیلر اور ریٹیلر[[/s1]][[s2]]آپ مال امپورٹ کرتے یا تھوک میں خریدتے ہیں اور عام گاہکوں کو بھی بیچتے ہیں[[/s2]]"
+  },
+  {
+   "id": "u46",
+   "tag": "span",
+   "en": "[[s1]]Card machine at your counter[[/s1]][[s2]]You accept debit or credit cards, or digital payments, through a bank or SBP-approved provider[[/s2]]",
+   "ur": "[[s1]]کاؤنٹر پر کارڈ مشین[[/s1]][[s2]]آپ بینک یا اسٹیٹ بینک سے منظوری یافتہ کمپنی کے ذریعے ڈیبٹ یا کریڈٹ کارڈ، یا ڈیجیٹل ادائیگی لیتے ہیں[[/s2]]"
+  },
+  {
+   "id": "u47",
+   "tag": "span",
+   "en": "[[s1]]High withholding tax on bills[[/s1]][[s2]]Your 236G or 236H withholding tax is more than the limit FBR has notified[[/s2]]",
+   "ur": "[[s1]]بلوں پر زیادہ ود ہولڈنگ ٹیکس[[/s1]][[s2]]آپ کا 236G یا 236H ود ہولڈنگ ٹیکس FBR کی نوٹیفائی کردہ حد سے زیادہ ہے[[/s2]]"
+  },
+  {
+   "id": "u48",
+   "tag": "span",
+   "en": "[[s1]]Notified by FBR[[/s1]][[s2]]FBR has named your class of business, or sent you a Tier-1 notice[[/s2]]",
+   "ur": "[[s1]]FBR نے نوٹیفائی کیا[[/s1]][[s2]]FBR نے آپ کے کاروبار کی قسم کا نام لیا ہے، یا آپ کو Tier-1 نوٹس بھیجا ہے[[/s2]]"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Tick the lines that are true for your shop. If none apply, you are likely not Tier-1, but you can still use FBR invoices if you are sales tax registered.",
+   "ur": "جو لائنیں آپ کی دکان پر صحیح ہوں ان پر ٹِک کریں۔ اگر کوئی لاگو نہیں تو غالباً آپ Tier-1 نہیں، لیکن اگر آپ سیلز ٹیکس میں رجسٹرڈ ہیں تو پھر بھی FBR انوائس استعمال کر سکتے ہیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "a",
+   "en": "[[s1]] Send my result on WhatsApp",
+   "ur": "[[s1]] میرا نتیجہ واٹس ایپ پر بھیجیں"
+  },
+  {
+   "id": "u51",
+   "tag": "span",
+   "en": "UpTrendPos + FBR",
+   "ur": "UpTrendPos + FBR"
+  },
+  {
+   "id": "u52",
+   "tag": "h2",
+   "en": "What our FBR POS integration does for your shop",
+   "ur": "ہماری FBR POS انٹیگریشن آپ کی دکان کے لیے کیا کرتی ہے"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "UpTrendPos has it built in. There is no extra software to buy and nothing to install. You only add the details FBR gives you and turn it on.",
+   "ur": "یہ UpTrendPos میں پہلے سے موجود ہے۔ کوئی الگ سافٹ ویئر خریدنا یا انسٹال کرنا نہیں پڑتا۔ بس FBR کی دی ہوئی تفصیلات ڈالیں اور اسے آن کریں۔"
+  },
+  {
+   "id": "u54",
+   "tag": "h3",
+   "en": "FBR number and QR on every bill",
+   "ur": "ہر بل پر FBR نمبر اور QR"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "Each bill goes to FBR and comes back with its FBR invoice number. The QR code prints on the receipt.",
+   "ur": "ہر بل FBR کو جاتا ہے اور اپنا FBR انوائس نمبر لے کر واپس آتا ہے۔ QR کوڈ رسید پر پرنٹ ہوتا ہے۔"
+  },
+  {
+   "id": "u56",
+   "tag": "h3",
+   "en": "Re 1 POS fee added on its own",
+   "ur": "Re 1 POS فیس خود بخود شامل"
+  },
+  {
+   "id": "u57",
+   "tag": "p",
+   "en": "The FBR POS service fee is added to each FBR bill and shown on the receipt, so you never add it by hand.",
+   "ur": "FBR POS سروس فیس ہر FBR بل میں شامل ہو کر رسید پر نظر آتی ہے، اس لیے آپ کو یہ ہاتھ سے کبھی نہیں ڈالنی پڑتی۔"
+  },
+  {
+   "id": "u58",
+   "tag": "h3",
+   "en": "Every counter set up",
+   "ur": "ہر کاؤنٹر کا سیٹ اپ"
+  },
+  {
+   "id": "u59",
+   "tag": "p",
+   "en": "Each counter keeps its own POS registration and terminal ID, as FBR rules ask.",
+   "ur": "FBR قوانین کے مطابق ہر کاؤنٹر کی اپنی POS رجسٹریشن اور ٹرمینل آئی ڈی رہتی ہے۔"
+  },
+  {
+   "id": "u60",
+   "tag": "h3",
+   "en": "Practice, Sandbox and Live",
+   "ur": "پریکٹس، سینڈ باکس اور لائیو"
+  },
+  {
+   "id": "u61",
+   "tag": "p",
+   "en": "Learn the bill in Practice mode, test with FBR Sandbox, then switch to Production when your details arrive.",
+   "ur": "پریکٹس موڈ میں بل بنانا سیکھیں، FBR سینڈ باکس میں ٹیسٹ کریں، پھر تفصیلات آنے پر پروڈکشن پر چلے جائیں۔"
+  },
+  {
+   "id": "u62",
+   "tag": "h3",
+   "en": "Ready for load-shedding",
+   "ur": "لوڈشیڈنگ کے لیے تیار"
+  },
+  {
+   "id": "u63",
+   "tag": "p",
+   "en": "Billing keeps running when the internet goes. Bills are kept safe and reported when the connection is back.",
+   "ur": "انٹرنیٹ جانے پر بھی بلنگ چلتی رہتی ہے۔ بل محفوظ رہتے ہیں اور کنکشن واپس آنے پر رپورٹ ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u64",
+   "tag": "h3",
+   "en": "Stock, udhaar and accounts too",
+   "ur": "اسٹاک، ادھار اور حسابات بھی"
+  },
+  {
+   "id": "u65",
+   "tag": "p",
+   "en": "FBR is not a separate app. The same bill updates stock, customer khata, sales reports and accounts.",
+   "ur": "FBR الگ ایپ نہیں ہے۔ وہی بل اسٹاک، گاہک کا کھاتہ، سیلز رپورٹس اور حسابات اپڈیٹ کرتا ہے۔"
+  },
+  {
+   "id": "u66",
+   "tag": "h3",
+   "en": "GST line without FBR",
+   "ur": "FBR کے بغیر GST لائن"
+  },
+  {
+   "id": "u67",
+   "tag": "p",
+   "en": "Registered for sales tax but not Tier-1? Turn on Local GST to show a GST line on bills without FBR.",
+   "ur": "سیلز ٹیکس میں رجسٹرڈ ہیں لیکن Tier-1 نہیں؟ لوکل GST آن کریں تاکہ FBR کے بغیر بلوں پر GST کی لائن نظر آئے۔"
+  },
+  {
+   "id": "u68",
+   "tag": "h3",
+   "en": "More than one branch",
+   "ur": "ایک سے زیادہ برانچ"
+  },
+  {
+   "id": "u69",
+   "tag": "p",
+   "en": "Each branch and counter is set up with its own FBR details. The owner sees every branch in one account.",
+   "ur": "ہر برانچ اور کاؤنٹر اپنی FBR تفصیلات کے ساتھ سیٹ ہوتا ہے۔ مالک ایک ہی اکاؤنٹ میں ساری برانچیں دیکھتا ہے۔"
+  },
+  {
+   "id": "u70",
+   "tag": "h3",
+   "en": "Safe FBR details",
+   "ur": "FBR تفصیلات محفوظ"
+  },
+  {
+   "id": "u71",
+   "tag": "p",
+   "en": "Your FBR token and keys stay inside your shop account. Only staff you allow can open FBR settings.",
+   "ur": "آپ کا FBR ٹوکن اور کیز آپ کی دکان کے اکاؤنٹ کے اندر رہتی ہیں۔ FBR سیٹنگز صرف وہی عملہ کھول سکتا ہے جسے آپ اجازت دیں۔"
+  },
+  {
+   "id": "u72",
+   "tag": "p",
+   "en": "FBR invoices come with the Pro and Enterprise plans. [[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "FBR انوائس Pro اور Enterprise پلان کے ساتھ ملتی ہے۔ [[a1]]UpTrendPos کے پلان کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u73",
+   "tag": "span",
+   "en": "How to get FBR POS integration",
+   "ur": "FBR POS انٹیگریشن کیسے حاصل کریں"
+  },
+  {
+   "id": "u74",
+   "tag": "h2",
+   "en": "FBR POS integration in 5 simple steps",
+   "ur": "5 آسان مراحل میں FBR POS انٹیگریشن"
+  },
+  {
+   "id": "u75",
+   "tag": "p",
+   "en": "Most of the work is your FBR registration. The UpTrendPos side takes a few minutes, and our team does it with you on WhatsApp.",
+   "ur": "زیادہ تر کام آپ کی FBR رجسٹریشن کا ہے۔ UpTrendPos والا حصہ چند منٹ لیتا ہے، اور ہماری ٹیم یہ واٹس ایپ پر آپ کے ساتھ کرتی ہے۔"
+  },
+  {
+   "id": "u76",
+   "tag": "li",
+   "en": "[[s1]]Check if you are Tier-1[[/s1]][[s2]]Use the checker above. Any one test is enough.[[/s2]]",
+   "ur": "[[s1]]چیک کریں کہ آپ Tier-1 ہیں یا نہیں[[/s1]][[s2]]اوپر والا چیکر استعمال کریں۔ کوئی ایک شرط بھی کافی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u77",
+   "tag": "li",
+   "en": "[[s1]]Register in IRIS[[/s1]][[s2]]Get your NTN and STRN on FBR's IRIS portal. Declare your outlet and register every counter that takes payment.[[/s2]]",
+   "ur": "[[s1]]آئرس میں رجسٹر کریں[[/s1]][[s2]]FBR کے آئرس پورٹل پر اپنا NTN اور STRN لیں۔ اپنا آؤٹ لیٹ ظاہر کریں اور ادائیگی لینے والا ہر کاؤنٹر رجسٹر کریں۔[[/s2]]"
+  },
+  {
+   "id": "u78",
+   "tag": "li",
+   "en": "[[s1]]Get your FBR POS details[[/s1]][[s2]]FBR gives each counter a POS registration number and terminal ID, and you get your API token. FBR rules say integration runs through a licensed integrator, and PRAL offers this service free of cost.[[/s2]]",
+   "ur": "[[s1]]اپنی FBR POS تفصیلات لیں[[/s1]][[s2]]FBR ہر کاؤنٹر کو POS رجسٹریشن نمبر اور ٹرمینل آئی ڈی دیتا ہے، اور آپ کو اپنا API ٹوکن ملتا ہے۔ FBR قوانین کے مطابق انٹیگریشن ایک لائسنس یافتہ انٹیگریٹر کے ذریعے ہوتی ہے، اور پرال یہ سروس مفت دیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u79",
+   "tag": "li",
+   "en": "[[s1]]Add them to UpTrendPos[[/s1]][[s2]]Open Settings, FBR Fiscalization. Enter your POS registration number, NTN, STRN, terminal ID and token. Test a few bills in Sandbox.[[/s2]]",
+   "ur": "[[s1]]انہیں UpTrendPos میں ڈالیں[[/s1]][[s2]]سیٹنگز میں FBR فسکلائزیشن کھولیں۔ اپنا POS رجسٹریشن نمبر، NTN، STRN، ٹرمینل آئی ڈی اور ٹوکن درج کریں۔ سینڈ باکس میں چند بل ٹیسٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u80",
+   "tag": "li",
+   "en": "[[s1]]Go live[[/s1]][[s2]]Switch the mode to Production and turn FBR on. From now on, every bill carries the FBR invoice number, QR code and Re 1 fee.[[/s2]]",
+   "ur": "[[s1]]لائیو ہو جائیں[[/s1]][[s2]]موڈ پروڈکشن پر کریں اور FBR آن کریں۔ اب سے ہر بل پر FBR انوائس نمبر، QR کوڈ اور Re 1 فیس ہوگی۔[[/s2]]"
+  },
+  {
+   "id": "u81",
+   "tag": "p",
+   "en": "Need help with IRIS? [[a1]]Ask us on WhatsApp[[/a1]]. We guide you, or work with your tax advisor.",
+   "ur": "آئرس میں مدد چاہیے؟ [[a1]]واٹس ایپ پر ہم سے پوچھیں[[/a1]]۔ ہم آپ کی رہنمائی کرتے ہیں، یا آپ کے ٹیکس ایڈوائزر کے ساتھ مل کر کام کرتے ہیں۔"
+  },
+  {
+   "id": "u82",
+   "tag": "span",
+   "en": "The FBR bill",
+   "ur": "FBR بل"
+  },
+  {
+   "id": "u83",
+   "tag": "h2",
+   "en": "What prints on an FBR invoice from UpTrendPos",
+   "ur": "UpTrendPos کی FBR انوائس پر کیا پرنٹ ہوتا ہے"
+  },
+  {
+   "id": "u84",
+   "tag": "p",
+   "en": "FBR asks for a set format on every bill from an integrated counter. UpTrendPos prints all of it on thermal receipts and A4 invoices:",
+   "ur": "انٹیگریٹڈ کاؤنٹر کے ہر بل کے لیے FBR ایک مقررہ فارمیٹ مانگتا ہے۔ UpTrendPos یہ سب تھرمل رسید اور A4 انوائس پر پرنٹ کرتا ہے:"
+  },
+  {
+   "id": "u85",
+   "tag": "li",
+   "en": "Shop name, NTN and STRN",
+   "ur": "دکان کا نام، NTN اور STRN"
+  },
+  {
+   "id": "u86",
+   "tag": "li",
+   "en": "POS ID of the counter",
+   "ur": "کاؤنٹر کی POS آئی ڈی"
+  },
+  {
+   "id": "u87",
+   "tag": "li",
+   "en": "Your own invoice number, date and time",
+   "ur": "آپ کا اپنا انوائس نمبر، تاریخ اور وقت"
+  },
+  {
+   "id": "u88",
+   "tag": "li",
+   "en": "Each item with quantity and price",
+   "ur": "ہر آئٹم، مقدار اور قیمت کے ساتھ"
+  },
+  {
+   "id": "u89",
+   "tag": "li",
+   "en": "Value without tax, sales tax rate and amount",
+   "ur": "ٹیکس کے بغیر رقم، سیلز ٹیکس کی شرح اور رقم"
+  },
+  {
+   "id": "u90",
+   "tag": "li",
+   "en": "The Re 1 FBR POS fee",
+   "ur": "Re 1 FBR POS فیس"
+  },
+  {
+   "id": "u91",
+   "tag": "li",
+   "en": "The FBR invoice number, in the format FBR gives (for example 123456-141026103512-0001)",
+   "ur": "FBR انوائس نمبر، FBR کے دیے ہوئے فارمیٹ میں (مثلاً 123456-141026103512-0001)"
+  },
+  {
+   "id": "u92",
+   "tag": "li",
+   "en": "A QR code made from the FBR invoice number, so buyers can verify the bill",
+   "ur": "FBR انوائس نمبر سے بنا QR کوڈ، تاکہ خریدار بل کی تصدیق کر سکے"
+  },
+  {
+   "id": "u93",
+   "tag": "li",
+   "en": "Buyer details when the rules ask for them",
+   "ur": "خریدار کی تفصیلات، جب قوانین مانگیں"
+  },
+  {
+   "id": "u94",
+   "tag": "span",
+   "en": "Three modes",
+   "ur": "تین موڈ"
+  },
+  {
+   "id": "u95",
+   "tag": "h2",
+   "en": "Practice, Sandbox and Production modes",
+   "ur": "پریکٹس، سینڈ باکس اور پروڈکشن موڈ"
+  },
+  {
+   "id": "u96",
+   "tag": "p",
+   "en": "You choose the mode in FBR settings. Start safe, test properly, then go live with confidence.",
+   "ur": "موڈ آپ FBR سیٹنگز میں چنتے ہیں۔ محفوظ طریقے سے شروع کریں، اچھی طرح ٹیسٹ کریں، پھر اعتماد سے لائیو ہو جائیں۔"
+  },
+  {
+   "id": "u97",
+   "tag": "caption",
+   "en": "FBR modes in UpTrendPos",
+   "ur": "UpTrendPos میں FBR موڈ"
+  },
+  {
+   "id": "u98",
+   "tag": "th",
+   "en": "Mode",
+   "ur": "موڈ"
+  },
+  {
+   "id": "u99",
+   "tag": "th",
+   "en": "Use it for",
+   "ur": "کس کام کے لیے"
+  },
+  {
+   "id": "u100",
+   "tag": "th",
+   "en": "Reported to FBR?",
+   "ur": "FBR کو رپورٹ ہوتا ہے؟"
+  },
+  {
+   "id": "u101",
+   "tag": "th",
+   "en": "Practice",
+   "ur": "پریکٹس"
+  },
+  {
+   "id": "u102",
+   "tag": "td",
+   "en": "Learn the FBR bill layout and train your staff before your FBR details arrive",
+   "ur": "FBR تفصیلات آنے سے پہلے FBR بل کا ڈیزائن سیکھیں اور اپنے عملے کو تربیت دیں"
+  },
+  {
+   "id": "u103",
+   "tag": "td",
+   "en": "No. Practice bills are not FBR invoices. Do not hand them out as FBR bills.",
+   "ur": "نہیں۔ پریکٹس بل FBR انوائس نہیں ہوتے۔ انہیں FBR بل کے طور پر گاہک کو نہ دیں۔"
+  },
+  {
+   "id": "u104",
+   "tag": "th",
+   "en": "Sandbox",
+   "ur": "سینڈ باکس"
+  },
+  {
+   "id": "u105",
+   "tag": "td",
+   "en": "Test your real FBR details on FBR's test system",
+   "ur": "اپنی اصل FBR تفصیلات FBR کے ٹیسٹ سسٹم پر ٹیسٹ کریں"
+  },
+  {
+   "id": "u106",
+   "tag": "td",
+   "en": "Only to FBR's test system, not to your real records",
+   "ur": "صرف FBR کے ٹیسٹ سسٹم کو، آپ کے اصل ریکارڈ میں نہیں"
+  },
+  {
+   "id": "u107",
+   "tag": "th",
+   "en": "Production",
+   "ur": "پروڈکشن"
+  },
+  {
+   "id": "u108",
+   "tag": "td",
+   "en": "Your live FBR POS integration for every bill",
+   "ur": "ہر بل کے لیے آپ کی لائیو FBR POS انٹیگریشن"
+  },
+  {
+   "id": "u109",
+   "tag": "td",
+   "en": "Yes. Every bill is reported to FBR and gets its FBR number and QR",
+   "ur": "ہاں۔ ہر بل FBR کو رپورٹ ہوتا ہے اور اپنا FBR نمبر اور QR لیتا ہے"
+  },
+  {
+   "id": "u110",
+   "tag": "span",
+   "en": "Before you start",
+   "ur": "شروع کرنے سے پہلے"
+  },
+  {
+   "id": "u111",
+   "tag": "h2",
+   "en": "What you need for FBR POS integration",
+   "ur": "FBR POS انٹیگریشن کے لیے آپ کو کیا چاہیے"
+  },
+  {
+   "id": "u112",
+   "tag": "p",
+   "en": "Keep these ready and the setup takes one short call.",
+   "ur": "یہ چیزیں تیار رکھیں، پھر سیٹ اپ ایک چھوٹی سی کال میں ہو جاتا ہے۔"
+  },
+  {
+   "id": "u113",
+   "tag": "h3",
+   "en": "You keep ready",
+   "ur": "آپ تیار رکھیں"
+  },
+  {
+   "id": "u114",
+   "tag": "li",
+   "en": "NTN and STRN (sales tax registration)",
+   "ur": "NTN اور STRN (سیلز ٹیکس رجسٹریشن)"
+  },
+  {
+   "id": "u115",
+   "tag": "li",
+   "en": "POS registration number for each counter",
+   "ur": "ہر کاؤنٹر کا POS رجسٹریشن نمبر"
+  },
+  {
+   "id": "u116",
+   "tag": "li",
+   "en": "POS terminal ID (TID) for each counter",
+   "ur": "ہر کاؤنٹر کی POS ٹرمینل آئی ڈی"
+  },
+  {
+   "id": "u117",
+   "tag": "li",
+   "en": "API token, and the API address if FBR gives one",
+   "ur": "API ٹوکن، اور API ایڈریس اگر FBR دے"
+  },
+  {
+   "id": "u118",
+   "tag": "li",
+   "en": "Outlet address as registered in IRIS",
+   "ur": "آؤٹ لیٹ کا پتہ، جیسا آئرس میں رجسٹرڈ ہے"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Internet on every counter for live reporting",
+   "ur": "لائیو رپورٹنگ کے لیے ہر کاؤنٹر پر انٹرنیٹ"
+  },
+  {
+   "id": "u120",
+   "tag": "h3",
+   "en": "Our team does with you",
+   "ur": "ہماری ٹیم آپ کے ساتھ کرتی ہے"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Enters your FBR details in UpTrendPos",
+   "ur": "آپ کی FBR تفصیلات UpTrendPos میں درج کرتی ہے"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "Tests your first bills in Sandbox",
+   "ur": "آپ کے پہلے بل سینڈ باکس میں ٹیسٹ کرتی ہے"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Switches you to Production",
+   "ur": "آپ کو پروڈکشن پر لے جاتی ہے"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Checks your first live FBR bill and QR",
+   "ur": "آپ کا پہلا لائیو FBR بل اور QR چیک کرتی ہے"
+  },
+  {
+   "id": "u125",
+   "tag": "li",
+   "en": "Trains your cashiers on FBR bills and returns",
+   "ur": "آپ کے کیشیئرز کو FBR بل اور ریٹرن کی تربیت دیتی ہے"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Sets up every branch and counter",
+   "ur": "ہر برانچ اور کاؤنٹر سیٹ کرتی ہے"
+  },
+  {
+   "id": "u127",
+   "tag": "p",
+   "en": "Help in Urdu or English on WhatsApp, phone or screen share.",
+   "ur": "واٹس ایپ، فون یا اسکرین شیئر پر اردو یا انگریزی میں مدد۔"
+  },
+  {
+   "id": "u128",
+   "tag": "span",
+   "en": "Load-shedding",
+   "ur": "لوڈشیڈنگ"
+  },
+  {
+   "id": "u129",
+   "tag": "h2",
+   "en": "FBR POS integration during load-shedding",
+   "ur": "لوڈشیڈنگ کے دوران FBR POS انٹیگریشن"
+  },
+  {
+   "id": "u130",
+   "tag": "p",
+   "en": "Light and internet go off in every city. FBR rules allow for it: bills made during an outage must be marked as offline and sent to FBR within 24 hours after the system is back. If a shop stays cut off from FBR for too long, it can face action.",
+   "ur": "ہر شہر میں بجلی اور انٹرنیٹ جاتے ہیں۔ FBR قوانین میں اس کی گنجائش ہے: بندش کے دوران بنے بلوں کو آف لائن نشان زد کرنا اور سسٹم واپس آنے کے بعد 24 گھنٹے میں FBR کو بھیجنا ضروری ہے۔ اگر کوئی دکان زیادہ دیر FBR سے کٹی رہے تو اس کے خلاف کارروائی ہو سکتی ہے۔"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Billing keeps running offline on Windows and Android",
+   "ur": "ونڈوز اور اینڈرائیڈ پر بلنگ آف لائن چلتی رہتی ہے"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Offline bills are kept safe on the device",
+   "ur": "آف لائن بل ڈیوائس پر محفوظ رہتے ہیں"
+  },
+  {
+   "id": "u133",
+   "tag": "li",
+   "en": "They are reported to FBR when the internet returns",
+   "ur": "انٹرنیٹ واپس آنے پر یہ FBR کو رپورٹ ہو جاتے ہیں"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Connect your counters as soon as the internet is back",
+   "ur": "انٹرنیٹ آتے ہی اپنے کاؤنٹر کنیکٹ کریں"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Keep a UPS for the router so short power cuts do not stop reporting",
+   "ur": "راؤٹر کے لیے UPS رکھیں تاکہ تھوڑی دیر بجلی جانے سے رپورٹنگ نہ رکے"
+  },
+  {
+   "id": "u136",
+   "tag": "span",
+   "en": "For buyers",
+   "ur": "خریداروں کے لیے"
+  },
+  {
+   "id": "u137",
+   "tag": "h2",
+   "en": "Buyers can check your bill",
+   "ur": "خریدار آپ کا بل چیک کر سکتے ہیں"
+  },
+  {
+   "id": "u138",
+   "tag": "p",
+   "en": "Every FBR bill has a QR code. Buyers scan it with FBR's Tax Asaan app to see that the bill was reported. A verified bill builds trust with your customers.",
+   "ur": "ہر FBR بل پر QR کوڈ ہوتا ہے۔ خریدار اسے FBR کی ٹیکس آسان ایپ سے اسکین کر کے دیکھ سکتے ہیں کہ بل رپورٹ ہوا ہے۔ تصدیق ہونے والے بل سے گاہکوں کا اعتماد بڑھتا ہے۔"
+  },
+  {
+   "id": "u139",
+   "tag": "p",
+   "en": "The Re 1 POS fee is paid by the buyer, shown on the bill and paid to FBR with your monthly sales tax return.",
+   "ur": "Re 1 POS فیس خریدار ادا کرتا ہے، یہ بل پر نظر آتی ہے اور آپ کے ماہانہ سیلز ٹیکس ریٹرن کے ساتھ FBR کو جمع ہوتی ہے۔"
+  },
+  {
+   "id": "u140",
+   "tag": "span",
+   "en": "Who needs it",
+   "ur": "کسے ضرورت ہے"
+  },
+  {
+   "id": "u141",
+   "tag": "h2",
+   "en": "Retailers who often need FBR POS integration",
+   "ur": "وہ ریٹیلرز جنہیں اکثر FBR POS انٹیگریشن چاہیے"
+  },
+  {
+   "id": "u142",
+   "tag": "p",
+   "en": "Tier-1 is about how you sell, not what you sell. These shops are often Tier-1 because they sit in malls, take cards or are part of a chain.",
+   "ur": "Tier-1 کا تعلق اس سے ہے کہ آپ کیسے بیچتے ہیں، اس سے نہیں کہ کیا بیچتے ہیں۔ یہ دکانیں اکثر Tier-1 ہوتی ہیں کیونکہ یہ مالز میں ہوتی ہیں، کارڈ لیتی ہیں یا کسی چین کا حصہ ہوتی ہیں۔"
+  },
+  {
+   "id": "u143",
+   "tag": "div",
+   "en": "[[a1]]Supermarkets and marts[[/a1]] [[a2]]Pharmacy chains[[/a2]] [[a3]]Clothing brands in malls[[/a3]] [[a4]]Shoe stores[[/a4]] [[a5]]Electronics showrooms[[/a5]] [[a6]]Mobile shops with card machines[[/a6]] [[a7]]Cosmetics stores[[/a7]] [[a8]]Furniture showrooms[[/a8]] [[a9]]Jewellery shops[[/a9]] [[a10]]All 30+ business types[[/a10]]",
+   "ur": "[[a1]]سپر مارکیٹ اور مارٹ[[/a1]] [[a2]]فارمیسی چینز[[/a2]] [[a3]]مالز میں کپڑوں کے برانڈ[[/a3]] [[a4]]جوتوں کی دکانیں[[/a4]] [[a5]]الیکٹرونکس شوروم[[/a5]] [[a6]]کارڈ مشین والی موبائل شاپس[[/a6]] [[a7]]کاسمیٹکس اسٹور[[/a7]] [[a8]]فرنیچر شوروم[[/a8]] [[a9]]جیولری شاپس[[/a9]] [[a10]]تمام 30+ کاروبار[[/a10]]"
+  },
+  {
+   "id": "u144",
+   "tag": "span",
+   "en": "POS integration vs digital invoicing",
+   "ur": "POS انٹیگریشن اور ڈیجیٹل انوائسنگ کا فرق"
+  },
+  {
+   "id": "u145",
+   "tag": "h2",
+   "en": "FBR POS integration is not the same as digital invoicing",
+   "ur": "FBR POS انٹیگریشن اور ڈیجیٹل انوائسنگ ایک چیز نہیں"
+  },
+  {
+   "id": "u146",
+   "tag": "p",
+   "en": "People mix these two up. Here is the simple difference.",
+   "ur": "لوگ ان دونوں کو ملا دیتے ہیں۔ آسان فرق یہ ہے۔"
+  },
+  {
+   "id": "u147",
+   "tag": "h3",
+   "en": "FBR POS integration",
+   "ur": "FBR POS انٹیگریشن"
+  },
+  {
+   "id": "u148",
+   "tag": "li",
+   "en": "For Tier-1 retailers selling at the counter",
+   "ur": "کاؤنٹر پر بیچنے والے Tier-1 ریٹیلرز کے لیے"
+  },
+  {
+   "id": "u149",
+   "tag": "li",
+   "en": "Every sale is reported to FBR as it happens",
+   "ur": "ہر سیل اسی وقت FBR کو رپورٹ ہوتی ہے"
+  },
+  {
+   "id": "u150",
+   "tag": "li",
+   "en": "Bill shows FBR invoice number, QR and Re 1 fee",
+   "ur": "بل پر FBR انوائس نمبر، QR اور Re 1 فیس"
+  },
+  {
+   "id": "u151",
+   "tag": "li",
+   "en": "Under section 3(9A) of the Sales Tax Act",
+   "ur": "سیلز ٹیکس ایکٹ کی دفعہ 3(9A) کے تحت"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "This is what UpTrendPos does today",
+   "ur": "UpTrendPos آج یہی کرتا ہے"
+  },
+  {
+   "id": "u153",
+   "tag": "h3",
+   "en": "Digital invoicing",
+   "ur": "ڈیجیٹل انوائسنگ"
+  },
+  {
+   "id": "u154",
+   "tag": "li",
+   "en": "For sales tax registered businesses, mostly business-to-business",
+   "ur": "سیلز ٹیکس میں رجسٹرڈ کاروباروں کے لیے، زیادہ تر وہ جو دوسرے کاروباروں کو بیچتے ہیں"
+  },
+  {
+   "id": "u155",
+   "tag": "li",
+   "en": "Invoices to other registered buyers are sent to FBR",
+   "ur": "دوسرے رجسٹرڈ خریداروں کی انوائسز FBR کو بھیجی جاتی ہیں"
+  },
+  {
+   "id": "u156",
+   "tag": "li",
+   "en": "Separate rules under section 23 of the Sales Tax Act",
+   "ur": "سیلز ٹیکس ایکٹ کی دفعہ 23 کے تحت الگ قوانین"
+  },
+  {
+   "id": "u157",
+   "tag": "li",
+   "en": "Meeting one does not cover the other",
+   "ur": "ایک کو پورا کرنے سے دوسرا پورا نہیں ہوتا"
+  },
+  {
+   "id": "u158",
+   "tag": "li",
+   "en": "Ask us if your business needs both",
+   "ur": "اگر آپ کے کاروبار کو دونوں چاہئیں تو ہم سے پوچھیں"
+  },
+  {
+   "id": "u159",
+   "tag": "span",
+   "en": "Why UpTrendPos",
+   "ur": "UpTrendPos کیوں"
+  },
+  {
+   "id": "u160",
+   "tag": "h2",
+   "en": "Separate FBR app vs built-in FBR POS integration",
+   "ur": "الگ FBR ایپ بمقابلہ اندر موجود FBR POS انٹیگریشن"
+  },
+  {
+   "id": "u161",
+   "tag": "p",
+   "en": "Many shops run their POS and their FBR reporting as two different things. That doubles the work and the mistakes.",
+   "ur": "بہت سی دکانیں اپنا POS اور FBR رپورٹنگ دو الگ چیزوں کی طرح چلاتی ہیں۔ اس سے کام بھی دگنا ہوتا ہے اور غلطیاں بھی۔"
+  },
+  {
+   "id": "u162",
+   "tag": "caption",
+   "en": "Separate FBR app compared with UpTrendPos",
+   "ur": "الگ FBR ایپ کا UpTrendPos سے موازنہ"
+  },
+  {
+   "id": "u163",
+   "tag": "th",
+   "en": "At your counter",
+   "ur": "آپ کے کاؤنٹر پر"
+  },
+  {
+   "id": "u164",
+   "tag": "th",
+   "en": "Separate FBR app",
+   "ur": "الگ FBR ایپ"
+  },
+  {
+   "id": "u165",
+   "tag": "th",
+   "en": "UpTrendPos",
+   "ur": "UpTrendPos"
+  },
+  {
+   "id": "u166",
+   "tag": "th",
+   "en": "Making a bill",
+   "ur": "بل بنانا"
+  },
+  {
+   "id": "u167",
+   "tag": "td",
+   "en": "Bill twice: once in your POS, once for FBR",
+   "ur": "دو بار بل: ایک بار اپنے POS میں، ایک بار FBR کے لیے"
+  },
+  {
+   "id": "u168",
+   "tag": "td",
+   "en": "Bill once, FBR number comes back on its own",
+   "ur": "ایک بار بل، FBR نمبر خود واپس آتا ہے"
+  },
+  {
+   "id": "u169",
+   "tag": "th",
+   "en": "Re 1 POS fee",
+   "ur": "Re 1 POS فیس"
+  },
+  {
+   "id": "u170",
+   "tag": "td",
+   "en": "Added by hand, often missed",
+   "ur": "ہاتھ سے ڈالنی پڑتی ہے، اکثر رہ جاتی ہے"
+  },
+  {
+   "id": "u171",
+   "tag": "td",
+   "en": "Added and shown on every FBR bill",
+   "ur": "ہر FBR بل میں شامل اور نظر آتی ہے"
+  },
+  {
+   "id": "u172",
+   "tag": "th",
+   "en": "QR code",
+   "ur": "QR کوڈ"
+  },
+  {
+   "id": "u173",
+   "tag": "td",
+   "en": "Separate printout or no QR",
+   "ur": "الگ پرنٹ یا کوئی QR نہیں"
+  },
+  {
+   "id": "u174",
+   "tag": "td",
+   "en": "Printed on the same receipt",
+   "ur": "اسی رسید پر پرنٹ"
+  },
+  {
+   "id": "u175",
+   "tag": "th",
+   "en": "Internet goes off",
+   "ur": "انٹرنیٹ چلا جائے"
+  },
+  {
+   "id": "u176",
+   "tag": "td",
+   "en": "Billing often stops",
+   "ur": "بلنگ اکثر رک جاتی ہے"
+  },
+  {
+   "id": "u177",
+   "tag": "td",
+   "en": "Billing runs, bills reported later",
+   "ur": "بلنگ چلتی ہے، بل بعد میں رپورٹ ہوتے ہیں"
+  },
+  {
+   "id": "u178",
+   "tag": "th",
+   "en": "Stock and udhaar",
+   "ur": "اسٹاک اور ادھار"
+  },
+  {
+   "id": "u179",
+   "tag": "td",
+   "en": "Not connected to FBR bills",
+   "ur": "FBR بلوں سے جڑا نہیں"
+  },
+  {
+   "id": "u180",
+   "tag": "td",
+   "en": "Same bill updates stock and khata",
+   "ur": "وہی بل اسٹاک اور کھاتہ اپڈیٹ کرتا ہے"
+  },
+  {
+   "id": "u181",
+   "tag": "th",
+   "en": "More counters",
+   "ur": "زیادہ کاؤنٹر"
+  },
+  {
+   "id": "u182",
+   "tag": "td",
+   "en": "Each one set up again and again",
+   "ur": "ہر ایک کا بار بار سیٹ اپ"
+  },
+  {
+   "id": "u183",
+   "tag": "td",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر اپنی FBR تفصیلات کے ساتھ"
+  },
+  {
+   "id": "u184",
+   "tag": "th",
+   "en": "Help",
+   "ur": "مدد"
+  },
+  {
+   "id": "u185",
+   "tag": "td",
+   "en": "Call centre or no one",
+   "ur": "کال سینٹر یا کوئی نہیں"
+  },
+  {
+   "id": "u186",
+   "tag": "td",
+   "en": "Our team on WhatsApp in Urdu or English",
+   "ur": "واٹس ایپ پر ہماری ٹیم، اردو یا انگریزی میں"
+  },
+  {
+   "id": "u187",
+   "tag": "h2",
+   "en": "FBR POS integration comes with Pro and Enterprise",
+   "ur": "FBR POS انٹیگریشن Pro اور Enterprise کے ساتھ ملتی ہے"
+  },
+  {
+   "id": "u188",
+   "tag": "p",
+   "en": "Pro suits a busy mart with one branch and up to 6 users. Enterprise suits up to 2 branches and 9 users. Both include FBR invoices, barcode labels and the audit trail.",
+   "ur": "Pro ایک برانچ اور زیادہ سے زیادہ 6 یوزرز والے مصروف مارٹ کے لیے ہے۔ Enterprise زیادہ سے زیادہ 2 برانچ اور 9 یوزرز کے لیے ہے۔ دونوں میں FBR انوائس، بارکوڈ لیبل اور آڈٹ ٹریل شامل ہیں۔"
+  },
+  {
+   "id": "u189",
+   "tag": "a",
+   "en": "See plans and prices",
+   "ur": "پلان اور قیمتیں دیکھیں"
+  },
+  {
+   "id": "u190",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u191",
+   "tag": "h2",
+   "en": "FBR POS integration questions",
+   "ur": "FBR POS انٹیگریشن کے سوالات"
+  },
+  {
+   "id": "u192",
+   "tag": "summary",
+   "en": "What is FBR POS integration?",
+   "ur": "FBR POS انٹیگریشن کیا ہے؟"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "FBR POS integration means your POS sends every sale to FBR as it happens. FBR sends back an invoice number, and your bill prints it with a QR code. It is required for Tier-1 retailers under the Sales Tax Act, 1990, so FBR can see retail sales in real time.",
+   "ur": "FBR POS انٹیگریشن کا مطلب ہے کہ آپ کا POS ہر سیل اسی وقت FBR کو بھیجتا ہے۔ FBR ایک انوائس نمبر واپس بھیجتا ہے، اور آپ کا بل اسے QR کوڈ کے ساتھ پرنٹ کرتا ہے۔ سیلز ٹیکس ایکٹ، 1990 کے تحت یہ Tier-1 ریٹیلرز کے لیے لازمی ہے، تاکہ FBR ریٹیل سیلز اسی وقت دیکھ سکے۔"
+  },
+  {
+   "id": "u194",
+   "tag": "summary",
+   "en": "Who must get FBR POS integration?",
+   "ur": "FBR POS انٹیگریشن کس کو کروانی لازمی ہے؟"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "Tier-1 retailers must integrate. You are Tier-1 if any one test applies: part of a chain, shop in an air-conditioned mall, electricity bills over Rs 1.2 million a year, wholesaler-cum-retailer, card machine at the counter, high 236G or 236H tax, or notified by FBR.",
+   "ur": "Tier-1 ریٹیلرز کو انٹیگریٹ کرنا لازمی ہے۔ اگر کوئی ایک شرط بھی لاگو ہو تو آپ Tier-1 ہیں: کسی چین کا حصہ، ایئر کنڈیشنڈ مال میں دکان، سال میں Rs 1.2 ملین سے زیادہ بجلی کے بل، ہول سیلر کم ریٹیلر، کاؤنٹر پر کارڈ مشین، زیادہ 236G یا 236H ٹیکس، یا FBR کی طرف سے نوٹیفائی۔"
+  },
+  {
+   "id": "u196",
+   "tag": "summary",
+   "en": "How do I get FBR POS integration with UpTrendPos?",
+   "ur": "UpTrendPos کے ساتھ FBR POS انٹیگریشن کیسے حاصل کروں؟"
+  },
+  {
+   "id": "u197",
+   "tag": "p",
+   "en": "Register in IRIS and get your POS details from FBR for each counter. Then enter them in UpTrendPos under FBR settings, test in Sandbox and switch to Production. Our team does the UpTrendPos part with you on WhatsApp and checks your first live bill.",
+   "ur": "آئرس میں رجسٹر کریں اور ہر کاؤنٹر کے لیے FBR سے اپنی POS تفصیلات لیں۔ پھر انہیں UpTrendPos میں FBR سیٹنگز کے تحت درج کریں، سینڈ باکس میں ٹیسٹ کریں اور پروڈکشن پر چلے جائیں۔ ہماری ٹیم UpTrendPos والا حصہ واٹس ایپ پر آپ کے ساتھ کرتی ہے اور آپ کا پہلا لائیو بل چیک کرتی ہے۔"
+  },
+  {
+   "id": "u198",
+   "tag": "summary",
+   "en": "What is the Re 1 POS fee?",
+   "ur": "Re 1 POS فیس کیا ہے؟"
+  },
+  {
+   "id": "u199",
+   "tag": "p",
+   "en": "It is a service fee of one rupee on every invoice from an FBR-integrated counter. The buyer pays it, it is shown on the bill, and you pay it to FBR with your monthly sales tax return. UpTrendPos adds it to each FBR bill on its own.",
+   "ur": "یہ FBR سے انٹیگریٹڈ کاؤنٹر کی ہر انوائس پر ایک روپے کی سروس فیس ہے۔ یہ خریدار ادا کرتا ہے، بل پر نظر آتی ہے، اور آپ اسے اپنے ماہانہ سیلز ٹیکس ریٹرن کے ساتھ FBR کو جمع کرواتے ہیں۔ UpTrendPos اسے ہر FBR بل میں خود بخود شامل کرتا ہے۔"
+  },
+  {
+   "id": "u200",
+   "tag": "summary",
+   "en": "What happens if internet or light goes off?",
+   "ur": "انٹرنیٹ یا بجلی چلی جائے تو کیا ہوتا ہے؟"
+  },
+  {
+   "id": "u201",
+   "tag": "p",
+   "en": "You keep billing. Offline bills are kept on the device and reported to FBR when the internet is back. FBR rules say offline bills must reach FBR within 24 hours after the system is restored, so reconnect your counters as soon as you can.",
+   "ur": "آپ بلنگ جاری رکھتے ہیں۔ آف لائن بل ڈیوائس پر رہتے ہیں اور انٹرنیٹ واپس آنے پر FBR کو رپورٹ ہو جاتے ہیں۔ FBR قوانین کے مطابق آف لائن بل سسٹم بحال ہونے کے بعد 24 گھنٹے میں FBR تک پہنچنے چاہئیں، اس لیے جتنی جلدی ہو سکے اپنے کاؤنٹرز دوبارہ کنیکٹ کریں۔"
+  },
+  {
+   "id": "u202",
+   "tag": "summary",
+   "en": "What is the penalty for not integrating?",
+   "ur": "انٹیگریٹ نہ کرنے پر جرمانہ کتنا ہے؟"
+  },
+  {
+   "id": "u203",
+   "tag": "p",
+   "en": "The penalty is Rs 500,000 for the first default, then Rs 1 million, Rs 2 million and Rs 3 million for later defaults. A non-integrated Tier-1 retailer also loses 60% of adjustable input tax, and FBR can seal the shop. Check the latest rules on fbr.gov.pk.",
+   "ur": "پہلی خلاف ورزی پر جرمانہ Rs 500,000 ہے، پھر بعد کی خلاف ورزیوں پر بالترتیب Rs 1, 2 اور 3 ملین۔ انٹیگریٹ نہ ہونے والا Tier-1 ریٹیلر 60% قابلِ ایڈجسٹ ان پٹ ٹیکس بھی کھو دیتا ہے، اور FBR دکان سیل کر سکتا ہے۔ تازہ ترین قوانین fbr.gov.pk پر دیکھیں۔"
+  },
+  {
+   "id": "u204",
+   "tag": "summary",
+   "en": "Is UpTrendPos approved by FBR?",
+   "ur": "کیا UpTrendPos کو FBR نے منظوری دی ہے؟"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "UpTrendPos is POS software with FBR POS integration built in. It uses the official FBR system with the details FBR gives you, and FBR rules route integration through a licensed integrator such as PRAL. We do not claim to be FBR or an FBR department.",
+   "ur": "UpTrendPos ایک POS سافٹ ویئر ہے جس میں FBR POS انٹیگریشن پہلے سے موجود ہے۔ یہ FBR کی دی ہوئی تفصیلات کے ساتھ FBR کا سرکاری سسٹم استعمال کرتا ہے، اور FBR قوانین کے مطابق انٹیگریشن پرال جیسے لائسنس یافتہ انٹیگریٹر کے ذریعے ہوتی ہے۔ ہم FBR یا FBR کا کوئی محکمہ ہونے کا دعویٰ نہیں کرتے۔"
+  },
+  {
+   "id": "u206",
+   "tag": "summary",
+   "en": "How can my customer check an FBR bill?",
+   "ur": "میرا گاہک FBR بل کیسے چیک کر سکتا ہے؟"
+  },
+  {
+   "id": "u207",
+   "tag": "p",
+   "en": "The customer scans the QR code on the bill with FBR's Tax Asaan app. The app shows whether the invoice was reported to FBR. This builds trust, because the buyer can see that the sales tax on the bill is real and recorded.",
+   "ur": "گاہک بل پر لگا QR کوڈ FBR کی ٹیکس آسان ایپ سے اسکین کرتا ہے۔ ایپ بتاتی ہے کہ انوائس FBR کو رپورٹ ہوئی یا نہیں۔ اس سے اعتماد بنتا ہے، کیونکہ خریدار دیکھ سکتا ہے کہ بل پر لگا سیلز ٹیکس اصلی ہے اور ریکارڈ ہوا ہے۔"
+  },
+  {
+   "id": "u208",
+   "tag": "summary",
+   "en": "How much does FBR POS integration cost?",
+   "ur": "FBR POS انٹیگریشن کا خرچ کتنا ہے؟"
+  },
+  {
+   "id": "u209",
+   "tag": "p",
+   "en": "It is included in the UpTrendPos Pro and Enterprise plans. FBR does not charge for integration itself, and PRAL offers its integration service free. See the [[a1]]pricing page[[/a1]] for plan prices and a 7-day free trial.",
+   "ur": "یہ UpTrendPos کے Pro اور Enterprise پلان میں شامل ہے۔ FBR خود انٹیگریشن کا کوئی پیسہ نہیں لیتا، اور پرال اپنی انٹیگریشن سروس مفت دیتا ہے۔ پلان کی قیمتوں اور 7 دن کی مفت آزمائش کے لیے [[a1]]قیمتوں کا صفحہ[[/a1]] دیکھیں۔"
+  },
+  {
+   "id": "u210",
+   "tag": "summary",
+   "en": "Can I use FBR on more than one counter or branch?",
+   "ur": "کیا میں ایک سے زیادہ کاؤنٹر یا برانچ پر FBR چلا سکتا ہوں؟"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "Yes. Register every counter in IRIS, then add each counter's FBR details in UpTrendPos. Each branch keeps its own stock and FBR setup, and the owner sees all branches from one account. Branch and user limits depend on your plan.",
+   "ur": "ہاں۔ ہر کاؤنٹر آئرس میں رجسٹر کریں، پھر ہر کاؤنٹر کی FBR تفصیلات UpTrendPos میں ڈالیں۔ ہر برانچ کا اپنا اسٹاک اور FBR سیٹ اپ رہتا ہے، اور مالک ایک اکاؤنٹ سے ساری برانچیں دیکھتا ہے۔ برانچ اور یوزر کی حد آپ کے پلان پر منحصر ہے۔"
+  },
+  {
+   "id": "u212",
+   "tag": "summary",
+   "en": "I am not Tier-1. Do I need this?",
+   "ur": "میں Tier-1 نہیں ہوں۔ کیا مجھے اس کی ضرورت ہے؟"
+  },
+  {
+   "id": "u213",
+   "tag": "p",
+   "en": "Not for the Tier-1 rule. But if you are registered for sales tax, other FBR rules such as digital invoicing may apply to you. You can also turn on the Local GST line to show sales tax on bills without FBR reporting. Ask us what fits your shop.",
+   "ur": "Tier-1 والے قانون کے لیے نہیں۔ لیکن اگر آپ سیلز ٹیکس میں رجسٹرڈ ہیں تو FBR کے دوسرے قوانین، جیسے ڈیجیٹل انوائسنگ، آپ پر لاگو ہو سکتے ہیں۔ آپ لوکل GST لائن بھی آن کر سکتے ہیں تاکہ FBR رپورٹنگ کے بغیر بلوں پر سیلز ٹیکس نظر آئے۔ ہم سے پوچھیں کہ آپ کی دکان کے لیے کیا ٹھیک ہے۔"
+  },
+  {
+   "id": "u214",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]24 December 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لائیو ایپ سے ملا کر لکھا اور چیک کیا۔ آخری اپڈیٹ [[t2]]24 دسمبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u215",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u216",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u217",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u218",
+   "tag": "h2",
+   "en": "Get FBR POS integration set up this week",
+   "ur": "اسی ہفتے FBR POS انٹیگریشن سیٹ کروائیں"
+  },
+  {
+   "id": "u219",
+   "tag": "p",
+   "en": "Send us your Tier-1 result or your FBR details on WhatsApp. We set up UpTrendPos with you, test in Sandbox and check your first live FBR bill.",
+   "ur": "اپنا Tier-1 نتیجہ یا FBR تفصیلات ہمیں واٹس ایپ پر بھیجیں۔ ہم آپ کے ساتھ UpTrendPos سیٹ کرتے ہیں، سینڈ باکس میں ٹیسٹ کرتے ہیں اور آپ کا پہلا لائیو FBR بل چیک کرتے ہیں۔"
+  },
+  {
+   "id": "u220",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Get FBR setup help[[/a1]] [[a3]]Start 7-day free trial[[/a3]]",
+   "ur": "[[a1]][[s2]] FBR سیٹ اپ میں مدد لیں[[/a1]] [[a3]]7 دن مفت آزمائیں[[/a3]]"
+  },
+  {
+   "id": "u221",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "UpTrendPos is a software company. We are not FBR and we do not give tax advice. FBR rules can change, so check [[a1]]fbr.gov.pk[[/a1]] or your tax advisor for your case.",
+   "ur": "UpTrendPos ایک سافٹ ویئر کمپنی ہے۔ ہم FBR نہیں ہیں اور ٹیکس مشورہ نہیں دیتے۔ FBR قوانین بدل سکتے ہیں، اس لیے اپنے معاملے کے لیے [[a1]]fbr.gov.pk[[/a1]] دیکھیں یا اپنے ٹیکس ایڈوائزر سے پوچھیں۔"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "FBR POS Integration in Pakistan, Works Offline | UpTrendPos",
+   "ur": "FBR POS انٹیگریشن پاکستان میں، آف لائن بھی چلتی ہے | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "FBR POS integration for Tier-1 retailers: FBR invoice number, QR code and Re 1 fee on every bill. Works offline, reports later. Pro plan, 7-day free trial.",
+   "ur": "Tier-1 ریٹیلرز کے لیے FBR POS انٹیگریشن: ہر بل پر FBR انوائس نمبر، QR کوڈ اور Re 1 فیس۔ آف لائن بھی چلتی ہے، رپورٹ بعد میں۔ Pro پلان، 7 دن مفت آزمائش۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "FBR POS integration, FBR POS integration Pakistan, FBR POS software, FBR integrated POS software, Tier-1 retailer POS",
+   "ur": "FBR POS انٹیگریشن, FBR POS انٹیگریشن پاکستان, FBR POS سافٹ ویئر, Tier-1 ریٹیلر POS"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: FBR invoice number, QR code to verify, Re 1 POS fee added, Sandbox mode, Own POS ID per counter, Audit trail.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: FBR انوائس نمبر، تصدیق کے لیے QR کوڈ، Re 1 POS فیس شامل، سینڈ باکس موڈ، ہر کاؤنٹر کی اپنی POS آئی ڈی، آڈٹ ٹریل۔"
+  },
+  {
+   "id": "a5",
+   "attr": "alt",
+   "en": "FBR POS integration steps: check Tier-1, register in IRIS, get FBR POS details, add them to UpTrendPos, every bill is live",
+   "ur": "FBR POS انٹیگریشن کے مراحل: Tier-1 چیک کریں، آئرس میں رجسٹر کریں، FBR POS تفصیلات لیں، انہیں UpTrendPos میں ڈالیں، ہر بل لائیو"
+  },
+  {
+   "id": "a6",
+   "attr": "alt",
+   "en": "Sample FBR invoice from UpTrendPos with QR code and FBR invoice number",
+   "ur": "UpTrendPos کی نمونہ FBR انوائس، QR کوڈ اور FBR انوائس نمبر کے ساتھ"
+  },
+  {
+   "id": "a7",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
