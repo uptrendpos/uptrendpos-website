@@ -23,7 +23,8 @@
   "status": "queued",
   "published": "2026-11-28",
   "url": "https://uptrendpos.com/ur/fbr-pos-integration/",
-  "note": "24 Dec 2026 (SEO run A1-fbr): English page updated - new SEO title/desc and a new 'quick answers' section (6 cards) after the hero, reviewed date 24 Dec. Re-translate the whole page from the live English source and republish /ur/fbr-pos-integration/."
+  "note": "24 Dec 2026 (SEO run A1-fbr): English page updated - new SEO title/desc and a new 'quick answers' section (6 cards) after the hero, reviewed date 24 Dec. Re-translate the whole page from the live English source and republish /ur/fbr-pos-integration/.",
+  "redo": true
  },
  {
   "order": 4,
@@ -444,15 +445,15 @@
   "order": 50,
   "slug": "optical-shop-pos-software",
   "kind": "type",
-  "status": "queued",
-  "note": "added 17 Dec 2026 (new business type); only after the English page is live"
+  "status": "hold",
+  "note": "added 17 Dec 2026 (new business type); only after the English page is live | 29 Dec 2026: on hold (Abdul, 20 Dec: later). Set back to \"queued\" when the English page is live."
  },
  {
   "order": 50,
   "slug": "fruit-shop-pos-software",
   "kind": "type",
-  "status": "queued",
-  "note": "added 17 Dec 2026 (new business type); only after the English page is live"
+  "status": "hold",
+  "note": "added 17 Dec 2026 (new business type); only after the English page is live | 29 Dec 2026: on hold (Abdul, 20 Dec: later). Set back to \"queued\" when the English page is live."
  },
  {
   "order": 46,

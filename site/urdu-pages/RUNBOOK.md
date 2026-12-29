@@ -1,8 +1,8 @@
-# Daily Urdu page run (05:00 PKT, ONE page a day)
+# Daily Urdu page run (13:36 PKT, ONE page a day)
 
 Goal: turn the next English page of uptrendpos.com into a 100% Urdu twin with the SAME design, then publish it at
 `/ur/<same path>/`, with complete on-page, technical and local SEO, and run the daily site health check.
-Abdul's decision (26 Nov 2026): 1 page a day, Jameel Noori Nastaleeq, Urdu pages link to Urdu pages, English to English.
+Abdul's decision (29 Dec 2026, replaces 5 a day of 14 Dec): 1 page a day, Jameel Noori Nastaleeq, Urdu pages link to Urdu pages, English to English.
 
 Paths in this run: website repo `/home/claude/site` (= uptrendpos-website/site), plugin `/home/claude/kit`,
 asset repo `/home/claude/assets`. Tool: `T=/home/claude/site/urdu-pages/ur_tool.py`. Work dir: `/home/claude/ur`.
@@ -10,7 +10,7 @@ asset repo `/home/claude/assets`. Tool: `T=/home/claude/site/urdu-pages/ur_tool.
 ## 0. Rules that never change
 - Only these site writes: POST /utpk/v1/backup, /page (with "lang":"ur"), /font. GET reads: /status, /source, /check.
   No plugin, theme, option, SQL, file, user, self-update, delete or /replace calls.
-- Exactly ONE new Urdu page per run: the slug from `python3 $T next`. Never rewrite an English page.
+- Exactly ONE Urdu page per run (new, or a `redo`): the slug from `python3 $T next`. Never rewrite an English page.
 - Content = the English page, translated. Do not add, drop or change facts, numbers, prices, plans, features or claims.
   Plans are Basic, Pro, Enterprise (30 Nov 2026). Never: any fee amount (setup/training, one-time license, yearly
   support, visits; saying a fee exists as the English page does is fine), competitor names, AGR, "FBR approved/certified" (منظور شدہ), customer counts,
@@ -22,6 +22,8 @@ asset repo `/home/claude/assets`. Tool: `T=/home/claude/site/urdu-pages/ur_tool.
 
 ## 1. Pick and read
 1. `python3 $T next` -> slug. Empty -> report "Urdu queue finished" and only do step 6.
+   Entry with `"redo": true`: its Urdu page is live, but the English page changed. Translate it again in full, publish over the
+   same Urdu page, then remove the `redo` field and mark it. Status `hold` = English page not live yet, skipped.
 2. GET `/utpk/v1/status` (check version >= 1.7.1, `urdu` list, the English page is live). For a business type the Urdu hub
    (/ur/industries/) must be live (it is, since 26 Nov).
 3. GET `/utpk/v1/source?slug=<slug>&pad=1` with max_chars 300000. The padding makes the connector save the reply to a
