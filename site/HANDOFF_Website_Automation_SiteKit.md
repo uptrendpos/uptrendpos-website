@@ -259,3 +259,10 @@ Abdul: collect everything built so far, put it on the Features page and the Glas
 - **Fast publish:** one `wp_run_php` call can loop over `rest_do_request( POST /utpk/v1/page )`, about 1.3 s a page (needs a restore point of the last 24 hours), with an md5 comparison after each page. No 429.
 - **Check for next time:** compare live md5 with the repo first (`utpk_page_html($id)` over all published pages in one call). On 25 Dec 23 English pages differed from the repo.
 - **Open:** Help Center needs new screenshots from the current app: Shop Settings (Selling Settings and Discount Limits were merged, CF-36), Counter Stock, Commission Book, Crop Purchase, ledger book, Users & Access limits, square feet on Add Product and purchase. `how-to-set-prices...` steps 3-4 still describe the old screens.
+
+## 27. 29 Dec 2026: compact Industries menu, header logo, client logos, Urdu task (Site Kit 1.9.16)
+**Live: Site Kit 1.9.16.**
+- **Menu (Abdul: too big, empty area on the left):** the stages list added in 1.9.14 had made the side panel 560px high. Now 950 x 304 (EN) / 325 (UR). The "+N more business types" link sits in the free cells beside column 1; the stages are one line at the bottom (`utpk_models_bar_html()`), the mobile drawer keeps the list (`utpk_models_menu_html()`). Keep the menu under about 330px: anything new goes into the line or replaces something, never as a new block in the side panel.
+- **Header logo:** 160px desktop, 152px up to 1180px, 146px on phones.
+- **Header test without WordPress:** `site/tools/header-test/hdr.php` (real plugin PHP with stubs, `en` or `ur`) + `shot.js` (menu size, cut texts, screenshots at 1280/1536/1920).
+- **Customer logos:** `site/customer-logos/README.md`. **Urdu task:** 1 page a day, 13:36 PKT.

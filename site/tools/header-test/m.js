@@ -1,0 +1,10 @@
+const fs=require('fs'),{execSync}=require('child_process'),{chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const im=[];
+for(const [v,K] of [['old','/home/claude/mtest/h/old/kit/uptrendpos-site-kit/'],['new','/home/claude/uptrendpos-website/kit/uptrendpos-site-kit/']]) for(const ur of [0,1]) for(const [w,h] of [[390,844],[1000,800]]){
+ const H=execSync(`KIT=${K} php hdr.php ${ur?'ur':'en'}`).toString();
+ const faces=[400,500,600,700].map(x=>`@font-face{font-family:'Poppins';font-weight:${x};src:url(file://${K}assets/fonts/poppins-latin-${x}-normal.woff2)}`).join('')+`@font-face{font-family:'Jameel Noori Nastaleeq';unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF;src:url(file:///home/claude/uptrendpos-site-assets/fonts/jameel-noori-nastaleeq-ur.woff2)}`;
+ fs.writeFileSync('m.html',`<!doctype html><html ${ur?'lang="ur-PK" dir="rtl"':'lang="en"'}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>${faces}body{margin:0;height:1500px}</style><link rel="stylesheet" href="file://${K}assets/css/utp.css"><script>window.UTPK={live:[],links:{},stage:{}};</script></head><body class="utp-site utp-has-nav ${ur?'utp-ur-mode':''}">${H}<script src="file://${K}assets/js/utp.js"></script></body></html>`);
+ const c=await b.newContext({viewport:{width:w,height:h},isMobile:w<500,hasTouch:w<500});const p=await c.newPage();await p.goto('file:///home/claude/mtest/h/m.html');await p.waitForTimeout(300);await p.click('.utn-burger');await p.waitForTimeout(300);await p.click('.utn-acc summary');await p.waitForTimeout(300);
+ const n=`m-${v}-${ur}-${w}.png`;await p.screenshot({path:n});
+ console.log(v,ur?'ur':'en',w,await p.evaluate(()=>{const l=[...document.querySelectorAll('.utn-logo img')].find(i=>i.offsetWidth).getBoundingClientRect();return Math.round(l.width)+'x'+Math.round(l.height)+' drawerH '+document.querySelector('.utn-drawer').scrollHeight+' gh '+getComputedStyle(document.querySelector('.utn-acc-in .utn-gh')).fontSize+' sw '+document.documentElement.scrollWidth}));await c.close();}
+await b.close()})()
