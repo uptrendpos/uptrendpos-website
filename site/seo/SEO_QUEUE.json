@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -322,7 +322,10 @@
    "id": "C12",
    "kind": "blog",
    "task": "Blog guide 2: 'FBR POS registration for shops, step by step' (only facts from FACTS.md and the FBR page; no legal advice beyond that).",
-   "status": "todo"
+   "status": "waiting-approval",
+   "date": "2026-12-30",
+   "request_id": "859e68ec",
+   "note": "30 Dec daily run: content_propose request 859e68ec (pending): post 'FBR POS Registration for Shops: Step by Step Guide (2026)', slug fbr-pos-registration-guide, keyword 'fbr pos registration' (FBR page keeps 'fbr pos integration', so they do not compete). Outline from the live FBR page + FACTS only (Tier-1 tests, IRIS, per-counter POS details, Sandbox/Production, offline + 24 h, Tax Asaan QR, Pro and Enterprise). No penalty amounts, no 'licensed integrator', no 'approved/certified'. Next run: if approved, content_create with the full post (expect the claims check to refuse plan prices and 'free trial' as in C11: say 'try for 7 days with no fee', send prices to Pricing), then link it from /fbr-pos-integration/ (md5 rule) and add rank tracker keywords."
   },
   {
    "order": 22,
