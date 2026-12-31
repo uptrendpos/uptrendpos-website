@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.18
+Version: 1.9.19
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,10 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.19 (31 Dec 2026) =
+* Business search: the search words are printed in the page (#utpk-find), not in window.UTPK, because the cache plugin joins
+  window.UTPK into one file for all pages.
+
 = 1.9.18 (31 Dec 2026) =
 * Business search on Home (EN + UR): block with data-bf in the page code. Finds a business type in English, Roman Urdu or Urdu,
   accepts small spelling mistakes, opens the page in one tap. Words live in data/industries.json ("find"). Nothing found: WhatsApp.

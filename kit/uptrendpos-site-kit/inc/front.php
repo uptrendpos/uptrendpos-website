@@ -103,9 +103,18 @@ function utpk_find_index() {
 	return array( 'types' => $types, 'models' => $models );
 }
 
+/**
+ * 1.9.19 The words are printed in the page itself, never in window.UTPK: WP-Optimize joins window.UTPK into one script file
+ * that all pages share, so nothing that belongs to a single page may go there.
+ */
+add_action( 'wp_footer', function () {
+	if ( is_singular() && false !== strpos( utpk_page_html( get_queried_object_id() ), ' data-bf ' ) ) {
+		echo '<script type="application/json" id="utpk-find">' . wp_json_encode( utpk_find_index(), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG ) . '</script>' . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput
+	}
+}, 5 );
+
 function utpk_js_config() {
-	$find = is_singular() && false !== strpos( utpk_page_html( get_queried_object_id() ), ' data-bf ' );
-	return array_merge( $find ? array( 'find' => utpk_find_index() ) : array(), array(
+	return array(
 		'live'   => utpk_live_slugs(),
 		'img'    => UTPK_URL . 'assets/img/',
 		'motion' => (bool) utpk_opt( 'motion' ),
@@ -119,13 +128,13 @@ function utpk_js_config() {
 			'exeSize'       => utpk_download( 'exe' )['size'],
 			'updated'       => (string) utpk_opt( 'updated' ),
 		),
-	) );
+	);
 }
 
 function utpk_enqueue() {
 	wp_enqueue_style( 'utpk', UTPK_URL . 'assets/css/utp.css', array(), UTPK_VERSION );
 	wp_enqueue_script( 'utpk', UTPK_URL . 'assets/js/utp.js', array(), UTPK_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
-	wp_add_inline_script( 'utpk', 'window.UTPK=' . wp_json_encode( utpk_js_config(), JSON_UNESCAPED_UNICODE ) . ';', 'before' );
+	wp_add_inline_script( 'utpk', 'window.UTPK=' . wp_json_encode( utpk_js_config() ) . ';', 'before' );
 }
 add_action( 'wp_enqueue_scripts', 'utpk_enqueue', 20 );
 add_action( 'elementor/preview/enqueue_styles', 'utpk_enqueue' );

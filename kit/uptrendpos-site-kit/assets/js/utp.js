@@ -681,7 +681,7 @@ lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedT
 })();
 
 /* 1.9.18 Business search (.utp-bf[data-bf]): finds a business type in English, Roman Urdu or Urdu and opens its page.
-   Names and links come from the lists on the page (.utp-ind, .utp-models-row), extra words from window.UTPK.find. */
+   Names and links come from the lists on the page (.utp-ind, .utp-models-row), extra words from the JSON block #utpk-find (front.php). */
 (function(){var b=document.querySelector('.utp-bf[data-bf]');if(!b)return;
 var q=b.querySelector('input'),pop=b.querySelector('.bf-pop'),ul=b.querySelector('.bf-res'),none=b.querySelector('.bf-none'),x=b.querySelector('.bf-x'),wa=b.querySelector('.bf-wa'),items=null,cur=-1,sure=false,part=false,timer=0,last='';
 if(!q||!pop||!ul||!none)return;
@@ -693,7 +693,7 @@ SKIP=' '+words(SKIP).join(' ')+' ';
 /* one sound, one spelling: farmacy = pharmacy, kiriyana = kiryana, joote = jootay */
 function sound(w){return w.replace(/ph/g,'f').replace(/ck|q|c(?!h)/g,'k').replace(/w/g,'v').replace(/z/g,'s').replace(/ee|ea|ie|ey|y/g,'i').replace(/oo|ou/g,'u').replace(/a+i+/g,'e').replace(/(.)\1+/g,'$1');}
 function near(a,c,m){if(Math.abs(a.length-c.length)>m)return false;var p=[],i,j,r,o;for(j=0;j<=c.length;j++)p[j]=j;for(i=1;i<=a.length;i++){r=[i];for(j=1;j<=c.length;j++){o=a[i-1]===c[j-1]?0:1;r[j]=Math.min(r[j-1]+1,p[j]+1,p[j-1]+o);}p=r;}return p[c.length]<=m;}
-function load(){if(items)return;items=[];var f=(window.UTPK&&window.UTPK.find)||{},t=f.types||{},seen={};
+function load(){if(items)return;items=[];var f={},t,fe=document.getElementById('utpk-find');try{f=JSON.parse(fe.textContent)||{};}catch(e){}t=f.types||{};var seen={};
 [].forEach.call(document.querySelectorAll('.utp-ind a[data-page]'),function(a){var s=a.getAttribute('data-page'),g=a.closest('.utp-ind-group'),k=t[s]||[];if(seen[s]||a.getAttribute('aria-disabled')==='true')return;seen[s]=1;
 var h=g&&g.querySelector('h3'),tone=g?(' '+g.className+' ').match(/ (tg|tt|ty|tn) /):null,ur=b.closest('.utp-urdu');
 items.push({n:a.textContent.trim(),d:!ur&&k[1]?k[1]:(h?h.textContent.trim():''),h:a.href,u:k[3]&&document.getElementById('utk-'+k[3])?k[3]:'',i:g&&g.querySelector('.utp-dot svg'),c:tone?tone[1]:'',N:words(a.textContent+' '+(k[0]||'')),F:words(k[2]),T:words((String(k[2]||'').match(/\*\S+/g)||[]).join(' ')),L:words((k[1]||'')+' '+(h?h.textContent:''))});});
