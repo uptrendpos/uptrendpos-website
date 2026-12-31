@@ -16,7 +16,7 @@ const T = { 'grocery': 'grocery-store', 'kiryana': 'grocery-store', 'kiriyana st
   const b = await chromium.launch(); let bad = 0; const show = {};
   for (const lang of ['en', 'ur']) {
     const page = ASSETS + '/pages/' + (lang === 'en' ? 'home' : 'ur') + '.html', tmp = `${OUT}/${lang}.html`;
-    fs.writeFileSync(tmp, `<!doctype html><html lang="${lang}"${lang === 'ur' ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>${faces} body{margin:0;background:#fff}</style><link rel="stylesheet" href="${f(KIT + '/assets/css/utp.css')}"><script>window.UTPK=${JSON.stringify({ live: [], links: {}, stage: {} })};</script></head><body class="utp-site${lang === 'ur' ? ' utp-ur-mode' : ''}">${sprite}<script type="application/json" id="utpk-find">${JSON.stringify({ types, models })}</script>${fs.readFileSync(page, 'utf8')}<script src="${f(KIT + '/assets/js/utp.js')}"></script></body></html>`);
+    fs.writeFileSync(tmp, `<!doctype html><html lang="${lang}"${lang === 'ur' ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>${faces} body{margin:0;background:#fff}</style><link rel="stylesheet" href="${f(KIT + '/assets/css/utp.css')}"><script>window.UTPK=${JSON.stringify({ live: [], links: {}, stage: {} })};</script></head><body class="utp-site elementor-kit-5${lang === 'ur' ? ' utp-ur-mode' : ''}"><style>.elementor-kit-5 input:not([type="button"]):not([type="submit"]){font-family:'Inter Tight',sans-serif;font-weight:400;font-size:16px;border-radius:20px;color:#161C52}</style>${sprite}<script type="application/json" id="utpk-find">${JSON.stringify({ types, models })}</script>${fs.readFileSync(page, 'utf8')}<script src="${f(KIT + '/assets/js/utp.js')}"></script></body></html>`);
     for (const [name, vp, mob] of [['desktop', { width: 1440, height: 900 }, false], ['mobile', { width: 390, height: 844 }, true]]) {
       const ctx = await b.newContext({ viewport: vp, isMobile: mob, hasTouch: mob, deviceScaleFactor: mob ? 2 : 1, reducedMotion: 'reduce' }), p = await ctx.newPage(), err = [];
       p.on('pageerror', e => err.push(e.message)); await p.goto(f(tmp)); await p.waitForTimeout(500);
@@ -43,6 +43,10 @@ const T = { 'grocery': 'grocery-store', 'kiryana': 'grocery-store', 'kiriyana st
       const w = (await read()).wa; if (!decodeURIComponent(w).includes(lang === 'en' ? 'hospital' : 'ہسپتال')) { bad++; console.log('BAD wa', w); }
       await p.locator('.bf-x').click(); if ((await read()).open || await q.inputValue()) { bad++; console.log('BAD clear'); }
       if (err.length || (await read()).over > 0) { bad++; console.log('BAD', lang, name, err, (await read()).over); }
+      const ff = await p.evaluate(() => getComputedStyle(document.querySelector('#utp-bf-q')).fontFamily); if (/Inter/.test(ff)) { bad++; console.log('BAD theme font on the box', ff); }
+      // typed before utp.js is ready
+      const p2 = await ctx.newPage(); await p2.route('**/utp.js', async t => { await new Promise(z => setTimeout(z, 900)); await t.continue(); }); await p2.goto(f(tmp), { waitUntil: 'commit' }); await p2.waitForSelector('#utp-bf-q'); await p2.fill('#utp-bf-q', 'kiryana'); await p2.waitForTimeout(1600);
+      if (!(await p2.locator('.bf-res li').count())) { bad++; console.log('BAD early typing', lang, name); } await p2.close();
       // Enter opens the page
       await p.route('**/industries/**', r => r.fulfill({ body: 'ok' })); await q.fill(lang === 'en' ? 'pharmacy' : 'فارمیسی'); await Promise.all([p.waitForURL('**/pharmacy-pos-software/', { timeout: 4000 }).catch(() => { bad++; console.log('BAD enter', lang, name); }), q.press('Enter')]);
       await ctx.close();

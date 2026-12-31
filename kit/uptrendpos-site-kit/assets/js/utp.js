@@ -735,4 +735,5 @@ x.addEventListener('click',function(){q.value='';run();q.focus();});
 [].forEach.call(b.querySelectorAll('.bf-chips button'),function(c){c.addEventListener('click',function(){q.value=c.textContent.trim();q.focus({preventScroll:true});run();});});
 document.addEventListener('click',function(e){if(!b.contains(e.target))show(false);});
 b.addEventListener('focusout',function(e){if(e.relatedTarget&&!b.contains(e.relatedTarget))show(false);});
+x.hidden=!q.value;if(q.value&&document.activeElement===q)run(); /* typed before this script was ready (slow internet) */
 })();
