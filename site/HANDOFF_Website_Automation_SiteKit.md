@@ -276,3 +276,13 @@ Abdul: collect everything built so far, put it on the Features page and the Glas
 - **When Hamza's release with S99 is public:** FAQ 4 can become a normal answer.
 - **RUNBOOK fix:** overlap_check.js needs `KIT=/home/claude/kit/uptrendpos-site-kit`. With the old path it ran without CSS.
 - **Seen, not changed:** breadcrumb names with "&" are written as "&amp;" in the JSON-LD of all business pages (Rank Math escapes them). JSON is valid.
+
+## 29. 31 Dec 2026: business search on Home, EN + UR (Site Kit 1.9.20)
+**Live: Site Kit 1.9.20.** (1.9.18 and 1.9.19 were steps of the same work.) Abdul: too many business types, the customer must search his own on Home.
+- **Where:** between the stages strip (`.utp-models`) and the group cards (`.utp-ind`), pages `home.html` and `ur.html`. Block `<div class="utp-bf" data-bf ...>`; all its texts (also the "nothing found" text) stand in the page code, so the Urdu font covers them.
+- **How it finds:** names and links come from the cards on the page (Urdu page = Urdu names, /ur/ links). Extra words come from `data/industries.json`, field `find`: English, Roman Urdu, Urdu script. A star (`*darzi`) puts a type first for that word. Stage words are the 4th value in `utpk_models()`; a stage that is not live shows "Coming soon" without a link. Small spelling mistakes are accepted (farmacy, kiriyana). Nothing found: WhatsApp with the typed word in the message.
+- **New business type:** it is found by its name at once. Add its `find` words in industries.json too, then add 1 or 2 queries to `search_check.js`.
+- **Test:** `cd site/urdu-pages && KIT=/home/claude/kit/uptrendpos-site-kit node search_check.js /tmp/bf` -> must end with `bad: 0` (119 queries, EN + UR, desktop + phone, keyboard, early typing, pictures in the folder).
+- **Tracking:** dataLayer event `utp_business_search` (utp_query, utp_results, utp_target). utp_results 0 = a business people ask for that has no page.
+- **RULE, learned here:** never put page-specific data in `window.UTPK`. WP-Optimize joins it into one script file for all pages. Print it in the page (`<script type="application/json">` in wp_footer, like `#utpk-find`).
+- **RULE:** the Elementor kit styles every `input` (Inter Tight font, radius). A new input needs `!important` on font, colour and radius.
