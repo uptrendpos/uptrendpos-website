@@ -84,8 +84,28 @@ add_action( 'wp_head', function () {
 	}
 }, 1 );
 
+/**
+ * 1.9.18 Words for the business search block (data-bf). Only pages that hold the block get this list.
+ * One list for both languages: slug => array( English name, line, extra words, icon ). Names and links on the page come from the
+ * page itself, so the Urdu page shows Urdu names and links to the Urdu pages. A new type in data/industries.json is found at once.
+ */
+function utpk_find_index() {
+	$types = array();
+	foreach ( utpk_industries()['types'] as $t ) {
+		if ( utpk_is_live( $t['slug'] ) ) {
+			$types[ $t['slug'] ] = array( $t['name'], $t['line'], isset( $t['find'] ) ? $t['find'] : '', $t['icon'] );
+		}
+	}
+	$models = array(); // Same order as the cards in .utp-models-row; the page itself says which is live and which is coming.
+	foreach ( utpk_models() as $m ) {
+		$models[] = isset( $m[3] ) ? $m[3] : $m[1];
+	}
+	return array( 'types' => $types, 'models' => $models );
+}
+
 function utpk_js_config() {
-	return array(
+	$find = is_singular() && false !== strpos( utpk_page_html( get_queried_object_id() ), ' data-bf ' );
+	return array_merge( $find ? array( 'find' => utpk_find_index() ) : array(), array(
 		'live'   => utpk_live_slugs(),
 		'img'    => UTPK_URL . 'assets/img/',
 		'motion' => (bool) utpk_opt( 'motion' ),
@@ -99,13 +119,13 @@ function utpk_js_config() {
 			'exeSize'       => utpk_download( 'exe' )['size'],
 			'updated'       => (string) utpk_opt( 'updated' ),
 		),
-	);
+	) );
 }
 
 function utpk_enqueue() {
 	wp_enqueue_style( 'utpk', UTPK_URL . 'assets/css/utp.css', array(), UTPK_VERSION );
 	wp_enqueue_script( 'utpk', UTPK_URL . 'assets/js/utp.js', array(), UTPK_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
-	wp_add_inline_script( 'utpk', 'window.UTPK=' . wp_json_encode( utpk_js_config() ) . ';', 'before' );
+	wp_add_inline_script( 'utpk', 'window.UTPK=' . wp_json_encode( utpk_js_config(), JSON_UNESCAPED_UNICODE ) . ';', 'before' );
 }
 add_action( 'wp_enqueue_scripts', 'utpk_enqueue', 20 );
 add_action( 'elementor/preview/enqueue_styles', 'utpk_enqueue' );
@@ -289,11 +309,11 @@ function utpk_current_slug() {
  */
 function utpk_models() {
 	return array(
-		array( 'retail', 'Retail POS', true ),
-		array( 'wholesale', 'Wholesale', false ),
-		array( 'warehouse', 'Warehouse', false ),
-		array( 'distribution', 'Distribution', false ),
-		array( 'manufacturing', 'Manufacturing', false ),
+		array( 'retail', 'Retail POS', true, 'retail retailer retailers dukan dukaan shop store parchoon ریٹیل پرچون دکان دکاندار' ), // 4th value (1.9.18): words for the business search
+		array( 'wholesale', 'Wholesale', false, 'wholesale wholesaler whole sale hol sale thok bulk ہول سیل تھوک' ),
+		array( 'warehouse', 'Warehouse', false, 'warehouse warehousing godown godam store room گودام ویئر ہاؤس' ),
+		array( 'distribution', 'Distribution', false, 'distribution distributor supply supplier salesman ڈسٹری بیوشن ڈسٹری بیوٹر سپلائی' ),
+		array( 'manufacturing', 'Manufacturing', false, 'manufacturing manufacturer factory mill karkhana production industry فیکٹری کارخانہ مل مینوفیکچرنگ' ),
 	);
 }
 

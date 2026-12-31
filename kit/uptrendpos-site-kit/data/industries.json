@@ -1,5 +1,5 @@
 {
- "_help": "Business types under /industries/. A type shows in the hub schema only when its page is published and set to index in Rank Math. Fields: name (menu/card name), audience (schema), group, icon (sprite id), line (one short line in the menu). The header menu and footer use the fixed \"menu\" list below. Optional \"short\": a shorter name for cards (the moving business-type cards).",
+ "_help": "Business types under /industries/. A type shows in the hub schema only when its page is published and set to index in Rank Math. Fields: name (menu/card name), audience (schema), group, icon (sprite id), line (one short line in the menu). The header menu and footer use the fixed \"menu\" list below. Optional \"short\": a shorter name for cards (the moving business-type cards). \"find\" (1.9.18) = extra words for the business search on Home: English, Roman Urdu and Urdu, separated by spaces, lower case, no product brand names. A star in front (*darzi) = this type comes first for that word.",
  "menu": {
   "_help": "Industries mega menu + footer list (decision 30 Oct 2026): a FIXED short list of top-growing business types, 3 columns x 3. New business types do NOT enter the menu by themselves; they show on the Home page, the Industries hub and the 'See all business types' link. Change this list by hand only. Optional per item: label (shorter menu name), line (menu sub-line). Optional \"badge\": a small tag after the name (e.g. \"New\") in the mega menu, drawer and footer (1.7.6).",
   "columns": [
@@ -109,7 +109,8 @@
    "group": "daily",
    "icon": "cart",
    "line": "7,000+ products ready, udhaar khata",
-   "short": "Grocery & Kiryana"
+   "short": "Grocery & Kiryana",
+   "find": "grocery kiryana karyana kiriana kirana general store departmental store mart supermarket super market superstore minimart ration rashan utility daily use atta cheeni daal dairy milk doodh anday eggs cold drinks کریانہ گروسری جنرل اسٹور مارٹ سپر مارکیٹ راشن دودھ دہی ڈیری"
   },
   {
    "slug": "meat-shop-pos-software",
@@ -118,7 +119,8 @@
    "group": "daily",
    "icon": "meat",
    "line": "Sell by kg, daily cash and udhaar",
-   "short": "Poultry & Meat"
+   "short": "Poultry & Meat",
+   "find": "meat chicken poultry murghi gosht beef mutton fish machli seafood qasai butcher broiler گوشت چکن مرغی مچھلی قصائی پولٹری سی فوڈ بیف مٹن"
   },
   {
    "slug": "crockery-shop-pos-software",
@@ -127,7 +129,8 @@
    "group": "daily",
    "icon": "cup",
    "line": "2,000+ products: sets, cartons, pieces",
-   "short": "Crockery & Household"
+   "short": "Crockery & Household",
+   "find": "crockery bartan utensils plastic plasticware household kitchenware steel gharelu saman polythene shopper shopping bags disposable برتن کراکری پلاسٹک گھریلو سامان شاپر سٹیل"
   },
   {
    "slug": "vape-shop-pos-software",
@@ -135,7 +138,8 @@
    "audience": "Vape and pan shop owners",
    "group": "daily",
    "icon": "cloud",
-   "line": "Flavours and sizes as variants"
+   "line": "Flavours and sizes as variants",
+   "find": "vape vapour pan paan cigarette tobacco kiosk khokha supari shisha ویپ پان سگریٹ کھوکھا تمباکو سپاری"
   },
   {
    "slug": "restaurant-pos-software",
@@ -144,7 +148,8 @@
    "group": "daily",
    "icon": "food",
    "line": "Table numbers and kitchen slips",
-   "short": "Restaurant & Fast Food"
+   "short": "Restaurant & Fast Food",
+   "find": "restaurant resturant fast food fastfood bakery cafe coffee hotel dhaba pizza burger bbq karahi biryani sweets mithai ice cream juice tea chai khana food ریسٹورنٹ ہوٹل ڈھابہ بیکری کیفے فاسٹ فوڈ مٹھائی کھانا پیزا برگر چائے جوس"
   },
   {
    "slug": "pharmacy-pos-software",
@@ -153,7 +158,8 @@
    "group": "health",
    "icon": "pill",
    "line": "17,000+ medicines, batch and expiry",
-   "short": "Pharmacy"
+   "short": "Pharmacy",
+   "find": "pharmacy pharmacist *medical medicine medicines chemist drug drugstore dawai dawa dawakhana clinic surgical hakeem فارمیسی *میڈیکل دوائی دوا ادویات کیمسٹ دواخانہ سرجیکل"
   },
   {
    "slug": "cosmetics-store-pos-software",
@@ -162,7 +168,8 @@
    "group": "health",
    "icon": "spark",
    "line": "5,500+ products, shades, expiry",
-   "short": "Cosmetics & Beauty"
+   "short": "Cosmetics & Beauty",
+   "find": "cosmetics cosmetic beauty makeup make up skincare skin care parlour salon lipstick shampoo کاسمیٹکس بیوٹی میک اپ پارلر سیلون"
   },
   {
    "slug": "baby-store-pos-software",
@@ -171,7 +178,8 @@
    "group": "health",
    "icon": "baby",
    "line": "350+ products, pack or piece, expiry",
-   "short": "Baby & Diaper"
+   "short": "Baby & Diaper",
+   "find": "baby diaper kids infant feeder toddler bachon bachay بے بی بچوں ڈائپر فیڈر"
   },
   {
    "slug": "perfume-shop-pos-software",
@@ -180,7 +188,8 @@
    "group": "health",
    "icon": "drop",
    "line": "300+ products, bottle sizes",
-   "short": "Perfume & Attar"
+   "short": "Perfume & Attar",
+   "find": "perfume perfumes attar itar ittar fragrance scent khushboo پرفیوم عطر خوشبو"
   },
   {
    "slug": "clothing-store-pos-software",
@@ -188,7 +197,8 @@
    "audience": "Clothing and garment shop owners",
    "group": "fashion",
    "icon": "shirt",
-   "line": "950+ products, size x colour"
+   "line": "950+ products, size x colour",
+   "find": "clothing clothes cloth garments garment kapra kapray kapre kapda fabric lawn suit suits textile boutique ladies suit gents readymade ready made shirts apparel fashion abaya کپڑا کپڑے گارمنٹس لان سوٹ ریڈی میڈ فیبرک ملبوسات عبایا"
   },
   {
    "slug": "shoe-store-pos-software",
@@ -196,7 +206,8 @@
    "audience": "Shoe and footwear shop owners",
    "group": "fashion",
    "icon": "shoe",
-   "line": "200+ products, every size and colour"
+   "line": "200+ products, every size and colour",
+   "find": "shoe shoes footwear joota joote jootay jutay chappal sandal sneakers joggers جوتے جوتوں جوتا چپل سینڈل"
   },
   {
    "slug": "tailor-shop-pos-software",
@@ -204,7 +215,8 @@
    "audience": "Tailors and boutique owners",
    "group": "fashion",
    "icon": "scissors",
-   "line": "Sizes, orders and delivery dates"
+   "line": "Sizes, orders and delivery dates",
+   "find": "tailor tailoring *darzi stitching silai boutique ladies tailor gents tailor sewing design *درزی ٹیلر سلائی بوتیک خیاط"
   },
   {
    "slug": "undergarments-shop-pos-software",
@@ -213,7 +225,8 @@
    "group": "fashion",
    "icon": "shirt",
    "line": "400+ products, sizes and packs",
-   "short": "Undergarments"
+   "short": "Undergarments",
+   "find": "undergarments undergarment hosiery innerwear inner socks vest baniyan jurab nightwear انڈر گارمنٹس ہوزری بنیان جراب"
   },
   {
    "slug": "bag-shop-pos-software",
@@ -221,7 +234,8 @@
    "audience": "Bag and luggage shop owners",
    "group": "fashion",
    "icon": "bag",
-   "line": "680+ products, models and colours"
+   "line": "680+ products, models and colours",
+   "find": "bag bags luggage suitcase travel purse handbag wallet leather بیگ بیگز سوٹ کیس پرس بٹوہ لیدر"
   },
   {
    "slug": "watch-shop-pos-software",
@@ -229,7 +243,8 @@
    "audience": "Watch shop owners",
    "group": "fashion",
    "icon": "watch",
-   "line": "150+ products, fast billing"
+   "line": "150+ products, fast billing",
+   "find": "watch watches clock ghari ghadi gharian wrist گھڑی گھڑیاں گھڑیوں کلاک"
   },
   {
    "slug": "jewellery-shop-pos-software",
@@ -238,7 +253,8 @@
    "group": "fashion",
    "icon": "gem",
    "line": "Gold rate and making charge",
-   "short": "Jewellery & Gold"
+   "short": "Jewellery & Gold",
+   "find": "jewellery jewelry jewellers jeweler gold silver sona sunar sarafa sarraf zewar chandi diamond سونا سنار صرافہ زیور زیورات چاندی گولڈ جیولری جیولرز"
   },
   {
    "slug": "artificial-jewellery-shop-pos-software",
@@ -247,7 +263,8 @@
    "group": "fashion",
    "icon": "gem",
    "line": "Designs as variants, labels",
-   "short": "Artificial Jewellery"
+   "short": "Artificial Jewellery",
+   "find": "artificial jewellery jewelry imitation bangles choori churi earrings accessories آرٹیفیشل جیولری چوڑی چوڑیاں امیٹیشن بندے"
   },
   {
    "slug": "lace-shop-pos-software",
@@ -256,7 +273,8 @@
    "group": "fashion",
    "icon": "spool",
    "line": "Lace by gaz, buttons by piece",
-   "short": "Lace & Buttons"
+   "short": "Lace & Buttons",
+   "find": "lace laces lais gota kinari button buttons batan nalki thread dhaga bukram zip elastic tailoring material lining haberdashery trimming sewing material gaz لیس بٹن نلکی دھاگہ بکرم گوٹا کناری زپ الاسٹک درزی کا سامان سلائی کا سامان گز"
   },
   {
    "slug": "electronics-store-pos-software",
@@ -265,7 +283,8 @@
    "group": "electronics",
    "icon": "tv",
    "line": "1,100+ products, serials, warranty",
-   "short": "Electronics & CCTV"
+   "short": "Electronics & CCTV",
+   "find": "electronics electronic appliances appliance home appliances fridge refrigerator ac air conditioner tv led tv washing machine cctv camera security camera inverter ac الیکٹرونکس فریج اے سی ٹی وی واشنگ مشین کیمرہ ہوم اپلائنسز"
   },
   {
    "slug": "solar-shop-pos-software",
@@ -273,7 +292,8 @@
    "audience": "Solar shop and solar business owners",
    "group": "electronics",
    "icon": "sun",
-   "line": "1,100+ products, serials, qist"
+   "line": "1,100+ products, serials, qist",
+   "find": "solar panel panels inverter battery system energy shamsi سولر پینل انورٹر شمسی"
   },
   {
    "slug": "electrical-store-pos-software",
@@ -282,7 +302,8 @@
    "group": "electronics",
    "icon": "bulb",
    "line": "Cartons, packs and single pieces",
-   "short": "Electrical & LED"
+   "short": "Electrical & LED",
+   "find": "electrical electric electrician bijli wire cable switch led light lights lighting bulb fan pankha بجلی الیکٹریکل تار کیبل سوئچ لائٹ لائٹس بلب پنکھا"
   },
   {
    "slug": "mobile-shop-pos-software",
@@ -291,7 +312,8 @@
    "group": "electronics",
    "icon": "phone",
    "line": "700+ products, IMEI, printers and qist",
-   "short": "Mobile, Computer & Printer"
+   "short": "Mobile, Computer & Printer",
+   "find": "mobile phone phones cell smartphone computer laptop printer accessories cover charger repair used mobile it shop موبائل فون کمپیوٹر لیپ ٹاپ پرنٹر چارجر کور"
   },
   {
    "slug": "battery-shop-pos-software",
@@ -299,7 +321,8 @@
    "audience": "Battery shop owners",
    "group": "electronics",
    "icon": "battery",
-   "line": "Warranty and qist for big sales"
+   "line": "Warranty and qist for big sales",
+   "find": "battery batteries betri ups dry battery car battery بیٹری بیٹریاں یو پی ایس"
   },
   {
    "slug": "hardware-store-pos-software",
@@ -308,7 +331,8 @@
    "group": "hardware",
    "icon": "hammer",
    "line": "Thousands of items, quick search",
-   "short": "Hardware & Sanitary"
+   "short": "Hardware & Sanitary",
+   "find": "hardware sanitary sanitaryware building material cement sariya steel pipe pvc tiles tile paint nails tools loha plumber bajri bricks ہارڈویئر ہارڈ ویئر سینیٹری سیمنٹ سریا پائپ ٹائل لوہا بلڈنگ میٹریل اوزار پی وی سی"
   },
   {
    "slug": "paint-store-pos-software",
@@ -316,7 +340,8 @@
    "audience": "Paint store owners",
    "group": "hardware",
    "icon": "brush",
-   "line": "Shades and pack sizes"
+   "line": "Shades and pack sizes",
+   "find": "paint paints rang painter distemper enamel emulsion shades پینٹ رنگ روغن ڈسٹمپر"
   },
   {
    "slug": "glass-shop-pos-software",
@@ -325,7 +350,8 @@
    "group": "hardware",
    "icon": "window",
    "line": "Quotations first, then the bill",
-   "short": "Glass & Aluminium"
+   "short": "Glass & Aluminium",
+   "find": "glass sheesha shisha mirror aluminium aluminum window fabrication ayina sheet شیشہ گلاس آئینہ ایلومینیم کھڑکی"
   },
   {
    "slug": "furniture-shop-pos-software",
@@ -333,7 +359,8 @@
    "audience": "Furniture shop owners",
    "group": "hardware",
    "icon": "sofa",
-   "line": "Quotations, advance and qist"
+   "line": "Quotations, advance and qist",
+   "find": "furniture sofa bed almari chair table lakri wood wooden mattress foam فرنیچر صوفہ بیڈ الماری کرسی لکڑی میٹرس فوم"
   },
   {
    "slug": "auto-parts-pos-software",
@@ -341,7 +368,8 @@
    "audience": "Auto spare parts shop owners",
    "group": "hardware",
    "icon": "car",
-   "line": "Find any part fast"
+   "line": "Find any part fast",
+   "find": "auto parts spare parts spareparts bike parts car parts motorcycle parts tractor parts oil lubricant workshop garage mechanic آٹو پارٹس اسپیئر پارٹس سپیئر موٹر سائیکل ورکشاپ مکینک آئل"
   },
   {
    "slug": "tyre-shop-pos-software",
@@ -349,7 +377,8 @@
    "audience": "Tyre shop owners",
    "group": "hardware",
    "icon": "tyre",
-   "line": "Tyre sizes as variants"
+   "line": "Tyre sizes as variants",
+   "find": "tyre tyres tire tires tube rim puncture wheel ٹائر ٹیوب رم پنکچر"
   },
   {
    "slug": "vehicle-showroom-software",
@@ -358,7 +387,8 @@
    "group": "hardware",
    "icon": "car",
    "line": "Chassis, warranty and qist",
-   "short": "Vehicle Showroom"
+   "short": "Vehicle Showroom",
+   "find": "vehicle showroom bike bikes motorcycle motorbike car cars electric bike ev scooter rickshaw loader dealer gari gaari auto showroom گاڑی گاڑیوں موٹر سائیکل بائیک کار شوروم رکشہ الیکٹرک بائیک"
   },
   {
    "slug": "coal-yard-software",
@@ -366,7 +396,8 @@
    "audience": "Coal yard and coal depot owners",
    "group": "hardware",
    "icon": "coal",
-   "line": "Sell by ton, maund and bag"
+   "line": "Sell by ton, maund and bag",
+   "find": "coal koila koyla coal yard depot bhatta kiln brick کوئلہ کول ڈپو بھٹہ"
   },
   {
    "slug": "carpet-shop-pos-software",
@@ -375,7 +406,8 @@
    "group": "hardware",
    "icon": "rug",
    "line": "Square feet, sizes and fitting",
-   "short": "Carpet & Flooring"
+   "short": "Carpet & Flooring",
+   "find": "carpet carpets rug rugs flooring floor qaleen kaleen mat vinyl laminate prayer mat قالین کارپٹ رگ فلورنگ دری چٹائی"
   },
   {
    "slug": "toy-shop-pos-software",
@@ -384,7 +416,8 @@
    "group": "gifts",
    "icon": "gift",
    "line": "1,000+ toys and gifts, barcode labels",
-   "short": "Toys & Gifts"
+   "short": "Toys & Gifts",
+   "find": "toy toys gift gifts khilona khilone decoration party کھلونے کھلونا گفٹ تحفہ تحفے"
   },
   {
    "slug": "sports-shop-pos-software",
@@ -392,7 +425,8 @@
    "audience": "Sports goods shop owners",
    "group": "gifts",
    "icon": "ball",
-   "line": "250+ products, sizes and colours"
+   "line": "250+ products, sizes and colours",
+   "find": "sports sport cricket bat ball football gym fitness khel کھیل اسپورٹس سپورٹس کرکٹ جم"
   },
   {
    "slug": "stationery-shop-pos-software",
@@ -401,7 +435,8 @@
    "group": "gifts",
    "icon": "book",
    "line": "200+ products, pack and piece",
-   "short": "Stationery & Books"
+   "short": "Stationery & Books",
+   "find": "stationery stationary book books bookshop copy notebook school pen kitab kitabain اسٹیشنری سٹیشنری کتاب کتابیں بک کاپی"
   },
   {
    "slug": "printing-studio-pos-software",
@@ -410,7 +445,8 @@
    "group": "gifts",
    "icon": "print",
    "line": "Print jobs, photos and custom orders",
-   "short": "Printing Studio"
+   "short": "Printing Studio",
+   "find": "printing print press printer photo studio photography flex panaflex card cards visiting card mug photocopy frame پرنٹنگ پریس فوٹو اسٹوڈیو فلیکس کارڈ فوٹو کاپی فریم"
   },
   {
    "slug": "fertilizer-shop-pos-software",
@@ -419,7 +455,8 @@
    "group": "agri",
    "icon": "leaf",
    "line": "Batch, expiry and season udhaar",
-   "short": "Agri Inputs"
+   "short": "Agri Inputs",
+   "find": "fertilizer fertiliser khad seed seeds beej pesticide pesticides spray zarai agri agriculture agro kisan farmer crop wheat gandum arhat aarhat کھاد بیج زرعی اسپرے سپرے کسان زراعت آڑھت گندم"
   },
   {
    "slug": "veterinary-store-pos-software",
@@ -427,7 +464,8 @@
    "audience": "Veterinary store owners",
    "group": "agri",
    "icon": "paw",
-   "line": "Batch and expiry for animal medicines"
+   "line": "Batch and expiry for animal medicines",
+   "find": "veterinary vet animal animals janwar pet pets dairy farm livestock cattle poultry medicine ویٹرنری جانور جانوروں مویشی پالتو"
   }
  ]
 }

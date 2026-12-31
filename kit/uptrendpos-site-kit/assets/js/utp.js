@@ -679,3 +679,60 @@ document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='
 var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
 lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));},{passive:true});
 })();
+
+/* 1.9.18 Business search (.utp-bf[data-bf]): finds a business type in English, Roman Urdu or Urdu and opens its page.
+   Names and links come from the lists on the page (.utp-ind, .utp-models-row), extra words from window.UTPK.find. */
+(function(){var b=document.querySelector('.utp-bf[data-bf]');if(!b)return;
+var q=b.querySelector('input'),pop=b.querySelector('.bf-pop'),ul=b.querySelector('.bf-res'),none=b.querySelector('.bf-none'),x=b.querySelector('.bf-x'),wa=b.querySelector('.bf-wa'),items=null,cur=-1,sure=false,part=false,timer=0,last='';
+if(!q||!pop||!ul||!none)return;
+var SKIP=' shop shops store stores dukan dukaan the a an of for and my mera meri ka ki ke ki hai ho pos software system app business karobar kaam work دکان دکانیں سٹور اسٹور کی کا کے کو میرا میری کاروبار کام سافٹ ویئر ';
+function norm(s){s=String(s||'').toLowerCase();if(s.normalize)s=s.normalize('NFKD');
+return s.replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0621\u200e\u200f]/g,'').replace(/[\u064a\u0649]/g,'\u06cc').replace(/\u0643/g,'\u06a9').replace(/[\u0647\u0629]/g,'\u06c1').replace(/['\u2019]/g,'').replace(/[^a-z0-9\u0600-\u06ff]+|[\u060c\u061b\u061f\u06d4]/g,' ').trim();}
+function words(s){s=norm(s);return s?s.split(/\s+/):[];}
+SKIP=' '+words(SKIP).join(' ')+' ';
+/* one sound, one spelling: farmacy = pharmacy, kiriyana = kiryana, joote = jootay */
+function sound(w){return w.replace(/ph/g,'f').replace(/ck|q|c(?!h)/g,'k').replace(/w/g,'v').replace(/z/g,'s').replace(/ee|ea|ie|ey|y/g,'i').replace(/oo|ou/g,'u').replace(/a+i+/g,'e').replace(/(.)\1+/g,'$1');}
+function near(a,c,m){if(Math.abs(a.length-c.length)>m)return false;var p=[],i,j,r,o;for(j=0;j<=c.length;j++)p[j]=j;for(i=1;i<=a.length;i++){r=[i];for(j=1;j<=c.length;j++){o=a[i-1]===c[j-1]?0:1;r[j]=Math.min(r[j-1]+1,p[j]+1,p[j-1]+o);}p=r;}return p[c.length]<=m;}
+function load(){if(items)return;items=[];var f=(window.UTPK&&window.UTPK.find)||{},t=f.types||{},seen={};
+[].forEach.call(document.querySelectorAll('.utp-ind a[data-page]'),function(a){var s=a.getAttribute('data-page'),g=a.closest('.utp-ind-group'),k=t[s]||[];if(seen[s]||a.getAttribute('aria-disabled')==='true')return;seen[s]=1;
+var h=g&&g.querySelector('h3'),tone=g?(' '+g.className+' ').match(/ (tg|tt|ty|tn) /):null,ur=b.closest('.utp-urdu');
+items.push({n:a.textContent.trim(),d:!ur&&k[1]?k[1]:(h?h.textContent.trim():''),h:a.href,u:k[3]&&document.getElementById('utk-'+k[3])?k[3]:'',i:g&&g.querySelector('.utp-dot svg'),c:tone?tone[1]:'',N:words(a.textContent+' '+(k[0]||'')),F:words(k[2]),T:words((String(k[2]||'').match(/\*\S+/g)||[]).join(' ')),L:words((k[1]||'')+' '+(h?h.textContent:''))});});
+[].forEach.call(document.querySelectorAll('.utp-models-row>li'),function(li,i){var a=li.querySelector('a'),s=li.querySelector('strong'),d=li.querySelector('small');if(!s)return;
+items.push({n:s.textContent.trim(),d:d?d.textContent.trim():'',h:a?a.href:'',i:li.querySelector('.mi svg'),c:a?'tg':'ts',tag:a?null:li.querySelector('.utp-mtag'),N:words(s.textContent),F:words((f.models||[])[i]),T:[],L:[],m:1});});
+items.forEach(function(it){it.S=it.N.concat(it.F).map(sound);});}
+function one(t,it){var s=0,l=t.length,k=sound(t);function up(v){if(v>s)s=v;}
+it.N.forEach(function(w){if(w===t)up(100);else if(w.indexOf(t)===0)up(l>1?85:50);else if(w.length>3&&t.indexOf(w)===0&&l-w.length<5)up(56);});
+it.T.forEach(function(w){if(w===t)up(110);});
+it.F.forEach(function(w){if(w===t)up(80);else if(l>1&&w.indexOf(t)===0)up(62);else if(w.length>3&&t.indexOf(w)===0&&l-w.length<5)up(55);});
+if(s<55&&l>2)it.S.forEach(function(w){if(w===k)up(58);else if(k.length>3&&w.indexOf(k)===0)up(50);else if(k.length>3&&w.length>3&&w[0]===k[0]&&near(k,w,k.length>7?2:1))up(34);});
+if(l>3)it.L.forEach(function(w){if(w.indexOf(t)===0)up(30);});
+return s;}
+function find(v){load();part=false;var t=words(v),u=t.filter(function(w){return SKIP.indexOf(' '+w+' ')<0;}),pool=items;if(!t.length)return[];
+if(u.length)t=u;else{pool=items.filter(function(it){return it.m&&t.some(function(w){return it.F.indexOf(w)>-1;});});if(!pool.length)pool=items;} /* only "shop" or "dukan": the Retail row */
+var all=pool.map(function(it,i){var sc=t.map(function(w){return one(w,it);});return{it:it,i:i,sc:sc,min:Math.min.apply(null,sc),max:Math.max.apply(null,sc),sum:sc.reduce(function(a,c){return a+c;},0)/sc.length};});
+var r=all.filter(function(o){return o.min>0;});var mix=!r.length;if(mix){r=all.filter(function(o){return o.max>=55;});part=t.some(function(w,j){return!all.some(function(o){return o.sc[j]>=50;});});}
+var top=r.reduce(function(m,o){return Math.max(m,o.sum);},0);if(!mix&&top>=50)r=r.filter(function(o){return o.sum>=Math.min(46,top);});
+r.sort(function(a,c){return(mix?(c.it.h?1:0)-(a.it.h?1:0):0)||c.sum-a.sum||(a.it.m||0)-(c.it.m||0)||a.i-c.i;});return r.slice(0,8);}
+function el(n,c,t){var e=document.createElement(n);if(c)e.className=c;if(t)e.textContent=t;return e;}
+function row(o,i){var it=o.it,li=el('li'),a=el(it.h?'a':'div');li.id='utp-bf-o'+i;li.setAttribute('role','option');li.setAttribute('aria-selected','false');if(it.h){a.href=it.h;a.tabIndex=-1;}else li.setAttribute('aria-disabled','true');
+var ic=el('i',it.c);ic.setAttribute('aria-hidden','true');if(it.u){var ns='http://www.w3.org/2000/svg',sv=document.createElementNS(ns,'svg'),us=document.createElementNS(ns,'use');sv.setAttribute('width','22');sv.setAttribute('height','22');us.setAttribute('href','#utk-'+it.u);sv.appendChild(us);ic.appendChild(sv);}else if(it.i)ic.appendChild(it.i.cloneNode(true));a.appendChild(ic);
+var n=el('span','bf-n');n.appendChild(el('strong','',it.n));if(it.d)n.appendChild(el('small','',it.d));a.appendChild(n);if(it.tag)a.appendChild(it.tag.cloneNode(true));
+if(it.h)a.addEventListener('click',function(){log(it.h);});li.appendChild(a);return li;}
+function log(to){var v=norm(q.value).replace(/\d{4,}/g,'').slice(0,60);if(!v||(!to&&v===last))return;last=v;(window.dataLayer=window.dataLayer||[]).push({event:'utp_business_search',utp_query:v,utp_results:ul.children.length,utp_target:to||'',utp_page:location.pathname});}
+function mark(i){var ls=ul.children;[].forEach.call(ls,function(li,j){li.classList.toggle('is-on',j===i);li.setAttribute('aria-selected',j===i?'true':'false');});cur=i;if(i>=0&&ls[i]){q.setAttribute('aria-activedescendant',ls[i].id);var t=ls[i].offsetTop,z=ls[i].offsetHeight;if(t<ul.scrollTop)ul.scrollTop=t-8;else if(t+z>ul.scrollTop+ul.clientHeight)ul.scrollTop=t+z-ul.clientHeight+8;}else q.removeAttribute('aria-activedescendant');}
+function show(on){pop.hidden=!on;q.setAttribute('aria-expanded',on?'true':'false');}
+function run(){var v=q.value.trim();x.hidden=!q.value;clearTimeout(timer);ul.textContent='';cur=-1;q.removeAttribute('aria-activedescendant');if(!norm(v)){show(false);return;}
+var r=find(v);r.forEach(function(o,i){ul.appendChild(row(o,i));});ul.scrollTop=0;none.hidden=r.length>0&&!part;sure=r.length>0&&!part&&r[0].sum>=55&&(r.length===1||r[0].sum-r[1].sum>=20);
+if(!none.hidden&&wa){var tx=wa.getAttribute('data-text');if(tx)wa.href=wa.href.split('?')[0]+'?text='+encodeURIComponent(tx.replace('{q}',v.slice(0,60)));}
+show(true);timer=setTimeout(function(){log('');},1500);}
+function go(){if(!norm(q.value)){q.focus();return;}if(pop.hidden)run();var ls=ul.children;if(!ls.length)return;if(cur<0&&!sure){mark(0);q.focus();return;}var a=ls[Math.max(0,cur)].querySelector('a');if(a)a.click();}
+q.addEventListener('input',run);
+q.addEventListener('focus',function(){load();if(norm(q.value)&&pop.hidden)run();if(window.innerWidth<=760)setTimeout(function(){b.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});},260);});
+q.addEventListener('keydown',function(e){var n=ul.children.length;if((e.key==='ArrowDown'||e.key==='ArrowUp')&&n){e.preventDefault();if(pop.hidden)show(true);mark(cur<0?(e.key==='ArrowDown'?0:n-1):(cur+(e.key==='ArrowDown'?1:-1)+n)%n);}
+else if(e.key==='Enter'&&!e.isComposing){e.preventDefault();go();}else if(e.key==='Escape'){if(!pop.hidden){e.preventDefault();show(false);}else if(q.value){q.value='';run();}}});
+b.querySelector('.bf-go').addEventListener('click',go);
+x.addEventListener('click',function(){q.value='';run();q.focus();});
+[].forEach.call(b.querySelectorAll('.bf-chips button'),function(c){c.addEventListener('click',function(){q.value=c.textContent.trim();q.focus({preventScroll:true});run();});});
+document.addEventListener('click',function(e){if(!b.contains(e.target))show(false);});
+b.addEventListener('focusout',function(e){if(e.relatedTarget&&!b.contains(e.relatedTarget))show(false);});
+})();
