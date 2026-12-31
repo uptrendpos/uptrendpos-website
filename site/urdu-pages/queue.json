@@ -383,8 +383,10 @@
   "order": 46,
   "slug": "offline-pos-software",
   "kind": "core",
-  "status": "queued",
-  "note": "added by SEO run 2026-12-27 (C1 feature page, catch-up run)"
+  "status": "published",
+  "note": "added by SEO run 2026-12-27 (C1 feature page, catch-up run)",
+  "published": "2026-12-31",
+  "url": "https://uptrendpos.com/ur/offline-pos-software/"
  },
  {
   "order": 46,

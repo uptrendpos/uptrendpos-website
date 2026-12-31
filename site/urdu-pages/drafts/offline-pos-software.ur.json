@@ -1,0 +1,798 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]Offline POS Software[[/s1]]",
+   "ur": "[[s1]]آف لائن POS سافٹ ویئر[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "Made for load-shedding",
+   "ur": "لوڈشیڈنگ کو سامنے رکھ کر بنایا گیا"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "Offline POS software that keeps your shop [[s1]]billing.[[/s1]]",
+   "ur": "آف لائن POS سافٹ ویئر، جس سے آپ کی دکان کی [[s1]]بلنگ چلتی رہے۔[[/s1]]"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "UpTrendPos is offline POS software for Pakistani shops. When the light or the internet goes, your counter keeps billing on Windows and Android. Cash bills, udhaar and qist work offline and sync when the internet is back, and FBR invoices are reported to FBR later.",
+   "ur": "UpTrendPos پاکستانی دکانوں کے لیے آف لائن POS سافٹ ویئر ہے۔ بجلی یا انٹرنیٹ چلا جائے تو بھی ونڈوز اور اینڈرائیڈ پر آپ کے کاؤنٹر کی بلنگ چلتی رہتی ہے۔ کیش بل، ادھار اور قسطیں آف لائن چلتی ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتی ہیں، اور FBR انوائس بعد میں FBR کو رپورٹ ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u5",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Ask on WhatsApp[[/a1]] [[a3]]Start 7-day free trial[[/a3]]",
+   "ur": "[[a1]][[s2]] واٹس ایپ پر پوچھیں[[/a1]] [[a3]]7 دن مفت آزمائیں[[/a3]]"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Bills, udhaar and qist offline",
+   "ur": "بل، ادھار اور قسطیں آف لائن"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Syncs on its own",
+   "ur": "خود بخود سنک"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Windows and Android",
+   "ur": "ونڈوز اور اینڈرائیڈ"
+  },
+  {
+   "id": "u9",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u10",
+   "tag": "h2",
+   "en": "When the internet goes, a browser-only POS stops",
+   "ur": "انٹرنیٹ جاتے ہی صرف براؤزر والا POS رک جاتا ہے"
+  },
+  {
+   "id": "u11",
+   "tag": "p",
+   "en": "Six customers at the counter, the light goes, the router switches off. If your billing runs only in a browser, the queue waits, sales are lost and bills get written on paper. Later, someone has to type them in again, and mistakes start.",
+   "ur": "کاؤنٹر پر چھ گاہک کھڑے ہیں، بجلی گئی اور راؤٹر بند ہو گیا۔ اگر آپ کی بلنگ صرف براؤزر میں چلتی ہے تو لائن رک جاتی ہے، سیل ہاتھ سے نکل جاتی ہے اور بل کاغذ پر لکھے جاتے ہیں۔ بعد میں کسی کو یہ سب دوبارہ ٹائپ کرنا پڑتا ہے، اور غلطیاں شروع ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u12",
+   "tag": "p",
+   "en": "Offline POS software fixes this. The bill is saved on your own PC or phone first, so the counter does not wait for the internet. When the connection is back, everything goes to your account on its own. You do not press anything and you do not bill twice.",
+   "ur": "آف لائن POS سافٹ ویئر یہ مسئلہ حل کرتا ہے۔ بل پہلے آپ کے اپنے کمپیوٹر یا فون پر محفوظ ہوتا ہے، اس لیے کاؤنٹر کو انٹرنیٹ کا انتظار نہیں کرنا پڑتا۔ کنکشن واپس آتے ہی سب کچھ خود آپ کے اکاؤنٹ میں چلا جاتا ہے۔ نہ کوئی بٹن دبانا پڑتا ہے، نہ دو بار بل بنانا پڑتا ہے۔"
+  },
+  {
+   "id": "u13",
+   "tag": "span",
+   "en": "What works offline",
+   "ur": "آف لائن کیا چلتا ہے"
+  },
+  {
+   "id": "u14",
+   "tag": "h2",
+   "en": "What our offline POS software does without internet",
+   "ur": "ہمارا آف لائن POS سافٹ ویئر انٹرنیٹ کے بغیر کیا کرتا ہے"
+  },
+  {
+   "id": "u15",
+   "tag": "p",
+   "en": "This is the full counter, not a small backup screen. Everything below keeps working on the Windows and Android apps when you are offline.",
+   "ur": "یہ پورا کاؤنٹر ہے، کوئی چھوٹی سی بیک اپ اسکرین نہیں۔ انٹرنیٹ نہ ہو تب بھی نیچے دی گئی ہر چیز ونڈوز اور اینڈرائیڈ ایپ پر چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u16",
+   "tag": "h3",
+   "en": "Cash bills",
+   "ur": "کیش بل"
+  },
+  {
+   "id": "u17",
+   "tag": "p",
+   "en": "Scan a barcode with a USB scanner or the phone camera, or search by name. Hold a bill, give a discount and take cash or bank.",
+   "ur": "USB اسکینر یا فون کے کیمرے سے بارکوڈ اسکین کریں، یا نام سے تلاش کریں۔ بل ہولڈ کریں، ڈسکاؤنٹ دیں اور کیش یا بینک سے ادائیگی لیں۔"
+  },
+  {
+   "id": "u18",
+   "tag": "h3",
+   "en": "Udhaar (khata)",
+   "ur": "ادھار (کھاتہ)"
+  },
+  {
+   "id": "u19",
+   "tag": "p",
+   "en": "Give udhaar as usual. The entry is saved on the device and the khata syncs to every device when the internet is back.",
+   "ur": "ادھار معمول کے مطابق دیں۔ اندراج ڈیوائس پر محفوظ ہو جاتا ہے اور انٹرنیٹ واپس آنے پر کھاتہ ہر ڈیوائس پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u20",
+   "tag": "h3",
+   "en": "Qist (installments)",
+   "ur": "قسطیں"
+  },
+  {
+   "id": "u21",
+   "tag": "p",
+   "en": "Sell on installments offline on the Pro and Enterprise plans. Qist entries sync later like every other bill.",
+   "ur": "Pro اور Enterprise پلان پر آف لائن بھی قسطوں پر بیچیں۔ قسطوں کے اندراج بھی باقی بلوں کی طرح بعد میں سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u22",
+   "tag": "h3",
+   "en": "FBR invoices",
+   "ur": "FBR انوائس"
+  },
+  {
+   "id": "u23",
+   "tag": "p",
+   "en": "On Pro and Enterprise, FBR invoices work offline and are reported to FBR when the internet is back.",
+   "ur": "Pro اور Enterprise پر FBR انوائس آف لائن بھی بنتی ہیں اور انٹرنیٹ واپس آنے پر FBR کو رپورٹ ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u24",
+   "tag": "h3",
+   "en": "Counter Stock",
+   "ur": "کاؤنٹر اسٹاک"
+  },
+  {
+   "id": "u25",
+   "tag": "p",
+   "en": "Every login holds its own part of the stock, so two offline counters never sell the same last piece.",
+   "ur": "ہر لاگ اِن کے پاس اسٹاک کا اپنا حصہ ہوتا ہے، اس لیے دو آف لائن کاؤنٹر ایک ہی آخری پیس کبھی نہیں بیچتے۔"
+  },
+  {
+   "id": "u26",
+   "tag": "h3",
+   "en": "Receipts",
+   "ur": "رسیدیں"
+  },
+  {
+   "id": "u27",
+   "tag": "p",
+   "en": "Print an 80mm thermal receipt, use a small Type-C printer plugged into the phone, or share the bill later on WhatsApp.",
+   "ur": "80mm تھرمل رسید پرنٹ کریں، فون میں لگنے والا چھوٹا Type-C پرنٹر استعمال کریں، یا بل بعد میں واٹس ایپ پر بھیج دیں۔"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "See how a bill is made step by step in the Help Center: [[a1]]how to make a sale[[/a1]], [[a2]]how to manage customer udhaar[[/a2]] and [[a3]]how to sell on installments[[/a3]].",
+   "ur": "بل بنانے کا پورا طریقہ ہیلپ سینٹر میں قدم بہ قدم دیکھیں: [[a1]]سیل کیسے کریں[[/a1]]، [[a2]]گاہک کا ادھار کیسے سنبھالیں[[/a2]] اور [[a3]]قسطوں پر کیسے بیچیں[[/a3]]۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "طریقہ"
+  },
+  {
+   "id": "u30",
+   "tag": "h2",
+   "en": "How offline billing and sync work",
+   "ur": "آف لائن بلنگ اور سنک کیسے کام کرتے ہیں"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "The app does the work. Your cashier only bills.",
+   "ur": "سارا کام ایپ کرتی ہے۔ آپ کا کیشیئر صرف بل بناتا ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "li",
+   "en": "[[s1]]The internet goes[[/s1]][[s2]]The app keeps running on your PC or phone. Your item list, prices and customers are already on the device.[[/s2]]",
+   "ur": "[[s1]]انٹرنیٹ چلا جاتا ہے[[/s1]][[s2]]ایپ آپ کے کمپیوٹر یا فون پر چلتی رہتی ہے۔ آپ کی آئٹم لسٹ، قیمتیں اور گاہک پہلے سے ڈیوائس پر موجود ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u33",
+   "tag": "li",
+   "en": "[[s1]]You keep billing[[/s1]][[s2]]Each finished bill is saved on the device at once, with its own invoice number.[[/s2]]",
+   "ur": "[[s1]]آپ بل بناتے رہتے ہیں[[/s1]][[s2]]ہر مکمل بل اسی وقت اپنے انوائس نمبر کے ساتھ ڈیوائس پر محفوظ ہو جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u34",
+   "tag": "li",
+   "en": "[[s1]]Udhaar and qist too[[/s1]][[s2]]Khata and installment entries are saved the same way, so you never tell a customer to come back later.[[/s2]]",
+   "ur": "[[s1]]ادھار اور قسطیں بھی[[/s1]][[s2]]کھاتے اور قسطوں کے اندراج بھی اسی طرح محفوظ ہوتے ہیں، اس لیے آپ کو گاہک سے کبھی نہیں کہنا پڑتا کہ بعد میں آئیں۔[[/s2]]"
+  },
+  {
+   "id": "u35",
+   "tag": "li",
+   "en": "[[s1]]The internet comes back[[/s1]][[s2]]Saved bills sync to your account one by one. Each bill keeps one invoice number, so there are no double bills.[[/s2]]",
+   "ur": "[[s1]]انٹرنیٹ واپس آتا ہے[[/s1]][[s2]]محفوظ بل ایک ایک کر کے آپ کے اکاؤنٹ میں سنک ہو جاتے ہیں۔ ہر بل کا ایک ہی انوائس نمبر رہتا ہے، اس لیے کوئی بل دو بار نہیں بنتا۔[[/s2]]"
+  },
+  {
+   "id": "u36",
+   "tag": "li",
+   "en": "[[s1]]Reports catch up[[/s1]][[s2]]Stock, cash, khata and the day's reports update on every device. FBR bills are reported to FBR.[[/s2]]",
+   "ur": "[[s1]]رپورٹس اپڈیٹ ہو جاتی ہیں[[/s1]][[s2]]اسٹاک، کیش، کھاتہ اور دن کی رپورٹس ہر ڈیوائس پر اپڈیٹ ہو جاتی ہیں۔ FBR بل FBR کو رپورٹ ہو جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "Want the details? Read [[a1]]how to sync and back up your data[[/a1]].",
+   "ur": "تفصیل چاہیے؟ [[a1]]ڈیٹا سنک اور بیک اپ کرنے کا طریقہ[[/a1]] پڑھیں۔"
+  },
+  {
+   "id": "u38",
+   "tag": "span",
+   "en": "Honest list",
+   "ur": "صاف صاف فہرست"
+  },
+  {
+   "id": "u39",
+   "tag": "h2",
+   "en": "What works offline and what needs internet",
+   "ur": "کیا آف لائن چلتا ہے اور کس کے لیے انٹرنیٹ چاہیے"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Good offline POS software is clear about this. Here is the full list for UpTrendPos.",
+   "ur": "اچھا آف لائن POS سافٹ ویئر یہ بات صاف بتاتا ہے۔ UpTrendPos کی پوری فہرست یہ ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "h3",
+   "en": "Works offline",
+   "ur": "آف لائن چلتا ہے"
+  },
+  {
+   "id": "u42",
+   "tag": "li",
+   "en": "Cash bills, returns and bill edits",
+   "ur": "کیش بل، واپسی اور بل میں تبدیلی"
+  },
+  {
+   "id": "u43",
+   "tag": "li",
+   "en": "Udhaar (khata) entries",
+   "ur": "ادھار (کھاتے) کے اندراج"
+  },
+  {
+   "id": "u44",
+   "tag": "li",
+   "en": "Qist (Pro and Enterprise)",
+   "ur": "قسطیں (Pro اور Enterprise)"
+  },
+  {
+   "id": "u45",
+   "tag": "li",
+   "en": "FBR invoices, reported later (Pro and Enterprise)",
+   "ur": "FBR انوائس، رپورٹ بعد میں (Pro اور Enterprise)"
+  },
+  {
+   "id": "u46",
+   "tag": "li",
+   "en": "Barcode scan and item search",
+   "ur": "بارکوڈ اسکین اور آئٹم کی تلاش"
+  },
+  {
+   "id": "u47",
+   "tag": "li",
+   "en": "Thermal and A4 printing",
+   "ur": "تھرمل اور A4 پرنٹنگ"
+  },
+  {
+   "id": "u48",
+   "tag": "h3",
+   "en": "Needs internet",
+   "ur": "انٹرنیٹ چاہیے"
+  },
+  {
+   "id": "u49",
+   "tag": "li",
+   "en": "The first login on a device",
+   "ur": "کسی ڈیوائس پر پہلا لاگ اِن"
+  },
+  {
+   "id": "u50",
+   "tag": "li",
+   "en": "Settings changes",
+   "ur": "سیٹنگز میں تبدیلی"
+  },
+  {
+   "id": "u51",
+   "tag": "li",
+   "en": "Adding users or branches",
+   "ur": "یوزر یا برانچ شامل کرنا"
+  },
+  {
+   "id": "u52",
+   "tag": "li",
+   "en": "Password resets",
+   "ur": "پاس ورڈ ری سیٹ"
+  },
+  {
+   "id": "u53",
+   "tag": "li",
+   "en": "Plan changes",
+   "ur": "پلان کی تبدیلی"
+  },
+  {
+   "id": "u54",
+   "tag": "li",
+   "en": "The web app at live.uptrendpos.com",
+   "ur": "live.uptrendpos.com والی ویب ایپ"
+  },
+  {
+   "id": "u55",
+   "tag": "p",
+   "en": "For a counter with load-shedding, use the Windows or Android app.",
+   "ur": "جس کاؤنٹر پر لوڈشیڈنگ ہوتی ہو، وہاں ونڈوز یا اینڈرائیڈ ایپ استعمال کریں۔"
+  },
+  {
+   "id": "u56",
+   "tag": "span",
+   "en": "More than offline",
+   "ur": "آف لائن سے بڑھ کر"
+  },
+  {
+   "id": "u57",
+   "tag": "h2",
+   "en": "One app for billing, stock and accounts",
+   "ur": "بلنگ، اسٹاک اور حسابات کے لیے ایک ہی ایپ"
+  },
+  {
+   "id": "u58",
+   "tag": "p",
+   "en": "Offline billing is only the start. The same bill updates everything else in your shop.",
+   "ur": "آف لائن بلنگ تو صرف شروعات ہے۔ وہی بل آپ کی دکان کی باقی ہر چیز بھی اپڈیٹ کرتا ہے۔"
+  },
+  {
+   "id": "u59",
+   "tag": "h3",
+   "en": "Stock in the selling unit",
+   "ur": "اسٹاک بیچنے والے یونٹ میں"
+  },
+  {
+   "id": "u60",
+   "tag": "p",
+   "en": "Carton, box, pack, piece, kg, metre or litre on one bill. Low stock alerts and a demand list tell you what to reorder.",
+   "ur": "ایک ہی بل پر کارٹن، ڈبہ، پیک، پیس، کلو، میٹر یا لیٹر۔ کم اسٹاک کے الرٹس اور ڈیمانڈ لسٹ بتاتے ہیں کہ کیا دوبارہ منگوانا ہے۔"
+  },
+  {
+   "id": "u61",
+   "tag": "h3",
+   "en": "Staff and shifts",
+   "ur": "عملہ اور شفٹیں"
+  },
+  {
+   "id": "u62",
+   "tag": "p",
+   "en": "Each staff member gets their own login and access. A cashier sees only his own bills, and the Day End report comes when the drawer closes.",
+   "ur": "عملے کے ہر فرد کا اپنا لاگ اِن اور اپنی رسائی ہوتی ہے۔ کیشیئر صرف اپنے بل دیکھتا ہے، اور دراز بند ہونے پر دن کے اختتام کی رپورٹ آ جاتی ہے۔"
+  },
+  {
+   "id": "u63",
+   "tag": "h3",
+   "en": "Backup and safe data",
+   "ur": "بیک اپ اور محفوظ ڈیٹا"
+  },
+  {
+   "id": "u64",
+   "tag": "p",
+   "en": "Backup and restore in every plan. Each shop’s data is kept separate, and a lost device can be logged out from your account.",
+   "ur": "بیک اپ اور ری اسٹور ہر پلان میں ہے۔ ہر دکان کا ڈیٹا الگ رکھا جاتا ہے، اور گم ہونے والی ڈیوائس کو آپ کے اکاؤنٹ سے لاگ آؤٹ کیا جا سکتا ہے۔"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "Accounts and reports",
+   "ur": "حسابات اور رپورٹس"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Double-entry accounts, expenses, profit and loss, day book and stock valuation. Reports update after every sync.",
+   "ur": "ڈبل انٹری حسابات، خرچے، نفع و نقصان، روزنامچہ اور اسٹاک کی مالیت۔ ہر سنک کے بعد رپورٹس اپڈیٹ ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u67",
+   "tag": "h3",
+   "en": "Urdu or English",
+   "ur": "اردو یا انگریزی"
+  },
+  {
+   "id": "u68",
+   "tag": "p",
+   "en": "Use the whole app in Urdu or English, and print bills in Urdu, English or both.",
+   "ur": "پوری ایپ اردو یا انگریزی میں چلائیں، اور بل اردو، انگریزی یا دونوں میں پرنٹ کریں۔"
+  },
+  {
+   "id": "u69",
+   "tag": "h3",
+   "en": "Phone as a second counter",
+   "ur": "فون بطور دوسرا کاؤنٹر"
+  },
+  {
+   "id": "u70",
+   "tag": "p",
+   "en": "Install the Android app on a phone with the same account. If the PC is off, bill on the phone and share on WhatsApp.",
+   "ur": "اسی اکاؤنٹ کے ساتھ فون پر اینڈرائیڈ ایپ انسٹال کریں۔ کمپیوٹر بند ہو تو فون پر بل بنائیں اور واٹس ایپ پر بھیج دیں۔"
+  },
+  {
+   "id": "u71",
+   "tag": "p",
+   "en": "See [[a1]]all UpTrendPos features[[/a1]], or [[a2]]download UpTrendPos for Windows or Android[[/a2]].",
+   "ur": "[[a1]]UpTrendPos کے تمام فیچرز[[/a1]] دیکھیں، یا [[a2]]ونڈوز یا اینڈرائیڈ کے لیے UpTrendPos ڈاؤن لوڈ کریں[[/a2]]۔"
+  },
+  {
+   "id": "u72",
+   "tag": "span",
+   "en": "Compare",
+   "ur": "موازنہ"
+  },
+  {
+   "id": "u73",
+   "tag": "h2",
+   "en": "Offline POS software vs a browser-only POS",
+   "ur": "آف لائن POS سافٹ ویئر اور صرف براؤزر والا POS"
+  },
+  {
+   "id": "u74",
+   "tag": "p",
+   "en": "Many shop owners only see how their POS behaves offline on the first bad day. Compare before you decide.",
+   "ur": "بہت سے دکانداروں کو پہلے خراب دن ہی پتا چلتا ہے کہ ان کا POS انٹرنیٹ کے بغیر کیا کرتا ہے۔ فیصلہ کرنے سے پہلے موازنہ کر لیں۔"
+  },
+  {
+   "id": "u75",
+   "tag": "caption",
+   "en": "Browser-only POS compared with UpTrendPos offline POS software",
+   "ur": "صرف براؤزر والے POS کا UpTrendPos آف لائن POS سافٹ ویئر سے موازنہ"
+  },
+  {
+   "id": "u76",
+   "tag": "th",
+   "en": "At your counter",
+   "ur": "آپ کے کاؤنٹر پر"
+  },
+  {
+   "id": "u77",
+   "tag": "th",
+   "en": "Browser-only POS",
+   "ur": "صرف براؤزر والا POS"
+  },
+  {
+   "id": "u78",
+   "tag": "th",
+   "en": "UpTrendPos",
+   "ur": "UpTrendPos"
+  },
+  {
+   "id": "u79",
+   "tag": "th",
+   "en": "Internet goes",
+   "ur": "انٹرنیٹ چلا جائے"
+  },
+  {
+   "id": "u80",
+   "tag": "td",
+   "en": "Billing usually stops",
+   "ur": "بلنگ عموماً رک جاتی ہے"
+  },
+  {
+   "id": "u81",
+   "tag": "td",
+   "en": "Billing keeps running",
+   "ur": "بلنگ چلتی رہتی ہے"
+  },
+  {
+   "id": "u82",
+   "tag": "th",
+   "en": "Udhaar and qist",
+   "ur": "ادھار اور قسطیں"
+  },
+  {
+   "id": "u83",
+   "tag": "td",
+   "en": "Written on paper, typed in later",
+   "ur": "کاغذ پر لکھیں، بعد میں ٹائپ کریں"
+  },
+  {
+   "id": "u84",
+   "tag": "td",
+   "en": "Saved offline, synced later",
+   "ur": "آف لائن محفوظ، بعد میں سنک"
+  },
+  {
+   "id": "u85",
+   "tag": "th",
+   "en": "Speed",
+   "ur": "رفتار"
+  },
+  {
+   "id": "u86",
+   "tag": "td",
+   "en": "Depends on your internet",
+   "ur": "آپ کے انٹرنیٹ پر منحصر"
+  },
+  {
+   "id": "u87",
+   "tag": "td",
+   "en": "Fast, data is on the device",
+   "ur": "تیز، ڈیٹا ڈیوائس پر ہی ہے"
+  },
+  {
+   "id": "u88",
+   "tag": "th",
+   "en": "Two counters, last piece",
+   "ur": "دو کاؤنٹر، آخری پیس"
+  },
+  {
+   "id": "u89",
+   "tag": "td",
+   "en": "Both can sell it",
+   "ur": "دونوں اسے بیچ سکتے ہیں"
+  },
+  {
+   "id": "u90",
+   "tag": "td",
+   "en": "Each login has its own stock share",
+   "ur": "ہر لاگ اِن کا اسٹاک میں اپنا حصہ"
+  },
+  {
+   "id": "u91",
+   "tag": "th",
+   "en": "FBR bills",
+   "ur": "FBR بل"
+  },
+  {
+   "id": "u92",
+   "tag": "td",
+   "en": "Wait for internet",
+   "ur": "انٹرنیٹ کا انتظار"
+  },
+  {
+   "id": "u93",
+   "tag": "td",
+   "en": "Made offline, reported later",
+   "ur": "آف لائن بنتے ہیں، رپورٹ بعد میں"
+  },
+  {
+   "id": "u94",
+   "tag": "span",
+   "en": "Who needs it most",
+   "ur": "سب سے زیادہ ضرورت کسے ہے"
+  },
+  {
+   "id": "u95",
+   "tag": "h2",
+   "en": "Shops that need offline POS software most",
+   "ur": "کن دکانوں کو آف لائن POS سافٹ ویئر سب سے زیادہ چاہیے"
+  },
+  {
+   "id": "u96",
+   "tag": "p",
+   "en": "Every shop gains from it, but it matters most where the counter is busy and the light goes often.",
+   "ur": "فائدہ ہر دکان کو ہے، لیکن سب سے زیادہ وہاں جہاں کاؤنٹر پر رش ہو اور بجلی بار بار جاتی ہو۔"
+  },
+  {
+   "id": "u97",
+   "tag": "div",
+   "en": "[[a1]]Grocery and kiryana stores[[/a1]] [[a2]]Pharmacies and medical stores[[/a2]] [[a3]]Meat and chicken shops[[/a3]] [[a4]]Clothing shops in the Eid rush[[/a4]] [[a5]]Mobile shops[[/a5]] [[a6]]Fertilizer and agri dealers[[/a6]] [[a7]]Hardware stores[[/a7]] [[a8]]All business types[[/a8]]",
+   "ur": "[[a1]]کریانہ اسٹور[[/a1]] [[a2]]فارمیسی اور میڈیکل اسٹور[[/a2]] [[a3]]گوشت اور چکن کی دکانیں[[/a3]] [[a4]]عید کے رش میں کپڑوں کی دکانیں[[/a4]] [[a5]]موبائل شاپس[[/a5]] [[a6]]کھاد اور زرعی ڈیلر[[/a6]] [[a7]]ہارڈویئر اسٹور[[/a7]] [[a8]]تمام کاروبار[[/a8]]"
+  },
+  {
+   "id": "u98",
+   "tag": "h2",
+   "en": "Offline billing comes with every plan",
+   "ur": "آف لائن بلنگ ہر پلان میں شامل ہے"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Basic, Pro and Enterprise all bill offline. Pro adds qist and FBR invoices for one branch and up to 6 users. Enterprise covers up to 2 branches and 9 users. Try any plan free for 7 days.",
+   "ur": "Basic، Pro اور Enterprise، تینوں آف لائن بل بناتے ہیں۔ Pro میں قسطیں اور FBR انوائس بھی ہیں، 1 برانچ اور 6 یوزرز تک۔ Enterprise میں 2 برانچز اور 9 یوزرز تک کی گنجائش ہے۔ کوئی بھی پلان 7 دن مفت آزمائیں۔"
+  },
+  {
+   "id": "u100",
+   "tag": "a",
+   "en": "See plans and prices",
+   "ur": "پلان اور قیمتیں دیکھیں"
+  },
+  {
+   "id": "u101",
+   "tag": "p",
+   "en": "Running FBR? Read about [[a1]]FBR POS integration[[/a1]] and [[a2]]how to send FBR invoices[[/a2]]. For a load-shedding plan for your counter, read our guide [[a3]]how to keep billing during load-shedding[[/a3]].",
+   "ur": "FBR استعمال کرتے ہیں؟ [[a1]]FBR POS انٹیگریشن[[/a1]] اور [[a2]]FBR انوائس بھیجنے کا طریقہ[[/a2]] پڑھیں۔ اپنے کاؤنٹر کے لوڈشیڈنگ پلان کے لیے ہماری گائیڈ [[a3]]لوڈشیڈنگ میں بلنگ کیسے جاری رکھیں[[/a3]] پڑھیں۔"
+  },
+  {
+   "id": "u102",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u103",
+   "tag": "h2",
+   "en": "Offline POS software questions",
+   "ur": "آف لائن POS سافٹ ویئر کے بارے میں سوال"
+  },
+  {
+   "id": "u104",
+   "tag": "summary",
+   "en": "What is offline POS software?",
+   "ur": "آف لائن POS سافٹ ویئر کیا ہے؟"
+  },
+  {
+   "id": "u105",
+   "tag": "p",
+   "en": "Offline POS software saves every bill on your PC or phone first, so billing does not stop when the internet goes. When the connection is back, the bills sync to your online account and your reports update. UpTrendPos works this way on Windows and Android.",
+   "ur": "آف لائن POS سافٹ ویئر ہر بل پہلے آپ کے کمپیوٹر یا فون پر محفوظ کرتا ہے، اس لیے انٹرنیٹ جانے پر بلنگ نہیں رکتی۔ کنکشن واپس آنے پر بل آپ کے آن لائن اکاؤنٹ میں سنک ہو جاتے ہیں اور رپورٹس اپڈیٹ ہو جاتی ہیں۔ UpTrendPos ونڈوز اور اینڈرائیڈ پر اسی طرح کام کرتا ہے۔"
+  },
+  {
+   "id": "u106",
+   "tag": "summary",
+   "en": "Does udhaar work without internet in UpTrendPos?",
+   "ur": "کیا UpTrendPos میں ادھار انٹرنیٹ کے بغیر چلتا ہے؟"
+  },
+  {
+   "id": "u107",
+   "tag": "p",
+   "en": "Yes. Cash bills, udhaar (khata) and qist all work offline. They are saved on the device and sync to every device when the internet is back, so the customer's khata is the same everywhere.",
+   "ur": "جی ہاں۔ کیش بل، ادھار (کھاتہ) اور قسطیں سب آف لائن چلتے ہیں۔ یہ ڈیوائس پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتے ہیں، اس لیے گاہک کا کھاتہ ہر جگہ ایک جیسا رہتا ہے۔"
+  },
+  {
+   "id": "u108",
+   "tag": "summary",
+   "en": "Can I make FBR invoices offline?",
+   "ur": "کیا میں FBR انوائس آف لائن بنا سکتا ہوں؟"
+  },
+  {
+   "id": "u109",
+   "tag": "p",
+   "en": "Yes, on the Pro and Enterprise plans. FBR invoices work offline and are reported to FBR when the internet is back. FBR rules ask for offline bills to reach FBR within 24 hours, so reconnect your counters soon.",
+   "ur": "جی ہاں، Pro اور Enterprise پلان پر۔ FBR انوائس آف لائن بھی بنتی ہیں اور انٹرنیٹ واپس آنے پر FBR کو رپورٹ ہو جاتی ہیں۔ FBR قوانین کے مطابق آف لائن بل 24 گھنٹے کے اندر FBR تک پہنچنے چاہئیں، اس لیے اپنے کاؤنٹر جلد دوبارہ کنیکٹ کریں۔"
+  },
+  {
+   "id": "u110",
+   "tag": "summary",
+   "en": "What still needs internet?",
+   "ur": "کن کاموں کے لیے اب بھی انٹرنیٹ چاہیے؟"
+  },
+  {
+   "id": "u111",
+   "tag": "p",
+   "en": "Only a few things: the first login, settings changes, adding users or branches, password resets and plan changes. Billing, udhaar, qist and stock keep working offline. The web app at live.uptrendpos.com needs internet, so use the Windows or Android app at the counter.",
+   "ur": "صرف چند کاموں کے لیے: پہلا لاگ اِن، سیٹنگز میں تبدیلی، یوزر یا برانچ شامل کرنا، پاس ورڈ ری سیٹ اور پلان کی تبدیلی۔ بلنگ، ادھار، قسطیں اور اسٹاک آف لائن چلتے رہتے ہیں۔ live.uptrendpos.com والی ویب ایپ کو انٹرنیٹ چاہیے، اس لیے کاؤنٹر پر ونڈوز یا اینڈرائیڈ ایپ استعمال کریں۔"
+  },
+  {
+   "id": "u112",
+   "tag": "summary",
+   "en": "Can two counters sell the same last piece while offline?",
+   "ur": "کیا دو کاؤنٹر آف لائن ہوتے ہوئے ایک ہی آخری پیس بیچ سکتے ہیں؟"
+  },
+  {
+   "id": "u113",
+   "tag": "p",
+   "en": "No. With Counter Stock every login holds its own part of the stock. The owner sets each share, can give more or take it back, and a cashier can ask for more. So two offline counters do not sell the same last piece.",
+   "ur": "نہیں۔ کاؤنٹر اسٹاک میں ہر لاگ اِن کے پاس اسٹاک کا اپنا حصہ ہوتا ہے۔ ہر حصہ مالک طے کرتا ہے، وہ مزید دے سکتا ہے یا واپس لے سکتا ہے، اور کیشیئر مزید مانگ سکتا ہے۔ اس لیے دو آف لائن کاؤنٹر ایک ہی آخری پیس نہیں بیچتے۔"
+  },
+  {
+   "id": "u114",
+   "tag": "summary",
+   "en": "Will I lose bills if the PC switches off?",
+   "ur": "اگر کمپیوٹر بند ہو جائے تو کیا میرے بل ضائع ہو جائیں گے؟"
+  },
+  {
+   "id": "u115",
+   "tag": "p",
+   "en": "A bill is saved on the device as soon as you finish it, so finished bills stay safe. Keep the PC, printer and router on a UPS so the counter does not switch off in the middle of a bill. Backup and restore are in every plan.",
+   "ur": "بل مکمل ہوتے ہی ڈیوائس پر محفوظ ہو جاتا ہے، اس لیے مکمل بل محفوظ رہتے ہیں۔ کمپیوٹر، پرنٹر اور راؤٹر کو UPS پر رکھیں تاکہ بل کے بیچ میں کاؤنٹر بند نہ ہو۔ بیک اپ اور ری اسٹور ہر پلان میں ہے۔"
+  },
+  {
+   "id": "u116",
+   "tag": "summary",
+   "en": "Which plan has offline billing?",
+   "ur": "آف لائن بلنگ کس پلان میں ہے؟"
+  },
+  {
+   "id": "u117",
+   "tag": "p",
+   "en": "Every plan: Basic, Pro and Enterprise. Offline cash bills, udhaar and stock are in all three. Qist and FBR invoices come with Pro and Enterprise. You can try any plan free for 7 days.",
+   "ur": "ہر پلان میں: Basic، Pro اور Enterprise۔ آف لائن کیش بل، ادھار اور اسٹاک تینوں میں ہیں۔ قسطیں اور FBR انوائس Pro اور Enterprise کے ساتھ ملتی ہیں۔ آپ کوئی بھی پلان 7 دن مفت آزما سکتے ہیں۔"
+  },
+  {
+   "id": "u118",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]27 December 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے ملا کر چیک کیا ہے۔ آخری اپڈیٹ: [[t2]]27 December 2026[[/t2]]۔ کوئی بات واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u119",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u120",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u121",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u122",
+   "tag": "h2",
+   "en": "Keep billing through the next load-shedding",
+   "ur": "اگلی لوڈشیڈنگ میں بھی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u123",
+   "tag": "p",
+   "en": "Try UpTrendPos free for 7 days on your PC or Android phone. Turn off the internet, make a few bills, turn it back on and watch them sync. Our team helps you set up on WhatsApp in Urdu or English.",
+   "ur": "UpTrendPos کو اپنے کمپیوٹر یا اینڈرائیڈ فون پر 7 دن مفت آزمائیں۔ انٹرنیٹ بند کریں، چند بل بنائیں، پھر انٹرنیٹ چلائیں اور انہیں سنک ہوتے دیکھیں۔ ہماری ٹیم واٹس ایپ پر اردو یا انگریزی میں سیٹ اپ میں آپ کی مدد کرتی ہے۔"
+  },
+  {
+   "id": "u124",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Ask on WhatsApp[[/a1]] [[a3]]Start 7-day free trial[[/a3]]",
+   "ur": "[[a1]][[s2]] واٹس ایپ پر پوچھیں[[/a1]] [[a3]]7 دن مفت آزمائیں[[/a3]]"
+  },
+  {
+   "id": "u125",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Offline POS Software: Bill Without Internet | UpTrendPos",
+   "ur": "آف لائن POS سافٹ ویئر: انٹرنیٹ کے بغیر بلنگ | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Offline POS software for Pakistani shops: cash bills, udhaar, qist and FBR invoices work without internet and sync later. Windows and Android, 7-day free trial.",
+   "ur": "پاکستانی دکانوں کے لیے آف لائن POS سافٹ ویئر: کیش بل، ادھار، قسطیں اور FBR انوائس انٹرنیٹ کے بغیر چلتے ہیں، سنک بعد میں۔ ونڈوز اور اینڈرائیڈ، 7 دن مفت۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "offline POS software, offline POS software Pakistan, offline billing software, POS without internet, billing software for load-shedding",
+   "ur": "آف لائن POS سافٹ ویئر, آف لائن بلنگ سافٹ ویئر, انٹرنیٹ کے بغیر POS, لوڈشیڈنگ میں بلنگ"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "صفحے کا راستہ"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it, showing what keeps working at the counter when the internet goes: bills, udhaar, counter stock, receipts, FBR invoices and safe saving.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز، جو دکھاتے ہیں کہ انٹرنیٹ جانے پر کاؤنٹر پر کیا چلتا رہتا ہے: بل، ادھار، کاؤنٹر اسٹاک، رسیدیں، FBR انوائس اور محفوظ ریکارڈ۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
