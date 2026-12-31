@@ -24,7 +24,7 @@
   "status": "published",
   "published": "2026-12-29",
   "url": "https://uptrendpos.com/ur/fbr-pos-integration/",
-  "note": "24 Dec 2026 (SEO run A1-fbr): English page updated - new SEO title/desc and a new 'quick answers' section (6 cards) after the hero, reviewed date 24 Dec. Re-translate the whole page from the live English source and republish /ur/fbr-pos-integration/. DONE 29 Dec 2026."
+  "note": "24 Dec 2026 (SEO run A1-fbr): English page updated - new SEO title/desc and a new 'quick answers' section (6 cards) after the hero, reviewed date 24 Dec. Re-translate the whole page from the live English source and republish /ur/fbr-pos-integration/. DONE 29 Dec 2026. | 31 Dec 2026 (SEO run C12): EN got one sentence linking /fbr-pos-registration-guide/ (English-only blog post) after the Help Center line in quick answers. Optional for the Urdu twin; no re-translation needed."
  },
  {
   "order": 4,
@@ -393,7 +393,7 @@
   "slug": "udhaar-khata-app",
   "kind": "core",
   "status": "queued",
-  "note": "added by SEO run 2026-12-27 (C2 feature page, catch-up run)"
+  "note": "added by SEO run 2026-12-27 (C2 feature page, catch-up run) | 31 Dec 2026 (SEO run C13): EN now links /khata-app-vs-pos-software/ (English-only blog post) after the FBR line; translate as it is live."
  },
  {
   "order": 46,
