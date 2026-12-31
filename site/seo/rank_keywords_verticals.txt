@@ -27,6 +27,9 @@ shoe store pos software | /industries/shoe-store-pos-software/
 footwear shop software | /industries/shoe-store-pos-software/
 tailor shop software | /industries/tailor-shop-pos-software/
 boutique management software | /industries/tailor-shop-pos-software/
+lace shop pos software | /industries/lace-shop-pos-software/
+lace shop software | /industries/lace-shop-pos-software/
+tailoring material shop software | /industries/lace-shop-pos-software/
 undergarments shop software | /industries/undergarments-shop-pos-software/
 hosiery shop pos software | /industries/undergarments-shop-pos-software/
 bag shop pos software | /industries/bag-shop-pos-software/

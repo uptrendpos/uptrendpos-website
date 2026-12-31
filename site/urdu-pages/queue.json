@@ -482,5 +482,14 @@
   "kind": "core",
   "status": "queued",
   "note": "added by SEO run 2026-12-28 (C8 Sahiwal page, catch-up run)"
+ },
+ {
+  "order": 54,
+  "slug": "lace-shop-pos-software",
+  "kind": "type",
+  "status": "published",
+  "published": "2026-12-31",
+  "url": "https://uptrendpos.com/ur/industries/lace-shop-pos-software/",
+  "note": "built by hand with Abdul, same day as the English page"
  }
 ]

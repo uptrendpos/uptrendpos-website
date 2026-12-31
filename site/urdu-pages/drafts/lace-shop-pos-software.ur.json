@@ -1,0 +1,2202 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[a1]]Industries[[/a1]]",
+   "ur": "[[a1]]کاروبار کی اقسام[[/a1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "li",
+   "en": "[[s1]]Lace, Button & Tailoring Material[[/s1]]",
+   "ur": "[[s1]]لیس، بٹن اور درزی کا سامان[[/s1]]"
+  },
+  {
+   "id": "u3",
+   "tag": "p",
+   "en": "For lace, button and tailoring material shops",
+   "ur": "لیس، بٹن اور درزی کے سامان کی دکانوں کے لیے"
+  },
+  {
+   "id": "u4",
+   "tag": "h1",
+   "en": "Lace shop POS software [[s1]]that sells by gaz[[/s1]]",
+   "ur": "لیس شاپ POS سافٹ ویئر [[s1]]جو گز کے حساب سے بیچتا ہے[[/s1]]"
+  },
+  {
+   "id": "u5",
+   "tag": "p",
+   "en": "UpTrendPos is lace shop POS software for lace, button and tailoring material shops in Pakistan. Sell lace by gaz, buttons by piece and nalki by box from one screen. Type 10 gaz or 2.5 gaz and the amount is ready. The bill, the stock and the customer's balance are updated together, also without internet.",
+   "ur": "UpTrendPos پاکستان میں لیس، بٹن اور درزی کے سامان کی دکانوں کے لیے لیس شاپ POS سافٹ ویئر ہے۔ ایک ہی اسکرین سے لیس گز میں، بٹن پیس میں اور نلکی ڈبے میں بیچیں۔ 10 گز لکھیں یا 2.5 گز، رقم خود تیار ہو جاتی ہے۔ بل، اسٹاک اور گاہک کا بیلنس ایک ساتھ اپڈیٹ ہوتے ہیں، انٹرنیٹ کے بغیر بھی۔"
+  },
+  {
+   "id": "u6",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]][[s3]] Free lace shop demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]][[s3]] لیس شاپ کا مفت ڈیمو[[/a2]]"
+  },
+  {
+   "id": "u7",
+   "tag": "p",
+   "en": "Lace, buttons, nalki and bukram · Demo in Urdu or English",
+   "ur": "لیس، بٹن، نلکی اور بکرم · ڈیمو اردو یا انگریزی میں"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Works offline",
+   "ur": "آف لائن چلتا ہے"
+  },
+  {
+   "id": "u9",
+   "tag": "li",
+   "en": "Windows, Android and web",
+   "ur": "ونڈوز، اینڈرائیڈ اور ویب"
+  },
+  {
+   "id": "u10",
+   "tag": "li",
+   "en": "Thermal and A4 bills",
+   "ur": "تھرمل اور A4 بل"
+  },
+  {
+   "id": "u11",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Lace by gaz",
+   "ur": "[[s1]][[s2]][[/s1]]لیس گز کے حساب سے"
+  },
+  {
+   "id": "u12",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Also 2.5 or 0.25 gaz",
+   "ur": "[[s1]][[s2]][[/s1]]2.5 یا 0.25 گز بھی"
+  },
+  {
+   "id": "u13",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Full roll or cut piece",
+   "ur": "[[s1]][[s2]][[/s1]]پورا رول یا کٹا ہوا ٹکڑا"
+  },
+  {
+   "id": "u14",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Buttons by piece",
+   "ur": "[[s1]][[s2]][[/s1]]بٹن پیس میں"
+  },
+  {
+   "id": "u15",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Nalki by box",
+   "ur": "[[s1]][[s2]][[/s1]]نلکی ڈبے میں"
+  },
+  {
+   "id": "u16",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Rate for bulk buyers",
+   "ur": "[[s1]][[s2]][[/s1]]تھوک گاہک کا الگ ریٹ"
+  },
+  {
+   "id": "u17",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Balance on the bill",
+   "ur": "[[s1]][[s2]][[/s1]]بل پر باقی رقم"
+  },
+  {
+   "id": "u18",
+   "tag": "li",
+   "en": "[[s1]][[s2]][[/s1]]Works without internet",
+   "ur": "[[s1]][[s2]][[/s1]]انٹرنیٹ کے بغیر چلتا ہے"
+  },
+  {
+   "id": "u19",
+   "tag": "li",
+   "en": "[[a1]]Problems[[/a1]]",
+   "ur": "[[a1]]مسائل[[/a1]]"
+  },
+  {
+   "id": "u20",
+   "tag": "li",
+   "en": "[[a1]]Sell by gaz[[/a1]]",
+   "ur": "[[a1]]گز میں بیچیں[[/a1]]"
+  },
+  {
+   "id": "u21",
+   "tag": "li",
+   "en": "[[a1]]Units[[/a1]]",
+   "ur": "[[a1]]یونٹس[[/a1]]"
+  },
+  {
+   "id": "u22",
+   "tag": "li",
+   "en": "[[a1]]Example bills[[/a1]]",
+   "ur": "[[a1]]بل کے نمونے[[/a1]]"
+  },
+  {
+   "id": "u23",
+   "tag": "li",
+   "en": "[[a1]]Features[[/a1]]",
+   "ur": "[[a1]]فیچرز[[/a1]]"
+  },
+  {
+   "id": "u24",
+   "tag": "li",
+   "en": "[[a1]]How it works[[/a1]]",
+   "ur": "[[a1]]کیسے کام کرتا ہے[[/a1]]"
+  },
+  {
+   "id": "u25",
+   "tag": "li",
+   "en": "[[a1]]Reports[[/a1]]",
+   "ur": "[[a1]]رپورٹس[[/a1]]"
+  },
+  {
+   "id": "u26",
+   "tag": "li",
+   "en": "[[a1]]FAQ[[/a1]]",
+   "ur": "[[a1]]سوال و جواب[[/a1]]"
+  },
+  {
+   "id": "u27",
+   "tag": "span",
+   "en": "The problems",
+   "ur": "مسائل"
+  },
+  {
+   "id": "u28",
+   "tag": "h2",
+   "en": "Common problems lace shop owners face without POS software",
+   "ur": "POS سافٹ ویئر کے بغیر لیس شاپ کے مالکان کے عام مسائل"
+  },
+  {
+   "id": "u29",
+   "tag": "p",
+   "en": "A lace shop sells hundreds of small things, and most of them are cut from a roll. The gaz is measured by hand, the total is worked out on a calculator, and the balance goes into a register. Good lace shop POS software fixes these problems first.",
+   "ur": "لیس کی دکان سینکڑوں چھوٹی چیزیں بیچتی ہے، اور زیادہ تر رول سے کاٹ کر۔ گز ہاتھ سے ناپا جاتا ہے، رقم کیلکولیٹر پر نکلتی ہے، اور باقی رقم رجسٹر میں لکھی جاتی ہے۔ اچھا لیس شاپ POS سافٹ ویئر سب سے پہلے یہی مسائل حل کرتا ہے۔"
+  },
+  {
+   "id": "u30",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u31",
+   "tag": "h3",
+   "en": "Every total is worked out by hand",
+   "ur": "ہر رقم ہاتھ سے نکالنی پڑتی ہے"
+  },
+  {
+   "id": "u32",
+   "tag": "p",
+   "en": "One customer takes 2.5 gaz, the next takes 7 gaz, and each lace has its own rate. In a rush the total goes wrong.",
+   "ur": "ایک گاہک 2.5 گز لیتا ہے، دوسرا 7 گز، اور ہر لیس کا اپنا ریٹ ہے۔ رش میں حساب غلط ہو جاتا ہے۔"
+  },
+  {
+   "id": "u33",
+   "tag": "p",
+   "en": "Type the gaz. The rate is already saved, so the amount is ready at once.",
+   "ur": "بس گز لکھیں۔ ریٹ پہلے سے محفوظ ہے، اس لیے رقم فوراً تیار ہوتی ہے۔"
+  },
+  {
+   "id": "u34",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u35",
+   "tag": "h3",
+   "en": "Nobody knows what is left on the roll",
+   "ur": "رول پر کتنا باقی ہے، کسی کو پتا نہیں"
+  },
+  {
+   "id": "u36",
+   "tag": "p",
+   "en": "After a few cuts the roll looks full, but it is not. You find out when a customer needs 12 gaz.",
+   "ur": "چند بار کٹنے کے بعد بھی رول بھرا ہوا لگتا ہے، لیکن ہوتا نہیں۔ پتا تب چلتا ہے جب گاہک کو 12 گز چاہیے ہوں۔"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "Stock goes down in gaz with every bill, so the screen shows what is left before you cut.",
+   "ur": "ہر بل کے ساتھ اسٹاک گز میں کم ہوتا ہے، اس لیے کاٹنے سے پہلے ہی اسکرین بتا دیتی ہے کہ کتنا باقی ہے۔"
+  },
+  {
+   "id": "u38",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u39",
+   "tag": "h3",
+   "en": "Hundreds of laces, hundreds of rates",
+   "ur": "سینکڑوں لیسیں، سینکڑوں ریٹ"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Shuttle, Milky, Cut Dana, Embroidery: only one person in the shop remembers every rate.",
+   "ur": "شٹل، مِلکی، کٹ دانہ، کڑھائی والی: دکان میں صرف ایک بندے کو سارے ریٹ یاد ہوتے ہیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "p",
+   "en": "Save the type, size, colour, design number and rate once. After that anyone can search and sell it.",
+   "ur": "قسم، سائز، رنگ، ڈیزائن نمبر اور ریٹ ایک بار محفوظ کریں۔ اس کے بعد کوئی بھی اسے تلاش کر کے بیچ سکتا ہے۔"
+  },
+  {
+   "id": "u42",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u43",
+   "tag": "h3",
+   "en": "Buttons bought in packets, sold in pieces",
+   "ur": "بٹن پیکٹ میں آتے ہیں، پیس میں بکتے ہیں"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "A packet comes in, and 12 buttons go out. By the evening the count is a guess.",
+   "ur": "ایک پیکٹ آتا ہے اور 12 بٹن نکل جاتے ہیں۔ شام تک گنتی صرف اندازہ رہ جاتی ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "p",
+   "en": "Tell the system how many pieces are in your packet. Buy by packet, sell by piece, and the stock stays right.",
+   "ur": "سسٹم کو بتائیں کہ آپ کے پیکٹ میں کتنے پیس ہیں۔ پیکٹ میں خریدیں، پیس میں بیچیں، اور اسٹاک درست رہے گا۔"
+  },
+  {
+   "id": "u46",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u47",
+   "tag": "h3",
+   "en": "The balance is in a register",
+   "ur": "باقی رقم رجسٹر میں لکھی ہے"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "A customer pays a part now and the rest later. The page is lost or both sides remember a different amount.",
+   "ur": "گاہک کچھ رقم ابھی دیتا ہے اور باقی بعد میں۔ صفحہ گم ہو جاتا ہے یا دونوں کو الگ الگ رقم یاد ہوتی ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Every customer has a khata with bills, payments and balance, and you can send it on WhatsApp.",
+   "ur": "ہر گاہک کا کھاتہ ہے جس میں بل، ادائیگیاں اور باقی رقم ہوتی ہے، اور آپ اسے واٹس ایپ پر بھیج سکتے ہیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u51",
+   "tag": "h3",
+   "en": "Load-shedding stops the counter",
+   "ur": "لوڈشیڈنگ سے کاؤنٹر رک جاتا ہے"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "The internet goes, and customers are standing with lace in their hands.",
+   "ur": "انٹرنیٹ چلا جاتا ہے، اور گاہک ہاتھ میں لیس لیے کھڑے ہوتے ہیں۔"
+  },
+  {
+   "id": "u53",
+   "tag": "p",
+   "en": "Our lace shop POS software keeps billing on the Windows and Android apps and syncs when the internet is back.",
+   "ur": "ہمارا لیس شاپ POS سافٹ ویئر ونڈوز اور اینڈرائیڈ ایپس پر بلنگ جاری رکھتا ہے اور انٹرنیٹ واپس آنے پر سنک ہو جاتا ہے۔"
+  },
+  {
+   "id": "u54",
+   "tag": "span",
+   "en": "Made for lace, button and tailoring material shops",
+   "ur": "لیس، بٹن اور درزی کے سامان کی دکانوں کے لیے بنا"
+  },
+  {
+   "id": "u55",
+   "tag": "h2",
+   "en": "Sell by gaz, by roll or by piece in one lace shop POS software",
+   "ur": "گز میں، رول میں یا پیس میں بیچیں، ایک ہی لیس شاپ POS سافٹ ویئر سے"
+  },
+  {
+   "id": "u56",
+   "tag": "p",
+   "en": "Most billing apps only know the piece. A lace shop cuts from a roll, opens packets and gives a lower rate to a bulk buyer. UpTrendPos handles all of it.",
+   "ur": "زیادہ تر بلنگ ایپس صرف پیس جانتی ہیں۔ لیس کی دکان رول سے کاٹتی ہے، پیکٹ کھولتی ہے اور تھوک گاہک کو کم ریٹ دیتی ہے۔ UpTrendPos یہ سب سنبھالتا ہے۔"
+  },
+  {
+   "id": "u58",
+   "tag": "h3",
+   "en": "Part of a gaz or the whole roll, on one bill",
+   "ur": "گز کا ٹکڑا ہو یا پورا رول، ایک ہی بل پر"
+  },
+  {
+   "id": "u59",
+   "tag": "p",
+   "en": "Set lace and bukram to gaz once. At the counter you type 10 gaz, 2.5 gaz or 0.25 gaz, or you pick the full roll. You tell the system how many gaz are in the roll, for example 1 roll = 20 gaz, and it does the rest: the amount on the bill and the gaz left in stock. A full roll and loose gaz of the same lace can stand on the same bill. Buttons and nalki sell by the piece and come in by the dozen, packet or box. Low stock alerts and the other [[a1]]stock tools[[/a1]] tell you what to reorder.",
+   "ur": "لیس اور بکرم کا یونٹ ایک بار گز رکھ دیں۔ کاؤنٹر پر آپ 10 گز، 2.5 گز یا 0.25 گز لکھتے ہیں، یا پورا رول چن لیتے ہیں۔ آپ سسٹم کو بتاتے ہیں کہ رول میں کتنے گز ہیں، مثلاً 1 رول میں 20 گز، باقی کام یہ خود کرتا ہے: بل کی رقم بھی اور اسٹاک میں بچے ہوئے گز بھی۔ ایک ہی لیس کا پورا رول اور کھلے گز ایک ہی بل پر آ سکتے ہیں۔ بٹن اور نلکی پیس میں بکتے ہیں اور درجن، پیکٹ یا ڈبے میں آتے ہیں۔ کم اسٹاک کے الرٹس اور باقی [[a1]]اسٹاک ٹولز[[/a1]] بتاتے ہیں کہ کیا دوبارہ منگوانا ہے۔"
+  },
+  {
+   "id": "u60",
+   "tag": "li",
+   "en": "Lace and bukram by gaz",
+   "ur": "لیس اور بکرم گز میں"
+  },
+  {
+   "id": "u61",
+   "tag": "li",
+   "en": "Full roll and cut piece together",
+   "ur": "پورا رول اور کٹا ہوا ٹکڑا ساتھ ساتھ"
+  },
+  {
+   "id": "u62",
+   "tag": "li",
+   "en": "Buttons and nalki by piece",
+   "ur": "بٹن اور نلکی پیس میں"
+  },
+  {
+   "id": "u63",
+   "tag": "li",
+   "en": "Stock always shown in gaz or pieces",
+   "ur": "اسٹاک ہمیشہ گز یا پیس میں نظر آتا ہے"
+  },
+  {
+   "id": "u65",
+   "tag": "h3",
+   "en": "Save each lace once, then find it in seconds",
+   "ur": "ہر لیس ایک بار محفوظ کریں، پھر سیکنڈوں میں ڈھونڈیں"
+  },
+  {
+   "id": "u66",
+   "tag": "p",
+   "en": "Each lace has its own fields: lace type, size, made in, colour and design number. Buttons have type, size and colour, nalki has a shade number, and bukram has a width. All fields are optional. Keep the ones you use, hide the rest, and change the lists to your own words. Add the purchase rate and the sale rate, and the item is ready to sell. When a customer pays only a part, the rest goes to his khata, with every bill and payment in one place. See how the [[a1]]udhaar khata app[[/a1]] works.",
+   "ur": "ہر لیس کے اپنے خانے ہیں: لیس کی قسم، سائز، کہاں کی بنی، رنگ اور ڈیزائن نمبر۔ بٹن کے لیے قسم، سائز اور رنگ، نلکی کے لیے شیڈ نمبر، اور بکرم کے لیے چوڑائی۔ کوئی خانہ لازمی نہیں۔ جو کام کے ہیں وہ رکھیں، باقی چھپا دیں، اور فہرستیں اپنے الفاظ میں بدل لیں۔ خریداری کا ریٹ اور سیل کا ریٹ لکھیں، اور آئٹم بکنے کے لیے تیار ہے۔ جب گاہک صرف کچھ رقم دے تو باقی اس کے کھاتے میں چلی جاتی ہے، جہاں ہر بل اور ہر ادائیگی ایک جگہ ہوتی ہے۔ دیکھیں کہ [[a1]]ادھار کھاتہ ایپ[[/a1]] کیسے کام کرتی ہے۔"
+  },
+  {
+   "id": "u67",
+   "tag": "li",
+   "en": "Lace type, size, colour and design number",
+   "ur": "لیس کی قسم، سائز، رنگ اور ڈیزائن نمبر"
+  },
+  {
+   "id": "u68",
+   "tag": "li",
+   "en": "Purchase rate and sale rate",
+   "ur": "خریداری کا ریٹ اور سیل کا ریٹ"
+  },
+  {
+   "id": "u69",
+   "tag": "li",
+   "en": "Search by name or design number",
+   "ur": "نام یا ڈیزائن نمبر سے تلاش"
+  },
+  {
+   "id": "u70",
+   "tag": "li",
+   "en": "Received and remaining on the bill",
+   "ur": "بل پر وصول شدہ اور باقی رقم"
+  },
+  {
+   "id": "u71",
+   "tag": "span",
+   "en": "Gaz, piece and packet",
+   "ur": "گز، پیس اور پیکٹ"
+  },
+  {
+   "id": "u72",
+   "tag": "h2",
+   "en": "How each item is bought and sold",
+   "ur": "کون سی چیز کیسے خریدی اور بیچی جاتی ہے"
+  },
+  {
+   "id": "u73",
+   "tag": "p",
+   "en": "In this lace shop POS software every item has its own way of selling. You type how many gaz are in your roll and how many pieces are in your packet, so the numbers match your own shop.",
+   "ur": "اس لیس شاپ POS سافٹ ویئر میں ہر چیز بیچنے کا اپنا طریقہ ہے۔ آپ خود لکھتے ہیں کہ آپ کے رول میں کتنے گز اور پیکٹ میں کتنے پیس ہیں، اس لیے حساب آپ کی اپنی دکان کے مطابق رہتا ہے۔"
+  },
+  {
+   "id": "u74",
+   "tag": "th",
+   "en": "Item",
+   "ur": "آئٹم"
+  },
+  {
+   "id": "u75",
+   "tag": "th",
+   "en": "You sell it by",
+   "ur": "آپ بیچتے ہیں"
+  },
+  {
+   "id": "u76",
+   "tag": "th",
+   "en": "You buy it by",
+   "ur": "آپ خریدتے ہیں"
+  },
+  {
+   "id": "u77",
+   "tag": "th",
+   "en": "Lace: Shuttle, Milky, Embroidery, Cut Dana, Fancy",
+   "ur": "لیس: شٹل، مِلکی، کڑھائی والی، کٹ دانہ، فینسی"
+  },
+  {
+   "id": "u78",
+   "tag": "td",
+   "en": "Gaz, also 2.5 or 0.25 gaz",
+   "ur": "گز میں، 2.5 یا 0.25 گز بھی"
+  },
+  {
+   "id": "u79",
+   "tag": "td",
+   "en": "Gaz or roll",
+   "ur": "گز یا رول میں"
+  },
+  {
+   "id": "u80",
+   "tag": "th",
+   "en": "Bukram",
+   "ur": "بکرم"
+  },
+  {
+   "id": "u81",
+   "tag": "td",
+   "en": "Gaz",
+   "ur": "گز میں"
+  },
+  {
+   "id": "u82",
+   "tag": "td",
+   "en": "Gaz or roll",
+   "ur": "گز یا رول میں"
+  },
+  {
+   "id": "u83",
+   "tag": "th",
+   "en": "Buttons: simple, metal, fancy",
+   "ur": "بٹن: سادہ، میٹل، فینسی"
+  },
+  {
+   "id": "u84",
+   "tag": "td",
+   "en": "Piece, or a full packet",
+   "ur": "پیس میں، یا پورا پیکٹ"
+  },
+  {
+   "id": "u85",
+   "tag": "td",
+   "en": "Piece, dozen, packet or box",
+   "ur": "پیس، درجن، پیکٹ یا ڈبے میں"
+  },
+  {
+   "id": "u86",
+   "tag": "th",
+   "en": "Nalki (thread reel)",
+   "ur": "نلکی (دھاگے کی ریل)"
+  },
+  {
+   "id": "u87",
+   "tag": "td",
+   "en": "Piece, or a full box",
+   "ur": "پیس میں، یا پورا ڈبہ"
+  },
+  {
+   "id": "u88",
+   "tag": "td",
+   "en": "Piece, dozen or box",
+   "ur": "پیس، درجن یا ڈبے میں"
+  },
+  {
+   "id": "u89",
+   "tag": "span",
+   "en": "Example bills",
+   "ur": "بل کے نمونے"
+  },
+  {
+   "id": "u90",
+   "tag": "h2",
+   "en": "What a lace shop bill looks like",
+   "ur": "لیس شاپ کا بل کیسا نظر آتا ہے"
+  },
+  {
+   "id": "u91",
+   "tag": "p",
+   "en": "This is how a bill in gaz looks on a thermal printer: gaz, rate, total, received and remaining. The shop name and logo here are samples. On your bill they are yours.",
+   "ur": "تھرمل پرنٹر پر گز والا بل ایسا نظر آتا ہے: گز، ریٹ، کل رقم، وصول شدہ اور باقی۔ یہاں دکان کا نام اور لوگو صرف نمونہ ہیں۔ آپ کے بل پر آپ کا اپنا نام اور لوگو ہوگا۔"
+  },
+  {
+   "id": "u92",
+   "tag": "figcaption",
+   "en": "[[s1]]Loose gaz and a full roll, one bill[[/s1]][[s2]]10 gaz x 50 = 500 and 1 roll of 40 gaz x 50 = 2,000. The customer pays 2,500 and nothing remains.[[/s2]]",
+   "ur": "[[s1]]کھلے گز اور پورا رول، ایک ہی بل[[/s1]][[s2]]ریٹ 50 روپے فی گز۔ 10 گز کے 500 روپے، اور 40 گز والے 1 رول کے 2,000 روپے۔ گاہک 2,500 روپے دیتا ہے اور کچھ باقی نہیں رہتا۔[[/s2]]"
+  },
+  {
+   "id": "u93",
+   "tag": "figcaption",
+   "en": "[[s1]]Bulk buyer with a balance[[/s1]][[s2]]8 rolls = 320 gaz x 52 = 16,640. Received 10,000 and the remaining 6,640 goes to the customer's khata.[[/s2]]",
+   "ur": "[[s1]]تھوک گاہک، کچھ رقم باقی[[/s1]][[s2]]8 رول یعنی 320 گز، ریٹ 52 روپے فی گز، کل 16,640 روپے۔ 10,000 روپے وصول ہوئے، باقی 6,640 روپے گاہک کے کھاتے میں چلے جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u94",
+   "tag": "h3",
+   "en": "Lace, buttons and nalki on one bill",
+   "ur": "لیس، بٹن اور نلکی ایک ہی بل پر"
+  },
+  {
+   "id": "u95",
+   "tag": "th",
+   "en": "Item",
+   "ur": "آئٹم"
+  },
+  {
+   "id": "u96",
+   "tag": "th",
+   "en": "Quantity",
+   "ur": "مقدار"
+  },
+  {
+   "id": "u97",
+   "tag": "th",
+   "en": "Rate",
+   "ur": "ریٹ"
+  },
+  {
+   "id": "u98",
+   "tag": "th",
+   "en": "Amount",
+   "ur": "رقم"
+  },
+  {
+   "id": "u99",
+   "tag": "th",
+   "en": "Shuttle Lace Medium White",
+   "ur": "شٹل لیس، میڈیم، سفید"
+  },
+  {
+   "id": "u100",
+   "tag": "td",
+   "en": "10 gaz",
+   "ur": "10 گز"
+  },
+  {
+   "id": "u101",
+   "tag": "td",
+   "en": "Rs 70",
+   "ur": "Rs 70"
+  },
+  {
+   "id": "u102",
+   "tag": "td",
+   "en": "Rs 700",
+   "ur": "Rs 700"
+  },
+  {
+   "id": "u103",
+   "tag": "th",
+   "en": "Metal Button Golden",
+   "ur": "میٹل بٹن، گولڈن"
+  },
+  {
+   "id": "u104",
+   "tag": "td",
+   "en": "12 pieces",
+   "ur": "12 پیس"
+  },
+  {
+   "id": "u105",
+   "tag": "td",
+   "en": "Rs 15",
+   "ur": "Rs 15"
+  },
+  {
+   "id": "u106",
+   "tag": "td",
+   "en": "Rs 180",
+   "ur": "Rs 180"
+  },
+  {
+   "id": "u107",
+   "tag": "th",
+   "en": "Nalki Thread White",
+   "ur": "نلکی، سفید دھاگہ"
+  },
+  {
+   "id": "u108",
+   "tag": "td",
+   "en": "2 pieces",
+   "ur": "2 پیس"
+  },
+  {
+   "id": "u109",
+   "tag": "td",
+   "en": "Rs 30",
+   "ur": "Rs 30"
+  },
+  {
+   "id": "u110",
+   "tag": "td",
+   "en": "Rs 60",
+   "ur": "Rs 60"
+  },
+  {
+   "id": "u111",
+   "tag": "th",
+   "en": "[[s1]]Total[[/s1]]",
+   "ur": "[[s1]]کل رقم[[/s1]]"
+  },
+  {
+   "id": "u112",
+   "tag": "td",
+   "en": "[[s1]]Rs 940[[/s1]]",
+   "ur": "[[s1]]Rs 940[[/s1]]"
+  },
+  {
+   "id": "u113",
+   "tag": "th",
+   "en": "[[s1]]Received[[/s1]]",
+   "ur": "[[s1]]وصول شدہ[[/s1]]"
+  },
+  {
+   "id": "u114",
+   "tag": "td",
+   "en": "[[s1]]Rs 500[[/s1]]",
+   "ur": "[[s1]]Rs 500[[/s1]]"
+  },
+  {
+   "id": "u115",
+   "tag": "th",
+   "en": "[[s1]]Remaining[[/s1]]",
+   "ur": "[[s1]]باقی[[/s1]]"
+  },
+  {
+   "id": "u116",
+   "tag": "td",
+   "en": "[[s1]]Rs 440[[/s1]]",
+   "ur": "[[s1]]Rs 440[[/s1]]"
+  },
+  {
+   "id": "u117",
+   "tag": "p",
+   "en": "This is an example with made-up items. The bill also carries your shop name, logo, phone and address, and prints on a thermal receipt or an A4 page.",
+   "ur": "یہ فرضی چیزوں کے ساتھ ایک مثال ہے۔ بل پر آپ کی دکان کا نام، لوگو، فون اور پتہ بھی آتا ہے، اور یہ تھرمل رسید یا A4 صفحے پر پرنٹ ہوتا ہے۔"
+  },
+  {
+   "id": "u118",
+   "tag": "span",
+   "en": "With UpTrendPos",
+   "ur": "UpTrendPos کے ساتھ"
+  },
+  {
+   "id": "u119",
+   "tag": "h2",
+   "en": "What you can do with our lace shop POS software",
+   "ur": "ہمارے لیس شاپ POS سافٹ ویئر سے آپ کیا کر سکتے ہیں"
+  },
+  {
+   "id": "u120",
+   "tag": "p",
+   "en": "UpTrendPos is complete lace and button shop software for Pakistan, and it works just as well as tailoring material shop software. Billing, stock, udhaar, suppliers and accounts all work together.",
+   "ur": "UpTrendPos پاکستان میں لیس اور بٹن کی دکان کا مکمل سافٹ ویئر ہے، اور درزی کے سامان کی دکان کے لیے بھی اتنا ہی اچھا ہے۔ بلنگ، اسٹاک، ادھار، سپلائرز اور حسابات سب مل کر چلتے ہیں۔"
+  },
+  {
+   "id": "u121",
+   "tag": "h3",
+   "en": "Sell by gaz",
+   "ur": "گز میں بیچیں"
+  },
+  {
+   "id": "u122",
+   "tag": "li",
+   "en": "10 gaz, 2.5 gaz or 0.25 gaz",
+   "ur": "10 گز، 2.5 گز یا 0.25 گز"
+  },
+  {
+   "id": "u123",
+   "tag": "li",
+   "en": "Full roll or cut piece",
+   "ur": "پورا رول یا کٹا ہوا ٹکڑا"
+  },
+  {
+   "id": "u124",
+   "tag": "li",
+   "en": "Amount ready at once",
+   "ur": "رقم فوراً تیار"
+  },
+  {
+   "id": "u125",
+   "tag": "h3",
+   "en": "Open the packet",
+   "ur": "پیکٹ کھولیں"
+  },
+  {
+   "id": "u126",
+   "tag": "li",
+   "en": "Buy by packet or box",
+   "ur": "پیکٹ یا ڈبے میں خریدیں"
+  },
+  {
+   "id": "u127",
+   "tag": "li",
+   "en": "Sell by piece",
+   "ur": "پیس میں بیچیں"
+  },
+  {
+   "id": "u128",
+   "tag": "li",
+   "en": "You set the packet size",
+   "ur": "پیکٹ کا سائز آپ لکھتے ہیں"
+  },
+  {
+   "id": "u129",
+   "tag": "h3",
+   "en": "Find any lace",
+   "ur": "کوئی بھی لیس ڈھونڈیں"
+  },
+  {
+   "id": "u130",
+   "tag": "li",
+   "en": "Type, size and colour",
+   "ur": "قسم، سائز اور رنگ"
+  },
+  {
+   "id": "u131",
+   "tag": "li",
+   "en": "Design number",
+   "ur": "ڈیزائن نمبر"
+  },
+  {
+   "id": "u132",
+   "tag": "li",
+   "en": "Scan a barcode",
+   "ur": "بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u133",
+   "tag": "h3",
+   "en": "Run the khata",
+   "ur": "کھاتہ چلائیں"
+  },
+  {
+   "id": "u134",
+   "tag": "li",
+   "en": "Part payment on the bill",
+   "ur": "بل پر کچھ رقم کی ادائیگی"
+  },
+  {
+   "id": "u135",
+   "tag": "li",
+   "en": "Balance on the ledger",
+   "ur": "باقی رقم کھاتے میں"
+  },
+  {
+   "id": "u136",
+   "tag": "li",
+   "en": "Statement on WhatsApp",
+   "ur": "اسٹیٹمنٹ واٹس ایپ پر"
+  },
+  {
+   "id": "u137",
+   "tag": "h3",
+   "en": "Serve bulk buyers",
+   "ur": "تھوک گاہک سنبھالیں"
+  },
+  {
+   "id": "u138",
+   "tag": "li",
+   "en": "Special price list",
+   "ur": "خاص ریٹ لسٹ"
+  },
+  {
+   "id": "u139",
+   "tag": "li",
+   "en": "Lower rate per gaz",
+   "ur": "فی گز کم ریٹ"
+  },
+  {
+   "id": "u140",
+   "tag": "li",
+   "en": "Udhaar with a limit",
+   "ur": "حد کے ساتھ ادھار"
+  },
+  {
+   "id": "u141",
+   "tag": "h3",
+   "en": "Know your profit",
+   "ur": "اپنا منافع جانیں"
+  },
+  {
+   "id": "u142",
+   "tag": "li",
+   "en": "Sales and profit every day",
+   "ur": "روز کی فروخت اور منافع"
+  },
+  {
+   "id": "u143",
+   "tag": "li",
+   "en": "Stock value at cost",
+   "ur": "لاگت پر اسٹاک کی مالیت"
+  },
+  {
+   "id": "u144",
+   "tag": "li",
+   "en": "Reports on your phone",
+   "ur": "رپورٹس آپ کے فون پر"
+  },
+  {
+   "id": "u145",
+   "tag": "span",
+   "en": "Features",
+   "ur": "فیچرز"
+  },
+  {
+   "id": "u146",
+   "tag": "h2",
+   "en": "Lace shop POS software features, in full detail",
+   "ur": "لیس شاپ POS سافٹ ویئر کے فیچرز، پوری تفصیل کے ساتھ"
+  },
+  {
+   "id": "u147",
+   "tag": "p",
+   "en": "Here is everything a lace, button and tailoring material shop gets in UpTrendPos. Choose Laces, Buttons & Tailoring Material as your business type, or message us on WhatsApp and our team sets up gaz, roll sizes and your lace list with you.",
+   "ur": "یہ وہ سب کچھ ہے جو لیس، بٹن اور درزی کے سامان کی دکان کو UpTrendPos میں ملتا ہے۔ اپنے کاروبار کی قسم میں لیس، بٹن اور درزی کا سامان چنیں، یا ہمیں واٹس ایپ پر میسج کریں اور ہماری ٹیم آپ کے ساتھ گز، رول کے سائز اور لیس کی فہرست سیٹ کر دے گی۔"
+  },
+  {
+   "id": "u148",
+   "tag": "h3",
+   "en": "Billing at the counter",
+   "ur": "کاؤنٹر پر بلنگ"
+  },
+  {
+   "id": "u149",
+   "tag": "li",
+   "en": "Search by name or scan a barcode",
+   "ur": "نام سے تلاش کریں یا بارکوڈ اسکین کریں"
+  },
+  {
+   "id": "u150",
+   "tag": "li",
+   "en": "Gaz, roll, piece and packet on one bill",
+   "ur": "گز، رول، پیس اور پیکٹ ایک ہی بل پر"
+  },
+  {
+   "id": "u151",
+   "tag": "li",
+   "en": "Quick bill and calculator",
+   "ur": "فوری بل اور کیلکولیٹر"
+  },
+  {
+   "id": "u152",
+   "tag": "li",
+   "en": "Discount on the bill",
+   "ur": "بل پر ڈسکاؤنٹ"
+  },
+  {
+   "id": "u153",
+   "tag": "li",
+   "en": "Hold a bill and serve the next customer",
+   "ur": "بل ہولڈ کریں اور اگلے گاہک کو نمٹائیں"
+  },
+  {
+   "id": "u154",
+   "tag": "li",
+   "en": "Cash, bank or udhaar",
+   "ur": "نقد، بینک یا ادھار"
+  },
+  {
+   "id": "u155",
+   "tag": "h3",
+   "en": "A clear bill",
+   "ur": "صاف بل"
+  },
+  {
+   "id": "u156",
+   "tag": "li",
+   "en": "Shop logo, phone and address",
+   "ur": "دکان کا لوگو، فون اور پتہ"
+  },
+  {
+   "id": "u157",
+   "tag": "li",
+   "en": "Gaz, rate and amount on every line",
+   "ur": "ہر لائن پر گز، ریٹ اور رقم"
+  },
+  {
+   "id": "u158",
+   "tag": "li",
+   "en": "Total, received and remaining",
+   "ur": "کل، وصول شدہ اور باقی رقم"
+  },
+  {
+   "id": "u159",
+   "tag": "li",
+   "en": "Thermal receipt, A4 invoice or WhatsApp",
+   "ur": "تھرمل رسید، A4 انوائس یا واٹس ایپ"
+  },
+  {
+   "id": "u160",
+   "tag": "li",
+   "en": "Bills in Urdu, English or both",
+   "ur": "بل اردو، انگریزی یا دونوں میں"
+  },
+  {
+   "id": "u161",
+   "tag": "li",
+   "en": "Bills without the UpTrendPos badge [[e1]]Pro+[[/e1]]",
+   "ur": "UpTrendPos کے نشان کے بغیر بل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u162",
+   "tag": "h3",
+   "en": "Lace, buttons and stock",
+   "ur": "لیس، بٹن اور اسٹاک"
+  },
+  {
+   "id": "u163",
+   "tag": "li",
+   "en": "Lace fields: type, size, made in, colour, design number",
+   "ur": "لیس کے خانے: قسم، سائز، کہاں کی بنی، رنگ، ڈیزائن نمبر"
+  },
+  {
+   "id": "u164",
+   "tag": "li",
+   "en": "Button fields: type, size, colour",
+   "ur": "بٹن کے خانے: قسم، سائز، رنگ"
+  },
+  {
+   "id": "u165",
+   "tag": "li",
+   "en": "Nalki shade number and bukram width",
+   "ur": "نلکی کا شیڈ نمبر اور بکرم کی چوڑائی"
+  },
+  {
+   "id": "u166",
+   "tag": "li",
+   "en": "Low stock alerts and demand list",
+   "ur": "کم اسٹاک الرٹس اور ڈیمانڈ لسٹ"
+  },
+  {
+   "id": "u167",
+   "tag": "li",
+   "en": "Damage entries for torn or stained lace",
+   "ur": "پھٹی یا داغ لگی لیس کے لیے ڈیمیج انٹریز"
+  },
+  {
+   "id": "u168",
+   "tag": "li",
+   "en": "Stock audit and adjustment entries",
+   "ur": "اسٹاک آڈٹ اور ایڈجسٹمنٹ کی انٹریز"
+  },
+  {
+   "id": "u169",
+   "tag": "h3",
+   "en": "Customers and udhaar",
+   "ur": "گاہک اور ادھار"
+  },
+  {
+   "id": "u170",
+   "tag": "li",
+   "en": "Customer list with phone number",
+   "ur": "فون نمبر کے ساتھ گاہکوں کی فہرست"
+  },
+  {
+   "id": "u171",
+   "tag": "li",
+   "en": "Udhaar khata with every bill and payment",
+   "ur": "ہر بل اور ادائیگی کے ساتھ ادھار کھاتہ"
+  },
+  {
+   "id": "u172",
+   "tag": "li",
+   "en": "Udhaar limit per customer",
+   "ur": "ہر گاہک کے لیے ادھار کی حد"
+  },
+  {
+   "id": "u173",
+   "tag": "li",
+   "en": "Payment reminders on WhatsApp",
+   "ur": "واٹس ایپ پر ادائیگی کی یاد دہانی"
+  },
+  {
+   "id": "u174",
+   "tag": "li",
+   "en": "Statements as PDF, print or WhatsApp",
+   "ur": "اسٹیٹمنٹ PDF، پرنٹ یا واٹس ایپ پر"
+  },
+  {
+   "id": "u175",
+   "tag": "li",
+   "en": "Special price lists for bulk buyers",
+   "ur": "تھوک گاہکوں کے لیے خاص ریٹ لسٹ"
+  },
+  {
+   "id": "u176",
+   "tag": "h3",
+   "en": "Suppliers and purchases",
+   "ur": "سپلائرز اور خریداری"
+  },
+  {
+   "id": "u177",
+   "tag": "li",
+   "en": "Purchase by gaz, roll, dozen, packet or box",
+   "ur": "گز، رول، درجن، پیکٹ یا ڈبے میں خریداری"
+  },
+  {
+   "id": "u178",
+   "tag": "li",
+   "en": "Purchase order, goods received (GRN) and purchase invoice",
+   "ur": "پرچیز آرڈر، وصول شدہ مال (جی آر این) اور پرچیز انوائس"
+  },
+  {
+   "id": "u179",
+   "tag": "li",
+   "en": "Supplier ledger and balance due",
+   "ur": "سپلائر کا کھاتہ اور واجب الادا رقم"
+  },
+  {
+   "id": "u180",
+   "tag": "li",
+   "en": "Average cost updates on its own",
+   "ur": "اوسط لاگت خود اپڈیٹ ہوتی ہے"
+  },
+  {
+   "id": "u181",
+   "tag": "li",
+   "en": "Returns to the supplier",
+   "ur": "سپلائر کو واپسی"
+  },
+  {
+   "id": "u182",
+   "tag": "li",
+   "en": "Expenses in your accounts",
+   "ur": "آپ کے حسابات میں اخراجات"
+  },
+  {
+   "id": "u183",
+   "tag": "h3",
+   "en": "Staff, cash and safety",
+   "ur": "عملہ، کیش اور حفاظت"
+  },
+  {
+   "id": "u184",
+   "tag": "li",
+   "en": "Own login and access for each staff member",
+   "ur": "ہر ملازم کا اپنا لاگ اِن اور رسائی"
+  },
+  {
+   "id": "u185",
+   "tag": "li",
+   "en": "Cash sessions: open and close the drawer per shift",
+   "ur": "کیش سیشن: ہر شفٹ میں دراز کھولیں اور بند کریں"
+  },
+  {
+   "id": "u186",
+   "tag": "li",
+   "en": "Staff commission rules and report",
+   "ur": "عملے کے کمیشن کے اصول اور رپورٹ"
+  },
+  {
+   "id": "u187",
+   "tag": "li",
+   "en": "Profit dashboard [[e1]]Pro+[[/e1]]",
+   "ur": "منافع کا ڈیش بورڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u188",
+   "tag": "li",
+   "en": "Barcode labels for rolls and packets [[e1]]Pro+[[/e1]]",
+   "ur": "رولز اور پیکٹس کے لیے بارکوڈ لیبل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u189",
+   "tag": "li",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u190",
+   "tag": "p",
+   "en": "[[e1]]Pro+[[/e1]] means Pro and Enterprise plans. Everything else is in every plan of our lace shop POS software. [[a2]]See what each plan includes[[/a2]] or [[a3]]see all features[[/a3]].",
+   "ur": "[[e1]]Pro+[[/e1]] کا مطلب ہے Pro اور Enterprise پلان۔ باقی سب کچھ ہمارے لیس شاپ POS سافٹ ویئر کے ہر پلان میں ہے۔ [[a2]]دیکھیں ہر پلان میں کیا شامل ہے[[/a2]] یا [[a3]]تمام فیچرز دیکھیں[[/a3]]۔"
+  },
+  {
+   "id": "u191",
+   "tag": "span",
+   "en": "Hardware",
+   "ur": "ہارڈویئر"
+  },
+  {
+   "id": "u192",
+   "tag": "h2",
+   "en": "Lace shop POS hardware you need",
+   "ur": "لیس شاپ POS کے لیے ضروری ہارڈویئر"
+  },
+  {
+   "id": "u193",
+   "tag": "p",
+   "en": "You do not need costly machines. Our lace shop POS software works with common devices from any computer market in Pakistan.",
+   "ur": "آپ کو مہنگی مشینوں کی ضرورت نہیں۔ ہمارا لیس شاپ POS سافٹ ویئر ان عام ڈیوائسز کے ساتھ چلتا ہے جو پاکستان کی کسی بھی کمپیوٹر مارکیٹ سے مل جاتی ہیں۔"
+  },
+  {
+   "id": "u194",
+   "tag": "h3",
+   "en": "Windows PC or laptop",
+   "ur": "ونڈوز کمپیوٹر یا لیپ ٹاپ"
+  },
+  {
+   "id": "u195",
+   "tag": "p",
+   "en": "For the main counter, purchases and A4 bills for bulk buyers.",
+   "ur": "مین کاؤنٹر، خریداری اور تھوک گاہکوں کے A4 بلوں کے لیے۔"
+  },
+  {
+   "id": "u196",
+   "tag": "h3",
+   "en": "Android phone or tablet",
+   "ur": "اینڈرائیڈ فون یا ٹیبلیٹ"
+  },
+  {
+   "id": "u197",
+   "tag": "p",
+   "en": "For a small shop, or beside the lace racks where you measure and cut.",
+   "ur": "چھوٹی دکان کے لیے، یا لیس کے ریک کے پاس جہاں آپ ناپ کر کاٹتے ہیں۔"
+  },
+  {
+   "id": "u198",
+   "tag": "h3",
+   "en": "80mm receipt printer",
+   "ur": "80mm رسید پرنٹر"
+  },
+  {
+   "id": "u199",
+   "tag": "p",
+   "en": "A thermal printer by USB for counter bills. No ink needed.",
+   "ur": "کاؤنٹر کے بلوں کے لیے USB والا تھرمل پرنٹر۔ سیاہی کی ضرورت نہیں۔"
+  },
+  {
+   "id": "u200",
+   "tag": "h3",
+   "en": "Small Type-C printer",
+   "ur": "چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "u201",
+   "tag": "p",
+   "en": "Plugs into the phone with a USB Type-C cable to print receipts.",
+   "ur": "رسیدیں پرنٹ کرنے کے لیے USB Type-C کیبل سے فون میں لگتا ہے۔"
+  },
+  {
+   "id": "u202",
+   "tag": "h3",
+   "en": "USB barcode scanner",
+   "ur": "USB بارکوڈ اسکینر"
+  },
+  {
+   "id": "u203",
+   "tag": "p",
+   "en": "Useful when your button packets and nalki boxes have a barcode.",
+   "ur": "اس وقت کام آتا ہے جب بٹن کے پیکٹ اور نلکی کے ڈبوں پر بارکوڈ ہو۔"
+  },
+  {
+   "id": "u204",
+   "tag": "h3",
+   "en": "Barcode label printer",
+   "ur": "بارکوڈ لیبل پرنٹر"
+  },
+  {
+   "id": "u205",
+   "tag": "p",
+   "en": "Print labels with name, design number and rate for your rolls. [[e1]]Pro+[[/e1]]",
+   "ur": "اپنے رولز کے لیے نام، ڈیزائن نمبر اور ریٹ والے لیبل پرنٹ کریں۔ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u206",
+   "tag": "p",
+   "en": "Already have a printer or scanner? [[a1]]Send us the model on WhatsApp[[/a1]] and we will check it.",
+   "ur": "پہلے سے پرنٹر یا اسکینر ہے؟ [[a1]]اس کا ماڈل ہمیں واٹس ایپ پر بھیجیں[[/a1]] اور ہم چیک کر دیں گے۔"
+  },
+  {
+   "id": "u207",
+   "tag": "span",
+   "en": "Your setup",
+   "ur": "آپ کا سیٹ اپ"
+  },
+  {
+   "id": "u208",
+   "tag": "h2",
+   "en": "Start small, grow when you are ready",
+   "ur": "چھوٹے سے شروع کریں، تیار ہوں تو بڑھائیں"
+  },
+  {
+   "id": "u209",
+   "tag": "p",
+   "en": "Our lace shop POS software works on a phone, a phone with a small printer, or a full counter PC. All use the same account.",
+   "ur": "ہمارا لیس شاپ POS سافٹ ویئر صرف فون پر، چھوٹے پرنٹر والے فون پر، یا کاؤنٹر کے مکمل کمپیوٹر پر چلتا ہے۔ سب ایک ہی اکاؤنٹ استعمال کرتے ہیں۔"
+  },
+  {
+   "id": "u210",
+   "tag": "h3",
+   "en": "Phone only",
+   "ur": "صرف فون"
+  },
+  {
+   "id": "u211",
+   "tag": "p",
+   "en": "For a small lace shop",
+   "ur": "لیس کی چھوٹی دکان کے لیے"
+  },
+  {
+   "id": "u212",
+   "tag": "li",
+   "en": "Android phone with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا اینڈرائیڈ فون"
+  },
+  {
+   "id": "u213",
+   "tag": "li",
+   "en": "Bills on WhatsApp",
+   "ur": "واٹس ایپ پر بل"
+  },
+  {
+   "id": "u214",
+   "tag": "li",
+   "en": "Stock, sales and udhaar",
+   "ur": "اسٹاک، سیل اور ادھار"
+  },
+  {
+   "id": "u215",
+   "tag": "span",
+   "en": "Easy first step",
+   "ur": "آسان پہلا قدم"
+  },
+  {
+   "id": "u216",
+   "tag": "h3",
+   "en": "Phone and Type-C printer",
+   "ur": "فون اور Type-C پرنٹر"
+  },
+  {
+   "id": "u217",
+   "tag": "p",
+   "en": "For a shop that needs receipts",
+   "ur": "اس دکان کے لیے جسے رسیدیں چاہئیں"
+  },
+  {
+   "id": "u218",
+   "tag": "li",
+   "en": "Everything in phone only",
+   "ur": "صرف فون والی ہر چیز"
+  },
+  {
+   "id": "u219",
+   "tag": "li",
+   "en": "Small thermal printer by USB Type-C cable",
+   "ur": "USB Type-C کیبل سے چھوٹا تھرمل پرنٹر"
+  },
+  {
+   "id": "u220",
+   "tag": "li",
+   "en": "Paper bill with the balance on it",
+   "ur": "باقی رقم والا کاغذی بل"
+  },
+  {
+   "id": "u221",
+   "tag": "h3",
+   "en": "Counter PC",
+   "ur": "کاؤنٹر کمپیوٹر"
+  },
+  {
+   "id": "u222",
+   "tag": "p",
+   "en": "For big lace and button dealers",
+   "ur": "لیس اور بٹن کے بڑے ڈیلرز کے لیے"
+  },
+  {
+   "id": "u223",
+   "tag": "li",
+   "en": "Windows PC with the UpTrendPos app",
+   "ur": "UpTrendPos ایپ والا ونڈوز کمپیوٹر"
+  },
+  {
+   "id": "u224",
+   "tag": "li",
+   "en": "USB scanner, 80mm printer and A4 printer",
+   "ur": "USB اسکینر، 80mm پرنٹر اور A4 پرنٹر"
+  },
+  {
+   "id": "u225",
+   "tag": "li",
+   "en": "Owner checks sales on the phone",
+   "ur": "مالک فون پر سیل دیکھتا ہے"
+  },
+  {
+   "id": "u226",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u227",
+   "tag": "h2",
+   "en": "How lace shop POS software works, from roll to profit",
+   "ur": "لیس شاپ POS سافٹ ویئر کیسے کام کرتا ہے، رول سے منافع تک"
+  },
+  {
+   "id": "u228",
+   "tag": "p",
+   "en": "This is the full cycle of a lace shop in UpTrendPos lace shop POS software. Each step feeds the next: when you save a bill, the stock, the customer balance and your accounts change on their own.",
+   "ur": "یہ UpTrendPos لیس شاپ POS سافٹ ویئر میں لیس کی دکان کا پورا سلسلہ ہے۔ ہر قدم اگلے قدم کو چلاتا ہے: جب آپ بل محفوظ کرتے ہیں تو اسٹاک، گاہک کا بیلنس اور آپ کے حسابات خود بدل جاتے ہیں۔"
+  },
+  {
+   "id": "u229",
+   "tag": "li",
+   "en": "[[s1]]Add your items[[/s1]][[s2]]Add laces, buttons, nalki and bukram with their rates, or send us your list and our team helps you load it.[[/s2]]",
+   "ur": "[[s1]]اپنی چیزیں شامل کریں[[/s1]][[s2]]لیس، بٹن، نلکی اور بکرم ان کے ریٹ کے ساتھ شامل کریں، یا اپنی فہرست ہمیں بھیجیں اور ہماری ٹیم اسے ڈالنے میں مدد کرے گی۔[[/s2]]"
+  },
+  {
+   "id": "u230",
+   "tag": "li",
+   "en": "[[s1]]Enter your stock[[/s1]][[s2]]Type the gaz and pieces you have today. New rolls and packets come in with the supplier's bill.[[/s2]]",
+   "ur": "[[s1]]اپنا اسٹاک لکھیں[[/s1]][[s2]]آج آپ کے پاس جتنے گز اور پیس ہیں وہ لکھیں۔ نئے رول اور پیکٹ سپلائر کے بل کے ساتھ درج ہوتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u231",
+   "tag": "li",
+   "en": "[[s1]]Type the gaz[[/s1]][[s2]]Search the lace, type 2.5 or 10 gaz, add buttons and nalki, and take the payment.[[/s2]]",
+   "ur": "[[s1]]گز لکھیں[[/s1]][[s2]]لیس تلاش کریں، 2.5 گز یا 10 گز لکھیں، بٹن اور نلکی شامل کریں، اور رقم وصول کریں۔[[/s2]]"
+  },
+  {
+   "id": "u232",
+   "tag": "li",
+   "en": "[[s1]]Print or send the bill[[/s1]][[s2]]Print a thermal receipt or send it on WhatsApp. It shows received and remaining.[[/s2]]",
+   "ur": "[[s1]]بل پرنٹ کریں یا بھیجیں[[/s1]][[s2]]تھرمل رسید پرنٹ کریں یا واٹس ایپ پر بھیجیں۔ اس پر وصول شدہ اور باقی رقم نظر آتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u233",
+   "tag": "li",
+   "en": "[[s1]]See your profit[[/s1]][[s2]]Stock, balances, sales and cost are ready. Check the day report at night.[[/s2]]",
+   "ur": "[[s1]]اپنا منافع دیکھیں[[/s1]][[s2]]اسٹاک، باقی رقمیں، فروخت اور لاگت سب تیار ہوتے ہیں۔ رات کو دن کی رپورٹ دیکھیں۔[[/s2]]"
+  },
+  {
+   "id": "u234",
+   "tag": "span",
+   "en": "Load-shedding ready",
+   "ur": "لوڈشیڈنگ میں بھی تیار"
+  },
+  {
+   "id": "u235",
+   "tag": "h2",
+   "en": "Keep your lace shop billing during load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی اپنی لیس شاپ کی بلنگ جاری رکھیں"
+  },
+  {
+   "id": "u236",
+   "tag": "p",
+   "en": "A customer with a wedding order cannot wait for the internet. Our lace shop POS software is built offline-first: bills save on your PC or phone and sync when the internet is back.",
+   "ur": "شادی کا سامان لینے آیا گاہک انٹرنیٹ کا انتظار نہیں کر سکتا۔ ہمارا لیس شاپ POS سافٹ ویئر آف لائن فرسٹ بنایا گیا ہے: بل آپ کے کمپیوٹر یا فون پر محفوظ ہوتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u237",
+   "tag": "div",
+   "en": "[[s1]]Your counter[[/s1]][[s2]]Bills and stock save on the device, even offline[[/s2]]",
+   "ur": "[[s1]]آپ کا کاؤنٹر[[/s1]][[s2]]بل اور اسٹاک ڈیوائس پر محفوظ، آف لائن بھی[[/s2]]"
+  },
+  {
+   "id": "u238",
+   "tag": "div",
+   "en": "[[s1]]Your account[[/s1]][[s2]]Sales sync when the internet is back[[/s2]]",
+   "ur": "[[s1]]آپ کا اکاؤنٹ[[/s1]][[s2]]انٹرنیٹ واپس آنے پر فروخت سنک ہو جاتی ہے[[/s2]]"
+  },
+  {
+   "id": "u239",
+   "tag": "div",
+   "en": "[[s1]]Owner's phone[[/s1]][[s2]]Check sales and udhaar from home[[/s2]]",
+   "ur": "[[s1]]مالک کا فون[[/s1]][[s2]]گھر سے سیل اور ادھار دیکھیں[[/s2]]"
+  },
+  {
+   "id": "u240",
+   "tag": "p",
+   "en": "Cash bills, udhaar and qist work offline and sync when the internet is back.",
+   "ur": "نقد بل، ادھار اور قسطیں آف لائن چلتی ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتی ہیں۔"
+  },
+  {
+   "id": "u241",
+   "tag": "span",
+   "en": "Benefits",
+   "ur": "فائدے"
+  },
+  {
+   "id": "u242",
+   "tag": "h2",
+   "en": "Top benefits of UpTrendPos for your lace shop",
+   "ur": "آپ کی لیس شاپ کے لیے UpTrendPos کے بڑے فائدے"
+  },
+  {
+   "id": "u243",
+   "tag": "p",
+   "en": "Lace is a business of small cuts, many designs and part payments. This is what owners get from lace shop POS software made for that.",
+   "ur": "لیس کا کام چھوٹے ٹکڑوں، بہت سے ڈیزائنوں اور تھوڑی تھوڑی ادائیگیوں کا کام ہے۔ اسی کام کے لیے بنے لیس شاپ POS سافٹ ویئر سے مالکان کو یہ فائدے ملتے ہیں۔"
+  },
+  {
+   "id": "u244",
+   "tag": "li",
+   "en": "[[s1]]No wrong totals[[/s1]][[s2]]The rate is saved and the amount is worked out for you, even for 2.5 gaz.[[/s2]]",
+   "ur": "[[s1]]حساب میں غلطی نہیں[[/s1]][[s2]]ریٹ محفوظ ہے اور رقم خود نکلتی ہے، 2.5 گز ہو تب بھی۔[[/s2]]"
+  },
+  {
+   "id": "u245",
+   "tag": "li",
+   "en": "[[s1]]True roll stock[[/s1]][[s2]]You see the gaz left on each lace, so you do not promise what you do not have.[[/s2]]",
+   "ur": "[[s1]]رول کا درست اسٹاک[[/s1]][[s2]]ہر لیس کے باقی گز آپ کے سامنے ہوتے ہیں، اس لیے آپ وہ وعدہ نہیں کرتے جو پورا نہ ہو۔[[/s2]]"
+  },
+  {
+   "id": "u246",
+   "tag": "li",
+   "en": "[[s1]]Anyone can sell[[/s1]][[s2]]A new helper searches the lace and sells it at the right rate.[[/s2]]",
+   "ur": "[[s1]]کوئی بھی بیچ سکتا ہے[[/s1]][[s2]]نیا ملازم لیس تلاش کرتا ہے اور صحیح ریٹ پر بیچ دیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u247",
+   "tag": "li",
+   "en": "[[s1]]Bulk rate without a mistake[[/s1]][[s2]]A bulk buyer gets his own price list, and the counter customer pays the normal rate.[[/s2]]",
+   "ur": "[[s1]]تھوک ریٹ بغیر غلطی کے[[/s1]][[s2]]تھوک گاہک کو اپنی ریٹ لسٹ ملتی ہے، اور کاؤنٹر کا گاہک عام ریٹ دیتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u248",
+   "tag": "li",
+   "en": "[[s1]]Balances never lost[[/s1]][[s2]]Every part payment sits on the customer's khata with date and bill number.[[/s2]]",
+   "ur": "[[s1]]باقی رقم کبھی گم نہیں[[/s1]][[s2]]ہر ادائیگی تاریخ اور بل نمبر کے ساتھ گاہک کے کھاتے میں رہتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u249",
+   "tag": "li",
+   "en": "[[s1]]Real profit[[/s1]][[s2]]Purchase rate, sale rate, discounts and expenses come together, so your lace shop POS software shows what you really earn.[[/s2]]",
+   "ur": "[[s1]]اصل منافع[[/s1]][[s2]]خریداری کا ریٹ، سیل کا ریٹ، ڈسکاؤنٹ اور اخراجات ایک جگہ آتے ہیں، اس لیے آپ کا لیس شاپ POS سافٹ ویئر دکھاتا ہے کہ آپ اصل میں کتنا کماتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u250",
+   "tag": "span",
+   "en": "Reports",
+   "ur": "رپورٹس"
+  },
+  {
+   "id": "u251",
+   "tag": "h2",
+   "en": "Reports a lace shop owner checks every day",
+   "ur": "وہ رپورٹس جو لیس شاپ کا مالک روز دیکھتا ہے"
+  },
+  {
+   "id": "u252",
+   "tag": "p",
+   "en": "Our lace shop POS software keeps these reports ready. Check them from the counter or from home, and send any report on WhatsApp.",
+   "ur": "ہمارا لیس شاپ POS سافٹ ویئر یہ رپورٹس تیار رکھتا ہے۔ انہیں کاؤنٹر سے یا گھر سے دیکھیں، اور کوئی بھی رپورٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u253",
+   "tag": "li",
+   "en": "[[s1]]Sales and profit today[[/s1]][[s2]]Lace, buttons and material sold, profit and cash in the drawer.[[/s2]]",
+   "ur": "[[s1]]آج کی سیل اور منافع[[/s1]][[s2]]بکنے والی لیس، بٹن اور سامان، منافع اور دراز میں کیش۔[[/s2]]"
+  },
+  {
+   "id": "u254",
+   "tag": "li",
+   "en": "[[s1]]Balances to collect[[/s1]][[s2]]What each customer still owes, and how old each amount is.[[/s2]]",
+   "ur": "[[s1]]وصول کرنے والی رقم[[/s1]][[s2]]ہر گاہک کے ذمے کتنی رقم باقی ہے، اور ہر رقم کتنی پرانی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u255",
+   "tag": "li",
+   "en": "[[s1]]Stock and demand list[[/s1]][[s2]]Gaz left on each lace, buttons and nalki in pieces, and what to reorder.[[/s2]]",
+   "ur": "[[s1]]اسٹاک اور ڈیمانڈ لسٹ[[/s1]][[s2]]ہر لیس کے باقی گز، بٹن اور نلکی کے باقی پیس، اور کیا دوبارہ منگوانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u256",
+   "tag": "li",
+   "en": "[[s1]]Supplier payables[[/s1]][[s2]]What you owe each lace and button supplier and how old each bill is.[[/s2]]",
+   "ur": "[[s1]]سپلائرز کی واجب ادائیگیاں[[/s1]][[s2]]آپ نے لیس اور بٹن کے ہر سپلائر کو کتنا دینا ہے اور ہر بل کتنا پرانا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u257",
+   "tag": "p",
+   "en": "More reports in the app",
+   "ur": "ایپ میں مزید رپورٹس"
+  },
+  {
+   "id": "u258",
+   "tag": "li",
+   "en": "Sales history",
+   "ur": "فروخت کی ہسٹری"
+  },
+  {
+   "id": "u259",
+   "tag": "li",
+   "en": "Stock valuation",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u260",
+   "tag": "li",
+   "en": "Inventory movements",
+   "ur": "انوینٹری موومنٹس"
+  },
+  {
+   "id": "u261",
+   "tag": "li",
+   "en": "Damage report",
+   "ur": "نقصان کی رپورٹ"
+  },
+  {
+   "id": "u262",
+   "tag": "li",
+   "en": "Dead stock",
+   "ur": "ڈیڈ اسٹاک"
+  },
+  {
+   "id": "u263",
+   "tag": "li",
+   "en": "Profit and loss",
+   "ur": "نفع و نقصان"
+  },
+  {
+   "id": "u264",
+   "tag": "li",
+   "en": "AR aging",
+   "ur": "گاہکوں کے بقایا کی ایجنگ"
+  },
+  {
+   "id": "u265",
+   "tag": "li",
+   "en": "Cash sessions",
+   "ur": "کیش سیشن"
+  },
+  {
+   "id": "u266",
+   "tag": "li",
+   "en": "Day book",
+   "ur": "روزنامچہ"
+  },
+  {
+   "id": "u267",
+   "tag": "li",
+   "en": "Customer ledger",
+   "ur": "گاہک کا کھاتہ"
+  },
+  {
+   "id": "u268",
+   "tag": "li",
+   "en": "Monthly closing",
+   "ur": "ماہانہ کلوزنگ"
+  },
+  {
+   "id": "u269",
+   "tag": "span",
+   "en": "Safety and FBR",
+   "ur": "حفاظت اور FBR"
+  },
+  {
+   "id": "u270",
+   "tag": "h2",
+   "en": "Safe records and FBR-ready bills",
+   "ur": "محفوظ ریکارڈ اور FBR ریڈی بل"
+  },
+  {
+   "id": "u271",
+   "tag": "p",
+   "en": "Part payments and udhaar need tight control. Big lace and button dealers may also need FBR invoices. Our lace shop POS software handles both.",
+   "ur": "تھوڑی تھوڑی ادائیگیوں اور ادھار پر سخت کنٹرول چاہیے۔ لیس اور بٹن کے بڑے ڈیلرز کو FBR انوائس بھی چاہیے ہو سکتی ہے۔ ہمارا لیس شاپ POS سافٹ ویئر دونوں سنبھالتا ہے۔"
+  },
+  {
+   "id": "u272",
+   "tag": "h3",
+   "en": "Your records stay safe",
+   "ur": "آپ کا ریکارڈ محفوظ رہتا ہے"
+  },
+  {
+   "id": "u273",
+   "tag": "li",
+   "en": "Each shop's data is kept separate from every other shop",
+   "ur": "ہر دکان کا ڈیٹا باقی ہر دکان سے الگ رکھا جاتا ہے"
+  },
+  {
+   "id": "u274",
+   "tag": "li",
+   "en": "Staff only see what their login allows",
+   "ur": "عملہ صرف وہی دیکھتا ہے جس کی اس کا لاگ اِن اجازت دیتا ہے"
+  },
+  {
+   "id": "u275",
+   "tag": "li",
+   "en": "Stock audits recorded",
+   "ur": "اسٹاک آڈٹ کا ریکارڈ"
+  },
+  {
+   "id": "u276",
+   "tag": "li",
+   "en": "Audit trail of deletes and changes [[e1]]Pro+[[/e1]]",
+   "ur": "ڈیلیٹ اور تبدیلیوں کا آڈٹ ٹریل [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u277",
+   "tag": "li",
+   "en": "Backup and restore for your shop data",
+   "ur": "آپ کی دکان کے ڈیٹا کا بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u278",
+   "tag": "h3",
+   "en": "FBR-ready bills for big dealers",
+   "ur": "بڑے ڈیلرز کے لیے FBR ریڈی بل"
+  },
+  {
+   "id": "u279",
+   "tag": "li",
+   "en": "FBR invoice number and QR code on each bill [[e1]]Pro+[[/e1]]",
+   "ur": "ہر بل پر FBR انوائس نمبر اور QR کوڈ [[e1]]Pro+[[/e1]]"
+  },
+  {
+   "id": "u280",
+   "tag": "li",
+   "en": "Re 1 FBR POS fee added on its own",
+   "ur": "1 روپیہ FBR POS فیس خود شامل ہوتی ہے"
+  },
+  {
+   "id": "u281",
+   "tag": "li",
+   "en": "Each counter with its own FBR details",
+   "ur": "ہر کاؤنٹر کی اپنی FBR تفصیل"
+  },
+  {
+   "id": "u282",
+   "tag": "li",
+   "en": "Billing keeps running offline, reported later",
+   "ur": "بلنگ آف لائن چلتی رہتی ہے، رپورٹ بعد میں جاتی ہے"
+  },
+  {
+   "id": "u283",
+   "tag": "li",
+   "en": "Not on FBR POS? Keep it off and bill as normal",
+   "ur": "FBR POS پر نہیں ہیں؟ اسے بند رکھیں اور عام طرح بل بنائیں"
+  },
+  {
+   "id": "u284",
+   "tag": "p",
+   "en": "See how [[a1]]FBR POS integration works in UpTrendPos[[/a1]].",
+   "ur": "دیکھیں [[a1]]UpTrendPos میں FBR POS انٹیگریشن کیسے کام کرتی ہے[[/a1]]۔"
+  },
+  {
+   "id": "u285",
+   "tag": "span",
+   "en": "Every shop",
+   "ur": "ہر دکان"
+  },
+  {
+   "id": "u286",
+   "tag": "h2",
+   "en": "Lace shop POS software for every kind of lace and button business",
+   "ur": "لیس اور بٹن کے ہر طرح کے کاروبار کے لیے لیس شاپ POS سافٹ ویئر"
+  },
+  {
+   "id": "u287",
+   "tag": "p",
+   "en": "From one small shop in the bazaar to a big dealer who sells full rolls, UpTrendPos lace shop POS software fits the way you sell.",
+   "ur": "بازار کی ایک چھوٹی دکان سے پورے رول بیچنے والے بڑے ڈیلر تک، UpTrendPos لیس شاپ POS سافٹ ویئر آپ کے بیچنے کے طریقے کے مطابق چلتا ہے۔"
+  },
+  {
+   "id": "u288",
+   "tag": "h3",
+   "en": "Lace shop",
+   "ur": "لیس شاپ"
+  },
+  {
+   "id": "u289",
+   "tag": "p",
+   "en": "Shuttle, Milky, Embroidery, Cut Dana and Fancy lace by gaz, each with its own rate.",
+   "ur": "شٹل، مِلکی، کڑھائی والی، کٹ دانہ اور فینسی لیس گز میں، ہر ایک کا اپنا ریٹ۔"
+  },
+  {
+   "id": "u290",
+   "tag": "h3",
+   "en": "Button shop",
+   "ur": "بٹن کی دکان"
+  },
+  {
+   "id": "u291",
+   "tag": "p",
+   "en": "Simple, metal and fancy buttons by piece, with size and colour saved on each.",
+   "ur": "سادہ، میٹل اور فینسی بٹن پیس میں، ہر ایک پر سائز اور رنگ محفوظ۔"
+  },
+  {
+   "id": "u292",
+   "tag": "h3",
+   "en": "Tailoring material shop",
+   "ur": "درزی کے سامان کی دکان"
+  },
+  {
+   "id": "u293",
+   "tag": "p",
+   "en": "Nalki, bukram and buttons for tailors, on cash or udhaar.",
+   "ur": "درزیوں کے لیے نلکی، بکرم اور بٹن، نقد یا ادھار۔"
+  },
+  {
+   "id": "u294",
+   "tag": "h3",
+   "en": "Lace wholesaler",
+   "ur": "لیس کے ہول سیلر"
+  },
+  {
+   "id": "u295",
+   "tag": "p",
+   "en": "Full rolls and packets, a special price list and A4 bills.",
+   "ur": "پورے رول اور پیکٹ، خاص ریٹ لسٹ اور A4 بل۔"
+  },
+  {
+   "id": "u296",
+   "tag": "h3",
+   "en": "Supplier to tailors",
+   "ur": "درزیوں کو سپلائی کرنے والے"
+  },
+  {
+   "id": "u297",
+   "tag": "p",
+   "en": "Tailors and boutiques who buy every week, each with a clean khata.",
+   "ur": "ہر ہفتے خریدنے والے درزی اور بوتیک، ہر ایک کا اپنا صاف کھاتہ۔"
+  },
+  {
+   "id": "u298",
+   "tag": "h3",
+   "en": "Two lace shops",
+   "ur": "لیس کی دو دکانیں"
+  },
+  {
+   "id": "u299",
+   "tag": "p",
+   "en": "Each branch with its own stock, and one owner view of both.",
+   "ur": "ہر برانچ کا اپنا اسٹاک، اور مالک دونوں کو ایک ہی جگہ دیکھتا ہے۔"
+  },
+  {
+   "id": "u300",
+   "tag": "span",
+   "en": "Plans",
+   "ur": "پلان"
+  },
+  {
+   "id": "u301",
+   "tag": "h2",
+   "en": "Which plan fits your lace shop?",
+   "ur": "آپ کی لیس شاپ کے لیے کون سا پلان صحیح ہے؟"
+  },
+  {
+   "id": "u302",
+   "tag": "p",
+   "en": "Every plan of our lace shop POS software includes selling by gaz and piece, lace and button fields, price lists, udhaar, suppliers and offline billing. Plans change by branches, users and a few advanced tools.",
+   "ur": "ہمارے لیس شاپ POS سافٹ ویئر کے ہر پلان میں گز اور پیس میں فروخت، لیس اور بٹن کے خانے، ریٹ لسٹ، ادھار، سپلائرز اور آف لائن بلنگ شامل ہے۔ پلانز میں فرق برانچوں، یوزرز اور چند ایڈوانس ٹولز کا ہے۔"
+  },
+  {
+   "id": "u303",
+   "tag": "p",
+   "en": "Basic",
+   "ur": "Basic"
+  },
+  {
+   "id": "u304",
+   "tag": "h3",
+   "en": "One lace shop",
+   "ur": "لیس کی ایک دکان"
+  },
+  {
+   "id": "u305",
+   "tag": "p",
+   "en": "One branch and up to 3 users. Billing, stock, udhaar, purchases and accounts.",
+   "ur": "ایک برانچ اور 3 یوزرز تک۔ بلنگ، اسٹاک، ادھار، خریداری اور حسابات۔"
+  },
+  {
+   "id": "u306",
+   "tag": "p",
+   "en": "Pro",
+   "ur": "Pro"
+  },
+  {
+   "id": "u307",
+   "tag": "h3",
+   "en": "A busy lace and button dealer",
+   "ur": "لیس اور بٹن کا مصروف ڈیلر"
+  },
+  {
+   "id": "u308",
+   "tag": "p",
+   "en": "One branch and up to 6 users. Adds profit dashboard, barcode labels, FBR invoices, qist and audit trail.",
+   "ur": "ایک برانچ اور 6 یوزرز تک۔ ساتھ میں منافع کا ڈیش بورڈ، بارکوڈ لیبل، FBR انوائس، قسطیں اور آڈٹ ٹریل۔"
+  },
+  {
+   "id": "u309",
+   "tag": "p",
+   "en": "Enterprise",
+   "ur": "Enterprise"
+  },
+  {
+   "id": "u310",
+   "tag": "h3",
+   "en": "Two shops, one owner",
+   "ur": "دو دکانیں، ایک مالک"
+  },
+  {
+   "id": "u311",
+   "tag": "p",
+   "en": "Up to 2 branches and 9 users, with every module, including staff attendance and salary.",
+   "ur": "2 برانچوں اور 9 یوزرز تک، ہر ماڈیول کے ساتھ، بشمول عملے کی حاضری اور تنخواہ۔"
+  },
+  {
+   "id": "u312",
+   "tag": "p",
+   "en": "[[a1]]Compare UpTrendPos plans[[/a1]]",
+   "ur": "[[a1]]UpTrendPos کے پلانز کا موازنہ کریں[[/a1]]"
+  },
+  {
+   "id": "u313",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u314",
+   "tag": "h2",
+   "en": "Lace shop POS software questions",
+   "ur": "لیس شاپ POS سافٹ ویئر کے بارے میں سوالات"
+  },
+  {
+   "id": "u315",
+   "tag": "summary",
+   "en": "Can I sell lace by gaz?",
+   "ur": "کیا میں لیس گز کے حساب سے بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u316",
+   "tag": "p",
+   "en": "Yes. Type 10 gaz, 2.5 gaz or 0.25 gaz on the bill. The amount and the stock are worked out for you.",
+   "ur": "جی ہاں۔ بل پر 10 گز، 2.5 گز یا 0.25 گز لکھیں۔ رقم اور اسٹاک کا حساب خود ہو جاتا ہے۔"
+  },
+  {
+   "id": "u317",
+   "tag": "summary",
+   "en": "Can I sell a full roll and also cut pieces of the same lace?",
+   "ur": "کیا میں ایک ہی لیس کا پورا رول بھی بیچ سکتا ہوں اور کاٹ کر بھی؟"
+  },
+  {
+   "id": "u318",
+   "tag": "p",
+   "en": "Yes. Tell the system how many gaz are in the roll. A full roll and loose gaz can stand on the same bill, and stock drops in gaz.",
+   "ur": "جی ہاں۔ سسٹم کو بتائیں کہ رول میں کتنے گز ہیں۔ پورا رول اور کھلے گز ایک ہی بل پر آ سکتے ہیں، اور اسٹاک گز میں کم ہوتا ہے۔"
+  },
+  {
+   "id": "u319",
+   "tag": "summary",
+   "en": "Can I sell buttons by piece and buy them by packet?",
+   "ur": "کیا میں بٹن پیکٹ میں خرید کر پیس میں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u320",
+   "tag": "p",
+   "en": "Yes. You set how many pieces are in one packet, dozen or box. You buy by packet and sell by piece.",
+   "ur": "جی ہاں۔ آپ لکھتے ہیں کہ ایک پیکٹ، درجن یا ڈبے میں کتنے پیس ہیں۔ پیکٹ میں خریدیں اور پیس میں بیچیں۔"
+  },
+  {
+   "id": "u321",
+   "tag": "summary",
+   "en": "What do I do first to sell by gaz?",
+   "ur": "گز میں بیچنے کے لیے پہلے کیا کروں؟"
+  },
+  {
+   "id": "u322",
+   "tag": "p",
+   "en": "Message us on WhatsApp before you add your laces. Our team turns on gaz for your shop, checks that your app is up to date and shows you how to type a roll size. The demo is free.",
+   "ur": "لیس شامل کرنے سے پہلے ہمیں واٹس ایپ پر میسج کریں۔ ہماری ٹیم آپ کی دکان کے لیے گز کھول دیتی ہے، دیکھ لیتی ہے کہ آپ کی ایپ اپڈیٹ ہے، اور رول کا سائز لکھنا سکھاتی ہے۔ ڈیمو مفت ہے۔"
+  },
+  {
+   "id": "u323",
+   "tag": "summary",
+   "en": "Do I get a ready list of laces?",
+   "ur": "کیا مجھے لیسوں کی تیار فہرست ملتی ہے؟"
+  },
+  {
+   "id": "u324",
+   "tag": "p",
+   "en": "No. Lace names and designs are different in every shop, so you add your own. You can also send us your list, and our team helps you load it with your opening stock.",
+   "ur": "نہیں۔ ہر دکان میں لیس کے نام اور ڈیزائن الگ ہوتے ہیں، اس لیے آپ اپنی لیسیں خود شامل کرتے ہیں۔ آپ اپنی فہرست ہمیں بھی بھیج سکتے ہیں، اور ہماری ٹیم اسے شروع کے اسٹاک کے ساتھ ڈالنے میں مدد کرتی ہے۔"
+  },
+  {
+   "id": "u325",
+   "tag": "summary",
+   "en": "Can a customer pay part now and the rest later?",
+   "ur": "کیا گاہک کچھ رقم ابھی اور باقی بعد میں دے سکتا ہے؟"
+  },
+  {
+   "id": "u326",
+   "tag": "p",
+   "en": "Yes. The bill shows received and remaining, and the balance goes into the customer's khata. Send a reminder or a statement on WhatsApp.",
+   "ur": "جی ہاں۔ بل پر وصول شدہ اور باقی رقم نظر آتی ہے، اور باقی رقم گاہک کے کھاتے میں چلی جاتی ہے۔ یاد دہانی یا اسٹیٹمنٹ واٹس ایپ پر بھیجیں۔"
+  },
+  {
+   "id": "u327",
+   "tag": "summary",
+   "en": "Can I give a lower rate to a bulk buyer?",
+   "ur": "کیا میں تھوک گاہک کو کم ریٹ دے سکتا ہوں؟"
+  },
+  {
+   "id": "u328",
+   "tag": "p",
+   "en": "Yes. Make a special price list for wholesale customers. The counter customer still pays the normal rate.",
+   "ur": "جی ہاں۔ تھوک گاہکوں کے لیے خاص ریٹ لسٹ بنائیں۔ کاؤنٹر کا گاہک عام ریٹ ہی دیتا ہے۔"
+  },
+  {
+   "id": "u329",
+   "tag": "summary",
+   "en": "Does it work without internet?",
+   "ur": "کیا یہ انٹرنیٹ کے بغیر چلتا ہے؟"
+  },
+  {
+   "id": "u330",
+   "tag": "p",
+   "en": "Yes. Billing goes on offline on the Windows and Android apps, and the data is sent when the internet is back.",
+   "ur": "جی ہاں۔ ونڈوز اور اینڈرائیڈ ایپس پر بلنگ آف لائن چلتی رہتی ہے، اور انٹرنیٹ واپس آنے پر ڈیٹا بھیج دیا جاتا ہے۔"
+  },
+  {
+   "id": "u331",
+   "tag": "summary",
+   "en": "Which device and printer do I need?",
+   "ur": "مجھے کون سی ڈیوائس اور پرنٹر چاہیے؟"
+  },
+  {
+   "id": "u332",
+   "tag": "p",
+   "en": "A Windows laptop, an Android phone or tablet, or a browser. A thermal receipt printer is enough for the counter.",
+   "ur": "ونڈوز لیپ ٹاپ، اینڈرائیڈ فون یا ٹیبلیٹ، یا براؤزر۔ کاؤنٹر کے لیے تھرمل رسید پرنٹر کافی ہے۔"
+  },
+  {
+   "id": "u333",
+   "tag": "summary",
+   "en": "I also do stitching. Can I use it?",
+   "ur": "میں سلائی کا کام بھی کرتا ہوں۔ کیا میں اسے استعمال کر سکتا ہوں؟"
+  },
+  {
+   "id": "u334",
+   "tag": "p",
+   "en": "We have a separate setup for tailor shops, with sizes and delivery dates. See our [[a1]]tailor shop POS software[[/a1]], or contact us and we will show you what fits your shop.",
+   "ur": "ٹیلر شاپ کے لیے ہمارا الگ سیٹ اپ ہے، جس میں ناپ اور ڈیلیوری کی تاریخ ہوتی ہے۔ ہمارا [[a1]]ٹیلر شاپ POS سافٹ ویئر[[/a1]] دیکھیں، یا ہم سے رابطہ کریں اور ہم بتائیں گے کہ آپ کی دکان کے لیے کیا صحیح ہے۔"
+  },
+  {
+   "id": "u335",
+   "tag": "summary",
+   "en": "Can my staff use it in Urdu?",
+   "ur": "کیا میرا عملہ اسے اردو میں استعمال کر سکتا ہے؟"
+  },
+  {
+   "id": "u336",
+   "tag": "p",
+   "en": "Yes. The app works in Urdu or English. Change it from the side menu, or on the login screen. Bills can print in Urdu, English or both.",
+   "ur": "جی ہاں۔ ایپ اردو یا انگریزی میں چلتی ہے۔ زبان سائیڈ مینیو سے یا لاگ اِن اسکرین پر بدلیں۔ بل اردو، انگریزی یا دونوں میں پرنٹ ہو سکتے ہیں۔"
+  },
+  {
+   "id": "u337",
+   "tag": "summary",
+   "en": "How much does lace shop POS software cost?",
+   "ur": "لیس شاپ POS سافٹ ویئر کی قیمت کتنی ہے؟"
+  },
+  {
+   "id": "u338",
+   "tag": "p",
+   "en": "It depends on your plan. There is a 7-day free trial, and after that you pay monthly or yearly. See all prices on our [[a1]]pricing page[[/a1]].",
+   "ur": "یہ آپ کے پلان پر منحصر ہے۔ پہلے 7 دن کی مفت آزمائش ہے، اس کے بعد ماہانہ یا سالانہ ادائیگی کریں۔ تمام قیمتیں ہمارے [[a1]]قیمتوں کے صفحے[[/a1]] پر دیکھیں۔"
+  },
+  {
+   "id": "u339",
+   "tag": "span",
+   "en": "Related",
+   "ur": "متعلقہ"
+  },
+  {
+   "id": "u340",
+   "tag": "h2",
+   "en": "Also selling these? See their setup",
+   "ur": "یہ بھی بیچتے ہیں؟ ان کا سیٹ اپ دیکھیں"
+  },
+  {
+   "id": "u341",
+   "tag": "div",
+   "en": "[[a1]]Tailor Shop & Boutique[[/a1]] [[a2]]Clothing & Garments[[/a2]] [[a3]]Undergarments & Hosiery[[/a3]] [[a4]]Artificial Jewellery[[/a4]] [[a5]]All 30+ business types[[/a5]]",
+   "ur": "[[a1]]ٹیلر شاپ اور بوتیک[[/a1]] [[a2]]کپڑے اور گارمنٹس[[/a2]] [[a3]]انڈر گارمنٹس اور ہوزری[[/a3]] [[a4]]آرٹیفیشل جیولری[[/a4]] [[a5]]تمام 30+ کاروبار[[/a5]]"
+  },
+  {
+   "id": "u342",
+   "tag": "span",
+   "en": "Learn how",
+   "ur": "سیکھیں"
+  },
+  {
+   "id": "u343",
+   "tag": "h2",
+   "en": "Learn how to run your lace shop in UpTrendPos",
+   "ur": "اپنی لیس شاپ UpTrendPos میں کیسے چلائیں"
+  },
+  {
+   "id": "u344",
+   "tag": "p",
+   "en": "Step-by-step Help Center guides with pictures of each screen.",
+   "ur": "ہیلپ سینٹر میں ہر کام قدم بہ قدم تصویروں کے ساتھ سمجھایا گیا ہے۔"
+  },
+  {
+   "id": "u345",
+   "tag": "div",
+   "en": "[[a1]]Categories, units and product settings[[/a1]] [[a2]]Add products[[/a2]] [[a3]]Make a sale[[/a3]] [[a4]]Give udhaar and collect payments[[/a4]] [[a5]]All features[[/a5]] [[a6]]Plans and prices[[/a6]]",
+   "ur": "[[a1]]کیٹیگریز، یونٹس اور پروڈکٹ سیٹنگز[[/a1]] [[a2]]پروڈکٹس شامل کریں[[/a2]] [[a3]]سیل کیسے کریں[[/a3]] [[a4]]ادھار دیں اور وصولی کریں[[/a4]] [[a5]]تمام فیچرز[[/a5]] [[a6]]قیمتیں اور پلان[[/a6]]"
+  },
+  {
+   "id": "u346",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]31 December 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لائیو ایپ سے ملا کر لکھا اور چیک کیا۔ آخری اپڈیٹ [[t2]]31 دسمبر 2026[[/t2]]۔ کچھ واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u347",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u348",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u349",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u350",
+   "tag": "h2",
+   "en": "Try UpTrendPos in your lace shop for 7 days",
+   "ur": "اپنی لیس شاپ میں UpTrendPos کو 7 دن آزمائیں"
+  },
+  {
+   "id": "u351",
+   "tag": "p",
+   "en": "Add your first laces and buttons today and make your first bill in gaz, or message us and we will set it up with you. Simple lace shop POS software for Pakistani lace, button and tailoring material shops.",
+   "ur": "آج ہی اپنی پہلی لیس اور بٹن شامل کریں اور گز میں پہلا بل بنائیں، یا ہمیں میسج کریں اور ہم آپ کے ساتھ سیٹ اپ کر دیں گے۔ پاکستان میں لیس، بٹن اور درزی کے سامان کی دکانوں کے لیے آسان لیس شاپ POS سافٹ ویئر۔"
+  },
+  {
+   "id": "u352",
+   "tag": "div",
+   "en": "[[a1]]Start 7-day free trial[[/a1]] [[a2]]Book a free demo[[/a2]]",
+   "ur": "[[a1]]7 دن مفت آزمائیں[[/a1]] [[a2]]مفت ڈیمو بک کریں[[/a2]]"
+  },
+  {
+   "id": "u353",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Lace Shop POS Software in Pakistan | UpTrendPos",
+   "ur": "لیس اور بٹن شاپ کا POS سافٹ ویئر | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "Lace shop POS software for Pakistan. Sell lace and bukram by gaz, buttons by piece or packet, print the bill and keep udhaar. Works offline.",
+   "ur": "پاکستان کے لیے لیس شاپ POS سافٹ ویئر۔ لیس اور بکرم گز میں، بٹن پیس یا پیکٹ میں بیچیں، بل پرنٹ کریں اور ادھار کھاتہ رکھیں۔ آف لائن بھی چلتا ہے۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "lace shop POS software, lace and button shop software, tailoring material shop software, button shop software",
+   "ur": "لیس شاپ POS سافٹ ویئر, لیس اور بٹن کی دکان کا سافٹ ویئر, درزی کے سامان کی دکان کا سافٹ ویئر, بٹن شاپ سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "بریڈ کرمب"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its tools circling it. It shows common shop problems and the fix: 10 gaz x Rs 70 = Rs 700, 1 roll = 20 gaz, Balance Rs 440 on the khata, Search by name or design, Buy by packet, sell by piece, Bills keep running.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ٹولز۔ یہ دکان کے عام مسائل اور ان کا حل دکھاتا ہے: Rs 70 کے ریٹ پر 10 گز کے Rs 700، 1 رول میں 20 گز، کھاتے میں باقی Rs 440، نام یا ڈیزائن سے تلاش، پیکٹ میں خریدیں اور پیس میں بیچیں، بل چلتے رہتے ہیں۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "Lace shop highlights",
+   "ur": "لیس شاپ کی خاص باتیں"
+  },
+  {
+   "id": "a6",
+   "attr": "aria-label",
+   "en": "On this page",
+   "ur": "اس صفحے پر"
+  },
+  {
+   "id": "a7",
+   "attr": "alt",
+   "en": "Lace shop software on a tablet at the counter: Shuttle, Milky and Cut Dana lace in gaz, metal buttons and nalki in pieces, with lace rolls and buttons beside it",
+   "ur": "کاؤنٹر پر ٹیبلیٹ میں لیس شاپ سافٹ ویئر: شٹل، مِلکی اور کٹ دانہ لیس گز میں، میٹل بٹن اور نلکی پیس میں، ساتھ لیس کے رول اور بٹن"
+  },
+  {
+   "id": "a8",
+   "attr": "alt",
+   "en": "Lace details saved on the phone in lace shop POS software: lace type, size, made in, colour and design number, and a customer khata with the remaining balance",
+   "ur": "لیس شاپ POS سافٹ ویئر میں فون پر محفوظ لیس کی تفصیل: قسم، سائز، کہاں کی بنی، رنگ اور ڈیزائن نمبر، اور باقی رقم کے ساتھ گاہک کا کھاتہ"
+  },
+  {
+   "id": "a9",
+   "attr": "alt",
+   "en": "Thermal bill from a lace shop: 10 gaz of lace and 1 full roll of 40 gaz on one bill, net total 2,500 Rs, fully paid",
+   "ur": "لیس کی دکان کا تھرمل بل: ایک ہی بل پر 10 گز لیس اور 40 گز کا 1 پورا رول، کل 2,500 روپے، پوری رقم وصول"
+  },
+  {
+   "id": "a10",
+   "attr": "alt",
+   "en": "Thermal bill from a lace shop for a bulk buyer: 8 rolls, 320 gaz, net total 16,640 Rs, received 10,000 and remaining 6,640",
+   "ur": "لیس کی دکان سے تھوک گاہک کا تھرمل بل: 8 رول، 320 گز، کل 16,640 روپے، وصول 10,000 اور باقی 6,640"
+  },
+  {
+   "id": "a11",
+   "attr": "alt",
+   "en": "Lace shop POS hardware: Windows PC, barcode scanner, receipt printer, owner phone and small Type-C printer",
+   "ur": "لیس شاپ کے POS آلات: ونڈوز کمپیوٹر، بارکوڈ اسکینر، رسید پرنٹر، مالک کا فون اور چھوٹا Type-C پرنٹر"
+  },
+  {
+   "id": "a12",
+   "attr": "alt",
+   "en": "How lace shop software works: add laces, enter stock in gaz, type the gaz on the bill, print or send it, and see stock, balance and profit",
+   "ur": "لیس شاپ سافٹ ویئر کیسے کام کرتا ہے: لیس شامل کریں، اسٹاک گز میں لکھیں، بل پر گز لکھیں، پرنٹ کریں یا بھیجیں، اور اسٹاک، باقی رقم اور منافع دیکھیں"
+  },
+  {
+   "id": "a13",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}

@@ -144,7 +144,8 @@ c = dict(
         ('How much does tailor shop POS software cost?', 'It depends on your plan. Basic suits one tailor shop, Pro suits a busy boutique and Enterprise suits a big workshop. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.'),
         ('Can I also sell ready-made suits and fabric?', 'Ready-made suits and fabric on the same counter are coming soon to the tailor setup. Today you can already run stitching orders, payments, purchases, expenses and accounts in one place.')]),
     related=[('clothing-store-pos-software', 'Clothing &amp; Garments'), ('shoe-store-pos-software', 'Shoes &amp; Footwear'),
-             ('undergarments-shop-pos-software', 'Undergarments &amp; Hosiery'), ('artificial-jewellery-shop-pos-software', 'Artificial Jewellery')],
+             ('undergarments-shop-pos-software', 'Undergarments &amp; Hosiery'), ('artificial-jewellery-shop-pos-software', 'Artificial Jewellery'),
+             ('lace-shop-pos-software', 'Lace, Button &amp; Tailoring Material')],
     final=('Try UpTrendPos in your tailor shop for 7 days',
            'Add your regular customers and their sizes today and book your first order, or message us and we will set it up with you. Simple tailor shop POS software, made for Pakistani tailors.'),
 )

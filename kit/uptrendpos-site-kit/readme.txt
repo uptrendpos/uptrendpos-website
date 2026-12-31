@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.16
+Version: 1.9.17
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.17 (31 Dec 2026) =
+* New business type: Lace, Button & Tailoring Material Shop (/industries/lace-shop-pos-software/), group Fashion and accessories, with its own icon. Header menu unchanged.
+* Example bills block (.utp-bills): two bill photos side by side with captions, EN + UR.
 = 1.9.16 (29 Dec 2026) =
 * Industries menu made compact: about 300px high instead of 560px, no empty area on the left. The
   "more business types" link fills the free cells, the business stages are one line at the bottom.

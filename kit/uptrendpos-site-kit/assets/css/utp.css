@@ -2069,3 +2069,15 @@ body.utp-ur-mode .utp-nav .utn-mbar{padding:5px 24px 8px}
 body.utp-ur-mode .utp-nav .utn-mbar-t{font-size:15px}body.utp-ur-mode .utp-nav .utn-mbar li{font-size:16px}body.utp-ur-mode .utp-nav .utn-mbar em{font-size:13px;padding:1px 10px 4px}
 @media (max-width:1180px){.utp-nav .utn-logo img{width:152px}}
 @media (max-width:760px){.utp-nav .utn-logo img{width:146px}}
+/* ===================== 1.9.17 Example bills: two bill photos side by side (.utp-bills) ===================== */
+.utp .utp-bills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:940px;margin:0 auto 44px}
+.utp .utp-bills figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(22,28,82,.10);display:flex;flex-direction:column}
+.utp .utp-bills img{display:block;width:100%;height:auto}
+.utp .utp-bills figcaption{padding:18px 20px 20px;text-align:start;display:flex;flex-direction:column;gap:6px}
+.utp .utp-bills figcaption strong{color:var(--navy);font-size:17px;font-weight:700;line-height:1.35}
+.utp .utp-bills figcaption span{color:#475569;font-size:15px;line-height:1.6}
+.utp .utp-bills-h{text-align:center;font-size:22px;line-height:1.35;margin:0 0 18px}
+.utp.utp-urdu .utp-bills figcaption strong{font-size:21px;font-weight:400;line-height:1.75}
+.utp.utp-urdu .utp-bills figcaption span{font-size:17px;line-height:1.95}
+.utp.utp-urdu .utp-bills-h{font-size:26px;font-weight:400;line-height:1.8}
+@media (max-width:760px){.utp .utp-bills{grid-template-columns:1fr;gap:20px;max-width:420px;margin-bottom:34px}}

@@ -25,6 +25,7 @@ MAP = {
     'solar-shop-pos-software': ('solar shop', 'سولر شاپ', ['how-to-make-sales-orders-and-quotations', 'how-to-sell-on-installments', 'how-to-buy-stock-from-suppliers', 'how-to-check-stock']),
     'paint-store-pos-software': ('paint store', 'پینٹ اسٹور', ['how-to-set-up-categories-and-units', 'how-to-make-sales-orders-and-quotations', 'how-to-manage-customer-udhaar', 'how-to-check-stock']),
     'baby-store-pos-software': ('baby store', 'بے بی اسٹور', ['how-to-add-products', 'how-to-print-barcode-labels', 'how-to-set-prices-offers-and-discounts', 'how-to-check-stock']),
+    'lace-shop-pos-software': ('lace shop', 'لیس شاپ', ['how-to-set-up-categories-and-units', 'how-to-add-products', 'how-to-make-a-sale', 'how-to-manage-customer-udhaar']),
     'clothing-store-pos-software': ('clothing store', 'کپڑوں کی دکان', ['how-to-add-products', 'how-to-print-barcode-labels', 'how-to-return-or-exchange-a-sale', 'how-to-set-prices-offers-and-discounts']),
 }
 

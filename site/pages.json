@@ -1623,5 +1623,70 @@
   "sec": "photo studio software, printing shop billing software, print shop POS Pakistan",
   "builder": "build_printing.py",
   "images": "gen_printing.py"
+ },
+ {
+  "n": "lace-shop-pos-software",
+  "src": "pages/website_lace_v1.html",
+  "url": "/industries/lace-shop-pos-software/",
+  "stage": "lace",
+  "stage_items": [
+   [
+    "Totals worked out by hand",
+    "ruler",
+    "b",
+    "10 gaz x Rs 70 = Rs 700",
+    "Type the gaz, amount is ready",
+    "Gaz"
+   ],
+   [
+    "Roll stock is a guess",
+    "layers",
+    "g",
+    "1 roll = 20 gaz",
+    "Stock drops with every cut",
+    "Rolls"
+   ],
+   [
+    "Balance in a register",
+    "book",
+    "y",
+    "Balance Rs 440 on the khata",
+    "Send it on WhatsApp",
+    "Udhaar"
+   ],
+   [
+    "Hundreds of lace rates",
+    "search",
+    "t",
+    "Search by name or design",
+    "Rate is already saved",
+    "Search"
+   ],
+   [
+    "Packets opened, count lost",
+    "box",
+    "g",
+    "Buy by packet, sell by piece",
+    "Buttons and nalki in pieces",
+    "Buttons"
+   ],
+   [
+    "Load-shedding stops billing",
+    "offline",
+    "b",
+    "Bills keep running",
+    "Sync when back online",
+    "Offline"
+   ]
+  ],
+  "cap": "",
+  "label": "",
+  "upd": true,
+  "title": "Lace Shop POS Software in Pakistan | UpTrendPos",
+  "desc": "Lace shop POS software for Pakistan. Sell lace and bukram by gaz, buttons by piece or packet, print the bill and keep udhaar. Works offline.",
+  "kw": "lace shop POS software",
+  "sec": "lace and button shop software, tailoring material shop software, button shop software",
+  "builder": "build_lace.py",
+  "images": "gen_lace.py"
  }
 ]

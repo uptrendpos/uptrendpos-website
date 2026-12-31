@@ -12,6 +12,7 @@ KW = {
 "clothing-store-pos-software": ["clothing store pos software","garments shop software","cloth shop software pakistan"],
 "shoe-store-pos-software": ["shoe store pos software","footwear shop software"],
 "tailor-shop-pos-software": ["tailor shop software","boutique management software"],
+"lace-shop-pos-software": ["lace shop pos software","lace shop software","tailoring material shop software"],
 "undergarments-shop-pos-software": ["undergarments shop software","hosiery shop pos software"],
 "bag-shop-pos-software": ["bag shop pos software","luggage store software"],
 "watch-shop-pos-software": ["watch shop software","watch store pos software"],

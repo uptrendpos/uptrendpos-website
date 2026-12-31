@@ -490,5 +490,23 @@
   "card_en": "Sell by kg, with a daily weight book.",
   "name_ur": "پھل، ڈرائی فروٹ اور سبزی کی دکان",
   "card_ur": "کلو کے حساب سے سیل اور روز کی وزن بک۔"
+ },
+ {
+  "order": 33,
+  "slug": "lace-shop-pos-software",
+  "name": "Lace, Button & Tailoring Material Shop",
+  "focus": "lace shop POS software",
+  "catalog": "0",
+  "specials": "New business type (Abdul, 31 Dec 2026; in the app 'Laces, Buttons & Tailoring Material'). Built by hand with Abdul, not by the daily run. Source: project doc claude/WEBSITE_Page_Data_Laces_Tailoring_Material_31Dec2026.md. Facts: FACTS.md 'Lace, Button & Tailoring Material'.",
+  "related": [
+   "tailor-shop-pos-software",
+   "clothing-store-pos-software",
+   "undergarments-shop-pos-software",
+   "artificial-jewellery-shop-pos-software"
+  ],
+  "status": "queued",
+  "card_en": "Lace by gaz, buttons by piece.",
+  "name_ur": "لیس، بٹن اور درزی کے سامان کی دکان",
+  "card_ur": "لیس گز کے حساب سے، بٹن پیس میں۔"
  }
 ]

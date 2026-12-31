@@ -147,7 +147,8 @@ c = dict(
         ('I also stitch clothes. Is this the right software?', 'This page is for shops that sell ready-made and unstitched clothes. If most of your work is stitching orders with customer sizes, see our <a href="https://uptrendpos.com/industries/tailor-shop-pos-software/">tailor shop POS software</a>.'),
         ('How much does clothing store POS software cost?', 'It depends on your plan. Basic suits one clothing shop, Pro suits a busy shop that needs barcode tags, and Enterprise suits a shop with two branches. Pay monthly or yearly after a 7-day free trial. See all prices on our <a href="https://uptrendpos.com/pos-software-pricing/">pricing page</a>.')]),
     related=[('tailor-shop-pos-software', 'Tailoring &amp; Boutique'), ('shoe-store-pos-software', 'Shoes &amp; Footwear'),
-             ('undergarments-shop-pos-software', 'Undergarments &amp; Hosiery'), ('cosmetics-store-pos-software', 'Cosmetics &amp; Beauty Store')],
+             ('undergarments-shop-pos-software', 'Undergarments &amp; Hosiery'), ('cosmetics-store-pos-software', 'Cosmetics &amp; Beauty Store'),
+             ('lace-shop-pos-software', 'Lace, Button &amp; Tailoring Material')],
     final=('Try UpTrendPos in your clothing shop for 7 days',
            'Make your first design in every size today and print your first bill, or message us and we will set it up with you. Simple clothing store POS software, made for Pakistani garment shops.'),
 )

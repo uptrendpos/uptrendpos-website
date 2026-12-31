@@ -250,6 +250,15 @@
    "short": "Artificial Jewellery"
   },
   {
+   "slug": "lace-shop-pos-software",
+   "name": "Lace, Button & Tailoring Material Shop",
+   "audience": "Lace, button and tailoring material shop owners",
+   "group": "fashion",
+   "icon": "spool",
+   "line": "Lace by gaz, buttons by piece",
+   "short": "Lace & Buttons"
+  },
+  {
    "slug": "electronics-store-pos-software",
    "name": "Electronics, Appliances & CCTV",
    "audience": "Electronics, home appliance and CCTV shop owners",
