@@ -1,5 +1,5 @@
 === UpTrendPos Site Kit ===
-Version: 1.9.20
+Version: 1.9.21
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -33,6 +33,9 @@ One plugin for the whole uptrendpos.com front end. It replaces the two WPCode sn
 4. Purge the cache. Nothing else to paste anywhere.
 
 == Changelog ==
+= 1.9.21 (31 Dec 2026) =
+* Business search, Urdu desktop: search box on the right, text on the left.
+
 = 1.9.20 (31 Dec 2026) =
 * Business search: also answers what was typed before the script was ready (slow internet); the box keeps the site font.
 

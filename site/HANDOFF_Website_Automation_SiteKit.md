@@ -277,8 +277,8 @@ Abdul: collect everything built so far, put it on the Features page and the Glas
 - **RUNBOOK fix:** overlap_check.js needs `KIT=/home/claude/kit/uptrendpos-site-kit`. With the old path it ran without CSS.
 - **Seen, not changed:** breadcrumb names with "&" are written as "&amp;" in the JSON-LD of all business pages (Rank Math escapes them). JSON is valid.
 
-## 29. 31 Dec 2026: business search on Home, EN + UR (Site Kit 1.9.20)
-**Live: Site Kit 1.9.20.** (1.9.18 and 1.9.19 were steps of the same work.) Abdul: too many business types, the customer must search his own on Home.
+## 29. 31 Dec 2026: business search on Home, EN + UR (Site Kit 1.9.21)
+**Live: Site Kit 1.9.21.** (1.9.18 to 1.9.20 were steps of the same work. 1.9.21: on the Urdu desktop page the search box is on the right and the text on the left, Abdul's wish.) Abdul: too many business types, the customer must search his own on Home.
 - **Where:** between the stages strip (`.utp-models`) and the group cards (`.utp-ind`), pages `home.html` and `ur.html`. Block `<div class="utp-bf" data-bf ...>`; all its texts (also the "nothing found" text) stand in the page code, so the Urdu font covers them.
 - **How it finds:** names and links come from the cards on the page (Urdu page = Urdu names, /ur/ links). Extra words come from `data/industries.json`, field `find`: English, Roman Urdu, Urdu script. A star (`*darzi`) puts a type first for that word. Stage words are the 4th value in `utpk_models()`; a stage that is not live shows "Coming soon" without a link. Small spelling mistakes are accepted (farmacy, kiriyana). Nothing found: WhatsApp with the typed word in the message.
 - **New business type:** it is found by its name at once. Add its `find` words in industries.json too, then add 1 or 2 queries to `search_check.js`.

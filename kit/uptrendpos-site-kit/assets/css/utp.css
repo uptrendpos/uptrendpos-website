@@ -2138,6 +2138,8 @@ body.utp-ur-mode .utp-nav .utn-mbar-t{font-size:15px}body.utp-ur-mode .utp-nav .
 .utp.utp-urdu .utp-bf .bf-res li>a:hover::after,.utp.utp-urdu .utp-bf .bf-res li.is-on>a::after{transform:translateX(-3px) scaleX(-1)}
 .utp.utp-urdu .utp-bf .bf-none p{font-size:18px;line-height:2}
 .utp.utp-urdu .utp-bf .bf-wa{font-size:18px;font-weight:400;line-height:1.6;padding:6px 20px 10px}
+/* 1.9.21 Urdu desktop: the search box starts on the right, the text stands on the left (Abdul, 31 Dec 2026) */
+@media (min-width:1001px){.utp.utp-urdu .utp-bf{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.utp.utp-urdu .utp-bf .bf-txt{order:2}}
 @media (max-width:1000px){.utp .utp-bf{grid-template-columns:minmax(0,1fr);padding:24px 24px 22px}}
 @media (max-width:600px){
 .utp .utp-bf{padding:22px 16px 20px;border-radius:20px;scroll-margin-top:84px}
