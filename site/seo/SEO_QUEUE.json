@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -325,14 +325,17 @@
    "status": "waiting-approval",
    "date": "2026-12-30",
    "request_id": "859e68ec",
-   "note": "30 Dec daily run: content_propose request 859e68ec (pending): post 'FBR POS Registration for Shops: Step by Step Guide (2026)', slug fbr-pos-registration-guide, keyword 'fbr pos registration' (FBR page keeps 'fbr pos integration', so they do not compete). Outline from the live FBR page + FACTS only (Tier-1 tests, IRIS, per-counter POS details, Sandbox/Production, offline + 24 h, Tax Asaan QR, Pro and Enterprise). No penalty amounts, no 'licensed integrator', no 'approved/certified'. Next run: if approved, content_create with the full post (expect the claims check to refuse plan prices and 'free trial' as in C11: say 'try for 7 days with no fee', send prices to Pricing), then link it from /fbr-pos-integration/ (md5 rule) and add rank tracker keywords. | 30 Dec, Abdul (live reply): approving; the post must say the integration is fully built by UpTrendPos - the customer only gives his FBR details, our team adds them and FBR integration starts working (now in FACTS.md). Full post written to that rule: site/seo/blog/fbr-pos-registration-guide.html (~1,440 words, 'Your part and our part' section, Step 5 'Send your details to us and go live', 6 internal links). Request was still 'pending' at 16:45 PKT, so not published yet. Next run: if approved, content_create with this file (title/seo below), then link from /fbr-pos-integration/. SEO title 'FBR POS Registration for Shops: Step by Step (2026)'; desc 'FBR POS registration in 5 steps: check Tier-1, get NTN and STRN in IRIS, register each counter, then send us your details. We add them and FBR goes live.'"
+   "note": "30 Dec daily run: content_propose request 859e68ec (pending): post 'FBR POS Registration for Shops: Step by Step Guide (2026)', slug fbr-pos-registration-guide, keyword 'fbr pos registration' (FBR page keeps 'fbr pos integration', so they do not compete). Outline from the live FBR page + FACTS only (Tier-1 tests, IRIS, per-counter POS details, Sandbox/Production, offline + 24 h, Tax Asaan QR, Pro and Enterprise). No penalty amounts, no 'licensed integrator', no 'approved/certified'. Next run: if approved, content_create with the full post (expect the claims check to refuse plan prices and 'free trial' as in C11: say 'try for 7 days with no fee', send prices to Pricing), then link it from /fbr-pos-integration/ (md5 rule) and add rank tracker keywords. | 30 Dec, Abdul (live reply): approving; the post must say the integration is fully built by UpTrendPos - the customer only gives his FBR details, our team adds them and FBR integration starts working (now in FACTS.md). Full post written to that rule: site/seo/blog/fbr-pos-registration-guide.html (~1,440 words, 'Your part and our part' section, Step 5 'Send your details to us and go live', 6 internal links). Request was still 'pending' at 16:45 PKT, so not published yet. Next run: if approved, content_create with this file (title/seo below), then link from /fbr-pos-integration/. SEO title 'FBR POS Registration for Shops: Step by Step (2026)'; desc 'FBR POS registration in 5 steps: check Tier-1, get NTN and STRN in IRIS, register each counter, then send us your details. We add them and FBR goes live.' | 31 Dec daily run: 859e68ec still 'pending' in content_requests, not published. Next run checks again."
   },
   {
    "order": 22,
    "id": "C13",
    "kind": "blog",
    "task": "Blog guide 3: 'Khata app vs POS software: which one does a shop need?'",
-   "status": "todo"
+   "status": "waiting-approval",
+   "date": "2026-12-31",
+   "request_id": "6265d3f7",
+   "note": "31 Dec daily run: content_propose request 6265d3f7 (pending): post 'Khata App vs POS Software: Which One Does Your Shop Need?', slug khata-app-vs-pos-software, keyword 'khata app vs pos software' (Udhaar Khata App page keeps 'udhaar khata app', so they do not compete). Outline from FACTS + live /udhaar-khata-app/ only: one bill updates stock, cash and khata (no double typing), side-by-side table, when a khata app is enough vs when POS is needed, offline (cash, udhaar, qist sync later), qist Pro+, udhaar in every plan, moving from a register, FAQ 6. No app or company names. Connector says do not write the content before approval, so no draft yet. Next run: if approved, content_create (send prices to Pricing, say 'try for 7 days with no fee' as in C11), link from /udhaar-khata-app/ (md5 rule), rank tracker +2."
   },
   {
    "order": 23,
