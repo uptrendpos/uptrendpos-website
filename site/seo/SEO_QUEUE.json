@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "plan": "site/seo/SEO_Audit_and_Ranking_Plan_21Dec2026.md",
  "queue": [
   {
@@ -350,7 +350,10 @@
    "id": "C14",
    "kind": "blog",
    "task": "Blog guide 4: 'Thermal printer and barcode scanner for a shop: what works with UpTrendPos' (only hardware listed in the Help Center printer guide).",
-   "status": "todo"
+   "status": "waiting-approval",
+   "date": "2027-01-01",
+   "request_id": "dce8d3fd",
+   "note": "1 Jan 2027 daily run: content_propose request dce8d3fd (pending): post 'Thermal Printer and Barcode Scanner for Your Shop: What Works with UpTrendPos', slug pos-printer-barcode-scanner-guide, keyword 'thermal printer and barcode scanner for pos' (Barcode Billing Software page keeps 'barcode billing software', so they do not compete). Outline only from FACTS + Help Center guides how-to-set-up-printers-and-letterhead and how-to-print-barcode-labels: thermal 80/58 mm, small Type-C printer on the phone, Bluetooth simple mode, A4/A5, printer per document, letterhead, USB / Bluetooth (HID) / phone-camera scanners, labels Pro+, weighing-scale labels, WhatsApp bill without a printer, offline. No brand names, no hardware prices. Connector says do not write before approval. Next run: if approved, content_create (send prices to Pricing, 'try for 7 days with no fee'), link from /barcode-billing-software/ (md5 rule), rank tracker +2."
   }
  ]
 }
