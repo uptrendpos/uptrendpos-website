@@ -392,8 +392,10 @@
   "order": 46,
   "slug": "udhaar-khata-app",
   "kind": "core",
-  "status": "queued",
-  "note": "added by SEO run 2026-12-27 (C2 feature page, catch-up run) | 31 Dec 2026 (SEO run C13): EN now links /khata-app-vs-pos-software/ (English-only blog post) after the FBR line; translate as it is live."
+  "status": "published",
+  "note": "added by SEO run 2026-12-27 (C2 feature page, catch-up run) | 31 Dec 2026 (SEO run C13): EN now links /khata-app-vs-pos-software/ (English-only blog post) after the FBR line; translate as it is live.",
+  "published": "2027-01-01",
+  "url": "https://uptrendpos.com/ur/udhaar-khata-app/"
  },
  {
   "order": 46,

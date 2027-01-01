@@ -1,0 +1,684 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]Udhaar Khata App[[/s1]]",
+   "ur": "[[s1]]ادھار کھاتہ ایپ[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "Khata inside your POS",
+   "ur": "کھاتہ آپ کے POS کے اندر"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "Udhaar khata app that keeps every rupee [[s1]]on record.[[/s1]]",
+   "ur": "ادھار کھاتہ ایپ، جس میں ہر روپیہ [[s1]]ریکارڈ پر رہے۔[[/s1]]"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "UpTrendPos is an udhaar khata app built into your POS. When you bill on udhaar, the amount goes to the customer's khata on its own. Take payments, send receipts and WhatsApp reminders, and set an udhaar limit. On the Windows and Android apps it keeps working even when the internet is down.",
+   "ur": "UpTrendPos ایک ادھار کھاتہ ایپ ہے جو آپ کے POS کے اندر ہی موجود ہے۔ جب آپ ادھار پر بل بناتے ہیں تو رقم خود بخود گاہک کے کھاتے میں چلی جاتی ہے۔ ادائیگی وصول کریں، رسید اور یاد دہانی واٹس ایپ پر بھیجیں، اور ادھار کی حد مقرر کریں۔ ونڈوز اور اینڈرائیڈ ایپ پر یہ انٹرنیٹ بند ہونے پر بھی چلتی رہتی ہے۔"
+  },
+  {
+   "id": "u5",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Ask on WhatsApp[[/a1]] [[a3]]Start 7-day free trial[[/a3]]",
+   "ur": "[[a1]][[s2]] واٹس ایپ پر پوچھیں[[/a1]] [[a3]]7 دن مفت آزمائیں[[/a3]]"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Khata for every customer",
+   "ur": "ہر گاہک کا الگ کھاتہ"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "WhatsApp reminders",
+   "ur": "واٹس ایپ پر یاد دہانی"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Works offline",
+   "ur": "آف لائن چلتا ہے"
+  },
+  {
+   "id": "u9",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u10",
+   "tag": "h2",
+   "en": "The paper udhaar register costs you money",
+   "ur": "ادھار کا کاغذی رجسٹر آپ کا نقصان کرواتا ہے"
+  },
+  {
+   "id": "u11",
+   "tag": "p",
+   "en": "Most shops in Pakistan sell on udhaar every day. The kiryana regular, the farmer who pays after the harvest, the contractor who pays at month end. On paper, a page gets lost, a figure is written twice, and a customer says \"I already paid\". Nobody remembers who is 30 days late, and asking for money face to face feels awkward.",
+   "ur": "پاکستان کی زیادہ تر دکانیں روز ادھار پر بیچتی ہیں۔ کریانہ کا پرانا گاہک، فصل کے بعد پیسے دینے والا کسان، مہینے کے آخر میں ادائیگی کرنے والا ٹھیکیدار۔ کاغذ پر کبھی صفحہ گم ہو جاتا ہے، کبھی رقم دو بار لکھی جاتی ہے، اور گاہک کہتا ہے ”میں تو دے چکا ہوں“۔ کسی کو یاد نہیں رہتا کہ کون 30 دن لیٹ ہے، اور آمنے سامنے پیسے مانگنا عجیب لگتا ہے۔"
+  },
+  {
+   "id": "u12",
+   "tag": "p",
+   "en": "A separate khata app on the phone helps a little, but then every udhaar sale is typed twice: once on the bill and once in the app. UpTrendPos keeps the khata inside the POS. One bill updates the stock, the cash and the customer's balance together, so the khata is always right.",
+   "ur": "فون پر الگ کھاتہ ایپ سے تھوڑی مدد ملتی ہے، لیکن پھر ہر ادھار فروخت دو بار لکھنی پڑتی ہے: ایک بار بل پر اور ایک بار ایپ میں۔ UpTrendPos کھاتہ POS کے اندر ہی رکھتا ہے۔ ایک ہی بل سے اسٹاک، کیش اور گاہک کا بیلنس ایک ساتھ اپڈیٹ ہوتے ہیں، اس لیے کھاتہ ہمیشہ درست رہتا ہے۔"
+  },
+  {
+   "id": "u13",
+   "tag": "span",
+   "en": "What you get",
+   "ur": "آپ کو کیا ملتا ہے"
+  },
+  {
+   "id": "u14",
+   "tag": "h2",
+   "en": "What the UpTrendPos udhaar khata app does",
+   "ur": "UpTrendPos ادھار کھاتہ ایپ کیا کرتی ہے"
+  },
+  {
+   "id": "u15",
+   "tag": "p",
+   "en": "Everything you did in the register, plus the things paper never could.",
+   "ur": "وہ سب کچھ جو آپ رجسٹر میں کرتے تھے، اور وہ بھی جو کاغذ کبھی نہیں کر سکتا تھا۔"
+  },
+  {
+   "id": "u16",
+   "tag": "h3",
+   "en": "A khata for every customer",
+   "ur": "ہر گاہک کا اپنا کھاتہ"
+  },
+  {
+   "id": "u17",
+   "tag": "p",
+   "en": "Each customer gets a ledger with every bill, its total, what was paid and what is left. The balance is always up to date.",
+   "ur": "ہر گاہک کا ایک کھاتہ ہوتا ہے جس میں ہر بل، اس کی کل رقم، کتنی ادائیگی ہوئی اور کتنی باقی ہے، سب درج ہوتا ہے۔ بیلنس ہمیشہ تازہ رہتا ہے۔"
+  },
+  {
+   "id": "u18",
+   "tag": "h3",
+   "en": "Take payments in a few taps",
+   "ur": "چند ٹیپ میں ادائیگی وصول کریں"
+  },
+  {
+   "id": "u19",
+   "tag": "p",
+   "en": "Tap Pay, type the amount and pick cash or bank. The payment goes on the khata and the balance drops at once.",
+   "ur": "ادائیگی کا بٹن دبائیں، رقم لکھیں اور کیش یا بینک چنیں۔ ادائیگی کھاتے میں درج ہو جاتی ہے اور بیلنس اسی وقت کم ہو جاتا ہے۔"
+  },
+  {
+   "id": "u20",
+   "tag": "h3",
+   "en": "Receipts and statements",
+   "ur": "رسیدیں اور اسٹیٹمنٹ"
+  },
+  {
+   "id": "u21",
+   "tag": "p",
+   "en": "Print the payment receipt or send it on WhatsApp. Share a full statement as a PDF, print it or send it on WhatsApp.",
+   "ur": "ادائیگی کی رسید پرنٹ کریں یا واٹس ایپ پر بھیجیں۔ پوری اسٹیٹمنٹ PDF میں شیئر کریں، پرنٹ کریں یا واٹس ایپ پر بھیج دیں۔"
+  },
+  {
+   "id": "u22",
+   "tag": "h3",
+   "en": "WhatsApp reminders",
+   "ur": "واٹس ایپ پر یاد دہانی"
+  },
+  {
+   "id": "u23",
+   "tag": "p",
+   "en": "Payment Reminders lists udhaar that is 7+, 15+ or 30+ days late. Send each customer a polite reminder on WhatsApp.",
+   "ur": "ادائیگی کی یاد دہانی والی اسکرین وہ ادھار دکھاتی ہے جو 7+، 15+ یا 30+ دن لیٹ ہے۔ ہر گاہک کو واٹس ایپ پر شائستہ یاد دہانی بھیجیں۔"
+  },
+  {
+   "id": "u24",
+   "tag": "h3",
+   "en": "Udhaar limit",
+   "ur": "ادھار کی حد"
+  },
+  {
+   "id": "u25",
+   "tag": "p",
+   "en": "Set a limit per customer or for the whole shop. The app shows what is left while billing and stops a bill that would cross it.",
+   "ur": "ہر گاہک کے لیے الگ یا پوری دکان کے لیے ایک حد مقرر کریں۔ بل بناتے وقت ایپ دکھاتی ہے کہ کتنی حد باقی ہے، اور حد سے اوپر جانے والا بل روک دیتی ہے۔"
+  },
+  {
+   "id": "u26",
+   "tag": "h3",
+   "en": "Works offline",
+   "ur": "آف لائن چلتا ہے"
+  },
+  {
+   "id": "u27",
+   "tag": "p",
+   "en": "Udhaar entries are saved on the device when the internet is down and sync to every device when it is back.",
+   "ur": "انٹرنیٹ بند ہو تو ادھار کے اندراج ڈیوائس پر محفوظ ہو جاتے ہیں، اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتے ہیں۔"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "See it step by step in the Help Center: [[a1]]how to give udhaar and collect payments[[/a1]], [[a2]]how to make a sale[[/a2]] and [[a3]]how to see reports[[/a3]].",
+   "ur": "پورا طریقہ ہیلپ سینٹر میں قدم بہ قدم دیکھیں: [[a1]]ادھار کیسے دیں اور وصولی کیسے کریں[[/a1]]، [[a2]]سیل کیسے کریں[[/a2]] اور [[a3]]رپورٹس کیسے دیکھیں[[/a3]]۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u30",
+   "tag": "h2",
+   "en": "How udhaar works from bill to payment",
+   "ur": "بل سے ادائیگی تک ادھار کیسے چلتا ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Five simple steps. The app keeps the totals for you.",
+   "ur": "پانچ آسان قدم۔ حساب کتاب ایپ خود رکھتی ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "li",
+   "en": "[[s1]]Bill on udhaar[[/s1]][[s2]]Add the items as usual, tap Udhaar in the cart and pick the customer. The amount goes to his ledger.[[/s2]]",
+   "ur": "[[s1]]ادھار پر بل بنائیں[[/s1]][[s2]]معمول کے مطابق آئٹم ڈالیں، کارٹ میں ادھار پر ٹیپ کریں اور گاہک چنیں۔ رقم اس کے کھاتے میں چلی جاتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u33",
+   "tag": "li",
+   "en": "[[s1]]The bill shows the old balance[[/s1]][[s2]]Bills can show the previous balance and the amount in words, so the customer sees what he owes in total.[[/s2]]",
+   "ur": "[[s1]]بل پر پرانا بیلنس بھی آتا ہے[[/s1]][[s2]]بل پر پچھلا بیلنس اور رقم لفظوں میں دکھائی جا سکتی ہے، تاکہ گاہک دیکھ لے کہ اس کے ذمے کل کتنی رقم ہے۔[[/s2]]"
+  },
+  {
+   "id": "u34",
+   "tag": "li",
+   "en": "[[s1]]He pays, in full or in parts[[/s1]][[s2]]Open the Customer Ledger, tap Pay, type the amount and pick cash or bank. The balance drops at once.[[/s2]]",
+   "ur": "[[s1]]گاہک پوری یا تھوڑی تھوڑی ادائیگی کرتا ہے[[/s1]][[s2]]گاہک کا کھاتہ کھولیں، ادائیگی کا بٹن دبائیں، رقم لکھیں اور کیش یا بینک چنیں۔ بیلنس اسی وقت کم ہو جاتا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u35",
+   "tag": "li",
+   "en": "[[s1]]He gets a receipt[[/s1]][[s2]]Print the payment receipt or send it on WhatsApp, so there is no \"I already paid\" later.[[/s2]]",
+   "ur": "[[s1]]اسے رسید ملتی ہے[[/s1]][[s2]]ادائیگی کی رسید پرنٹ کریں یا واٹس ایپ پر بھیجیں، تاکہ بعد میں ”میں تو دے چکا ہوں“ والی بات نہ ہو۔[[/s2]]"
+  },
+  {
+   "id": "u36",
+   "tag": "li",
+   "en": "[[s1]]Late payers get a reminder[[/s1]][[s2]]Payment Reminders shows who is 7, 15 or 30+ days late. Send a WhatsApp reminder in one tap each.[[/s2]]",
+   "ur": "[[s1]]لیٹ گاہکوں کو یاد دہانی جاتی ہے[[/s1]][[s2]]ادائیگی کی یاد دہانی والی اسکرین دکھاتی ہے کہ کون 7، 15 یا 30+ دن لیٹ ہے۔ ہر گاہک کو ایک ٹیپ میں واٹس ایپ پر یاد دہانی بھیجیں۔[[/s2]]"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "The bill, the stock, the cash and the customer's khata update together. You never copy a sale into a second book.",
+   "ur": "بل، اسٹاک، کیش اور گاہک کا کھاتہ ایک ساتھ اپڈیٹ ہوتے ہیں۔ آپ کو کوئی سیل دوسری کاپی میں نہیں اتارنی پڑتی۔"
+  },
+  {
+   "id": "u38",
+   "tag": "span",
+   "en": "Recovery tools",
+   "ur": "وصولی کے ٹولز"
+  },
+  {
+   "id": "u39",
+   "tag": "h2",
+   "en": "Collect udhaar faster",
+   "ur": "ادھار کی وصولی تیز کریں"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Giving udhaar is easy. Getting it back is the hard part. These tools help.",
+   "ur": "ادھار دینا آسان ہے۔ واپس لینا مشکل کام ہے۔ یہ ٹولز اس میں مدد کرتے ہیں۔"
+  },
+  {
+   "id": "u41",
+   "tag": "h3",
+   "en": "Areas and routes",
+   "ur": "علاقے اور روٹ"
+  },
+  {
+   "id": "u42",
+   "tag": "p",
+   "en": "Group customers by area or route for recovery visits and see area-wise reports.",
+   "ur": "وصولی کے چکر کے لیے گاہکوں کو علاقے یا روٹ کے حساب سے گروپ کریں، اور علاقے کے حساب سے رپورٹس دیکھیں۔"
+  },
+  {
+   "id": "u43",
+   "tag": "h3",
+   "en": "Aging and dashboard",
+   "ur": "پرانا ادھار اور ڈیش بورڈ"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "The home dashboard shows paid vs udhaar and pending udhaar. Accounts include AR aging, so you see old balances first.",
+   "ur": "ہوم ڈیش بورڈ پر ادا شدہ اور ادھار کا موازنہ اور باقی ادھار نظر آتا ہے۔ حسابات میں ادھار کی مدت والی رپورٹ بھی ہے، اس لیے پرانا بیلنس سب سے پہلے دکھتا ہے۔"
+  },
+  {
+   "id": "u45",
+   "tag": "h3",
+   "en": "Party set-off",
+   "ur": "گاہک اور سپلائر کا حساب برابر"
+  },
+  {
+   "id": "u46",
+   "tag": "p",
+   "en": "When a customer is also your supplier, set-off nets his udhaar against what you owe him, with no cash moving.",
+   "ur": "جب کوئی گاہک آپ کا سپلائر بھی ہو تو اس کا ادھار اس رقم سے برابر کیا جا سکتا ہے جو آپ نے اسے دینی ہے، کیش کے لین دین کے بغیر۔"
+  },
+  {
+   "id": "u47",
+   "tag": "h3",
+   "en": "Customer CRM",
+   "ur": "گاہکوں کا ریکارڈ"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "See who bought in the last 30 days, who has not come for 90 days and who owes udhaar, then send them a message.",
+   "ur": "دیکھیں کہ پچھلے 30 دن میں کس نے خریداری کی، کون 90 دن سے نہیں آیا اور کس پر ادھار ہے، پھر انہیں پیغام بھیجیں۔"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Find any customer by name, phone, code, CNIC or khata number. See [[a1]]all UpTrendPos features[[/a1]], or [[a2]]download UpTrendPos for Windows or Android[[/a2]].",
+   "ur": "کسی بھی گاہک کو نام، فون، کوڈ، شناختی کارڈ نمبر یا کھاتہ نمبر سے تلاش کریں۔ [[a1]]UpTrendPos کے تمام فیچرز[[/a1]] دیکھیں، یا [[a2]]ونڈوز یا اینڈرائیڈ کے لیے UpTrendPos ڈاؤن لوڈ کریں[[/a2]]۔"
+  },
+  {
+   "id": "u50",
+   "tag": "span",
+   "en": "Compare",
+   "ur": "موازنہ"
+  },
+  {
+   "id": "u51",
+   "tag": "h2",
+   "en": "Paper register vs the UpTrendPos udhaar khata app",
+   "ur": "کاغذی رجسٹر اور UpTrendPos ادھار کھاتہ ایپ"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "The same udhaar, kept two ways.",
+   "ur": "ادھار وہی، رکھنے کے طریقے دو۔"
+  },
+  {
+   "id": "u53",
+   "tag": "caption",
+   "en": "Paper udhaar register compared with the UpTrendPos udhaar khata app",
+   "ur": "کاغذی ادھار رجسٹر کا UpTrendPos ادھار کھاتہ ایپ سے موازنہ"
+  },
+  {
+   "id": "u54",
+   "tag": "th",
+   "en": "In your shop",
+   "ur": "آپ کی دکان میں"
+  },
+  {
+   "id": "u55",
+   "tag": "th",
+   "en": "Paper register",
+   "ur": "کاغذی رجسٹر"
+  },
+  {
+   "id": "u56",
+   "tag": "th",
+   "en": "UpTrendPos",
+   "ur": "UpTrendPos"
+  },
+  {
+   "id": "u57",
+   "tag": "th",
+   "en": "Customer balance",
+   "ur": "گاہک کا بیلنس"
+  },
+  {
+   "id": "u58",
+   "tag": "td",
+   "en": "Add up the pages by hand",
+   "ur": "صفحے کھول کر خود جمع کریں"
+  },
+  {
+   "id": "u59",
+   "tag": "td",
+   "en": "Shown on the khata at once",
+   "ur": "کھاتے میں فوراً نظر آتا ہے"
+  },
+  {
+   "id": "u60",
+   "tag": "th",
+   "en": "Proof of payment",
+   "ur": "ادائیگی کا ثبوت"
+  },
+  {
+   "id": "u61",
+   "tag": "td",
+   "en": "A signature, if you remember",
+   "ur": "دستخط، اگر لینا یاد رہے"
+  },
+  {
+   "id": "u62",
+   "tag": "td",
+   "en": "Receipt on print or WhatsApp",
+   "ur": "پرنٹ یا واٹس ایپ پر رسید"
+  },
+  {
+   "id": "u63",
+   "tag": "th",
+   "en": "Late payers",
+   "ur": "لیٹ ادائیگی والے"
+  },
+  {
+   "id": "u64",
+   "tag": "td",
+   "en": "Hard to find",
+   "ur": "ڈھونڈنا مشکل"
+  },
+  {
+   "id": "u65",
+   "tag": "td",
+   "en": "7, 15, 30+ days list",
+   "ur": "7, 15, 30+ دن کی فہرست"
+  },
+  {
+   "id": "u66",
+   "tag": "th",
+   "en": "Too much udhaar",
+   "ur": "حد سے زیادہ ادھار"
+  },
+  {
+   "id": "u67",
+   "tag": "td",
+   "en": "Noticed too late",
+   "ur": "بہت دیر سے پتا چلتا ہے"
+  },
+  {
+   "id": "u68",
+   "tag": "td",
+   "en": "Limit stops the bill",
+   "ur": "حد آنے پر بل رک جاتا ہے"
+  },
+  {
+   "id": "u69",
+   "tag": "th",
+   "en": "Lost or wet page",
+   "ur": "صفحہ گم یا گیلا ہو جائے"
+  },
+  {
+   "id": "u70",
+   "tag": "td",
+   "en": "Udhaar lost",
+   "ur": "ادھار ڈوب گیا"
+  },
+  {
+   "id": "u71",
+   "tag": "td",
+   "en": "Backup and restore",
+   "ur": "بیک اپ اور ری اسٹور"
+  },
+  {
+   "id": "u72",
+   "tag": "span",
+   "en": "Udhaar and qist",
+   "ur": "ادھار اور قسطیں"
+  },
+  {
+   "id": "u73",
+   "tag": "h2",
+   "en": "Selling on installments too?",
+   "ur": "قسطوں پر بھی بیچتے ہیں؟"
+  },
+  {
+   "id": "u74",
+   "tag": "p",
+   "en": "Udhaar is open credit that the customer pays when he can. Qist is a fixed plan: an advance, a number of installments and due dates. On the Pro and Enterprise plans, UpTrendPos runs both. Every qist plan carries a khata number, each installment has its own Pay button, and late installments show in Payment Reminders next to overdue udhaar. Read [[a1]]how to sell on installments[[/a1]].",
+   "ur": "ادھار کھلا کھاتہ ہے، گاہک جب ہو سکے ادا کرتا ہے۔ قسطوں کا پلان طے شدہ ہوتا ہے: ایڈوانس، قسطوں کی تعداد اور ادائیگی کی تاریخیں۔ Pro اور Enterprise پلان پر UpTrendPos دونوں چلاتا ہے۔ قسطوں کے ہر پلان کا اپنا کھاتہ نمبر ہوتا ہے، ہر قسط کے ساتھ ادائیگی کا اپنا بٹن ہوتا ہے، اور لیٹ قسطیں ادائیگی کی یاد دہانی میں لیٹ ادھار کے ساتھ ہی نظر آتی ہیں۔ پڑھیں: [[a1]]قسطوں پر کیسے بیچیں[[/a1]]۔"
+  },
+  {
+   "id": "u75",
+   "tag": "span",
+   "en": "Who uses it",
+   "ur": "کون استعمال کرتا ہے"
+  },
+  {
+   "id": "u76",
+   "tag": "h2",
+   "en": "Shops that run on udhaar",
+   "ur": "وہ دکانیں جو ادھار پر چلتی ہیں"
+  },
+  {
+   "id": "u77",
+   "tag": "p",
+   "en": "Every shop gives some credit. For these trades the udhaar khata is a daily tool.",
+   "ur": "تھوڑا بہت ادھار ہر دکان دیتی ہے۔ ان کاروباروں کے لیے ادھار کھاتہ روز کے کام کی چیز ہے۔"
+  },
+  {
+   "id": "u78",
+   "tag": "div",
+   "en": "[[a1]]Grocery and kiryana stores[[/a1]] [[a2]]Fertilizer and agri dealers[[/a2]] [[a3]]Hardware stores[[/a3]] [[a4]]Pharmacies and medical stores[[/a4]] [[a5]]Electrical stores[[/a5]] [[a6]]Meat and chicken shops[[/a6]] [[a7]]All business types[[/a7]]",
+   "ur": "[[a1]]کریانہ اسٹور[[/a1]] [[a2]]کھاد اور زرعی ڈیلر[[/a2]] [[a3]]ہارڈویئر اسٹور[[/a3]] [[a4]]فارمیسی اور میڈیکل اسٹور[[/a4]] [[a5]]الیکٹریکل اسٹور[[/a5]] [[a6]]گوشت اور چکن کی دکانیں[[/a6]] [[a7]]تمام کاروبار[[/a7]]"
+  },
+  {
+   "id": "u79",
+   "tag": "h2",
+   "en": "The udhaar khata comes with every plan",
+   "ur": "ادھار کھاتہ ہر پلان میں شامل ہے"
+  },
+  {
+   "id": "u80",
+   "tag": "p",
+   "en": "Basic, Pro and Enterprise all have udhaar, the customer ledger, statements and WhatsApp reminders. Pro adds qist and FBR invoices. Enterprise covers up to 2 branches and 9 users. Try any plan free for 7 days.",
+   "ur": "Basic، Pro اور Enterprise، تینوں میں ادھار، گاہک کا کھاتہ، اسٹیٹمنٹ اور واٹس ایپ پر یاد دہانی شامل ہیں۔ Pro میں قسطیں اور FBR انوائس بھی ملتی ہیں۔ Enterprise میں 2 برانچز اور 9 یوزرز تک کی گنجائش ہے۔ کوئی بھی پلان 7 دن مفت آزمائیں۔"
+  },
+  {
+   "id": "u81",
+   "tag": "a",
+   "en": "See plans and prices",
+   "ur": "پلان اور قیمتیں دیکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "p",
+   "en": "Load-shedding in your area? Read about our [[a1]]offline POS software[[/a1]]. Need FBR bills too? See [[a2]]FBR POS integration[[/a2]]. Still on a separate khata app? Read [[a3]]khata app vs POS software[[/a3]].",
+   "ur": "آپ کے علاقے میں لوڈشیڈنگ ہوتی ہے؟ ہمارے [[a1]]آف لائن POS سافٹ ویئر[[/a1]] کے بارے میں پڑھیں۔ FBR بل بھی چاہئیں؟ [[a2]]FBR POS انٹیگریشن[[/a2]] دیکھیں۔ ابھی تک الگ کھاتہ ایپ استعمال کر رہے ہیں؟ [[a3]]کھاتہ ایپ اور POS سافٹ ویئر کا موازنہ[[/a3]] پڑھیں۔"
+  },
+  {
+   "id": "u83",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u84",
+   "tag": "h2",
+   "en": "Udhaar khata app questions",
+   "ur": "ادھار کھاتہ ایپ کے بارے میں سوال"
+  },
+  {
+   "id": "u85",
+   "tag": "summary",
+   "en": "What is an udhaar khata app?",
+   "ur": "ادھار کھاتہ ایپ کیا ہے؟"
+  },
+  {
+   "id": "u86",
+   "tag": "p",
+   "en": "An udhaar khata app replaces the paper register where a shop writes credit sales. In UpTrendPos the khata is part of your POS: when you bill on udhaar, the amount goes to the customer's ledger on its own, and every payment brings the balance down.",
+   "ur": "ادھار کھاتہ ایپ اس کاغذی رجسٹر کی جگہ لیتی ہے جس میں دکاندار ادھار فروخت لکھتا ہے۔ UpTrendPos میں کھاتہ آپ کے POS کا حصہ ہے: جب آپ ادھار پر بل بناتے ہیں تو رقم خود بخود گاہک کے کھاتے میں چلی جاتی ہے، اور ہر ادائیگی سے بیلنس کم ہوتا جاتا ہے۔"
+  },
+  {
+   "id": "u87",
+   "tag": "summary",
+   "en": "Does the udhaar khata work without internet?",
+   "ur": "کیا ادھار کھاتہ انٹرنیٹ کے بغیر چلتا ہے؟"
+  },
+  {
+   "id": "u88",
+   "tag": "p",
+   "en": "Yes. Cash bills, udhaar and qist work offline on the Windows and Android apps and sync when the internet is back, so the customer's khata is the same on every device.",
+   "ur": "جی ہاں۔ کیش بل، ادھار اور قسطیں ونڈوز اور اینڈرائیڈ ایپ پر آف لائن چلتے ہیں اور انٹرنیٹ واپس آنے پر سنک ہو جاتے ہیں، اس لیے گاہک کا کھاتہ ہر ڈیوائس پر ایک جیسا رہتا ہے۔"
+  },
+  {
+   "id": "u89",
+   "tag": "summary",
+   "en": "Can I send udhaar reminders on WhatsApp?",
+   "ur": "کیا میں ادھار کی یاد دہانی واٹس ایپ پر بھیج سکتا ہوں؟"
+  },
+  {
+   "id": "u90",
+   "tag": "p",
+   "en": "Yes. Open Payment Reminders, choose udhaar overdue, filter by 7+, 15+ or 30+ days late and send WhatsApp reminders one by one. Statements and payment receipts can also go on WhatsApp.",
+   "ur": "جی ہاں۔ ادائیگی کی یاد دہانی والی اسکرین کھولیں، لیٹ ادھار چنیں، 7+، 15+ یا 30+ دن لیٹ کا فلٹر لگائیں اور ایک ایک کر کے واٹس ایپ پر یاد دہانی بھیجیں۔ اسٹیٹمنٹ اور ادائیگی کی رسیدیں بھی واٹس ایپ پر بھیجی جا سکتی ہیں۔"
+  },
+  {
+   "id": "u91",
+   "tag": "summary",
+   "en": "Can I stop a customer from taking too much udhaar?",
+   "ur": "کیا میں کسی گاہک کو بہت زیادہ ادھار لینے سے روک سکتا ہوں؟"
+  },
+  {
+   "id": "u92",
+   "tag": "p",
+   "en": "Yes. Set an udhaar limit for one customer or for the whole shop. The app shows what is left while billing and stops the bill that would cross the limit.",
+   "ur": "جی ہاں۔ ایک گاہک کے لیے یا پوری دکان کے لیے ادھار کی حد مقرر کریں۔ بل بناتے وقت ایپ دکھاتی ہے کہ کتنی حد باقی ہے، اور جو بل حد سے اوپر جائے اسے روک دیتی ہے۔"
+  },
+  {
+   "id": "u93",
+   "tag": "summary",
+   "en": "Is the udhaar khata in every plan?",
+   "ur": "کیا ادھار کھاتہ ہر پلان میں ہے؟"
+  },
+  {
+   "id": "u94",
+   "tag": "p",
+   "en": "Yes. Udhaar, the customer ledger, statements and payment reminders are in Basic, Pro and Enterprise. Customer installments (qist) need Pro or Enterprise. Try any plan free for 7 days.",
+   "ur": "جی ہاں۔ ادھار، گاہک کا کھاتہ، اسٹیٹمنٹ اور ادائیگی کی یاد دہانی Basic، Pro اور Enterprise، تینوں میں ہیں۔ گاہکوں کی قسطوں کے لیے Pro یا Enterprise چاہیے۔ کوئی بھی پلان 7 دن مفت آزمائیں۔"
+  },
+  {
+   "id": "u95",
+   "tag": "summary",
+   "en": "How is this different from a separate khata app?",
+   "ur": "یہ الگ کھاتہ ایپ سے کیسے مختلف ہے؟"
+  },
+  {
+   "id": "u96",
+   "tag": "p",
+   "en": "A separate khata app only keeps the credit list, so you type each sale twice. Here the bill, the stock, the cash and the khata are one entry: one bill updates the stock, the customer's balance and your accounts together.",
+   "ur": "الگ کھاتہ ایپ صرف ادھار کی فہرست رکھتی ہے، اس لیے آپ ہر سیل دو بار لکھتے ہیں۔ یہاں بل، اسٹاک، کیش اور کھاتہ ایک ہی اندراج ہیں: ایک بل سے اسٹاک، گاہک کا بیلنس اور آپ کے حسابات ایک ساتھ اپڈیٹ ہوتے ہیں۔"
+  },
+  {
+   "id": "u97",
+   "tag": "summary",
+   "en": "Can staff see every customer's khata?",
+   "ur": "کیا عملہ ہر گاہک کا کھاتہ دیکھ سکتا ہے؟"
+  },
+  {
+   "id": "u98",
+   "tag": "p",
+   "en": "You decide. Each staff member gets their own login and access, and a cashier sees only his own bills and totals.",
+   "ur": "یہ فیصلہ آپ کا ہے۔ عملے کے ہر فرد کا اپنا لاگ اِن اور اپنی رسائی ہوتی ہے، اور کیشیئر صرف اپنے بل اور اپنا ٹوٹل دیکھتا ہے۔"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]27 December 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے ملا کر چیک کیا ہے۔ آخری اپڈیٹ: [[t2]]27 December 2026[[/t2]]۔ کوئی بات واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u100",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u103",
+   "tag": "h2",
+   "en": "Close the paper register for good",
+   "ur": "کاغذی رجسٹر ہمیشہ کے لیے بند کریں"
+  },
+  {
+   "id": "u104",
+   "tag": "p",
+   "en": "Try UpTrendPos free for 7 days on your PC or Android phone. Add a few customers, bill on udhaar, take a payment and send a reminder. Our team helps you set up on WhatsApp in Urdu or English.",
+   "ur": "UpTrendPos کو اپنے کمپیوٹر یا اینڈرائیڈ فون پر 7 دن مفت آزمائیں۔ چند گاہک شامل کریں، ادھار پر بل بنائیں، ادائیگی وصول کریں اور یاد دہانی بھیجیں۔ ہماری ٹیم واٹس ایپ پر اردو یا انگریزی میں سیٹ اپ میں آپ کی مدد کرتی ہے۔"
+  },
+  {
+   "id": "u105",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Ask on WhatsApp[[/a1]] [[a3]]Start 7-day free trial[[/a3]]",
+   "ur": "[[a1]][[s2]] واٹس ایپ پر پوچھیں[[/a1]] [[a3]]7 دن مفت آزمائیں[[/a3]]"
+  },
+  {
+   "id": "u106",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Udhaar Khata App for Shops in Pakistan | UpTrendPos",
+   "ur": "ادھار کھاتہ ایپ: پاکستانی دکانوں کے لیے | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "UpTrendPos udhaar khata app: every credit bill on the customer's khata, payments, WhatsApp reminders and udhaar limits. Works offline. 7-day free trial.",
+   "ur": "UpTrendPos ادھار کھاتہ ایپ: ہر ادھار بل گاہک کے کھاتے میں، ادائیگی، واٹس ایپ پر یاد دہانی اور ادھار کی حد۔ آف لائن چلتی ہے۔ 7 دن کی مفت آزمائش۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "udhaar khata app, udhaar app, digital khata, khata app for shops, customer credit software",
+   "ur": "ادھار کھاتہ ایپ, ادھار ایپ, ڈیجیٹل کھاتہ, دکان کے لیے کھاتہ ایپ, گاہک ادھار سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "صفحے کا راستہ"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its udhaar tools circling it: digital khata, payment receipts, customer balances, WhatsApp reminders, udhaar limits and offline entries.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے ادھار کے ٹولز: ڈیجیٹل کھاتہ، ادائیگی کی رسیدیں، گاہکوں کے بیلنس، واٹس ایپ پر یاد دہانی، ادھار کی حد اور آف لائن اندراج۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
