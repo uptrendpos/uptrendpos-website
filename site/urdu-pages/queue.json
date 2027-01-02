@@ -401,8 +401,10 @@
   "order": 46,
   "slug": "inventory-management-software",
   "kind": "core",
-  "status": "queued",
-  "note": "added by SEO run 2026-12-27 (C3 feature page, catch-up run)"
+  "status": "published",
+  "note": "added by SEO run 2026-12-27 (C3 feature page, catch-up run)",
+  "published": "2027-01-02",
+  "url": "https://uptrendpos.com/ur/inventory-management-software/"
  },
  {
   "order": 46,

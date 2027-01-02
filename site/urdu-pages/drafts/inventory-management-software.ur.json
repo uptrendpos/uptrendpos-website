@@ -1,0 +1,684 @@
+{
+ "units": [
+  {
+   "id": "u0",
+   "tag": "li",
+   "en": "[[a1]]Home[[/a1]]",
+   "ur": "[[a1]]ہوم[[/a1]]"
+  },
+  {
+   "id": "u1",
+   "tag": "li",
+   "en": "[[s1]]Inventory Management Software[[/s1]]",
+   "ur": "[[s1]]انوینٹری مینجمنٹ سافٹ ویئر[[/s1]]"
+  },
+  {
+   "id": "u2",
+   "tag": "p",
+   "en": "Stock inside your POS",
+   "ur": "اسٹاک آپ کے POS کے اندر"
+  },
+  {
+   "id": "u3",
+   "tag": "h1",
+   "en": "Inventory management software that knows your stock [[s1]]without counting.[[/s1]]",
+   "ur": "انوینٹری مینجمنٹ سافٹ ویئر، جو آپ کا اسٹاک جانتا ہے، [[s1]]گنے بغیر۔[[/s1]]"
+  },
+  {
+   "id": "u4",
+   "tag": "p",
+   "en": "UpTrendPos is inventory management software built into your POS for shops in Pakistan. Every sale, purchase, return and damage entry updates the stock on its own. You see what you have, what is running low, what is about to expire and what your stock is worth. On the Windows and Android apps it keeps working even when the internet is down.",
+   "ur": "UpTrendPos پاکستانی دکانوں کے لیے انوینٹری مینجمنٹ سافٹ ویئر ہے جو آپ کے POS کے اندر ہی موجود ہے۔ ہر سیل، خریداری، واپسی اور خراب مال کے اندراج سے اسٹاک خود اپڈیٹ ہوتا ہے۔ آپ دیکھ سکتے ہیں کہ کیا موجود ہے، کیا کم ہو رہا ہے، کیا ایکسپائر ہونے والا ہے اور آپ کے اسٹاک کی مالیت کتنی ہے۔ ونڈوز اور اینڈرائیڈ ایپ پر یہ انٹرنیٹ بند ہونے پر بھی چلتا رہتا ہے۔"
+  },
+  {
+   "id": "u5",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Ask on WhatsApp[[/a1]] [[a3]]Start 7-day free trial[[/a3]]",
+   "ur": "[[a1]][[s2]] واٹس ایپ پر پوچھیں[[/a1]] [[a3]]7 دن مفت آزمائیں[[/a3]]"
+  },
+  {
+   "id": "u6",
+   "tag": "li",
+   "en": "Live stock on every sale",
+   "ur": "ہر سیل پر تازہ اسٹاک"
+  },
+  {
+   "id": "u7",
+   "tag": "li",
+   "en": "Low stock and expiry alerts",
+   "ur": "کم اسٹاک اور ایکسپائری کے الرٹس"
+  },
+  {
+   "id": "u8",
+   "tag": "li",
+   "en": "Works offline",
+   "ur": "آف لائن چلتا ہے"
+  },
+  {
+   "id": "u9",
+   "tag": "span",
+   "en": "The problem",
+   "ur": "مسئلہ"
+  },
+  {
+   "id": "u10",
+   "tag": "h2",
+   "en": "Stock on paper is money you cannot see",
+   "ur": "کاغذ پر لکھا اسٹاک وہ پیسہ ہے جو آپ کو نظر نہیں آتا"
+  },
+  {
+   "id": "u11",
+   "tag": "p",
+   "en": "Your stock is your money sitting on the shelves. When it lives in a register or in the owner's head, things slip. A fast item runs out in the Eid rush. A box of medicine expires at the back of the shelf. Broken pieces are thrown away and never written down. Slow items sit for months and nobody notices the money stuck in them.",
+   "ur": "آپ کا اسٹاک شیلف پر رکھا ہوا آپ کا پیسہ ہے۔ جب اس کا حساب رجسٹر میں یا صرف مالک کے ذہن میں ہو تو چیزیں رہ جاتی ہیں۔ تیزی سے بکنے والا آئٹم عید کے رش میں ختم ہو جاتا ہے۔ دوا کا ڈبہ شیلف کے پیچھے پڑا پڑا ایکسپائر ہو جاتا ہے۔ ٹوٹے ہوئے پیس پھینک دیے جاتے ہیں اور کہیں لکھے نہیں جاتے۔ کم بکنے والے آئٹم مہینوں پڑے رہتے ہیں اور کسی کو پتا نہیں چلتا کہ ان میں کتنا پیسہ پھنسا ہوا ہے۔"
+  },
+  {
+   "id": "u12",
+   "tag": "p",
+   "en": "Counting stock by hand takes a full day and is out of date the next morning. A separate stock sheet means every sale is written twice. UpTrendPos keeps the inventory inside the POS, so one bill updates the stock, the cash and your accounts together, and the stock figure is right all day.",
+   "ur": "ہاتھ سے اسٹاک گننے میں پورا دن لگتا ہے اور اگلی صبح وہ گنتی پرانی ہو جاتی ہے۔ اسٹاک کی الگ شیٹ رکھیں تو ہر سیل دو بار لکھنی پڑتی ہے۔ UpTrendPos انوینٹری کو POS کے اندر ہی رکھتا ہے، اس لیے ایک ہی بل سے اسٹاک، کیش اور آپ کے حسابات ایک ساتھ اپڈیٹ ہوتے ہیں، اور اسٹاک کی تعداد سارا دن درست رہتی ہے۔"
+  },
+  {
+   "id": "u13",
+   "tag": "span",
+   "en": "What you get",
+   "ur": "آپ کو کیا ملتا ہے"
+  },
+  {
+   "id": "u14",
+   "tag": "h2",
+   "en": "What UpTrendPos inventory management software does",
+   "ur": "UpTrendPos انوینٹری مینجمنٹ سافٹ ویئر کیا کرتا ہے"
+  },
+  {
+   "id": "u15",
+   "tag": "p",
+   "en": "Everything you need to know your stock, buy on time and stop losses.",
+   "ur": "اپنا اسٹاک جاننے، وقت پر مال خریدنے اور نقصان روکنے کے لیے جو کچھ چاہیے، سب یہاں ہے۔"
+  },
+  {
+   "id": "u16",
+   "tag": "h3",
+   "en": "Stock list with alerts",
+   "ur": "الرٹس کے ساتھ اسٹاک لسٹ"
+  },
+  {
+   "id": "u17",
+   "tag": "p",
+   "en": "See the stock of every product, with cards for low stock, out of stock, expiring and expired, and the total value of your stock at cost and sale price.",
+   "ur": "ہر پروڈکٹ کا اسٹاک دیکھیں، ساتھ میں کم اسٹاک، ختم اسٹاک، ایکسپائر ہونے والے اور ایکسپائر آئٹمز کے کارڈ، اور لاگت اور فروخت کی قیمت پر آپ کے اسٹاک کی کل مالیت۔"
+  },
+  {
+   "id": "u18",
+   "tag": "h3",
+   "en": "Purchases that add stock",
+   "ur": "خریداری سے اسٹاک خود بڑھے"
+  },
+  {
+   "id": "u19",
+   "tag": "p",
+   "en": "Purchase order, goods received (GRN) and purchase invoice, or a direct purchase on one screen. Stock goes in, average cost updates on its own and the supplier ledger stays right.",
+   "ur": "پرچیز آرڈر، مال کی وصولی (GRN) اور پرچیز انوائس، یا ایک ہی اسکرین پر براہ راست خریداری۔ اسٹاک میں مال آ جاتا ہے، اوسط لاگت خود اپڈیٹ ہوتی ہے اور سپلائر کا کھاتہ درست رہتا ہے۔"
+  },
+  {
+   "id": "u20",
+   "tag": "h3",
+   "en": "Low stock and reorder list",
+   "ur": "کم اسٹاک اور ری آرڈر لسٹ"
+  },
+  {
+   "id": "u21",
+   "tag": "p",
+   "en": "Each product has a reorder level. When stock drops below it you get an alert, and the reorder list shows exactly what to buy next.",
+   "ur": "ہر پروڈکٹ کا ایک ری آرڈر لیول ہوتا ہے۔ اسٹاک اس سے نیچے جائے تو آپ کو الرٹ ملتا ہے، اور ری آرڈر لسٹ صاف بتاتی ہے کہ اب کیا خریدنا ہے۔"
+  },
+  {
+   "id": "u22",
+   "tag": "h3",
+   "en": "Damage and stock count",
+   "ur": "نقصان اور اسٹاک گنتی"
+  },
+  {
+   "id": "u23",
+   "tag": "p",
+   "en": "Record damage, free samples and stock adjustments, and run a proper stock count. Losses stay on record instead of disappearing.",
+   "ur": "خراب مال، مفت سیمپل اور اسٹاک ایڈجسٹمنٹ درج کریں، اور باقاعدہ اسٹاک گنتی کریں۔ نقصان غائب ہونے کے بجائے ریکارڈ میں رہتا ہے۔"
+  },
+  {
+   "id": "u24",
+   "tag": "h3",
+   "en": "Batch and expiry",
+   "ur": "بیچ اور ایکسپائری"
+  },
+  {
+   "id": "u25",
+   "tag": "p",
+   "en": "Every stock-in can keep its batch number and expiry date. See expired, 30-day and 90-day stock with its value before it turns into a loss.",
+   "ur": "ہر آنے والے مال کے ساتھ اس کا بیچ نمبر اور ایکسپائری کی تاریخ رکھی جا سکتی ہے۔ ایکسپائر ہو چکا مال، اور 30 دن اور 90 دن میں ایکسپائر ہونے والا مال، اس کی مالیت کے ساتھ دیکھیں، اس سے پہلے کہ وہ نقصان بن جائے۔"
+  },
+  {
+   "id": "u26",
+   "tag": "h3",
+   "en": "Stock dashboard and ABC",
+   "ur": "اسٹاک ڈیش بورڈ اور ABC لسٹ"
+  },
+  {
+   "id": "u27",
+   "tag": "p",
+   "en": "Stock value at cost and retail, turnover, days of stock, dead stock and an ABC list of the products that bring most of your sales.",
+   "ur": "لاگت اور ریٹیل پر اسٹاک کی مالیت، ٹرن اوور، اسٹاک کے دن، ڈیڈ اسٹاک، اور ان پروڈکٹس کی ABC لسٹ جن سے آپ کی زیادہ تر سیل آتی ہے۔"
+  },
+  {
+   "id": "u28",
+   "tag": "p",
+   "en": "See it step by step in the Help Center: [[a1]]how to check stock and stock alerts[[/a1]], [[a2]]how to buy stock from suppliers[[/a2]] and [[a3]]how to add products[[/a3]].",
+   "ur": "پورا طریقہ ہیلپ سینٹر میں قدم بہ قدم دیکھیں: [[a1]]اسٹاک اور الرٹس کیسے دیکھیں[[/a1]]، [[a2]]سپلائر سے مال کیسے خریدیں[[/a2]] اور [[a3]]پروڈکٹس کیسے شامل کریں[[/a3]]۔"
+  },
+  {
+   "id": "u29",
+   "tag": "span",
+   "en": "How it works",
+   "ur": "کیسے کام کرتا ہے"
+  },
+  {
+   "id": "u30",
+   "tag": "h2",
+   "en": "How stock moves from supplier to customer",
+   "ur": "اسٹاک سپلائر سے گاہک تک کیسے چلتا ہے"
+  },
+  {
+   "id": "u31",
+   "tag": "p",
+   "en": "Five simple steps. The app keeps the count for you.",
+   "ur": "پانچ آسان قدم۔ گنتی ایپ خود رکھتی ہے۔"
+  },
+  {
+   "id": "u32",
+   "tag": "li",
+   "en": "[[s1]]Add your products[[/s1]][[s2]]Add them by hand, scan a barcode, or pick them from the ready catalog. Set the unit, the price and a reorder level.[[/s2]]",
+   "ur": "[[s1]]اپنے پروڈکٹس شامل کریں[[/s1]][[s2]]پروڈکٹس ہاتھ سے لکھیں، بارکوڈ اسکین کریں یا تیار کیٹلاگ سے چن لیں۔ یونٹ، قیمت اور ری آرڈر لیول سیٹ کریں۔[[/s2]]"
+  },
+  {
+   "id": "u33",
+   "tag": "li",
+   "en": "[[s1]]Buy stock[[/s1]][[s2]]Make a direct purchase, or a purchase order, GRN and purchase invoice. Stock goes up and the average cost updates on its own.[[/s2]]",
+   "ur": "[[s1]]مال خریدیں[[/s1]][[s2]]براہ راست خریداری کریں، یا پرچیز آرڈر، GRN اور پرچیز انوائس بنائیں۔ اسٹاک بڑھ جاتا ہے اور اوسط لاگت خود اپڈیٹ ہوتی ہے۔[[/s2]]"
+  },
+  {
+   "id": "u34",
+   "tag": "li",
+   "en": "[[s1]]Sell at the counter[[/s1]][[s2]]Every bill takes the items out of stock at once. Returns and bill edits put them back under the same invoice number.[[/s2]]",
+   "ur": "[[s1]]کاؤنٹر پر بیچیں[[/s1]][[s2]]ہر بل بنتے ہی آئٹم اسٹاک سے کم ہو جاتے ہیں۔ واپسی اور بل میں تبدیلی سے وہ اسی انوائس نمبر پر واپس اسٹاک میں آ جاتے ہیں۔[[/s2]]"
+  },
+  {
+   "id": "u35",
+   "tag": "li",
+   "en": "[[s1]]Record what is lost[[/s1]][[s2]]Enter damage, free samples and adjustments, and run a stock count when you want to check the shelves.[[/s2]]",
+   "ur": "[[s1]]جو ضائع ہو اسے درج کریں[[/s1]][[s2]]خراب مال، مفت سیمپل اور ایڈجسٹمنٹ درج کریں، اور جب شیلف چیک کرنے ہوں تو اسٹاک گنتی کریں۔[[/s2]]"
+  },
+  {
+   "id": "u36",
+   "tag": "li",
+   "en": "[[s1]]Reorder on time[[/s1]][[s2]]Low stock alerts and the reorder list show what to buy next. Dead stock shows what to stop buying.[[/s2]]",
+   "ur": "[[s1]]وقت پر دوبارہ منگوائیں[[/s1]][[s2]]کم اسٹاک الرٹس اور ری آرڈر لسٹ بتاتے ہیں کہ اب کیا خریدنا ہے۔ ڈیڈ اسٹاک بتاتا ہے کہ کیا خریدنا بند کرنا ہے۔[[/s2]]"
+  },
+  {
+   "id": "u37",
+   "tag": "p",
+   "en": "Stock, purchases, sales and accounts update together. You never copy a sale into a second stock book.",
+   "ur": "اسٹاک، خریداری، سیل اور حسابات ایک ساتھ اپڈیٹ ہوتے ہیں۔ آپ کو کوئی سیل اسٹاک کے دوسرے رجسٹر میں نہیں اتارنی پڑتی۔"
+  },
+  {
+   "id": "u38",
+   "tag": "span",
+   "en": "Made for how you sell",
+   "ur": "جیسے آپ بیچتے ہیں"
+  },
+  {
+   "id": "u39",
+   "tag": "h2",
+   "en": "Units, sizes and branches",
+   "ur": "یونٹس، سائز اور برانچیں"
+  },
+  {
+   "id": "u40",
+   "tag": "p",
+   "en": "Pakistani shops buy in cartons and sell in pieces, sell by kg or metre, and keep many sizes of one item. The stock still adds up.",
+   "ur": "پاکستانی دکانیں کارٹن میں خریدتی اور پیس میں بیچتی ہیں، کلو یا میٹر کے حساب سے بیچتی ہیں، اور ایک ہی آئٹم کے کئی سائز رکھتی ہیں۔ اسٹاک کا حساب پھر بھی پورا رہتا ہے۔"
+  },
+  {
+   "id": "u41",
+   "tag": "h3",
+   "en": "Units and packing",
+   "ur": "یونٹس اور پیکنگ"
+  },
+  {
+   "id": "u42",
+   "tag": "p",
+   "en": "Sell by carton, box, pack, piece, kg, gram, metre or litre on one bill. Stock is always kept in the selling unit, so a carton sold as loose pieces still adds up.",
+   "ur": "ایک ہی بل پر کارٹن، ڈبہ، پیک، پیس، کلو، گرام، میٹر یا لیٹر میں بیچیں۔ اسٹاک ہمیشہ بیچنے والے یونٹ میں رکھا جاتا ہے، اس لیے کارٹن کھول کر پیس بیچیں تو بھی حساب پورا رہتا ہے۔"
+  },
+  {
+   "id": "u43",
+   "tag": "h3",
+   "en": "Size and colour variants",
+   "ur": "سائز اور رنگ کے ویریئنٹس"
+  },
+  {
+   "id": "u44",
+   "tag": "p",
+   "en": "The variant generator makes every size and colour (or model and colour) of a product in one go, each with its own stock and price.",
+   "ur": "ویریئنٹ جنریٹر ایک پروڈکٹ کے تمام سائز اور رنگ (یا ماڈل اور رنگ) ایک ساتھ بنا دیتا ہے، ہر ایک کا اپنا اسٹاک اور اپنی قیمت۔"
+  },
+  {
+   "id": "u45",
+   "tag": "h3",
+   "en": "Ready product catalog",
+   "ur": "پروڈکٹس کا تیار کیٹلاگ"
+  },
+  {
+   "id": "u46",
+   "tag": "p",
+   "en": "Do not type every product. Add products from the UpTrendPos catalog of 38,000+ products by name or category, then set your own stock and price.",
+   "ur": "ہر پروڈکٹ ٹائپ کرنے کی ضرورت نہیں۔ UpTrendPos کے 38,000+ پروڈکٹس کے کیٹلاگ سے نام یا کیٹیگری کے ذریعے پروڈکٹس شامل کریں، پھر اپنا اسٹاک اور اپنی قیمت لکھیں۔"
+  },
+  {
+   "id": "u47",
+   "tag": "h3",
+   "en": "Stock transfers between branches",
+   "ur": "برانچوں کے درمیان اسٹاک ٹرانسفر"
+  },
+  {
+   "id": "u48",
+   "tag": "p",
+   "en": "Send stock from one branch and receive it at the other, so both branches stay correct. Enterprise covers up to 2 branches.",
+   "ur": "ایک برانچ سے اسٹاک بھیجیں اور دوسری میں وصول کریں، تاکہ دونوں برانچوں کا حساب درست رہے۔ Enterprise پلان میں 2 برانچز تک کی گنجائش ہے۔"
+  },
+  {
+   "id": "u49",
+   "tag": "p",
+   "en": "Set up your [[a1]]categories and units[[/a1]], print [[a2]]barcode labels[[/a2]] (Pro and Enterprise), or see [[a3]]all UpTrendPos features[[/a3]].",
+   "ur": "اپنی [[a1]]کیٹیگریز اور یونٹس[[/a1]] سیٹ کریں، [[a2]]بارکوڈ لیبل[[/a2]] پرنٹ کریں (Pro اور Enterprise)، یا [[a3]]UpTrendPos کے تمام فیچرز[[/a3]] دیکھیں۔"
+  },
+  {
+   "id": "u50",
+   "tag": "span",
+   "en": "Compare",
+   "ur": "موازنہ"
+  },
+  {
+   "id": "u51",
+   "tag": "h2",
+   "en": "Stock register vs UpTrendPos inventory management",
+   "ur": "اسٹاک رجسٹر اور UpTrendPos انوینٹری مینجمنٹ"
+  },
+  {
+   "id": "u52",
+   "tag": "p",
+   "en": "The same stock, kept two ways.",
+   "ur": "اسٹاک وہی، رکھنے کے طریقے دو۔"
+  },
+  {
+   "id": "u53",
+   "tag": "caption",
+   "en": "Paper stock register compared with UpTrendPos inventory management software",
+   "ur": "کاغذی اسٹاک رجسٹر کا UpTrendPos انوینٹری مینجمنٹ سافٹ ویئر سے موازنہ"
+  },
+  {
+   "id": "u54",
+   "tag": "th",
+   "en": "In your shop",
+   "ur": "آپ کی دکان میں"
+  },
+  {
+   "id": "u55",
+   "tag": "th",
+   "en": "Paper register",
+   "ur": "کاغذی رجسٹر"
+  },
+  {
+   "id": "u56",
+   "tag": "th",
+   "en": "UpTrendPos",
+   "ur": "UpTrendPos"
+  },
+  {
+   "id": "u57",
+   "tag": "th",
+   "en": "Stock in hand",
+   "ur": "موجود اسٹاک"
+  },
+  {
+   "id": "u58",
+   "tag": "td",
+   "en": "Count the shelves",
+   "ur": "شیلف پر جا کر گنیں"
+  },
+  {
+   "id": "u59",
+   "tag": "td",
+   "en": "Live on the stock list",
+   "ur": "اسٹاک لسٹ میں تازہ تعداد"
+  },
+  {
+   "id": "u60",
+   "tag": "th",
+   "en": "What to buy",
+   "ur": "کیا خریدنا ہے"
+  },
+  {
+   "id": "u61",
+   "tag": "td",
+   "en": "Guess at the market",
+   "ur": "بازار جا کر اندازہ"
+  },
+  {
+   "id": "u62",
+   "tag": "td",
+   "en": "Reorder list",
+   "ur": "ری آرڈر لسٹ"
+  },
+  {
+   "id": "u63",
+   "tag": "th",
+   "en": "Expiry",
+   "ur": "ایکسپائری"
+  },
+  {
+   "id": "u64",
+   "tag": "td",
+   "en": "Found when it is too late",
+   "ur": "پتا چلتا ہے جب دیر ہو چکی ہو"
+  },
+  {
+   "id": "u65",
+   "tag": "td",
+   "en": "30 and 90 day alerts",
+   "ur": "30 اور 90 دن کے الرٹس"
+  },
+  {
+   "id": "u66",
+   "tag": "th",
+   "en": "Damage and loss",
+   "ur": "خراب مال اور نقصان"
+  },
+  {
+   "id": "u67",
+   "tag": "td",
+   "en": "Never written down",
+   "ur": "کبھی لکھا نہیں جاتا"
+  },
+  {
+   "id": "u68",
+   "tag": "td",
+   "en": "On record with value",
+   "ur": "مالیت کے ساتھ ریکارڈ پر"
+  },
+  {
+   "id": "u69",
+   "tag": "th",
+   "en": "Stock value",
+   "ur": "اسٹاک کی مالیت"
+  },
+  {
+   "id": "u70",
+   "tag": "td",
+   "en": "Unknown",
+   "ur": "معلوم نہیں"
+  },
+  {
+   "id": "u71",
+   "tag": "td",
+   "en": "At cost and sale price",
+   "ur": "لاگت اور فروخت کی قیمت پر"
+  },
+  {
+   "id": "u72",
+   "tag": "span",
+   "en": "Offline stock",
+   "ur": "آف لائن اسٹاک"
+  },
+  {
+   "id": "u73",
+   "tag": "h2",
+   "en": "Stock that stays right in load-shedding",
+   "ur": "لوڈشیڈنگ میں بھی درست رہنے والا اسٹاک"
+  },
+  {
+   "id": "u74",
+   "tag": "p",
+   "en": "On the Windows and Android apps, bills keep running without internet and sync to every device when it is back. Every login holds its own part of the stock, so two counters do not sell the same last piece. The owner sets the share, gives more or takes it back, and a cashier can ask for more. Read more about our [[a1]]offline POS software[[/a1]].",
+   "ur": "ونڈوز اور اینڈرائیڈ ایپ پر بل انٹرنیٹ کے بغیر بھی بنتے رہتے ہیں اور انٹرنیٹ واپس آنے پر ہر ڈیوائس پر سنک ہو جاتے ہیں۔ ہر لاگ اِن کے پاس اسٹاک کا اپنا حصہ ہوتا ہے، اس لیے دو کاؤنٹر ایک ہی آخری پیس نہیں بیچتے۔ یہ حصہ مالک طے کرتا ہے، مزید دیتا ہے یا واپس لیتا ہے، اور کیشیئر مزید اسٹاک مانگ سکتا ہے۔ ہمارے [[a1]]آف لائن POS سافٹ ویئر[[/a1]] کے بارے میں مزید پڑھیں۔"
+  },
+  {
+   "id": "u75",
+   "tag": "span",
+   "en": "Who uses it",
+   "ur": "کون استعمال کرتا ہے"
+  },
+  {
+   "id": "u76",
+   "tag": "h2",
+   "en": "Shops with a lot of stock to watch",
+   "ur": "وہ دکانیں جنہیں بہت سے اسٹاک پر نظر رکھنی ہوتی ہے"
+  },
+  {
+   "id": "u77",
+   "tag": "p",
+   "en": "Every shop has stock. For these trades, knowing it exactly is a daily need.",
+   "ur": "اسٹاک ہر دکان میں ہوتا ہے۔ ان کاروباروں میں اس کا ٹھیک ٹھیک پتا ہونا روز کی ضرورت ہے۔"
+  },
+  {
+   "id": "u78",
+   "tag": "div",
+   "en": "[[a1]]Grocery and kiryana stores[[/a1]] [[a2]]Pharmacies and medical stores[[/a2]] [[a3]]Auto spare parts shops[[/a3]] [[a4]]Hardware stores[[/a4]] [[a5]]Clothing stores[[/a5]] [[a6]]Electrical stores[[/a6]] [[a7]]All business types[[/a7]]",
+   "ur": "[[a1]]کریانہ اسٹور[[/a1]] [[a2]]فارمیسی اور میڈیکل اسٹور[[/a2]] [[a3]]آٹو اسپیئر پارٹس کی دکانیں[[/a3]] [[a4]]ہارڈویئر اسٹور[[/a4]] [[a5]]کپڑوں کی دکانیں[[/a5]] [[a6]]الیکٹریکل اسٹور[[/a6]] [[a7]]تمام کاروبار[[/a7]]"
+  },
+  {
+   "id": "u79",
+   "tag": "h2",
+   "en": "Inventory management comes with every plan",
+   "ur": "انوینٹری مینجمنٹ ہر پلان میں شامل ہے"
+  },
+  {
+   "id": "u80",
+   "tag": "p",
+   "en": "Basic, Pro and Enterprise all have stock, purchases, GRN, alerts, damage, stock count and stock reports. Pro adds barcode labels and FBR invoices. Enterprise adds import from Excel and covers up to 2 branches and 9 users. Try any plan free for 7 days.",
+   "ur": "Basic، Pro اور Enterprise، تینوں میں اسٹاک، خریداری، GRN، الرٹس، خراب مال، اسٹاک گنتی اور اسٹاک رپورٹس موجود ہیں۔ Pro میں بارکوڈ لیبل اور FBR انوائس بھی ملتی ہیں۔ Enterprise میں Excel سے امپورٹ بھی ہے، اور 2 برانچز اور 9 یوزرز تک کی گنجائش ہے۔ کوئی بھی پلان 7 دن مفت آزمائیں۔"
+  },
+  {
+   "id": "u81",
+   "tag": "a",
+   "en": "See plans and prices",
+   "ur": "پلان اور قیمتیں دیکھیں"
+  },
+  {
+   "id": "u82",
+   "tag": "p",
+   "en": "Selling on credit too? See the [[a1]]udhaar khata app[[/a1]]. Ready to start? [[a2]]Download UpTrendPos for Windows or Android[[/a2]].",
+   "ur": "ادھار پر بھی بیچتے ہیں؟ [[a1]]ادھار کھاتہ ایپ[[/a1]] دیکھیں۔ شروع کرنے کے لیے تیار ہیں؟ [[a2]]ونڈوز یا اینڈرائیڈ کے لیے UpTrendPos ڈاؤن لوڈ کریں[[/a2]]۔"
+  },
+  {
+   "id": "u83",
+   "tag": "span",
+   "en": "FAQ",
+   "ur": "سوال و جواب"
+  },
+  {
+   "id": "u84",
+   "tag": "h2",
+   "en": "Inventory management software questions",
+   "ur": "انوینٹری مینجمنٹ سافٹ ویئر کے بارے میں سوال"
+  },
+  {
+   "id": "u85",
+   "tag": "summary",
+   "en": "What is inventory management software?",
+   "ur": "انوینٹری مینجمنٹ سافٹ ویئر کیا ہے؟"
+  },
+  {
+   "id": "u86",
+   "tag": "p",
+   "en": "Inventory management software keeps a live record of what you have in stock, what you bought, what you sold and what you lost. In UpTrendPos it is part of the POS: every sale, purchase, return and damage entry updates the stock on its own, so you do not count by hand to know where you stand.",
+   "ur": "انوینٹری مینجمنٹ سافٹ ویئر اس بات کا تازہ ریکارڈ رکھتا ہے کہ آپ کے پاس کتنا اسٹاک ہے، کیا خریدا، کیا بیچا اور کیا ضائع ہوا۔ UpTrendPos میں یہ POS کا حصہ ہے: ہر سیل، خریداری، واپسی اور خراب مال کے اندراج سے اسٹاک خود اپڈیٹ ہوتا ہے، اس لیے صورتحال جاننے کے لیے آپ کو ہاتھ سے گننا نہیں پڑتا۔"
+  },
+  {
+   "id": "u87",
+   "tag": "summary",
+   "en": "Does UpTrendPos inventory work without internet?",
+   "ur": "کیا UpTrendPos کی انوینٹری انٹرنیٹ کے بغیر چلتی ہے؟"
+  },
+  {
+   "id": "u88",
+   "tag": "p",
+   "en": "Yes. On the Windows and Android apps, billing keeps running without internet and the stock syncs to every device when the internet is back. Each login sells from its own share of the stock, so two offline counters do not sell the same last piece.",
+   "ur": "جی ہاں۔ ونڈوز اور اینڈرائیڈ ایپ پر بلنگ انٹرنیٹ کے بغیر چلتی رہتی ہے، اور انٹرنیٹ واپس آنے پر اسٹاک ہر ڈیوائس پر سنک ہو جاتا ہے۔ ہر لاگ اِن اسٹاک کے اپنے حصے میں سے بیچتا ہے، اس لیے دو آف لائن کاؤنٹر ایک ہی آخری پیس نہیں بیچتے۔"
+  },
+  {
+   "id": "u89",
+   "tag": "summary",
+   "en": "Can I track batch numbers and expiry dates?",
+   "ur": "کیا میں بیچ نمبر اور ایکسپائری کی تاریخ کا ریکارڈ رکھ سکتا ہوں؟"
+  },
+  {
+   "id": "u90",
+   "tag": "p",
+   "en": "Yes. Batch number and expiry date are saved on purchase. You get expiring and expired alerts and a batch-wise stock and expiry report. Switch them on in Product Settings only if your trade needs them.",
+   "ur": "جی ہاں۔ بیچ نمبر اور ایکسپائری کی تاریخ خریداری کے وقت محفوظ ہوتی ہے۔ آپ کو ایکسپائر ہونے والے اور ایکسپائر مال کے الرٹس اور بیچ وار اسٹاک اور ایکسپائری کی رپورٹ ملتی ہے۔ انہیں پروڈکٹ سیٹنگز میں تبھی آن کریں جب آپ کے کاروبار کو ان کی ضرورت ہو۔"
+  },
+  {
+   "id": "u91",
+   "tag": "summary",
+   "en": "Can I sell in cartons and pieces from the same stock?",
+   "ur": "کیا میں ایک ہی اسٹاک سے کارٹن اور پیس دونوں بیچ سکتا ہوں؟"
+  },
+  {
+   "id": "u92",
+   "tag": "p",
+   "en": "Yes. One product can have carton, box, pack, piece, kg, gram, metre or litre units on the same bill. The stock is always kept in the selling unit, so cartons and loose pieces come out of one stock figure.",
+   "ur": "جی ہاں۔ ایک ہی بل پر ایک پروڈکٹ کے یونٹ کارٹن، ڈبہ، پیک، پیس، کلو، گرام، میٹر یا لیٹر ہو سکتے ہیں۔ اسٹاک ہمیشہ بیچنے والے یونٹ میں رکھا جاتا ہے، اس لیے کارٹن اور کھلے پیس ایک ہی اسٹاک میں سے کم ہوتے ہیں۔"
+  },
+  {
+   "id": "u93",
+   "tag": "summary",
+   "en": "How do I know what to reorder?",
+   "ur": "مجھے کیسے پتا چلے گا کہ کیا دوبارہ منگوانا ہے؟"
+  },
+  {
+   "id": "u94",
+   "tag": "p",
+   "en": "Set a reorder level on each product. Low stock alerts tell you when it is crossed, and the reorder list shows every item that is running low, so you can make a purchase order from it.",
+   "ur": "ہر پروڈکٹ پر ری آرڈر لیول سیٹ کریں۔ اسٹاک اس سے نیچے جائے تو کم اسٹاک کا الرٹ آ جاتا ہے، اور ری آرڈر لسٹ ہر وہ آئٹم دکھاتی ہے جو کم ہو رہا ہے، تاکہ آپ اسی سے پرچیز آرڈر بنا سکیں۔"
+  },
+  {
+   "id": "u95",
+   "tag": "summary",
+   "en": "Is inventory management in every plan?",
+   "ur": "کیا انوینٹری مینجمنٹ ہر پلان میں ہے؟"
+  },
+  {
+   "id": "u96",
+   "tag": "p",
+   "en": "Yes. Stock, purchase orders, GRN, damage, stock count, alerts and stock reports are in Basic, Pro and Enterprise. Barcode label printing needs Pro or Enterprise, and import from Excel needs Enterprise. Try any plan free for 7 days.",
+   "ur": "جی ہاں۔ اسٹاک، پرچیز آرڈر، GRN، خراب مال، اسٹاک گنتی، الرٹس اور اسٹاک رپورٹس Basic، Pro اور Enterprise، تینوں میں ہیں۔ بارکوڈ لیبل پرنٹ کرنے کے لیے Pro یا Enterprise چاہیے، اور Excel سے امپورٹ کے لیے Enterprise چاہیے۔ کوئی بھی پلان 7 دن مفت آزمائیں۔"
+  },
+  {
+   "id": "u97",
+   "tag": "summary",
+   "en": "Can I import my products from Excel?",
+   "ur": "کیا میں اپنے پروڈکٹس Excel سے امپورٹ کر سکتا ہوں؟"
+  },
+  {
+   "id": "u98",
+   "tag": "p",
+   "en": "On the Enterprise plan you can import products from Excel. On every plan you can add products by hand, scan a barcode, or pick them from the ready catalog and set your own stock and price.",
+   "ur": "Enterprise پلان پر آپ Excel سے پروڈکٹس امپورٹ کر سکتے ہیں۔ ہر پلان پر آپ پروڈکٹس ہاتھ سے لکھ سکتے ہیں، بارکوڈ اسکین کر سکتے ہیں، یا تیار کیٹلاگ سے چن کر اپنا اسٹاک اور اپنی قیمت لکھ سکتے ہیں۔"
+  },
+  {
+   "id": "u99",
+   "tag": "p",
+   "en": "Written and checked against the live app by the [[s1]]UpTrendPos team[[/s1]] in Sahiwal, Pakistan. Last updated [[t2]]27 December 2026[[/t2]]. Something not clear? [[a3]]Ask us[[/a3]].",
+   "ur": "یہ صفحہ ساہیوال، پاکستان میں [[s1]]UpTrendPos ٹیم[[/s1]] نے لکھا اور لائیو ایپ سے ملا کر چیک کیا ہے۔ آخری اپڈیٹ: [[t2]]27 December 2026[[/t2]]۔ کوئی بات واضح نہیں؟ [[a3]]ہم سے پوچھیں[[/a3]]۔"
+  },
+  {
+   "id": "u100",
+   "tag": "li",
+   "en": "Only features that are live",
+   "ur": "صرف وہ فیچرز جو لائیو ہیں"
+  },
+  {
+   "id": "u101",
+   "tag": "li",
+   "en": "Local team in Sahiwal",
+   "ur": "ساہیوال میں مقامی ٹیم"
+  },
+  {
+   "id": "u102",
+   "tag": "li",
+   "en": "Support in Urdu and English",
+   "ur": "اردو اور انگریزی میں سپورٹ"
+  },
+  {
+   "id": "u103",
+   "tag": "h2",
+   "en": "Know your stock without counting by hand",
+   "ur": "ہاتھ سے گنے بغیر اپنا اسٹاک جانیں"
+  },
+  {
+   "id": "u104",
+   "tag": "p",
+   "en": "Try UpTrendPos free for 7 days on your PC or Android phone. Add a few products, make a purchase, sell a few items and watch the stock and alerts update. Our team helps you set up on WhatsApp in Urdu or English.",
+   "ur": "UpTrendPos کو اپنے کمپیوٹر یا اینڈرائیڈ فون پر 7 دن مفت آزمائیں۔ چند پروڈکٹس شامل کریں، خریداری درج کریں، کچھ آئٹم بیچیں اور اسٹاک اور الرٹس کو اپڈیٹ ہوتے دیکھیں۔ ہماری ٹیم واٹس ایپ پر اردو یا انگریزی میں سیٹ اپ میں آپ کی مدد کرتی ہے۔"
+  },
+  {
+   "id": "u105",
+   "tag": "div",
+   "en": "[[a1]][[s2]] Ask on WhatsApp[[/a1]] [[a3]]Start 7-day free trial[[/a3]]",
+   "ur": "[[a1]][[s2]] واٹس ایپ پر پوچھیں[[/a1]] [[a3]]7 دن مفت آزمائیں[[/a3]]"
+  },
+  {
+   "id": "u106",
+   "tag": "div",
+   "en": "[[a1]]Call 0319 2223292[[/a1]] [[a2]]Call 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]",
+   "ur": "[[a1]]کال کریں 0319 2223292[[/a1]] [[a2]]کال کریں 0315 1777384[[/a2]] [[a3]]sales@uptrendpos.com[[/a3]]"
+  }
+ ],
+ "attrs": [
+  {
+   "id": "a0",
+   "attr": "data-seo-title",
+   "en": "Inventory Management Software in Pakistan | UpTrendPos",
+   "ur": "انوینٹری مینجمنٹ سافٹ ویئر پاکستان میں | UpTrendPos"
+  },
+  {
+   "id": "a1",
+   "attr": "data-seo-desc",
+   "en": "UpTrendPos inventory management software: live stock, purchases, low stock alerts, batch and expiry, damage and stock count. Works offline. 7-day free trial.",
+   "ur": "UpTrendPos انوینٹری مینجمنٹ سافٹ ویئر: تازہ اسٹاک، خریداری، کم اسٹاک الرٹس، بیچ اور ایکسپائری، خراب مال اور اسٹاک گنتی۔ آف لائن چلتا ہے۔ 7 دن مفت۔"
+  },
+  {
+   "id": "a2",
+   "attr": "data-seo-kw",
+   "en": "inventory management software, inventory software pakistan, stock management software, inventory management system, stock software for shops",
+   "ur": "انوینٹری مینجمنٹ سافٹ ویئر, اسٹاک سافٹ ویئر, انوینٹری سافٹ ویئر پاکستان, دکان کے اسٹاک کا سافٹ ویئر"
+  },
+  {
+   "id": "a3",
+   "attr": "aria-label",
+   "en": "Breadcrumb",
+   "ur": "صفحے کا راستہ"
+  },
+  {
+   "id": "a4",
+   "attr": "aria-label",
+   "en": "Animated diagram: UpTrendPos at the centre with its inventory tools circling it: live stock list, low stock alerts, batch and expiry, dead stock report, damage and stock count, and offline stock.",
+   "ur": "متحرک خاکہ: درمیان میں UpTrendPos اور اس کے گرد گھومتے انوینٹری کے ٹولز: تازہ اسٹاک لسٹ، کم اسٹاک الرٹس، بیچ اور ایکسپائری، ڈیڈ اسٹاک رپورٹ، خراب مال اور اسٹاک گنتی، اور آف لائن اسٹاک۔"
+  },
+  {
+   "id": "a5",
+   "attr": "aria-label",
+   "en": "About this page",
+   "ur": "اس صفحے کے بارے میں"
+  }
+ ]
+}
